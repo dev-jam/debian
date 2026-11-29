@@ -330,19 +330,19 @@ Description: Implementation of the EyeLink core graphics set of handlers for Ope
 
 Package: python3-opensesame-plugin-audio-low-latency
 Architecture: all
-Version: 14.2.0-1
+Version: 14.2.1-1
 Priority: optional
 Section: python
 Source: opensesame-plugin-audio-low-latency
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
-Installed-Size: 348
+Installed-Size: 353
 Depends: python3:any, python3-alsaaudio (>= 0.11.0), python3-sounddevice (>= 0.5.1)
-Filename: pool/experimentation/python3-opensesame-plugin-audio-low-latency_14.2.0-1_all.deb
-Size: 100876
-MD5sum: 33e7269421b77894f8e9d918cb0ef71a
-SHA1: 9870dc4ddb8ef3065c0ef1d9eccbaa596fcc88dc
-SHA256: 955cb80545dee9157942b66b9474b2b3c7a044d98686317af0b8d7bce5940142
-SHA512: 99d963c8777687563cde5e9ea6adf1f6b125a3746736f81acde177658ee5fcde4dfb4ea5c1d5c9ccd8881e2b952b5b69297d9a18d7b73fb99b8b739157b855e3
+Filename: pool/experimentation/python3-opensesame-plugin-audio-low-latency_14.2.1-1_all.deb
+Size: 102552
+MD5sum: cf1a6c9ae76f5d59d8e5cad58083520c
+SHA1: 83fa78578a96b1b279673b22c89027602cb18a6b
+SHA256: cdab20fad1e43e4d365b28341d2ab5b812a11089f3fa0a6515ce897978c20d06
+SHA512: f776185d7f82823b2530c201c659bb40f834ba158c897d40d83d219705d28d46258cc6934c65319c0c2d2625c058741763e6005466f1a301abb42c42a5408e31
 Homepage: https://github.com/dev-jam/opensesame-plugin-audio_low_latency
 Description: OpenSesame plugin for playing and recording audio with low latency
  This plugin for the OpenSesame experiment builder plays and
@@ -466,19 +466,19 @@ Description: PsychoPy stimuli as OpenSesame items
 
 Package: python3-opensesame-plugin-radboudbox
 Architecture: all
-Version: 7.1.2-1
+Version: 7.1.3-1
 Priority: optional
 Section: python
 Source: opensesame-plugin-radboudbox
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
-Installed-Size: 173
+Installed-Size: 175
 Depends: python3:any, python3-rusocsci (>= 0.9.2), python3-serial (>= 3.5)
-Filename: pool/experimentation/python3-opensesame-plugin-radboudbox_7.1.2-1_all.deb
-Size: 55576
-MD5sum: 0c03e63391048a3b26dc0cc630a8b78b
-SHA1: 4e6dff7b74da1fdd12ce7cb4cb460326b5d0e707
-SHA256: a3b89aa00bd44d9e9484f9c4d97cbb8b711e93c411aed6180b82b16daf4db844
-SHA512: a20b469ad0caa2a52e4d5a70f352f6855db7fbc66ffd11637db4728d023dc60d681a7d5d9e8cf20d3b5f0bde4270f18129e3fb95f4aef8c87914aa432eaf8936
+Filename: pool/experimentation/python3-opensesame-plugin-radboudbox_7.1.3-1_all.deb
+Size: 56484
+MD5sum: f96ffc3d057b572b702462d310880ba5
+SHA1: b5dd2304746018863761af900b0d888a95bbc852
+SHA256: f9307e18e54bbeeb0ef1ea1d04245c77e0b7cab66a58ba2295912835922ecd87
+SHA512: 663e0fb0a015580426b5f04dd49b912ae6dda4075b0e0834be919015321dccc2168ef1b8168b2a794eaa84a83b8a076faceba05d14a7069c77fe43de8f58de9b
 Homepage: https://github.com/dev-jam/opensesame-plugin-radboudbox
 Description: OpenSesame plugin for the Radboud Buttonbox
  This plugin for the OpenSesame experiment builder collects
