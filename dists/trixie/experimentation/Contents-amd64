@@ -6855,10 +6855,10 @@ usr/lib/python3/dist-packages/openexp/resources/widgets/gray/box-unchecked.png s
 usr/lib/python3/dist-packages/openexp/resources/widgets/interaction.ogg science/python3-opensesame
 usr/lib/python3/dist-packages/openexp/sampler.py	    science/python3-opensesame
 usr/lib/python3/dist-packages/openexp/synth.py		    science/python3-opensesame
-usr/lib/python3/dist-packages/opensesame_core-4.1.24+devjam1.dist-info/INSTALLER science/python3-opensesame
-usr/lib/python3/dist-packages/opensesame_core-4.1.24+devjam1.dist-info/METADATA science/python3-opensesame
-usr/lib/python3/dist-packages/opensesame_core-4.1.24+devjam1.dist-info/WHEEL science/python3-opensesame
-usr/lib/python3/dist-packages/opensesame_core-4.1.24+devjam1.dist-info/entry_points.txt science/python3-opensesame
+usr/lib/python3/dist-packages/opensesame_core-4.1.25.dist-info/INSTALLER science/python3-opensesame
+usr/lib/python3/dist-packages/opensesame_core-4.1.25.dist-info/METADATA science/python3-opensesame
+usr/lib/python3/dist-packages/opensesame_core-4.1.25.dist-info/WHEEL science/python3-opensesame
+usr/lib/python3/dist-packages/opensesame_core-4.1.25.dist-info/entry_points.txt science/python3-opensesame
 usr/lib/python3/dist-packages/opensesame_extension_osweb-2.2.9.4.dist-info/INSTALLER python/python3-opensesame-extension-osweb
 usr/lib/python3/dist-packages/opensesame_extension_osweb-2.2.9.4.dist-info/METADATA python/python3-opensesame-extension-osweb
 usr/lib/python3/dist-packages/opensesame_extension_osweb-2.2.9.4.dist-info/WHEEL python/python3-opensesame-extension-osweb
