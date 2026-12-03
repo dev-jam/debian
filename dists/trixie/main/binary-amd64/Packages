@@ -1340,23 +1340,24 @@ Description: Fast, keyboard-first file manager
 
 Package: ventoy-bin
 Architecture: amd64
-Version: 1.1.18+devjam1
+Version: 1.1.18+devjam2
 Priority: optional
 Section: utils
-Maintainer: Steven Pusser <stevep@mxlinux.org>
-Original-Maintainer: Fatih Altun <fatih.altun@pardus.org.tr>
-Installed-Size: 23629
-Filename: pool/main/ventoy-bin_1.1.18+devjam1_amd64.deb
-Size: 19023696
-MD5sum: 9c1b6d6a26364373e6610ace6a617b8f
-SHA1: c82a4e4b4526bdbe239439762a99f3445d145a7d
-SHA256: 2c20638381d9be4f2e62c6bee76e26d60bfd8d39a78c26b96dac7d3b50ac336e
-SHA512: 5282ff5687459f4c51037f7cd8e987f584c7c2428ef40c3c088b667b4795df2d92d7dfe0b37f9ce0b1a4c4d200e7efef92b4dfee8c4c3d9a71367213aa97cc8f
-Homepage: https://www.pardus.org.tr
-Description: A New Bootable USB Solution
- Ventoy is an open source tool to create bootable USB drives
- for ISO/WIM/IMG/VHD(x)/EFI files. With Ventoy, you don't
- need to format the disk over and over, you just need to copy
- the ISO/WIM/IMG/VHD(x)/EFI files to the USB drive
- and boot them directly.
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Installed-Size: 20132
+Depends: libc6 (>= 2.17), dosfstools, fdisk
+Recommends: pkexec, libgtk-3-0t64, e2fsprogs, ntfs-3g, parted, xfsprogs
+Filename: pool/main/ventoy-bin_1.1.18+devjam2_amd64.deb
+Size: 16526004
+MD5sum: 22fd9a77e5ae13a602453f4df15baca1
+SHA1: 7f862b8a9cf1e8d0d8d296fc68584c1514d4c554
+SHA256: 3d241ec88e9c265143379d349ff011f499ae59d4a9356c107dc633b6f7b3a925
+SHA512: ccc8756addf5b75aa4de64ba0db153196005ba42655485358e9374f99895ef29280fe1c13bacee62b788459f371b831919f0964c1f26492a6316ea3c9ca8acd9
+Homepage: https://www.ventoy.net
+Description: Bootable USB solution for ISO, WIM, IMG, VHD(x) and EFI files
+ Ventoy creates a bootable USB drive on which ISO/WIM/IMG/VHD(x)/EFI files can
+ simply be copied and booted, without formatting the drive again.
+ .
+ Commands: ventoygui (graphical), ventoy (Ventoy2Disk), ventoyweb,
+ ventoyplugson, ventoy-persistent, ventoy-extend-persistent, ventoy-vlnk.
 
