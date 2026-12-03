@@ -1321,19 +1321,19 @@ Description: sedutil ladar for Debian
 
 Package: strata
 Architecture: amd64
-Version: 1.1.1-1
+Version: 1.2.2-1
 Priority: optional
 Section: utils
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
-Installed-Size: 47804
+Installed-Size: 50936
 Depends: libc6 (>= 2.39), libgtk-4-1 (>= 4.12), libgtksourceview-5-0, libpoppler-glib8t64, libgraphene-1.0-0, libgstreamer1.0-0, libgstreamer-plugins-base1.0-0, libfontconfig1, libpango-1.0-0, libpangocairo-1.0-0, libgdk-pixbuf-2.0-0, libcairo2, libglib2.0-0t64, libstdc++6, libgcc-s1, bubblewrap
 Recommends: gvfs-daemons, gvfs-backends, ffmpegthumbnailer, gstreamer1.0-libav, gstreamer1.0-plugins-good
-Filename: pool/main/strata_1.1.1-1_amd64.deb
-Size: 15841140
-MD5sum: 5a9925be5b91118ca5ede96eab4c61ae
-SHA1: 7a34c37e66e424da3f1ed725de3416e6b13d6bf7
-SHA256: 974bd53dbcddfe650c6e51a0ee119fa7ac64533959cd08aa6b807c60696f8601
-SHA512: e9f5906d7bd3beaae94023c7b8121b83102da89f0ff24d4ce10139e4be67a895f04fc79d283663bf17906a63b6e3fcc62c862d5e747bb0e46aaef57ee8116fe2
+Filename: pool/main/strata_1.2.2-1_amd64.deb
+Size: 16705580
+MD5sum: d9d33a2ff94bee0bddeaad8f6a875ae6
+SHA1: 55d01129f5cad4aea363dd37fe6fd56a8b7ddd99
+SHA256: c57a4e1de746fdeb7a7e46235c390dda98828da27bc2cb12d5b2e477994afb05
+SHA512: 5f67118dad3491b059b57abc4d33e662af8f1f528471d8be2dee450fa15403fb7a8a725a5b9fdebbc6f91ab7c9a55b355cd6d9407a6e9cf85da894641de57d7c
 Homepage: https://github.com/lgse/strata
 Description: Fast, keyboard-first file manager
  Strata is a GTK4 file manager for Linux with rich previews, tabs and keyboard navigation.
