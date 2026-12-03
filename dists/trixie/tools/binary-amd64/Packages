@@ -82,18 +82,18 @@ Description: system tray notifications for Thunderbird
 
 Package: bleachbit
 Architecture: all
-Version: 6.0.4-1~bpo13+2
+Version: 6.0.6-1~bpo13+1
 Priority: optional
 Section: admin
 Maintainer: Debian Python Team <team+python@tracker.debian.org>
-Installed-Size: 3801
-Depends: gir1.2-gtk-3.0, gir1.2-notify-0.7, gir1.2-pango-1.0, pkexec, python3-gi, python3-psutil, python3-requests, python3-urllib3, python3:any
-Filename: pool/tools/bleachbit_6.0.4-1~bpo13+2_all.deb
-Size: 611904
-MD5sum: c5d3f66a71b5aabf3ef9c7c8301f30ef
-SHA1: bc06420ea6b2ef42a8f966fcd3268673816386c3
-SHA256: c71051bb365b8762b2ee5a7e9f48c7a3ea9b55c9f2bff8d52f7f6f113aac89b2
-SHA512: 5ff36e00950a107f1bb36d97e518703b6432f8bda2dd84120b5897e41982d328a1831e3e205a34010aa2d956d4d272354210f430cbb69369da723dafcb3226d5
+Installed-Size: 3895
+Depends: gir1.2-gtk-3.0, gir1.2-notify-0.7, gir1.2-pango-1.0, hicolor-icon-theme, pkexec, python3-gi, python3-psutil, python3-requests, python3-urllib3, python3:any
+Filename: pool/tools/bleachbit_6.0.6-1~bpo13+1_all.deb
+Size: 637732
+MD5sum: 26c27156a84fe0d8ee79c7333cc148f8
+SHA1: 90ce5029fce28a9e213e781aafb7ff911a94d346
+SHA256: fb739d2808abfb707d70d8ac191a4c77bf0519b8b09116a8c24b86b412cdf767
+SHA512: 8d98b3111edefd807e338e0653ed9739ad0d12baa96e147ab0df7b4e18c76b0f8af27fceed76dcba931fc0189a344d37fb0171fe11da37f6d2fd709f5c781c20
 Homepage: https://www.bleachbit.org/
 Description: delete unnecessary files from the system
  BleachBit deletes unnecessary files to free valuable disk space, maintain

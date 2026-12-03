@@ -822,6 +822,7 @@ usr/share/bleachbit/GuiApplication.py			    admin/bleachbit
 usr/share/bleachbit/GuiBasic.py				    admin/bleachbit
 usr/share/bleachbit/GuiChaff.py				    admin/bleachbit
 usr/share/bleachbit/GuiCookie.py			    admin/bleachbit
+usr/share/bleachbit/GuiInfoBar.py			    admin/bleachbit
 usr/share/bleachbit/GuiPreferences.py			    admin/bleachbit
 usr/share/bleachbit/GuiStartup.py			    admin/bleachbit
 usr/share/bleachbit/GuiTreeModels.py			    admin/bleachbit
@@ -860,6 +861,7 @@ usr/share/bleachbit/cleaners/d4x.xml			    admin/bleachbit
 usr/share/bleachbit/cleaners/deepscan.xml		    admin/bleachbit
 usr/share/bleachbit/cleaners/discord.xml		    admin/bleachbit
 usr/share/bleachbit/cleaners/dnf.xml			    admin/bleachbit
+usr/share/bleachbit/cleaners/docker.xml			    admin/bleachbit
 usr/share/bleachbit/cleaners/easytag.xml		    admin/bleachbit
 usr/share/bleachbit/cleaners/elinks.xml			    admin/bleachbit
 usr/share/bleachbit/cleaners/emesene.xml		    admin/bleachbit
@@ -881,6 +883,7 @@ usr/share/bleachbit/cleaners/google_earth.xml		    admin/bleachbit
 usr/share/bleachbit/cleaners/google_toolbar.xml		    admin/bleachbit
 usr/share/bleachbit/cleaners/gpodder.xml		    admin/bleachbit
 usr/share/bleachbit/cleaners/gwenview.xml		    admin/bleachbit
+usr/share/bleachbit/cleaners/helium.xml			    admin/bleachbit
 usr/share/bleachbit/cleaners/hexchat.xml		    admin/bleachbit
 usr/share/bleachbit/cleaners/hippo_opensim_viewer.xml	    admin/bleachbit
 usr/share/bleachbit/cleaners/java.xml			    admin/bleachbit
@@ -915,7 +918,6 @@ usr/share/bleachbit/cleaners/skype.xml			    admin/bleachbit
 usr/share/bleachbit/cleaners/slack.xml			    admin/bleachbit
 usr/share/bleachbit/cleaners/snap.xml			    admin/bleachbit
 usr/share/bleachbit/cleaners/sqlite3.xml		    admin/bleachbit
-usr/share/bleachbit/cleaners/teamviewer.xml		    admin/bleachbit
 usr/share/bleachbit/cleaners/thumbnails.xml		    admin/bleachbit
 usr/share/bleachbit/cleaners/thunderbird.xml		    admin/bleachbit
 usr/share/bleachbit/cleaners/transmission.xml		    admin/bleachbit
@@ -3211,6 +3213,7 @@ usr/share/icons/hicolor/96x96/apps/simplescreenrecorder-paused.png video/simples
 usr/share/icons/hicolor/96x96/apps/simplescreenrecorder-recording.png video/simplescreenrecorder
 usr/share/icons/hicolor/96x96/apps/simplescreenrecorder.png video/simplescreenrecorder
 usr/share/icons/hicolor/scalable/apps/audacity.svg	    sound/audacity-data
+usr/share/icons/hicolor/scalable/apps/bleachbit.svg	    admin/bleachbit
 usr/share/icons/hicolor/scalable/apps/com.ulduzsoft.Birdtray.svg mail/birdtray
 usr/share/icons/hicolor/scalable/apps/digikam.svgz	    graphics/digikam-data
 usr/share/icons/hicolor/scalable/apps/dk-flickr.svgz	    graphics/digikam-data
