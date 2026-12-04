@@ -673,21 +673,21 @@ Description: Implementation of the EyeLink core graphics set of handlers for Pyg
 
 Package: python3-pygaze
 Architecture: all
-Version: 0.8.8-0+devjam1
+Version: 0.8.8-0+devjam2
 Priority: optional
 Section: python
 Source: python-pygaze
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
 Installed-Size: 1054
 Depends: python3:any
-Recommends: python3-numpy, python3-pygame
+Recommends: python3-lxml, python3-numpy, python3-pygame
 Suggests: psychopy, python3-opensesame, python3-pil
-Filename: pool/experimentation/python3-pygaze_0.8.8-0+devjam1_all.deb
-Size: 120040
-MD5sum: 384b4d71a1dae4724f65e7bc4bee0449
-SHA1: 885e50c0c407c82c156a8b1122f55f618dd1bd49
-SHA256: 41d5cb18957fbdde936648b65230bfe60e6589eae9723c49e6f3252d4db1d123
-SHA512: efd0bb2fb8d9fee0d15d8fc9c0e93f614d993f5f3b8da32ec038c3e82b31dd40fa05693db95942e81e62e119e9516f68f307b3dde7896f117812e38f09844b6d
+Filename: pool/experimentation/python3-pygaze_0.8.8-0+devjam2_all.deb
+Size: 120148
+MD5sum: caa7abd6058954e95933c6dc062e5e89
+SHA1: 167f23c0c44474ee59940651ccc08c2abd460629
+SHA256: a61a7731abeba1d177d21944a4b27503d7e5e701e3f10a066b54095207eba3ca
+SHA512: 2b813ee0d47dacf3359f0a1e4fb511b978efe5fbf6327dcf611ea691af4c0a5df59ed15bd9224b7bf1840b867e58322455032f55dc9859c88f79686658bdd67e
 Homepage: https://pygaze.org
 Description: Python toolbox for eye tracking experiments
  PyGaze is a Python library for gaze-contingent and other eye tracking
