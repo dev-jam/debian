@@ -1340,19 +1340,19 @@ Description: Fast, keyboard-first file manager
 
 Package: ventoy-bin
 Architecture: amd64
-Version: 1.1.18+devjam2
+Version: 1.1.19+devjam1
 Priority: optional
 Section: utils
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
-Installed-Size: 20132
+Installed-Size: 20096
 Depends: libc6 (>= 2.17), dosfstools, fdisk
 Recommends: pkexec, libgtk-3-0t64, e2fsprogs, ntfs-3g, parted, xfsprogs
-Filename: pool/main/ventoy-bin_1.1.18+devjam2_amd64.deb
-Size: 16526004
-MD5sum: 22fd9a77e5ae13a602453f4df15baca1
-SHA1: 7f862b8a9cf1e8d0d8d296fc68584c1514d4c554
-SHA256: 3d241ec88e9c265143379d349ff011f499ae59d4a9356c107dc633b6f7b3a925
-SHA512: ccc8756addf5b75aa4de64ba0db153196005ba42655485358e9374f99895ef29280fe1c13bacee62b788459f371b831919f0964c1f26492a6316ea3c9ca8acd9
+Filename: pool/main/ventoy-bin_1.1.19+devjam1_amd64.deb
+Size: 16490192
+MD5sum: 9158ca7d97d968e1801abe79a84aaaaa
+SHA1: 4007446240aac5eb3a7efbef51f82d8f2a932814
+SHA256: a5e0d2a1f2857b579b32c2a869dddffc86af0e2d9db3eddb7b71fa9085c93bad
+SHA512: 0dda45274fa22033ee71a9fb6ed9482780db22441b7160dd8a9f0a5833710be7daea2f170acad1e9c6e88ec6e5c5cfbe78619a2f5e56c3cb48bfb344d6cc15c4
 Homepage: https://www.ventoy.net
 Description: Bootable USB solution for ISO, WIM, IMG, VHD(x) and EFI files
  Ventoy creates a bootable USB drive on which ISO/WIM/IMG/VHD(x)/EFI files can
