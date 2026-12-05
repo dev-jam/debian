@@ -1176,6 +1176,7 @@ usr/bin/phoronix-test-suite				    Utilities/phoronix-test-suite
 usr/bin/pipewire-restart				    sound/devjam-pipewire-scripts
 usr/bin/plasma-restart					    utils/devjam-tools
 usr/bin/reimage-kdialog					    kde/kde-servicemenu-reimage
+usr/bin/rt-launcher					    utils/devjam-rt-launcher
 usr/bin/rtcqs						    python/python3-rtcqs
 usr/bin/rtcqs_gui					    python/python3-rtcqs
 usr/bin/s-benchmark-copy				    utils/devjam-s-benchmark
@@ -1568,6 +1569,7 @@ usr/share/applications/phoronix-test-suite-launcher.desktop Utilities/phoronix-t
 usr/share/applications/phoronix-test-suite.desktop	    Utilities/phoronix-test-suite
 usr/share/applications/pipewire-restart.desktop		    sound/devjam-pipewire-scripts
 usr/share/applications/plasma-restart.desktop		    utils/devjam-tools
+usr/share/applications/rt-launcher.desktop		    utils/devjam-rt-launcher
 usr/share/applications/switch2alsa-persistent.desktop	    sound/devjam-pipewire-scripts
 usr/share/applications/switch2alsa.desktop		    sound/devjam-pipewire-scripts
 usr/share/applications/switch2pipewire-persistent.desktop   sound/devjam-pipewire-scripts
@@ -1711,6 +1713,8 @@ usr/share/doc/devjam-pipewire-scripts/changelog.Debian.gz   sound/devjam-pipewir
 usr/share/doc/devjam-pipewire-scripts/copyright		    sound/devjam-pipewire-scripts
 usr/share/doc/devjam-plasma-defaults/changelog.Debian.gz    kde/devjam-plasma-defaults
 usr/share/doc/devjam-plasma-defaults/copyright		    kde/devjam-plasma-defaults
+usr/share/doc/devjam-rt-launcher/changelog.Debian.gz	    utils/devjam-rt-launcher
+usr/share/doc/devjam-rt-launcher/copyright		    utils/devjam-rt-launcher
 usr/share/doc/devjam-s-benchmark/changelog.Debian.gz	    utils/devjam-s-benchmark
 usr/share/doc/devjam-s-benchmark/copyright		    utils/devjam-s-benchmark
 usr/share/doc/devjam-sensors-asus-z790-plus-wifi/changelog.Debian.gz utils/devjam-sensors-asus-z790-plus-wifi
@@ -1949,6 +1953,7 @@ usr/share/lintian/overrides/devjam-grub-theme		    admin/devjam-grub-theme
 usr/share/lintian/overrides/devjam-grub-tools		    admin/devjam-grub-tools
 usr/share/lintian/overrides/devjam-mpv-config		    video/devjam-mpv-config
 usr/share/lintian/overrides/devjam-pipewire-scripts	    sound/devjam-pipewire-scripts
+usr/share/lintian/overrides/devjam-rt-launcher		    utils/devjam-rt-launcher
 usr/share/lintian/overrides/devjam-s-benchmark		    utils/devjam-s-benchmark
 usr/share/lintian/overrides/devjam-system-config	    admin/devjam-system-config
 usr/share/lintian/overrides/devjam-system-config-rtirq	    admin/devjam-system-config-rtirq

@@ -1,7 +1,7 @@
 Architectures: amd64
 Codename: trixie
 Components: main tools science xlibre xlibre-rc xlibre-beta experimentation
-Date: Sat, 05 Dec 2026 10:27:44 +0000
+Date: Sat, 05 Dec 2026 19:52:26 +0000
 Label: dev-jam
 Origin: dev-jam
 Suite: trixie
@@ -10,10 +10,10 @@ MD5Sum:
  981b3cc1bcb04babdd82ad643f19c9df            64755 experimentation/Contents-amd64.gz
  d5e607fd6ce05d152c492e25165fade6            45855 experimentation/binary-amd64/Packages
  f722ced7d5ac586d418ddf8674bac76b            15436 experimentation/binary-amd64/Packages.gz
- 54a5b6b0586de9f3fe820775163c6e53          1069249 main/Contents-amd64
- 34a9e2bd23f20cd660c34878430ce70f            51486 main/Contents-amd64.gz
- 32ccf4888e96968f7adef46c259a62e0            61122 main/binary-amd64/Packages
- 0d6b08b55a9b0e8468ad3e82a7d9ed7f            25208 main/binary-amd64/Packages.gz
+ 0e5aeffd34e1bbf82267dad84b69deda          1069607 main/Contents-amd64
+ bdd2b7cc323541e4a483d0dc96047370            51527 main/Contents-amd64.gz
+ bfc0fa119cd53e8dd2c6affd2b71e9ce            62394 main/binary-amd64/Packages
+ 6c721cbe8d960becaa7055ee66964991            25683 main/binary-amd64/Packages.gz
  15def2538d0ccf5e5800e7be1bd1766b            42722 science/Contents-amd64
  f7bfd24bc7c882f670eeb30c758d0007             4710 science/Contents-amd64.gz
  a7f73b9262be6ed47c63753f93c9b41b            35346 science/binary-amd64/Packages
@@ -39,10 +39,10 @@ SHA1:
  e8ecd9ab785fbea5913ab19a9635854a18e41c94            64755 experimentation/Contents-amd64.gz
  42df343408c81a181d0cc37e15c4ada247b2014f            45855 experimentation/binary-amd64/Packages
  e168863ca8805d7a07df7853ae0c1b1e14bd104d            15436 experimentation/binary-amd64/Packages.gz
- 44d796506ef1057938f08f461084509db24ca53e          1069249 main/Contents-amd64
- bb3f175805319896be204c05e9fe1172f3c82ba4            51486 main/Contents-amd64.gz
- de9b360ea86653c0dbbd27f3da327514491c7050            61122 main/binary-amd64/Packages
- 968ffa95e1e6b662bec704f054a4371df243442c            25208 main/binary-amd64/Packages.gz
+ 64f18620eca48ee5d656786870112b9c9e14cbaf          1069607 main/Contents-amd64
+ caeb4a1f5ac26f49aec98b57a85239b232186852            51527 main/Contents-amd64.gz
+ 0cddbae1f003b150ec1b3646838d705af1b289a4            62394 main/binary-amd64/Packages
+ 239096aabfb3260eae770a73df73fa11c308f0ce            25683 main/binary-amd64/Packages.gz
  7c8647e9d11662274a0cc69525d6496dcbd21ac2            42722 science/Contents-amd64
  edb720e917760007ff341d8503c3ec06e9b19111             4710 science/Contents-amd64.gz
  07b734fa37ce23636d18d1956ae39e15c720aa16            35346 science/binary-amd64/Packages
@@ -68,10 +68,10 @@ SHA256:
  e0b7f44ffe5c83aa9620ca53a9ada0d1217c4288669c0516f73e831c3312d17f            64755 experimentation/Contents-amd64.gz
  22398317cc97e55e3a20afba3770266f539790aab5ed828d87dc240aabb772e6            45855 experimentation/binary-amd64/Packages
  7a1b8c93a987ef2c357f0197e0ecc0de4b943a99f9bf2775f7fe8bef591b739b            15436 experimentation/binary-amd64/Packages.gz
- d6a7380bdfe7a045ca623229315f819f2d9dcf9e98e81fbf73f450e0b0f4ffaf          1069249 main/Contents-amd64
- 8c640e84913db311b05fd9747ee6b630e2fff64d66f5c0fddeb6a67d5f97443f            51486 main/Contents-amd64.gz
- cafccc1dd7b8abc9bc3dd6bc74c29e70808c216aa87d977c31b1281bc95b2dbe            61122 main/binary-amd64/Packages
- 0180b26e5cd58713703701455802eb00cc46fe726e781ec50df6b332647b0d48            25208 main/binary-amd64/Packages.gz
+ dddd51837241a32d99a001e7c9d56b9bffeff689b34c84f31f351a065ed34037          1069607 main/Contents-amd64
+ 70cac06b0c31101f08b97e20643d52d389278281cc04d97f10362296b473d97e            51527 main/Contents-amd64.gz
+ 642af8078169c219a0e654cd11ba06fffbf54e8313fe8287e7d087958796095a            62394 main/binary-amd64/Packages
+ f79a387e8a010c7d976b8ff28e0c0a5a96fa61f15ad684c2288adea505ef1459            25683 main/binary-amd64/Packages.gz
  bd078152215b946741c0ece256f8d78e4592db4c594bfec1d4b4aa19fe062d18            42722 science/Contents-amd64
  34c98bb4e59e70bcdfc31625fa704cff9782dee29ac228721eadeaac67c6ca08             4710 science/Contents-amd64.gz
  558380e7d6050ad0972f8adafc89ddf4b2b76736451b3c5ab38612cea6ee0240            35346 science/binary-amd64/Packages
@@ -97,10 +97,10 @@ SHA512:
  b319ff3808ba02ffa43fc07044f31f11045dd23aad77d5d24bb81b0224a21eefbc091bd22947e3790923d3f444884dca211adda4cd50df9d3e583543bc4bacfd            64755 experimentation/Contents-amd64.gz
  13c944913b1375f5f10db553f16d9e2e473b8707af686244a155e2ba42203f018b211c815eb0fae4de3505091e0986fb71f3d5d803b05a06376fbc97565cfa1e            45855 experimentation/binary-amd64/Packages
  5c5aa10e57035898ba94badbfd9c163ab2c6cec4b03a1f7d0bfbd00ed428e3eaedb5d5d596612c6bb9147ad70610db1a805c184fb9d549fcff25b5762be95a76            15436 experimentation/binary-amd64/Packages.gz
- a658beafdf2ba8af1c1e45e542e3e415ec6d5f9883d0cb5b24767d78feefa9dcdd461125fa303a8171b30e712f021713919772d1d77396038d830c78ccae13af          1069249 main/Contents-amd64
- da03ad287335053b2abdc6688094549f62c7a7985a2e2449429d1c22f1e091700bded43a08d6d07d7b53be9ec8feeabeea14f5845427eed15b90633d8fbc0dae            51486 main/Contents-amd64.gz
- 4b64ec06db849d453a546dc810633a49a9ec457921db7c89e3494d46d040bcab81805005f0be6bfc5246f532d14b91f627df86913b2e3617d73196b13001d48b            61122 main/binary-amd64/Packages
- 776897e72fc7ee2450ede34b7a477c5b2b065c2995fdfe2c64e2ba75617513a648ce425dcc3fc3711c79f46b7576ad7a24526f49a3b62081786507bc48139b81            25208 main/binary-amd64/Packages.gz
+ cc09934a92b1a4c12c08016f5f3148f1cf29b9d46cb11310f9854d695b48dfeb3f1b9267d43a459a413dcb46f058acc05f49cc03026071d939ac256b108a8abd          1069607 main/Contents-amd64
+ eca8aa87873df7e22a5bca8355502c8f74c4c984c18c2d5ccb13b79b122e21d3b0c9b8127f1a4a2990b3a4856f422d430986f2090250a268316a73e964d4fe8e            51527 main/Contents-amd64.gz
+ 90db79217dabaa2a1bfd5af5c472a11a12cc6709beace7f108380e798fbc2d6b143091609a7396aff1b2b34e21fdaf8679710a909c9cb3fa5257dc67c212c063            62394 main/binary-amd64/Packages
+ 218d54bdde4ec349eaa8bac11150fde221cf9e544da25892316e8dde573fce90ae68bf63f182dd7ed69b27d8856f5cf79deee5e4e30d083096a100d88234d797            25683 main/binary-amd64/Packages.gz
  733100e6485b4be9d00653442fc09d8d5e6dde2fea581a90f60fa694f68400f949818c143ebf100f6dd68924860e32f4f17d7b7698594bc91a74bcb63d208ae1            42722 science/Contents-amd64
  4ecdfec21464097c6c02ae51027b5de4e0273125b70e2a68986fd7134fa703cab4db91d0a787fb18872599b1ceb78a37af201ed800f5d36c7df78b5b40c46956             4710 science/Contents-amd64.gz
  c1279cf7f29de11ca103c9ca7316849067330d3b362793f4367f038fe919ba03394681f31a8d279312d196d768ece655d927b29597aaea6f49de42a4cae46fc9            35346 science/binary-amd64/Packages
