@@ -86,10 +86,20 @@ sudo apt-get install devjam-tools
 
 ### Source packages
 
-Some own packages are also published as source packages. To use `apt source`, change `Types: deb` to `Types: deb deb-src` in `/etc/apt/sources.list.d/dev-jam.sources` and run `sudo apt-get update`:
+Every package built from [dev-jam/debian-packages](https://github.com/dev-jam/debian-packages) (all of `main` and `science` that starts with `devjam-`, plus `apt-cleaner`, `brave-flags-wrapper`, `fclones-gui-launcher` and `devjam-science-opensesame-rt` in `experimentation`) and `rtirq` is also published as a source package. The other packages (backports, rebuilt and precompiled packages, XLibre and the rest of `experimentation`) are binary only for now.
+
+To use `apt source`, change `Types: deb` to `Types: deb deb-src` in `/etc/apt/sources.list.d/dev-jam.sources` and run `sudo apt-get update`. `apt source` needs `dpkg-dev`:
 
 ```sh
+sudo apt-get install dpkg-dev
 apt source devjam-mpv-config
+```
+
+For a package with an upstream project (for example `devjam-tools` or `rtirq`), `apt source` downloads the upstream tarball and the Debian changes and unpacks them into one directory. To rebuild a package:
+
+```sh
+sudo apt-get build-dep devjam-tools
+apt source --compile devjam-tools
 ```
 
 ## Remove the repository
