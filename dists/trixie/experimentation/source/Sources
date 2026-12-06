@@ -1,0 +1,26 @@
+Package: devjam-science-opensesame-rt
+Format: 3.0 (native)
+Binary: devjam-science-opensesame-rt
+Architecture: all
+Version: 1.0.2
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Standards-Version: 4.7.4
+Build-Depends: debhelper-compat (= 13)
+Vcs-Browser: https://github.com/dev-jam/debian-packages/tree/main/devjam-science-opensesame-rt
+Vcs-Git: https://github.com/dev-jam/debian-packages.git -b main [devjam-science-opensesame-rt]
+Directory: pool/experimentation
+Package-List:
+ devjam-science-opensesame-rt deb science optional arch=all
+Files:
+ d8bd7757abda417758bd8ba60d9012e0 825 devjam-science-opensesame-rt_1.0.2.dsc
+ 0910580fa41026d2cf7b0965957f1974 4980 devjam-science-opensesame-rt_1.0.2.tar.xz
+Checksums-Sha1:
+ 736c6b5022efdba822e85f43873bbfc3baae941a 825 devjam-science-opensesame-rt_1.0.2.dsc
+ fdde3f5408afd22eb409332fc89fbcec8138e152 4980 devjam-science-opensesame-rt_1.0.2.tar.xz
+Checksums-Sha256:
+ 9ded67a26e295c952846bc23058564cea422e5de1d9fe6a9447e0c33a3998bf1 825 devjam-science-opensesame-rt_1.0.2.dsc
+ 625ee4881936f6238d26caa081d1d7c3928e7cec17b347778a9576ed167744aa 4980 devjam-science-opensesame-rt_1.0.2.tar.xz
+Checksums-Sha512:
+ 1e16701e88760376760196a39aedf7f9dfb596e7c648513e3b6e02088e0a1da2b6cc997a6c0320c7b662ef8780f4af80ab1e31b69681adad6e2bf5627b989007 825 devjam-science-opensesame-rt_1.0.2.dsc
+ 45ec9fad010ac81577d86bef441521ad2e7f7503c318cb12b4a0e00f5570c9e15a89781808bad8dbb797b6e1cb0a973d76f450b08cdd552b4afdb5eb49bda29f 4980 devjam-science-opensesame-rt_1.0.2.tar.xz
+

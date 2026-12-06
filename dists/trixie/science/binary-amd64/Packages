@@ -21,19 +21,20 @@ Description: Transitional package for devjam-science-experiment-mode
 
 Package: devjam-science-experiment-mode
 Architecture: all
-Version: 1.8-1
+Version: 1.8.2
 Priority: optional
 Section: science
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Installed-Size: 112
 Depends: devjam-system-config-rtirq
 Breaks: devjam-science-experiment-mode-rtirq (<< 1.47-1~)
 Replaces: devjam-science-experiment-mode-rtirq (<< 1.47-1~)
-Filename: pool/science/devjam-science-experiment-mode_1.8-1_all.deb
-Size: 23328
-MD5sum: 27b796fd89e9bd458afd95e42cd33d0f
-SHA1: a291e5f82fe9d2a8cc360fe6c651c9760b4411cc
-SHA256: 53f90c015d782cbddf5f5a84952fdef72c9fac3189b9129bacfb9f6bcb590647
-SHA512: abbffd888508ddff268d8d29940fc2f10026e7b4faf4ad766a1592aecad94b5f61ef6e4ff1fcb9237dddc70c66637d70fee9f0e11517d57976e4d4b2080fc4c1
+Filename: pool/science/devjam-science-experiment-mode_1.8.2_all.deb
+Size: 24128
+MD5sum: 9eaa39787a6dd6d6d4b3a08c6852ad27
+SHA1: e031948d6f7c338b7bd6f4a73da1edb00df7891a
+SHA256: 55ccbdd6b18a274d717c9fd890be6cb883ebffd65ef8d7ce1fbdaa4f15c16f29
+SHA512: 2a3adcd81a1a5a608f981187852e5762f07df216ff5cdc047ce7f7b99a16c115adc4ea67b6a9c15fe630ef617a71a8ad9ad3e5b3274dbbca93a5217285e428b8
 Description: Experiment mode with isolated CPU cores for lab timing
  Experiment mode for lab computers with deterministic timing for EEG,
  button boxes and audio-visual stimuli. It adds GRUB entries with the
@@ -74,17 +75,18 @@ Description: KDE Service Menu items for science by devjam
 
 Package: devjam-science-opensesame-psychopy-dev
 Architecture: all
-Version: 1.0-2
+Version: 1.0.3
 Priority: optional
 Section: science
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Installed-Size: 29
 Depends: devjam-science-tools (>= 2.6-1)
-Filename: pool/science/devjam-science-opensesame-psychopy-dev_1.0-2_all.deb
-Size: 4708
-MD5sum: 320257e631dcd4c1b44d693192fd4bbc
-SHA1: f08b2be60e0c27c359907dab27b0794936c11b96
-SHA256: afbed3181161fe9de794ad9554ed664504ac23969196fcc5fe6ed8243c35a34d
-SHA512: b019a9b4c1423ca2766a25634b2d621e204198a684f2ff55d0b4abc10041cdde458c8c7b36f07ff5e3b3e52e86564580b6d57933da982549b0b7046488c3a910
+Filename: pool/science/devjam-science-opensesame-psychopy-dev_1.0.3_all.deb
+Size: 5452
+MD5sum: 075f201fb2c266068dc19a6a9a7b2d21
+SHA1: 8ba99a2ab30b814f96e2b21f9dff62aabf1eeb0e
+SHA256: 747791150dcd982ea5c511388ecf0844dce18aecd134adb4b66dd522a33baa5d
+SHA512: f644be34edd2f1267619a2fcc2df29180d64944fc4dce98eff413025bb3c87ae83496e1ffe07106edd04841f952abb7c3e272ac67238a2d4dfaca08f11ace447
 Description: OpenSesame Launcher with the PsychoPy dev environment
  Desktop launchers for OpenSesame and Sigmund Analyst in the PsychoPy
  dev environment in /opt/psychopy/PsychoPy-dev, made with
@@ -103,17 +105,18 @@ Description: OpenSesame Launcher with the PsychoPy dev environment
 
 Package: devjam-science-opensesame-psychopy
 Architecture: all
-Version: 1.11-1
+Version: 1.11.2
 Priority: optional
 Section: science
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Installed-Size: 37
 Depends: devjam-science-tools
-Filename: pool/science/devjam-science-opensesame-psychopy_1.11-1_all.deb
-Size: 6432
-MD5sum: 83602b991a5eda35ce2593c295b0232b
-SHA1: 23f6c84198fa8f162eaefd29e429099aada0ac94
-SHA256: d46806a7a8bd9992e65eab34ee3caed8d6937c2e98a5d952a131ab826d39498c
-SHA512: 0bf46d7d8415961b7683eb18f996611dd38d42047a8b62a2c0796d4e1e5596f5fb935ed454361573e9b6c4d95a6e0d0e1c1101d4d616cb5bd3b1f4ee0da52165
+Filename: pool/science/devjam-science-opensesame-psychopy_1.11.2_all.deb
+Size: 7180
+MD5sum: e68a86f35b83d13ba90d34dc2712e2f9
+SHA1: ede18b86d55d946e8245bf8c067c5212a7560f82
+SHA256: 81bf08afcda452223b36e0bec02b1d079c16779b9b24328c2621e9868b28f184
+SHA512: 681572fb020dd4603e17c313b639c08b5269fa029c98d796569077c60c067512500c3552c7227edf82de05a196f58d39d250f143bc9312398d30b3376bc7c2d5
 Description: OpenSesame Launcher with PsychoPy
  Desktop launchers for OpenSesame, PsychoPy, PsychoPy Studio and Sigmund
  Analyst in the PsychoPy environment in /opt/psychopy, including an
@@ -205,21 +208,22 @@ Description: MATLAB launchers and service menus
 
 Package: devjam-science-tools
 Architecture: all
-Version: 2.9-1
+Version: 2.9.2
 Priority: optional
 Section: science
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Installed-Size: 621
 Depends: inxi, hardinfo2, fastfetch, udev, shared-mime-info, desktop-file-utils, hicolor-icon-theme, curl, ca-certificates, mawk | gawk
 Recommends: sudo
 Suggests: git, psychtoolbox-3
 Breaks: devjam-tools (<< 3.0-1~)
 Replaces: devjam-tools (<< 3.0-1~)
-Filename: pool/science/devjam-science-tools_2.9-1_all.deb
-Size: 337848
-MD5sum: aeec627b2684e23dba046f521508b2d0
-SHA1: e84a36188c4374d3a76d8ac495edbb709d507b10
-SHA256: 70c32fee81fbf7162792e6c8d3e578f86597b605fb65813a6578d1fd4fa8761b
-SHA512: e51674b7460fbd3a6c674e97d0c8185835f5ab526e440bf85b59ebf9e5dbdf4556518fa88dd1ec618c0c9935b92d39092a189540f7d0cf249206ac4e900ad1c4
+Filename: pool/science/devjam-science-tools_2.9.2_all.deb
+Size: 338468
+MD5sum: c992e9e7a744ad932a77dc929ecc4a39
+SHA1: 6f7a63b45b0e5050fbae4387d3d3a6e6b7e92e88
+SHA256: f213598c81d8493aec048be693de85a34ee8dd53a48dac1548d246b07663feff
+SHA512: de1a0d36261f39decfac312f7445f6481dee127e84a82cc2057b60d7067d12df71603ce04352e7e5e8f872e46930d84df00ae710f448a5ac2f0b5921d433b57c
 Description: Tools and file types for lab computers
  Tools for lab computers: print-system-information (hardware and
  software report), install-psychopy-opensesame, update-psychopy-installer,

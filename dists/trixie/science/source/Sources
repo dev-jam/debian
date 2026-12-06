@@ -24,6 +24,32 @@ Checksums-Sha512:
  e48ba0c2b6bfc485c05d82abcf7343296f7b1b83bc265383ce3f55f29b6722d2b6fe0a27a02db4295ad3146b6378b434811c03fc8666402325811bf558ce6983 893 devjam-science-experiment-mode-rtirq_1.47.2.dsc
  9793ea5fde0b2daabcd419d77670a34a5022757209241c1e48f049a4225e20cd02e5261fc635b51efcdec8662f7deaf9cc65726df001e158841c879f1dd8830e 1468 devjam-science-experiment-mode-rtirq_1.47.2.tar.xz
 
+Package: devjam-science-experiment-mode
+Format: 3.0 (native)
+Binary: devjam-science-experiment-mode
+Architecture: all
+Version: 1.8.2
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Standards-Version: 4.7.4
+Build-Depends: debhelper-compat (= 13)
+Vcs-Browser: https://github.com/dev-jam/debian-packages/tree/main/devjam-science-experiment-mode
+Vcs-Git: https://github.com/dev-jam/debian-packages.git -b main [devjam-science-experiment-mode]
+Directory: pool/science
+Package-List:
+ devjam-science-experiment-mode deb science optional arch=all
+Files:
+ b7596b10568d22c0a143490d5582904f 844 devjam-science-experiment-mode_1.8.2.dsc
+ 2c220ece53864394f875a1f88e066a24 22040 devjam-science-experiment-mode_1.8.2.tar.xz
+Checksums-Sha1:
+ d48ce984bd160775f996b82dddda0b44043a4f68 844 devjam-science-experiment-mode_1.8.2.dsc
+ 4e33d659572c1fbee9fee3e8a3098461754bb763 22040 devjam-science-experiment-mode_1.8.2.tar.xz
+Checksums-Sha256:
+ 5e8c955869c75f50a12de450b2c7d0d4e42906d70907149ac29ff8f23304ab4c 844 devjam-science-experiment-mode_1.8.2.dsc
+ e0c6e6da9c2b887a366379b7688a37f1fbe08c976c0ce244c2d262d90065f744 22040 devjam-science-experiment-mode_1.8.2.tar.xz
+Checksums-Sha512:
+ 72f2bb2ddc5c4da7f9719e621dd6c6c79bf1d73a556b0361b80f005c3970a5642ad60b0c725e788c3d83628298823476ea35dff11e5b8c3d9663dc505e6e48f2 844 devjam-science-experiment-mode_1.8.2.dsc
+ ac64db7d8561ec8a1a0d330d67ce2a67a4077b52d57cb7ab06a718515b9b5a5b5274e6106573d4cb572bec0a2c36a2fa85781983c3a54ac9429f1d439bb1851d 22040 devjam-science-experiment-mode_1.8.2.tar.xz
+
 Package: devjam-science-kde-servicemenus
 Format: 3.0 (native)
 Binary: devjam-science-kde-servicemenus
@@ -49,6 +75,58 @@ Checksums-Sha256:
 Checksums-Sha512:
  02ab543ed78273c2221ccdff05742539d9a0783294ca80e2dee34d0036edc72c63916afca23c4e7061ecce9ac0f54b41bee9fcd336082594adb4b0935a412bfb 845 devjam-science-kde-servicemenus_1.2.0.dsc
  51dc8936b6c87235617c76e8342f773da4fe1b1dd2c734bcd114ead9f7fe50c9395fef3c5d5b128c5cca83b6acc4e4a521cf70528b6e9be9675d6d4d04af36ce 1880 devjam-science-kde-servicemenus_1.2.0.tar.xz
+
+Package: devjam-science-opensesame-psychopy-dev
+Format: 3.0 (native)
+Binary: devjam-science-opensesame-psychopy-dev
+Architecture: all
+Version: 1.0.3
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Standards-Version: 4.7.4
+Build-Depends: debhelper-compat (= 13)
+Vcs-Browser: https://github.com/dev-jam/debian-packages/tree/main/devjam-science-opensesame-psychopy-dev
+Vcs-Git: https://github.com/dev-jam/debian-packages.git -b main [devjam-science-opensesame-psychopy-dev]
+Directory: pool/science
+Package-List:
+ devjam-science-opensesame-psychopy-dev deb science optional arch=all
+Files:
+ 954863ccff0cfce2c1a5c8619116f48d 905 devjam-science-opensesame-psychopy-dev_1.0.3.dsc
+ 3cc1f0326ada99863acdcb4fbec3be86 4140 devjam-science-opensesame-psychopy-dev_1.0.3.tar.xz
+Checksums-Sha1:
+ 514fef66aeb0cd320ed8ef968e8800a77a3f869a 905 devjam-science-opensesame-psychopy-dev_1.0.3.dsc
+ e0841bea406c63159506a5e929d60a3b0f42624d 4140 devjam-science-opensesame-psychopy-dev_1.0.3.tar.xz
+Checksums-Sha256:
+ e213af79d34c4792f165ebe552c0223ebdf49c9e9246748577a0f8e0778816e0 905 devjam-science-opensesame-psychopy-dev_1.0.3.dsc
+ 293592b20248685a792ab1f48d75009326cec77a16431f4ab9f57adeca0448c9 4140 devjam-science-opensesame-psychopy-dev_1.0.3.tar.xz
+Checksums-Sha512:
+ 328856e7207b098b3c64f92c424a3dc6ea534624c06b48e5e4980f325966eba67257451e84d693b514228dd555275598bb2dae2d498605ab8699ba0d66463d61 905 devjam-science-opensesame-psychopy-dev_1.0.3.dsc
+ 53903bb8519f106f7abc1ca3d6d75c4eaa6df1708aa2a3c88c0303645008f275141f2d2a8dec315b7e30ff619bb98311937e74782f1452ef11bff4720eb18140 4140 devjam-science-opensesame-psychopy-dev_1.0.3.tar.xz
+
+Package: devjam-science-opensesame-psychopy
+Format: 3.0 (native)
+Binary: devjam-science-opensesame-psychopy
+Architecture: all
+Version: 1.11.2
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Standards-Version: 4.7.4
+Build-Depends: debhelper-compat (= 13)
+Vcs-Browser: https://github.com/dev-jam/debian-packages/tree/main/devjam-science-opensesame-psychopy
+Vcs-Git: https://github.com/dev-jam/debian-packages.git -b main [devjam-science-opensesame-psychopy]
+Directory: pool/science
+Package-List:
+ devjam-science-opensesame-psychopy deb science optional arch=all
+Files:
+ 6079da3089a8b160f298b6ba4c9c281c 877 devjam-science-opensesame-psychopy_1.11.2.dsc
+ ae818085bf84dab3a916d38c79e1b0bb 5740 devjam-science-opensesame-psychopy_1.11.2.tar.xz
+Checksums-Sha1:
+ ada1e274a664124dd16116a03aab860aff2ff974 877 devjam-science-opensesame-psychopy_1.11.2.dsc
+ 451d9ab597a7c87273b8d20629ab2056980cc239 5740 devjam-science-opensesame-psychopy_1.11.2.tar.xz
+Checksums-Sha256:
+ fcb362c755be71491f8b2a05d2dd7a7ad884ce50f70f6d82485dd8b0b4a57bea 877 devjam-science-opensesame-psychopy_1.11.2.dsc
+ 6f9248054d675687b75719d75f6d30b9a5a798967a07757f0901686e637a1543 5740 devjam-science-opensesame-psychopy_1.11.2.tar.xz
+Checksums-Sha512:
+ 8ae892575f27044cbad73d56be16724ebc1128e209b0773500bd548ff66435cbe2168dffba2c70fa41d504614edd3d10be08e0d82044c97a56f0f6c843f44429 877 devjam-science-opensesame-psychopy_1.11.2.dsc
+ 5b554c1fa9e7c61a365abd6dbc28329c46200fe9e7c89e35b77e75be96fe87ca6ab4fa9c6cf7114da35b4438354e8a2b83bfe330850e879401f25e1a453b1ee8 5740 devjam-science-opensesame-psychopy_1.11.2.tar.xz
 
 Package: devjam-science-thunar-actions
 Format: 3.0 (native)
@@ -132,6 +210,32 @@ Checksums-Sha256:
 Checksums-Sha512:
  cca90d5c4c1f7b094b83ede124a75ae0d3da655af16252c54e2af4a61f2fc6b04eb64117e35eafd915eb187a37fc474ef6d5807c562e7fbd0e7f33f7954dad07 820 devjam-science-tools-matlab_1.1.2.dsc
  83db056bb577f4c94ee04e079b2afbd2ab019e018203c5b9b077db25c7aa3738536b59701a91c696e763327fc42db493c53e3c08242fad3e6c3901b198817f10 49828 devjam-science-tools-matlab_1.1.2.tar.xz
+
+Package: devjam-science-tools
+Format: 3.0 (native)
+Binary: devjam-science-tools
+Architecture: all
+Version: 2.9.2
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Standards-Version: 4.7.4
+Build-Depends: debhelper-compat (= 13)
+Vcs-Browser: https://github.com/dev-jam/debian-packages/tree/main/devjam-science-tools
+Vcs-Git: https://github.com/dev-jam/debian-packages.git -b main [devjam-science-tools]
+Directory: pool/science
+Package-List:
+ devjam-science-tools deb science optional arch=all
+Files:
+ 70491baf814875b0a994e39e48d70999 767 devjam-science-tools_2.9.2.dsc
+ 38c692c91eef7ea13cf6cdda701a0e00 336768 devjam-science-tools_2.9.2.tar.xz
+Checksums-Sha1:
+ 34d8368b122220010cecdca058e349866d50d93d 767 devjam-science-tools_2.9.2.dsc
+ 33222ca4c9f2862e262151a427d01cd3dea44298 336768 devjam-science-tools_2.9.2.tar.xz
+Checksums-Sha256:
+ f3e1d044df5f53c6515a77b37dfb4098d303a4bfc700e0f57572eca7b245f97f 767 devjam-science-tools_2.9.2.dsc
+ d01f6d95ad38878763c603bd15d0e05cf97d6bcd11b41ca6d62cd0abbea863eb 336768 devjam-science-tools_2.9.2.tar.xz
+Checksums-Sha512:
+ cb50b44188377efc5710c59035e71b80bfecbc10775ee7bf7e8c60f6db7489b97ddcd29a1f4077633aaf1ed8ab802fddf4f8788cde8587789d7ba3f74a7514f4 767 devjam-science-tools_2.9.2.dsc
+ 6374f675b73ea368764c77f9271ea75042dba0c5b3afcb9c4405580d8cd1675e1aefa6d627b3c455f5a11ba09b7dfa5c0ccd28f66597b5a8001fc4214d67dcfa 336768 devjam-science-tools_2.9.2.tar.xz
 
 Package: devjam-science-wallpapers
 Format: 3.0 (native)

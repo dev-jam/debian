@@ -591,16 +591,17 @@ Description: Grub boot theme by devjam
 
 Package: devjam-grub-tools
 Architecture: all
-Version: 1.30-1
+Version: 1.30.2
 Priority: optional
 Section: admin
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
-Filename: pool/main/devjam-grub-tools_1.30-1_all.deb
-Size: 5480864
-MD5sum: e9681b029d924ad266db9836c2eacbcc
-SHA1: a90a2069955863d356a230b4a375026fe72823e5
-SHA256: 5d5fe8793bcf8b785bda94bbbcfb2eae9ccd47301e16f7e5701e735b2a3bdfb2
-SHA512: 6e094eb71276b04809b39161dbbd98e86ff7c22bdbd0bea7df1d0fe72afe7c27617099c20fd0f88d4adc6a88634fd3932e005b8123b94127f50600ec0b111837
+Installed-Size: 37425
+Filename: pool/main/devjam-grub-tools_1.30.2_all.deb
+Size: 5481476
+MD5sum: 20f05adb2e9b29577bd6ceb6b80866bb
+SHA1: 9d14ba180f0227e3dd6975fe54ac86397393ebae
+SHA256: 84edc6f95c65e029b8de262eb7bf9d93f9dc4c3c44164735964a435a8b71e860
+SHA512: 564e028a86f95586e361d279e8215551fb2fb7f9f60abf3c531fd52b669f7453c47bbaf425f2e27d80ee6ded4516142aff05ae5284ef5cd13ad5a608da8944dd
 Description: Grub boot items by devjam
  Extra GRUB menu entries: Rescuezilla, Clonezilla, Super GRUB2 Disk,
  a hardware info screen, booting ISO images from a boot-isos directory
@@ -824,20 +825,21 @@ Description: S benchmark suite for storage I/O responsiveness
 
 Package: devjam-sensors-asus-z790-plus-wifi
 Architecture: all
-Version: 1.0-6
+Version: 1.0.7
 Priority: optional
 Section: utils
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Installed-Size: 17
 Recommends: lm-sensors
-Filename: pool/main/devjam-sensors-asus-z790-plus-wifi_1.0-6_all.deb
-Size: 3020
-MD5sum: 493dda07ffec961e8d23f23989d6b51e
-SHA1: c33630200ca58d80d130a2199c003e88355043b8
-SHA256: 1a65d6f080ee744c5e592f1514a200aa0242e83709f6fe6115033b021238272c
-SHA512: 6b7769e301e682a0965c166958669f8852ea6e9995437dcbc4ea5b58bb20e30d9466bf0080571e54bed89470589f5c6a629e5e392d32324d8a6ad9551c4d2fab
-Description: lm-sensor config for the ASUS TUF Gaming Z790-Plus WiFi mainboard
+Filename: pool/main/devjam-sensors-asus-z790-plus-wifi_1.0.7_all.deb
+Size: 3384
+MD5sum: be7120016f38cb1ac1d7f2d8d93cbea5
+SHA1: acc38fb491e0e10f1153c2a7599e4006c3f15c2e
+SHA256: 2bb03a3097a6015673523db713204cb5dc0171bd593330796f37e89ed1a1b9a6
+SHA512: c0726130166405a2294951293c74a25fe91be64165e62cc2987dad15759925e6051b1c13f0b6b7ecc190f06f35887117f34abd4833b0c2c0137eeefd153594c6
+Description: lm-sensor config for the ASUS TUF Gaming Z790-Plus WIFI mainboard
  lm-sensors configuration with labels, scale factors and limits for the
- sensors of the ASUS TUF Gaming Z790-Plus WiFi mainboard.
+ sensors of the ASUS TUF Gaming Z790-Plus WIFI mainboard.
 
 Package: devjam-smt-manager
 Architecture: all
@@ -866,17 +868,18 @@ Description: Show the CPU topology and switch logical cores on or off
 
 Package: devjam-system-config-lowlatency
 Architecture: all
-Version: 1.28-4
+Version: 1.28.5
 Priority: optional
 Section: admin
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Installed-Size: 35
 Recommends: devjam-tools
-Filename: pool/main/devjam-system-config-lowlatency_1.28-4_all.deb
-Size: 3432
-MD5sum: f53cf6f338d26d7832c700738776976f
-SHA1: 054df4c5017096a88737690d40e4aca425e98a1b
-SHA256: 954cf6a5d03cb67a3a2bee412cdbbd20384d23747e6146a8f9ea8af934cad080
-SHA512: 64476c4f3383361d50b4e070125f52377e4717f74fffad6cd8abe2741b975affab23f9ba8db9386bd09077f8ec047a4d6cbdc22c585c74f3fed439f60adf31b9
+Filename: pool/main/devjam-system-config-lowlatency_1.28.5_all.deb
+Size: 3904
+MD5sum: 22662209ff41f928cc245ef4a1acfd4f
+SHA1: df7ab18edea7ebef97298ab384b2db20b9357cea
+SHA256: 3b275caea658d12f260116efd7a34fbea8ead08c9505e0ad8c7f8c3da3834359
+SHA512: 004c7d99a8875804eb9a2ef4363884ce30bcca0093d2eefa3c26bdd77f775742e197fb86f4f9fa738a01ab6221ca280cf180dd459d8b91c218a412e9fa4ddbe3
 Description: Low latency tools and settings for Debian
  Real-time limits and memory locking for the audio group, real-time
  priority and CPU affinity for PipeWire, access to /dev/cpu_dma_latency,
@@ -884,19 +887,20 @@ Description: Low latency tools and settings for Debian
 
 Package: devjam-system-config-rtirq
 Architecture: all
-Version: 1.3-1
+Version: 1.3.2
 Priority: optional
 Section: admin
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Installed-Size: 27
 Depends: rtirq
 Breaks: devjam-science-experiment-mode-rtirq (<< 1.47-1~)
 Replaces: devjam-science-experiment-mode-rtirq (<< 1.47-1~)
-Filename: pool/main/devjam-system-config-rtirq_1.3-1_all.deb
-Size: 5660
-MD5sum: 88c7801b50908e023b33600fb22c4bb3
-SHA1: 7f7049b554fb12b097c8bef702de8a4b605fd43b
-SHA256: 756834f645520d30b4895e2a056c10891631ebbc9c4b44a7eb8ea4afe9a2fa2d
-SHA512: 010e7b63b17061bb6be4941620c1f399f69b2be80a644374ccc667ebf6936e0e251dfbe6fcd5f77cf5b2bbb8fba5bb821f0092e7a6ba5bb4ba419715ed6cc803
+Filename: pool/main/devjam-system-config-rtirq_1.3.2_all.deb
+Size: 5964
+MD5sum: 7419d2661acd6a534003dee2f1173d04
+SHA1: 76d4c6724259539997ce0c1443842728b531ef00
+SHA256: 076424d46a69958d8051e9855e81d260b0d2cb8235498672bb97fb439f80ea3d
+SHA512: 7b80b0236084621e9064f594b8832f55162a346ee2489e61b8c6da1d9136064ba92185722a082e8d235d22625dfbfb2e16944c0a60cb52ef5b759ec7618b9d6c
 Description: Real-time IRQ priorities (rtirq) for deterministic timing
  rtirq configuration for computers with deterministic timing for
  EEG, button boxes and audio-visual stimuli: audio, USB, parallel port
@@ -911,19 +915,20 @@ Description: Real-time IRQ priorities (rtirq) for deterministic timing
 
 Package: devjam-system-config
 Architecture: all
-Version: 1.31-1
+Version: 1.31.2
 Priority: optional
 Section: admin
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Installed-Size: 64
 Recommends: hstr
 Breaks: devjam-tools (<< 3.0-1~)
 Replaces: devjam-tools (<< 3.0-1~)
-Filename: pool/main/devjam-system-config_1.31-1_all.deb
-Size: 8064
-MD5sum: fba83655ab3e9ed5281d0d715ca180bd
-SHA1: d429e79b3ebf3d9a1935122eba0cfaf9f1249fec
-SHA256: df9f0782af33a6476e773028e98c99fa51d63ca0c6c71018de87daf9cc48bc2a
-SHA512: f48d545f475a1786e9b358a2fa3701ff650c15348e4fa6b5c309d41f5ffe82dfa88f998b17368382da634934d074fd24c3f276461bfbc29cfdacd5df9bb370b7
+Filename: pool/main/devjam-system-config_1.31.2_all.deb
+Size: 8456
+MD5sum: 47ff46784b147857517a77508538ca7f
+SHA1: 9d0f9705bf9ff61e62e4f4dd36dcdbc08cee6883
+SHA256: 00a43e120f10b5e342ecd0b79d293ac29e7b691afa74017ea93c53931259c744
+SHA512: 89198b2cbd206457ccba42f5135814c92cb01bd6b0bf974b9c920bd42d5e2453687b13c417d081ec52bfd42d9c50680a94f17a70d0f50b2b9b59aa670953251b
 Description: Generic configs by devjam
  General system settings: timestamps in the shell history, default bash
  aliases and profile for new users, bash drop-in snippets in

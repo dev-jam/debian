@@ -1,18 +1,19 @@
 Package: devjam-science-opensesame-rt
 Architecture: all
-Version: 1.0-1
+Version: 1.0.2
 Priority: optional
 Section: science
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Installed-Size: 30
 Depends: python3-opensesame
 Recommends: devjam-system-config-lowlatency
 Suggests: devjam-science-experiment-mode
-Filename: pool/experimentation/devjam-science-opensesame-rt_1.0-1_all.deb
-Size: 5536
-MD5sum: 4633fca5fe8e54782680667d65e99f10
-SHA1: e926d70ca677e21f46c7662d3c8db85fbd3f1beb
-SHA256: 3d34c7603fb752e3e28b6e4871869b7fbf52e1c58f27fae5497221da59552d61
-SHA512: 8e9e24b3700be641faf92904e7ccafde9bf5b594427470e97f2a580117f2ff09aaf6fee80218e33cd3350dd756a6503b31255c672753790a45164054041ac210
+Filename: pool/experimentation/devjam-science-opensesame-rt_1.0.2_all.deb
+Size: 6288
+MD5sum: c4d82596658962c5da8d1f4f439887ea
+SHA1: 080e3113673281cb196aa112aa71bde16e018236
+SHA256: 691ac9e6a960e9a4ca90a1e554e690b52101a83f267f734e6ecdce44bbb83965
+SHA512: 380b515d7f8828f0c5e9a0514d8f008a22d90d0094761fc2859efac63ab7418d22c33069453ee1afbe70a2ab926ffed18114826f3ce1e640cf467680b79d6f33
 Description: OpenSesame launcher with real-time priority
  A desktop launcher that starts OpenSesame from the python3-opensesame
  package as a user service with real-time priority. In experiment mode

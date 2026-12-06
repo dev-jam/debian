@@ -1698,7 +1698,7 @@ usr/share/doc/devjam-gpu-x11-xlibre-vrr/changelog.gz	    x11/devjam-gpu-x11-xlib
 usr/share/doc/devjam-gpu-x11-xlibre-vrr/copyright	    x11/devjam-gpu-x11-xlibre-vrr
 usr/share/doc/devjam-grub-theme/changelog.gz		    admin/devjam-grub-theme
 usr/share/doc/devjam-grub-theme/copyright		    admin/devjam-grub-theme
-usr/share/doc/devjam-grub-tools/changelog.Debian.gz	    admin/devjam-grub-tools
+usr/share/doc/devjam-grub-tools/changelog.gz		    admin/devjam-grub-tools
 usr/share/doc/devjam-grub-tools/copyright		    admin/devjam-grub-tools
 usr/share/doc/devjam-kde-servicemenus/changelog.Debian.gz   kde/devjam-kde-servicemenus
 usr/share/doc/devjam-kde-servicemenus/copyright		    kde/devjam-kde-servicemenus
@@ -1716,16 +1716,16 @@ usr/share/doc/devjam-rt-launcher/changelog.Debian.gz	    utils/devjam-rt-launche
 usr/share/doc/devjam-rt-launcher/copyright		    utils/devjam-rt-launcher
 usr/share/doc/devjam-s-benchmark/changelog.Debian.gz	    utils/devjam-s-benchmark
 usr/share/doc/devjam-s-benchmark/copyright		    utils/devjam-s-benchmark
-usr/share/doc/devjam-sensors-asus-z790-plus-wifi/changelog.Debian.gz utils/devjam-sensors-asus-z790-plus-wifi
+usr/share/doc/devjam-sensors-asus-z790-plus-wifi/changelog.gz utils/devjam-sensors-asus-z790-plus-wifi
 usr/share/doc/devjam-sensors-asus-z790-plus-wifi/copyright  utils/devjam-sensors-asus-z790-plus-wifi
 usr/share/doc/devjam-smt-manager/README.md		    admin/devjam-smt-manager
 usr/share/doc/devjam-smt-manager/changelog.Debian.gz	    admin/devjam-smt-manager
 usr/share/doc/devjam-smt-manager/copyright		    admin/devjam-smt-manager
-usr/share/doc/devjam-system-config-lowlatency/changelog.Debian.gz admin/devjam-system-config-lowlatency
+usr/share/doc/devjam-system-config-lowlatency/changelog.gz  admin/devjam-system-config-lowlatency
 usr/share/doc/devjam-system-config-lowlatency/copyright	    admin/devjam-system-config-lowlatency
-usr/share/doc/devjam-system-config-rtirq/changelog.Debian.gz admin/devjam-system-config-rtirq
+usr/share/doc/devjam-system-config-rtirq/changelog.gz	    admin/devjam-system-config-rtirq
 usr/share/doc/devjam-system-config-rtirq/copyright	    admin/devjam-system-config-rtirq
-usr/share/doc/devjam-system-config/changelog.Debian.gz	    admin/devjam-system-config
+usr/share/doc/devjam-system-config/changelog.gz		    admin/devjam-system-config
 usr/share/doc/devjam-system-config/copyright		    admin/devjam-system-config
 usr/share/doc/devjam-thunar-actions/changelog.Debian.gz	    xfce/devjam-thunar-actions
 usr/share/doc/devjam-thunar-actions/copyright		    xfce/devjam-thunar-actions
@@ -1950,7 +1950,6 @@ usr/share/lintian/overrides/devjam-archive-keyring-legacy   misc/devjam-archive-
 usr/share/lintian/overrides/devjam-debian-tools		    devel/devjam-debian-tools
 usr/share/lintian/overrides/devjam-external-keyring-legacy  misc/devjam-external-keyring-legacy
 usr/share/lintian/overrides/devjam-grub-theme		    admin/devjam-grub-theme
-usr/share/lintian/overrides/devjam-grub-tools		    admin/devjam-grub-tools
 usr/share/lintian/overrides/devjam-mpv-config		    video/devjam-mpv-config
 usr/share/lintian/overrides/devjam-pipewire-scripts	    sound/devjam-pipewire-scripts
 usr/share/lintian/overrides/devjam-plasma-defaults	    kde/devjam-plasma-defaults

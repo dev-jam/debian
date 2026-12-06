@@ -224,13 +224,13 @@ usr/share/doc-base/python-sounddevice-doc.python-sounddevice doc/python-sounddev
 usr/share/doc/devjam-science-experiment-mode-rtirq/changelog.gz oldlibs/devjam-science-experiment-mode-rtirq
 usr/share/doc/devjam-science-experiment-mode-rtirq/copyright oldlibs/devjam-science-experiment-mode-rtirq
 usr/share/doc/devjam-science-experiment-mode/README.md	    science/devjam-science-experiment-mode
-usr/share/doc/devjam-science-experiment-mode/changelog.Debian.gz science/devjam-science-experiment-mode
+usr/share/doc/devjam-science-experiment-mode/changelog.gz   science/devjam-science-experiment-mode
 usr/share/doc/devjam-science-experiment-mode/copyright	    science/devjam-science-experiment-mode
 usr/share/doc/devjam-science-kde-servicemenus/changelog.gz  kde/devjam-science-kde-servicemenus
 usr/share/doc/devjam-science-kde-servicemenus/copyright	    kde/devjam-science-kde-servicemenus
-usr/share/doc/devjam-science-opensesame-psychopy-dev/changelog.Debian.gz science/devjam-science-opensesame-psychopy-dev
+usr/share/doc/devjam-science-opensesame-psychopy-dev/changelog.gz science/devjam-science-opensesame-psychopy-dev
 usr/share/doc/devjam-science-opensesame-psychopy-dev/copyright science/devjam-science-opensesame-psychopy-dev
-usr/share/doc/devjam-science-opensesame-psychopy/changelog.Debian.gz science/devjam-science-opensesame-psychopy
+usr/share/doc/devjam-science-opensesame-psychopy/changelog.gz science/devjam-science-opensesame-psychopy
 usr/share/doc/devjam-science-opensesame-psychopy/copyright  science/devjam-science-opensesame-psychopy
 usr/share/doc/devjam-science-thunar-actions/changelog.gz    xfce/devjam-science-thunar-actions
 usr/share/doc/devjam-science-thunar-actions/copyright	    xfce/devjam-science-thunar-actions
@@ -238,7 +238,7 @@ usr/share/doc/devjam-science-titta-demo/changelog.Debian.gz science/devjam-scien
 usr/share/doc/devjam-science-titta-demo/copyright	    science/devjam-science-titta-demo
 usr/share/doc/devjam-science-tools-matlab/changelog.gz	    science/devjam-science-tools-matlab
 usr/share/doc/devjam-science-tools-matlab/copyright	    science/devjam-science-tools-matlab
-usr/share/doc/devjam-science-tools/changelog.Debian.gz	    science/devjam-science-tools
+usr/share/doc/devjam-science-tools/changelog.gz		    science/devjam-science-tools
 usr/share/doc/devjam-science-tools/copyright		    science/devjam-science-tools
 usr/share/doc/devjam-science-wallpapers/changelog.gz	    graphics/devjam-science-wallpapers
 usr/share/doc/devjam-science-wallpapers/copyright	    graphics/devjam-science-wallpapers

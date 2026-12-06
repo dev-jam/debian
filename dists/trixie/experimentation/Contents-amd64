@@ -9352,7 +9352,7 @@ usr/lib/systemd/user/opensesame-rt.service		    science/devjam-science-opensesam
 usr/share/applications/opensesame-rt.desktop		    science/devjam-science-opensesame-rt
 usr/share/applications/opensesame.desktop		    science/python3-opensesame
 usr/share/applications/sigmund-analyst.desktop		    python/python3-pyqt-code-editor
-usr/share/doc/devjam-science-opensesame-rt/changelog.Debian.gz science/devjam-science-opensesame-rt
+usr/share/doc/devjam-science-opensesame-rt/changelog.gz	    science/devjam-science-opensesame-rt
 usr/share/doc/devjam-science-opensesame-rt/copyright	    science/devjam-science-opensesame-rt
 usr/share/doc/psychopy/changelog.Debian.gz		    science/psychopy
 usr/share/doc/psychopy/copyright			    science/psychopy

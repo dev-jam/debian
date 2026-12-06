@@ -684,6 +684,32 @@ Checksums-Sha512:
  0bbc25627988fffec6681454db9caba5bc20f49a688748f354f5ecb5d7bcda8965f714b000be5c4079c8e365e68523da639a62267c34a0d578784487bdbc7e19 741 devjam-grub-theme_1.1.9.dsc
  c7843ca445cfd61e2d6c7e3f90902e0ae1b874d9a7412d40d54d73b221c26d3d603192b759d67d5700b9e46c828c7b2fb44a44f1c3d774dbdc1ffbd6098adab2 163756 devjam-grub-theme_1.1.9.tar.xz
 
+Package: devjam-grub-tools
+Format: 3.0 (native)
+Binary: devjam-grub-tools
+Architecture: all
+Version: 1.30.2
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Standards-Version: 4.7.4
+Build-Depends: debhelper-compat (= 13)
+Vcs-Browser: https://github.com/dev-jam/debian-packages/tree/main/devjam-grub-tools
+Vcs-Git: https://github.com/dev-jam/debian-packages.git -b main [devjam-grub-tools]
+Directory: pool/main
+Package-List:
+ devjam-grub-tools deb admin optional arch=all
+Files:
+ 7803b1429424d40d04f5ca0c8f3a1a51 748 devjam-grub-tools_1.30.2.dsc
+ 9ad39bfaadf36707a3d454b3a8b8818e 5480892 devjam-grub-tools_1.30.2.tar.xz
+Checksums-Sha1:
+ a1de336f1d2b8c2b477f7325b2fe4ebfe4f7466f 748 devjam-grub-tools_1.30.2.dsc
+ 605ff5f67dc77e51ad356b4a28ea3685cb1dcf69 5480892 devjam-grub-tools_1.30.2.tar.xz
+Checksums-Sha256:
+ 7ecbccb756e40e8b85ac74cef8c33934a30c3ddc6efe5b16fe0e0cec146d241f 748 devjam-grub-tools_1.30.2.dsc
+ e4313e1b4c5cee55c151dddac443e43f0e6ef7260d2690f6b49f85a2bbfa425f 5480892 devjam-grub-tools_1.30.2.tar.xz
+Checksums-Sha512:
+ f13807d1f349f26c41020bbb55dea32d189f10bd4064303691a4e6344196107123cdb4e1f8545a6340080919b6706e3c0c37af609ec4ccef7c47b40540e87b3d 748 devjam-grub-tools_1.30.2.dsc
+ 295091b0493fc220c3a33153c3476c4e3002e734ac35dda3c08a30737029e64d2f95c1405e9a09e5cbb73c13d0632db2eaf264911cfb971d2a2d1f753f9acac0 5480892 devjam-grub-tools_1.30.2.tar.xz
+
 Package: devjam-kde-servicemenus
 Format: 3.0 (quilt)
 Binary: devjam-kde-servicemenus
@@ -912,6 +938,32 @@ Checksums-Sha512:
  4e64fec18d689a0640d657f37231bee346ec5bd9dc1b544cbb4133fa40be1be10190381385036397029a13fa40122f8c05e2dd1ab00589dc12b722a30ea1e7ab 24652788 devjam-s-benchmark_2021.01.08+git27fa2b2.orig.tar.xz
  5120ce3724904f19e3067f0994b9ba768e0039e07a97ba6a8d14bf1a556500a423056fe5193a000681153cd53bfee82d92c3fba4751f23e451ac110b187865e2 2872 devjam-s-benchmark_2021.01.08+git27fa2b2-1.debian.tar.xz
 
+Package: devjam-sensors-asus-z790-plus-wifi
+Format: 3.0 (native)
+Binary: devjam-sensors-asus-z790-plus-wifi
+Architecture: all
+Version: 1.0.7
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Standards-Version: 4.7.4
+Build-Depends: debhelper-compat (= 13)
+Vcs-Browser: https://github.com/dev-jam/debian-packages/tree/main/devjam-sensors-asus-z790-plus-wifi
+Vcs-Git: https://github.com/dev-jam/debian-packages.git -b main [devjam-sensors-asus-z790-plus-wifi]
+Directory: pool/main
+Package-List:
+ devjam-sensors-asus-z790-plus-wifi deb utils optional arch=all
+Files:
+ 21a19a85b903b724f81a31233fa910f4 871 devjam-sensors-asus-z790-plus-wifi_1.0.7.dsc
+ 001313f255c2ab6c44764ee0374c6c7a 2700 devjam-sensors-asus-z790-plus-wifi_1.0.7.tar.xz
+Checksums-Sha1:
+ 53e7ca660adfa17c7f8cfdd2c0b6a35f9923c7c6 871 devjam-sensors-asus-z790-plus-wifi_1.0.7.dsc
+ 3d993c31b52ca47defdf2299adf3b73d1f7e7b1d 2700 devjam-sensors-asus-z790-plus-wifi_1.0.7.tar.xz
+Checksums-Sha256:
+ ca803e1b5a097334da9fb426fcfb6391c3a3bc05b7029328c75205da8d851397 871 devjam-sensors-asus-z790-plus-wifi_1.0.7.dsc
+ 4928c52f318ea703125851e7666b29c67e4f2fafd9f4b59c66e71c6b4576dc94 2700 devjam-sensors-asus-z790-plus-wifi_1.0.7.tar.xz
+Checksums-Sha512:
+ b0f616449494e9e17348d8fe747eb9cd1da00c4dbbe502cd06defa304d88a1bea66f4d74bd8bac8f89bec60d17c8ee5f8256302f6a6ae2c58627086d239d31fb 871 devjam-sensors-asus-z790-plus-wifi_1.0.7.dsc
+ 9ad8c61950e6d2967317c6c940d6e2e34f9fe043a6edae689163a539fbfcfe63202c874d706bd89bbf2d13a2b3664a59f0116b90e5200ee9c11e82ac48da6329 2700 devjam-sensors-asus-z790-plus-wifi_1.0.7.tar.xz
+
 Package: devjam-smt-manager
 Format: 3.0 (quilt)
 Binary: devjam-smt-manager
@@ -942,6 +994,84 @@ Checksums-Sha512:
  5f2327d934242cc2f1ae2f8a47f502ed9996e8232960ab20f9c22dd0703f383ea63dbb78fab410bb9a51b79a26a0fbbbada75a9adf3808c9fe8a906881bd987f 1200 devjam-smt-manager_2026.07.31+git6d40919-1.dsc
  900f8d6b45fcbfe28b7dd455a85eabc3692b91759659eaace9b4e935e185cf07db20f1415d6a8283057d146953c9034a9d8bec9d577c3bf963bfcf7d1389fedc 9232 devjam-smt-manager_2026.07.31+git6d40919.orig.tar.xz
  502ba5f2378acea15c8c01532bb67fcd2b08ecdfd78e66c203ed7fd23f39a2f336ac02485826c1806db908e2905085c743edef8dc7ea7d9b3793bc4ec969aa04 2196 devjam-smt-manager_2026.07.31+git6d40919-1.debian.tar.xz
+
+Package: devjam-system-config-lowlatency
+Format: 3.0 (native)
+Binary: devjam-system-config-lowlatency
+Architecture: all
+Version: 1.28.5
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Standards-Version: 4.7.4
+Build-Depends: debhelper-compat (= 13)
+Vcs-Browser: https://github.com/dev-jam/debian-packages/tree/main/devjam-system-config-lowlatency
+Vcs-Git: https://github.com/dev-jam/debian-packages.git -b main [devjam-system-config-lowlatency]
+Directory: pool/main
+Package-List:
+ devjam-system-config-lowlatency deb admin optional arch=all
+Files:
+ 4e89a05a17abd9134fc6096c3dab1e0a 851 devjam-system-config-lowlatency_1.28.5.dsc
+ c1e5d26fcfd1e1202b4a731559436f30 2824 devjam-system-config-lowlatency_1.28.5.tar.xz
+Checksums-Sha1:
+ 1b07f8024753f6f6047b74c3f8474f9d8d7c610d 851 devjam-system-config-lowlatency_1.28.5.dsc
+ 635afdbb167f0f96fec6ac17ee43c991cfdb9249 2824 devjam-system-config-lowlatency_1.28.5.tar.xz
+Checksums-Sha256:
+ b5ff5964ca9c92888457b4b5dc530c1076e43e7a8b22852563bd54189028ca9e 851 devjam-system-config-lowlatency_1.28.5.dsc
+ 762c4f7a1d1e8d14b588609421b834e753fd29e8bbe64a7f8762991a8185b874 2824 devjam-system-config-lowlatency_1.28.5.tar.xz
+Checksums-Sha512:
+ d85fdee5434e9e6410f0106d6b9d91e4eb78f12e75bd1a83fc9bfaff926a7eab09ce4b8ff1e7ed7259e48264babbc3ea53ec7c4a8e18a31bb2cff0f98f28e88c 851 devjam-system-config-lowlatency_1.28.5.dsc
+ 4b4551a983038e612063ecd285cb620c2cb83c958208f82b122719bdcb2233e0f7f65f4a292b067992ada37f6eaa481c347276f75c1f24791e94ad692e3388b3 2824 devjam-system-config-lowlatency_1.28.5.tar.xz
+
+Package: devjam-system-config-rtirq
+Format: 3.0 (native)
+Binary: devjam-system-config-rtirq
+Architecture: all
+Version: 1.3.2
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Standards-Version: 4.7.4
+Build-Depends: debhelper-compat (= 13)
+Vcs-Browser: https://github.com/dev-jam/debian-packages/tree/main/devjam-system-config-rtirq
+Vcs-Git: https://github.com/dev-jam/debian-packages.git -b main [devjam-system-config-rtirq]
+Directory: pool/main
+Package-List:
+ devjam-system-config-rtirq deb admin optional arch=all
+Files:
+ 1366888dfc099a9d13f3f644c8c92ec2 807 devjam-system-config-rtirq_1.3.2.dsc
+ a5e63e2f387a6ed18b1a5927a4b61966 5028 devjam-system-config-rtirq_1.3.2.tar.xz
+Checksums-Sha1:
+ 502089cd2a174b1d8333df16a41660f5e49c2490 807 devjam-system-config-rtirq_1.3.2.dsc
+ a0bea8c42255e7aee0856ded91cb4fbdd6a8b480 5028 devjam-system-config-rtirq_1.3.2.tar.xz
+Checksums-Sha256:
+ f4cb8aa8c9b2ce0e700f2beb4d3a9ffacf3856c88031456858837fa578a57128 807 devjam-system-config-rtirq_1.3.2.dsc
+ 44d83a7fc211062019e0b36261d3653c8c4a730808e5d9e91e3710bf5ce48b49 5028 devjam-system-config-rtirq_1.3.2.tar.xz
+Checksums-Sha512:
+ 09620f06f3d9b5e8bd40a5037ea451f2d4e3b18564dc9e1e0cfdd97a229f0a8270bb1d23f1a8a326073d65bd260605302c4b0018489a32f8c472b65b8f574775 807 devjam-system-config-rtirq_1.3.2.dsc
+ 786baa2e32c20e9e15751b5e5e1e5885c73fb8d7db7b79bc182c465e7b98818efd66a51c0db5d7547bb3878ca614ce80232757093b9496450daf5ddcd69767cd 5028 devjam-system-config-rtirq_1.3.2.tar.xz
+
+Package: devjam-system-config
+Format: 3.0 (native)
+Binary: devjam-system-config
+Architecture: all
+Version: 1.31.2
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Standards-Version: 4.7.4
+Build-Depends: debhelper-compat (= 13)
+Vcs-Browser: https://github.com/dev-jam/debian-packages/tree/main/devjam-system-config
+Vcs-Git: https://github.com/dev-jam/debian-packages.git -b main [devjam-system-config]
+Directory: pool/main
+Package-List:
+ devjam-system-config deb admin optional arch=all
+Files:
+ 4320385863733178fc74954a574ab7c9 763 devjam-system-config_1.31.2.dsc
+ 6228a70b11093f78e14b74aa490ba572 6960 devjam-system-config_1.31.2.tar.xz
+Checksums-Sha1:
+ c74500677a883e8516666ad5d1f936f578cd8e45 763 devjam-system-config_1.31.2.dsc
+ 7da39f47add1cf75b3bd238fd07c996275fb93f2 6960 devjam-system-config_1.31.2.tar.xz
+Checksums-Sha256:
+ cf43278256f26d0e0bedd10b9f2957298ec9c934bb5b8b4c69441ab163973dcf 763 devjam-system-config_1.31.2.dsc
+ 941d26e21def544e4f2378017cb639391f7fa626eb5fb10c18b1e677ae5e2cad 6960 devjam-system-config_1.31.2.tar.xz
+Checksums-Sha512:
+ bd4192e1bd5e71b07e723908e95db04b047cabdb8bd844dfab647774933e4742647dffe277b5234a3d44498b5c3cf36b2e82358ac4794eb706bc769d9f8c429e 763 devjam-system-config_1.31.2.dsc
+ 8d99aa61a85359c829b0aa525e786048bfb05f28d7d4d6cb828918158efbdb8c1f54b39a306df29738d627b11e78de80d663839fdf4c1019d5a69202ab6c3bfe 6960 devjam-system-config_1.31.2.tar.xz
 
 Package: devjam-thunar-actions
 Format: 3.0 (quilt)
