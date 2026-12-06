@@ -129,16 +129,17 @@ Description: Show the audio formats each ALSA output supports
 
 Package: devjam-archive-keyring-legacy
 Architecture: all
-Version: 1.43-1
+Version: 1.43.2
 Priority: optional
 Section: misc
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
-Filename: pool/main/devjam-archive-keyring-legacy_1.43-1_all.deb
-Size: 7320
-MD5sum: 1915df1c027460f424fd9603280de507
-SHA1: 9fb536c07ae2a4c02dd4247a4055346c107fb584
-SHA256: ee0fefb66abbd54306762b346d8e488f0e5dc7d7869554d904999976007872b9
-SHA512: 2b19d60c32dbf9c53e8bcef6bb58331b3a6204a75dc4872ea049aa748203da67d480f8a138fd888baf4141cb333b311bf7a27fd3a2ffbef4958b32c70592ef87
+Installed-Size: 22
+Filename: pool/main/devjam-archive-keyring-legacy_1.43.2_all.deb
+Size: 7632
+MD5sum: a6d35b7534da28fe7e976df11f8f5e2a
+SHA1: ca8ee53a593f726bd2a379bc9f9595dd74c37a57
+SHA256: 0144c02fe3658994fc451d0a4f1950c6d5a2ed9eef1fdb9408c4244f31d190ec
+SHA512: 4e5f47c4b89d66dc49ce304a81f1e55e1ec7a218a601147e617c186a9cf7a94323d54543dc580dcb4dda72d4dd4b83d5ffa875ee5169bf4d8e8d75208b364a8f
 Description: Signing keys for the dev-jam apt repositories (legacy)
  OpenPGP keys that sign the dev-jam apt repository and the dev-jam
  external repository, installed in /etc/apt/trusted.gpg.d for Debian
@@ -254,16 +255,17 @@ Description: Kernel hardening sysctl settings for desktops
 
 Package: devjam-external-keyring-legacy
 Architecture: all
-Version: 1.5-1
+Version: 1.5.2
 Priority: optional
 Section: misc
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
-Filename: pool/main/devjam-external-keyring-legacy_1.5-1_all.deb
-Size: 43556
-MD5sum: 32faba66505297dc01767bfccebfbfd7
-SHA1: 516a27ce42b3a70120b916acdbd4ea508953ecfe
-SHA256: fcbd7015b6ce6e1d9210a57cc449f3b680e21c66741589ee61c9e36050190d7e
-SHA512: e3f4c63beed8469e0bcc5fe19413b31d08f383d02b336e50410a02974698ff80b552e669fe64debc9886921b27cc2cffb0926def59a7fb41293912ad740bd29f
+Installed-Size: 74
+Filename: pool/main/devjam-external-keyring-legacy_1.5.2_all.deb
+Size: 43432
+MD5sum: bccb2368d9f78443c9770ae02257176c
+SHA1: 46ff91884c8c6505bc440a865a46f423efcd10b3
+SHA256: 963e9a8bb152c606bea0ec6c5711ba31909cfb15b412ae5856c0d033d8ec6e56
+SHA512: a2e9baffe1d0af3c786a936e06198d20d97c69135d9066750af0cb4f232fad48809410c62fa91516f5ef9f698b4234eb30cc52bcc90297b58b9192af7ac97036
 Description: OpenPGP keys for external apt repositories (legacy)
  Signing keys of third-party apt repositories, installed in
  /etc/apt/trusted.gpg.d for Debian Live images that still use

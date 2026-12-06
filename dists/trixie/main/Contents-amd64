@@ -1652,7 +1652,7 @@ usr/share/doc/devjam-alsa-capabilities/README.md.gz	    sound/devjam-alsa-capabi
 usr/share/doc/devjam-alsa-capabilities/changelog.Debian.gz  sound/devjam-alsa-capabilities
 usr/share/doc/devjam-alsa-capabilities/changelog.gz	    sound/devjam-alsa-capabilities
 usr/share/doc/devjam-alsa-capabilities/copyright	    sound/devjam-alsa-capabilities
-usr/share/doc/devjam-archive-keyring-legacy/changelog.Debian.gz misc/devjam-archive-keyring-legacy
+usr/share/doc/devjam-archive-keyring-legacy/changelog.gz    misc/devjam-archive-keyring-legacy
 usr/share/doc/devjam-archive-keyring-legacy/copyright	    misc/devjam-archive-keyring-legacy
 usr/share/doc/devjam-archive-keyring/changelog.gz	    misc/devjam-archive-keyring
 usr/share/doc/devjam-archive-keyring/copyright		    misc/devjam-archive-keyring
@@ -1664,7 +1664,7 @@ usr/share/doc/devjam-debian-tools/changelog.gz		    devel/devjam-debian-tools
 usr/share/doc/devjam-debian-tools/copyright		    devel/devjam-debian-tools
 usr/share/doc/devjam-desktop-kernel-hardening/changelog.Debian.gz admin/devjam-desktop-kernel-hardening
 usr/share/doc/devjam-desktop-kernel-hardening/copyright	    admin/devjam-desktop-kernel-hardening
-usr/share/doc/devjam-external-keyring-legacy/changelog.Debian.gz misc/devjam-external-keyring-legacy
+usr/share/doc/devjam-external-keyring-legacy/changelog.gz   misc/devjam-external-keyring-legacy
 usr/share/doc/devjam-external-keyring-legacy/copyright	    misc/devjam-external-keyring-legacy
 usr/share/doc/devjam-external-keyring/changelog.gz	    misc/devjam-external-keyring
 usr/share/doc/devjam-external-keyring/copyright		    misc/devjam-external-keyring

@@ -55,6 +55,32 @@ Checksums-Sha512:
  2f9445538d79a870c067cb3a1498e5b3defae61b662cec1a22f2f87e7a5b1b7d7fb30ffde8f4c8ad5421d494017f9febb5af948b7b5051dad9ea951c79b8d427 42538 devjam-alsa-capabilities_2.2.2.orig.tar.gz
  93e0ffd3f97cc65a79d98cb4247c6aabb99227b261a28e42c900dfb12b0d4a529823927e9c3c8164926a15c3d5c87b3d01b046c3e144f419e0b379b3699978ed 1908 devjam-alsa-capabilities_2.2.2-1.debian.tar.xz
 
+Package: devjam-archive-keyring-legacy
+Format: 3.0 (native)
+Binary: devjam-archive-keyring-legacy
+Architecture: all
+Version: 1.43.2
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Standards-Version: 4.7.4
+Build-Depends: debhelper-compat (= 13)
+Vcs-Browser: https://github.com/dev-jam/debian-packages/tree/main/devjam-archive-keyring-legacy
+Vcs-Git: https://github.com/dev-jam/debian-packages.git -b main [devjam-archive-keyring-legacy]
+Directory: pool/main
+Package-List:
+ devjam-archive-keyring-legacy deb misc optional arch=all
+Files:
+ 7a57f3d4d1529fda446dc7da75dd25e1 834 devjam-archive-keyring-legacy_1.43.2.dsc
+ bc00866698d9d16e8a58da37f23c7bd5 6884 devjam-archive-keyring-legacy_1.43.2.tar.xz
+Checksums-Sha1:
+ ffe8210cf44ca1781d2fc0bc6380ebc42a03e9ac 834 devjam-archive-keyring-legacy_1.43.2.dsc
+ ca780cfa2c74862edd057c40b68699cdfb4dec55 6884 devjam-archive-keyring-legacy_1.43.2.tar.xz
+Checksums-Sha256:
+ 46347d1242c1fa7c373cabc4b6a8e331ae86fe9f2b6ec4c842c104a132615e62 834 devjam-archive-keyring-legacy_1.43.2.dsc
+ f2e6fff5e78dc8bf8034a12a49d2d49bd49b7366248a05971b6c3e4efecdd3d9 6884 devjam-archive-keyring-legacy_1.43.2.tar.xz
+Checksums-Sha512:
+ 3c234e80c0683f8ce2793f86288476a8ea5f707be25215f7f1582eaeae1bb6aca4fc14b664d45df9d83cac0b93090f395252aa6a0b1c6914e68808a1bb2dc1f3 834 devjam-archive-keyring-legacy_1.43.2.dsc
+ 6c17fa05e98a0d7881adf7f81bff507d7e7018adcd911f5a7d8e285b061b3eabb4b7094bbfe94b0cc56f9da0abb255f88b66542f967cf60c3c807988ef5fb81c 6884 devjam-archive-keyring-legacy_1.43.2.tar.xz
+
 Package: devjam-archive-keyring
 Format: 3.0 (native)
 Binary: devjam-archive-keyring
@@ -137,6 +163,32 @@ Checksums-Sha256:
 Checksums-Sha512:
  e1a313cca18a0147f892004dfad5b2848ff6efbc1bac54360b677df24513571b13d870601aa994751968ac06aee0b80e9449dc376d30a26e571cc03a864740c9 754 devjam-debian-tools_1.1.0.dsc
  99f10b35c7805fb02c0d41c53bd6ca9599c4854259e885bb14fe2a22a1961132a6122f670c790f4d4f5c195e7dfa58f74343b3748fb3b9e3a2bdbaa9206f34f9 30940 devjam-debian-tools_1.1.0.tar.xz
+
+Package: devjam-external-keyring-legacy
+Format: 3.0 (native)
+Binary: devjam-external-keyring-legacy
+Architecture: all
+Version: 1.5.2
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Standards-Version: 4.7.4
+Build-Depends: debhelper-compat (= 13)
+Vcs-Browser: https://github.com/dev-jam/debian-packages/tree/main/devjam-external-keyring-legacy
+Vcs-Git: https://github.com/dev-jam/debian-packages.git -b main [devjam-external-keyring-legacy]
+Directory: pool/main
+Package-List:
+ devjam-external-keyring-legacy deb misc optional arch=all
+Files:
+ 174766e4faea79ebc9fc78d2bd13941f 841 devjam-external-keyring-legacy_1.5.2.dsc
+ 3565f8e9f982b3d63bdef5b87436f730 42404 devjam-external-keyring-legacy_1.5.2.tar.xz
+Checksums-Sha1:
+ 23d30c4446ea45d5fa6d40595f974f5a1ee5f586 841 devjam-external-keyring-legacy_1.5.2.dsc
+ 8108e862f140e18a57c1d421391b6123643bc177 42404 devjam-external-keyring-legacy_1.5.2.tar.xz
+Checksums-Sha256:
+ 8fbcc531d47b529b1fbaed2e018c1b3d39b34df7e86f03469e363cd33679b850 841 devjam-external-keyring-legacy_1.5.2.dsc
+ b426229a54f9aeac6b41a3d0130717c30df0ebfb7c67536c7073dd418e606442 42404 devjam-external-keyring-legacy_1.5.2.tar.xz
+Checksums-Sha512:
+ 4a9f6fd48a4674d6eacbc374a6f4f240cf3b74a0f40c7aef83347b264010273805458b30e9093e49501335d72e49115968660a3a1d0658089d33e7c0c3e8336a 841 devjam-external-keyring-legacy_1.5.2.dsc
+ a03d17453476a47147205c27dfbd7665f18534c1e0e87fbd2296b7f71d6fd7729bb23cb9c7ed692a0bf28e400a8ed50700a2f57fcc6dac106ed4c4b5c8a0c718 42404 devjam-external-keyring-legacy_1.5.2.tar.xz
 
 Package: devjam-external-keyring
 Format: 3.0 (native)
