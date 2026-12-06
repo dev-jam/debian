@@ -1,3 +1,63 @@
+Package: datamatrix
+Format: 3.0 (quilt)
+Binary: python3-datamatrix
+Architecture: all
+Version: 1.0.20-0+devjam1
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Standards-Version: 4.7.2
+Build-Depends: debhelper-compat (= 13), dh-sequence-python3, flit, pybuild-plugin-pyproject, python3-all, python3-fastnumbers <!nocheck>, python3-json-tricks <!nocheck>, python3-numpy <!nocheck>, python3-openpyxl <!nocheck>, python3-pandas <!nocheck>, python3-prettytable <!nocheck>, python3-psutil <!nocheck>, python3-pytest <!nocheck>, python3-scipy <!nocheck>, python3-tomlkit <!nocheck>
+Homepage: https://pydatamatrix.eu
+Vcs-Browser: https://github.com/open-cogsci/datamatrix
+Directory: pool/experimentation
+Package-List:
+ python3-datamatrix deb python optional arch=all
+Files:
+ ef878bdd4c4dbb54b1aa66c3ff7be313 1306 datamatrix_1.0.20-0+devjam1.dsc
+ 6ffcd2e5ac7b42ec0660e636f5f57e19 35270040 datamatrix_1.0.20.orig.tar.gz
+ b63fde9f1908425521b784c6bb1e0edf 2392 datamatrix_1.0.20-0+devjam1.debian.tar.xz
+Checksums-Sha1:
+ 5180ae70ff47080939f023c3551361c280aaac05 1306 datamatrix_1.0.20-0+devjam1.dsc
+ 8cbbc4cfa3e5b28aff7e04cc3d5d693b667d905d 35270040 datamatrix_1.0.20.orig.tar.gz
+ 1722c1080acf71361f02153737e55d3faf59316c 2392 datamatrix_1.0.20-0+devjam1.debian.tar.xz
+Checksums-Sha256:
+ fdaeede3783274efb3e7d0cbd4429bb565e49eeffd39b4fd95b2c17f860263f5 1306 datamatrix_1.0.20-0+devjam1.dsc
+ 3706970b8b8ee607733093f8aeb3a1996395b67808bd11e74a8ebbe4a2a503a3 35270040 datamatrix_1.0.20.orig.tar.gz
+ 8f2d2ccb5a077d8a2dc909d456a4838505a5b7df4d2628d66658bff08a7c3628 2392 datamatrix_1.0.20-0+devjam1.debian.tar.xz
+Checksums-Sha512:
+ 7fbe97b81521188d6d71ec6ba70488b784ce031199e138088dc43ff511a3ab7e5fc029ed93ed36ab08848fe05e2b3b8870d61eea5d2ad918a88147990cee7cbc 1306 datamatrix_1.0.20-0+devjam1.dsc
+ 07f0b532f48e3f8c2df5c1bbc572e223ac8a5f8ca3ccc2d5ba40fdff4309e139a8dadb4327502c27fd7f96eef3c5bff342cfc2b9e0e85eda51b548b0d635ffd8 35270040 datamatrix_1.0.20.orig.tar.gz
+ dd30c2abffa5afe545ef4ea1f531ee8cc3f438ecfeb9efe7aece988bbb0fe458280ddbdb39a1ab108fda643ec6ae053a13fd1bcbc37aab89606a6b49588c0bcb 2392 datamatrix_1.0.20-0+devjam1.debian.tar.xz
+
+Package: detect-indent
+Format: 3.0 (quilt)
+Binary: python3-detect-indent
+Architecture: all
+Version: 1.0.0-0+devjam1
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Standards-Version: 4.7.2
+Build-Depends: debhelper-compat (= 13), dh-sequence-python3, pybuild-plugin-pyproject, python3-all, python3-setuptools
+Homepage: https://github.com/Ethan-Vanderheijden/detect-indent-py
+Vcs-Browser: https://github.com/Ethan-Vanderheijden/detect-indent-py
+Directory: pool/experimentation
+Package-List:
+ python3-detect-indent deb python optional arch=all
+Files:
+ 8966b6513be81efb82463ec573501310 1088 detect-indent_1.0.0-0+devjam1.dsc
+ 82cce506eae3cc749537c79cd7105709 6408 detect-indent_1.0.0.orig.tar.gz
+ 322969895c976f2d868a1e17ce512771 2116 detect-indent_1.0.0-0+devjam1.debian.tar.xz
+Checksums-Sha1:
+ 871335dbdfca00396db094d15199b4a69edbed50 1088 detect-indent_1.0.0-0+devjam1.dsc
+ eb3783f287925f190648ec76a1ece03c29b02892 6408 detect-indent_1.0.0.orig.tar.gz
+ 3f25de1c1bd2e2b8f552a7399b0c0ab3fd32c70e 2116 detect-indent_1.0.0-0+devjam1.debian.tar.xz
+Checksums-Sha256:
+ 06101fbd47ca4445de5ac408d230bf9298191a394b36dc668c0260af9e4b7aa3 1088 detect-indent_1.0.0-0+devjam1.dsc
+ d50082934c4cd33e9b1f56cbeafe8ad1a1abe83cf87b0da2af57f03a0d9a8445 6408 detect-indent_1.0.0.orig.tar.gz
+ a8347705048c597c6ac9c8d388ecc998076cd2b54bb05585f247581f982a1602 2116 detect-indent_1.0.0-0+devjam1.debian.tar.xz
+Checksums-Sha512:
+ ac625a60b53303dd71192e7b7f0fa4dda57b9a2f7b12ec26616f456b467fc4421f0603b4f9914f1722ebdb32aa57e74393ec4202990adf2aa053d3f97106cac9 1088 detect-indent_1.0.0-0+devjam1.dsc
+ 9360c7d3c4008064ebcf71440510b91d2cb04b5ca914b6f93efe6dfaba508ba7629034ec36f5a5df4b46d3cd7e14e758f53f87760054f976577f9a00229c30fe 6408 detect-indent_1.0.0.orig.tar.gz
+ cb5db1b310fa17f0cb6b12f208ffe1f72f4a561837e5fff89d31874e42e0aa4e32c05226ce99ccd39e3e747585cd01d2d8ef9e276496695c1723a68a43111408 2116 detect-indent_1.0.0-0+devjam1.debian.tar.xz
+
 Package: devjam-science-opensesame-rt
 Format: 3.0 (native)
 Binary: devjam-science-opensesame-rt
@@ -23,6 +83,464 @@ Checksums-Sha256:
 Checksums-Sha512:
  1e16701e88760376760196a39aedf7f9dfb596e7c648513e3b6e02088e0a1da2b6cc997a6c0320c7b662ef8780f4af80ab1e31b69681adad6e2bf5627b989007 825 devjam-science-opensesame-rt_1.0.2.dsc
  45ec9fad010ac81577d86bef441521ad2e7f7503c318cb12b4a0e00f5570c9e15a89781808bad8dbb797b6e1cb0a973d76f450b08cdd552b4afdb5eb49bda29f 4980 devjam-science-opensesame-rt_1.0.2.tar.xz
+
+Package: opensesame-core
+Format: 3.0 (quilt)
+Binary: python3-opensesame
+Architecture: all
+Version: 4.1.25-0+devjam3
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Standards-Version: 4.7.2
+Build-Depends: debhelper-compat (= 13), dh-sequence-python3, pybuild-plugin-pyproject, python3-all, python3-poetry-core
+Homepage: https://osdoc.cogsci.nl
+Vcs-Browser: https://github.com/open-cogsci/OpenSesame
+Directory: pool/experimentation
+Package-List:
+ python3-opensesame deb science optional arch=all
+Files:
+ 40bd298bf98b250295206e00fb983448 1071 opensesame-core_4.1.25-0+devjam3.dsc
+ b4cc7aba4ac9b0a85824667a9cf89907 16626732 opensesame-core_4.1.25.orig.tar.xz
+ 5e060c3fdcfa2c8eba32b04ca57a8fd4 7952 opensesame-core_4.1.25-0+devjam3.debian.tar.xz
+Checksums-Sha1:
+ 8ba094ec316fdb7097fe00e2041fbb8451b87e4c 1071 opensesame-core_4.1.25-0+devjam3.dsc
+ 8da89065809a88091f2628dee27a221aaa2e9182 16626732 opensesame-core_4.1.25.orig.tar.xz
+ f176eff2f8eea16a4db68ea9a58922bbd9e303d9 7952 opensesame-core_4.1.25-0+devjam3.debian.tar.xz
+Checksums-Sha256:
+ d339b02fb48c5d2f1c891472fcd318bcd07b1d25485dbb469c829fdc78308d41 1071 opensesame-core_4.1.25-0+devjam3.dsc
+ 8d2ceeb6a89191e15e4ec870188903abe5ab80c87c25f762204bdd31aa114126 16626732 opensesame-core_4.1.25.orig.tar.xz
+ 58083b5ae694d1c340088ce19a1b6eae45ed6296bcb7ae47d7ab0cd0c2786297 7952 opensesame-core_4.1.25-0+devjam3.debian.tar.xz
+Checksums-Sha512:
+ 78833d8da75c59792f8a9e97573093d67dd958a0cf29e137b857927ae87916dfe54d47ef178c268e0545b6eb99fd4a2388ecfe77740315b6de2cdf19bb031b66 1071 opensesame-core_4.1.25-0+devjam3.dsc
+ 0a14a94023b06cc4eb26addf124f0fd9374ea940bccc3b6fd31df7cc288981f04bfc849a2313f3ddcf685eaa3a88293afcc8aa8bcbb9348b7266ce92b863083a 16626732 opensesame-core_4.1.25.orig.tar.xz
+ 2e81e1e07841e813e24c48d8684ae7136eb3a2dc606c51849efc36fe3dbc1ac392e4a1248e2ab7c1388b59f43bff2d3e0f4528690439b1dac5bacf9365efbee1 7952 opensesame-core_4.1.25-0+devjam3.debian.tar.xz
+
+Package: opensesame-extension-osweb
+Format: 3.0 (quilt)
+Binary: python3-opensesame-extension-osweb
+Architecture: all
+Version: 2.2.9.4-0+devjam1
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Standards-Version: 4.7.2
+Build-Depends: debhelper-compat (= 13), dh-sequence-python3, pybuild-plugin-pyproject, python3-all, python3-poetry-core
+Homepage: https://github.com/open-cogsci/opensesame-extension-osweb
+Vcs-Browser: https://github.com/open-cogsci/opensesame-extension-osweb
+Directory: pool/experimentation
+Package-List:
+ python3-opensesame-extension-osweb deb python optional arch=all
+Files:
+ 4382ad1fbcc99a1e5f93223d0859a460 1233 opensesame-extension-osweb_2.2.9.4-0+devjam1.dsc
+ 0b701a786d9703f7093d88cf8a29e5bd 2282618 opensesame-extension-osweb_2.2.9.4.orig.tar.gz
+ 3f1cba5cbedc8eb007e400bb62a3e84e 5572 opensesame-extension-osweb_2.2.9.4-0+devjam1.debian.tar.xz
+Checksums-Sha1:
+ 237e92f17ad5f9ca1ce4a568984384190f93c25f 1233 opensesame-extension-osweb_2.2.9.4-0+devjam1.dsc
+ 9f79a737427fbf2b5bddfd9a2d1ad4eb8ae2aebd 2282618 opensesame-extension-osweb_2.2.9.4.orig.tar.gz
+ e427fce135aa544c9f433a46c27791216139b6af 5572 opensesame-extension-osweb_2.2.9.4-0+devjam1.debian.tar.xz
+Checksums-Sha256:
+ 17df788a2ec1ee43c456bc14c9c7aea57c01bcd8b313fb1068b1b202c8799b7e 1233 opensesame-extension-osweb_2.2.9.4-0+devjam1.dsc
+ bd26c9415682b431d540ef3431239df65d97ba2b2a1619c069a289f9a19af099 2282618 opensesame-extension-osweb_2.2.9.4.orig.tar.gz
+ 2d22b14db26bbc4704a1d154fa49cc6c6a5dbdf701ef581aed685bffe40f5e5f 5572 opensesame-extension-osweb_2.2.9.4-0+devjam1.debian.tar.xz
+Checksums-Sha512:
+ 63c2fe7283781fd8e181358730f57e214ab4232aab80400b7483d6847b8d85ad64f5b70addb2bafb48f2ce5df8c5795818ef3ceaf97bb2fa9928f0fc007de71c 1233 opensesame-extension-osweb_2.2.9.4-0+devjam1.dsc
+ a64d26712648db79269dae41dfff92ba621a0c35c2020c2d475ef76356642ec9df386c458b95287bc1949c9cd5f486d3961af768d26df3eb1771de7a7b2ca08a 2282618 opensesame-extension-osweb_2.2.9.4.orig.tar.gz
+ ea7fa0c2f04f9ad45b89dc7f6babad32f81a4e956f5404bcceabd0d183237929c47d71a299fc5a79b2156fd4404b5c030d01b2080c6773e63f748bc5bd9099f6 5572 opensesame-extension-osweb_2.2.9.4-0+devjam1.debian.tar.xz
+
+Package: opensesame-extension-sigmund
+Format: 3.0 (quilt)
+Binary: python3-opensesame-extension-sigmund
+Architecture: all
+Version: 1.4.2-0+devjam1
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Standards-Version: 4.7.2
+Build-Depends: debhelper-compat (= 13), dh-sequence-python3, pybuild-plugin-pyproject, python3-all, python3-poetry-core
+Homepage: https://github.com/open-cogsci/opensesame-extension-sigmund
+Vcs-Browser: https://github.com/open-cogsci/opensesame-extension-sigmund
+Directory: pool/experimentation
+Package-List:
+ python3-opensesame-extension-sigmund deb python optional arch=all
+Files:
+ 0af4b252cdb553d2a8067d861e7c886e 1238 opensesame-extension-sigmund_1.4.2-0+devjam1.dsc
+ 7aa736e0802db7e90dc27da28981f0d2 287069 opensesame-extension-sigmund_1.4.2.orig.tar.gz
+ 690fbe0ffc4d36c79af0843d5350a4fa 2016 opensesame-extension-sigmund_1.4.2-0+devjam1.debian.tar.xz
+Checksums-Sha1:
+ 5972e201deb228e5d6feec7c05e01fad458ed21f 1238 opensesame-extension-sigmund_1.4.2-0+devjam1.dsc
+ 391a4975c73baf5cdf2832fc6f7315836a53f03f 287069 opensesame-extension-sigmund_1.4.2.orig.tar.gz
+ 5fd4cbbd490fccb48b30d42f3e16c1cc29f022a6 2016 opensesame-extension-sigmund_1.4.2-0+devjam1.debian.tar.xz
+Checksums-Sha256:
+ 483ad71dc577588e6ba3591b929695f5470eb4d21675b0cec300781f4f03837a 1238 opensesame-extension-sigmund_1.4.2-0+devjam1.dsc
+ 2b6e41c48128cc22d5ac6d23e8ceaaee940387ed1401087d87214e297c82cc62 287069 opensesame-extension-sigmund_1.4.2.orig.tar.gz
+ 06ccdc807413102ccea48ebbf2f28593c8aff5ded1e55683e24f3e0390776b6d 2016 opensesame-extension-sigmund_1.4.2-0+devjam1.debian.tar.xz
+Checksums-Sha512:
+ 246d178f9c2395b01896455dc9a680be628b594e1ab77e1dc3d133fee0455e1385c33b132844b5454eba4c65be6701a398943eb86273bceb8e832ae3c5f86427 1238 opensesame-extension-sigmund_1.4.2-0+devjam1.dsc
+ c766310ec91b3c50d1d31f74ce0c15b2d1ae8aa456d018b272f63e8e97b612c56fab91ee18f00e93790d6a7343e795c840d9e08e71a2edc8c192280938c96fa5 287069 opensesame-extension-sigmund_1.4.2.orig.tar.gz
+ 4c8a9c5fdd84bfad8f6280ab2aefb556185c4c0ceea4badac21c18c2d4d1daa7eb57749b3368e9a4110ae220a1e1d3b13c040341d2c8f34e89424ad73b073a82 2016 opensesame-extension-sigmund_1.4.2-0+devjam1.debian.tar.xz
+
+Package: opensesame-plugin-audio-low-latency
+Format: 3.0 (quilt)
+Binary: python3-opensesame-plugin-audio-low-latency
+Architecture: all
+Version: 14.2.1-1
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Standards-Version: 4.7.2
+Build-Depends: debhelper-compat (= 13), dh-sequence-python3, pybuild-plugin-pyproject, python3-all, python3-poetry-core
+Homepage: https://github.com/dev-jam/opensesame-plugin-audio_low_latency
+Vcs-Browser: https://github.com/dev-jam/opensesame-plugin-audio_low_latency/tree/debian/latest
+Vcs-Git: https://github.com/dev-jam/opensesame-plugin-audio_low_latency.git -b debian/latest
+Directory: pool/experimentation
+Package-List:
+ python3-opensesame-plugin-audio-low-latency deb python optional arch=all
+Files:
+ edb016cc3cf3bb9a4c93539c0cc01296 1394 opensesame-plugin-audio-low-latency_14.2.1-1.dsc
+ 17fda0f59195a6d36db8e2a0cf0935c5 101920 opensesame-plugin-audio-low-latency_14.2.1.orig.tar.xz
+ d3c9509b9c2f9235b1b051368874c023 2528 opensesame-plugin-audio-low-latency_14.2.1-1.debian.tar.xz
+Checksums-Sha1:
+ a3224ce43e0ef3ad21d9b03f95ffc49683887ed7 1394 opensesame-plugin-audio-low-latency_14.2.1-1.dsc
+ 9691a4df6f3d1631f996d6cac0bc843037d4e750 101920 opensesame-plugin-audio-low-latency_14.2.1.orig.tar.xz
+ 11d078dc272a2217e628ecab24ec41a24152d735 2528 opensesame-plugin-audio-low-latency_14.2.1-1.debian.tar.xz
+Checksums-Sha256:
+ b68eba3cb67801e758a19950a4a711aef462de810bd519098de7af51df1744bb 1394 opensesame-plugin-audio-low-latency_14.2.1-1.dsc
+ c4cc4b823ba1402849130cc662d328404f0dc12d5fafab1c3097f2a0d80a20b8 101920 opensesame-plugin-audio-low-latency_14.2.1.orig.tar.xz
+ 481ba092b0c7f32f5211c23fc53b573cf5aa25cd09a58692da84dac9be802ea1 2528 opensesame-plugin-audio-low-latency_14.2.1-1.debian.tar.xz
+Checksums-Sha512:
+ 6d2b83d108ec54558cc1bb678afd5b01b1112741f037d9102699bcbfff06b52461a66c657a2013f8bb46af16747d2b497d1269f4b81c82cc956e114bdff52e1d 1394 opensesame-plugin-audio-low-latency_14.2.1-1.dsc
+ e6658e28b93e194d744538946e075b01c3a932d7b8527d95c924f6a60cd6b3e25deb7183ebb5e962211cb43dbf055da554d514523c7781a9f0c4a76f338bb9b3 101920 opensesame-plugin-audio-low-latency_14.2.1.orig.tar.xz
+ 0c232aca7b6122602d879a05404d03ce7f71626c7f0d3bb7e718cb05464d20048fbe3b4cf90995cd04ac93f175865cbdbbdca00276fe352c9e85df15e59b21c5 2528 opensesame-plugin-audio-low-latency_14.2.1-1.debian.tar.xz
+
+Package: opensesame-plugin-experiment-manager
+Format: 3.0 (quilt)
+Binary: python3-opensesame-plugin-experiment-manager
+Architecture: all
+Version: 4.0.6-1
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Standards-Version: 4.7.2
+Build-Depends: debhelper-compat (= 13), dh-sequence-python3, pybuild-plugin-pyproject, python3-all, python3-poetry-core
+Homepage: https://github.com/dev-jam/opensesame-plugin-experiment_manager
+Vcs-Browser: https://github.com/dev-jam/opensesame-plugin-experiment_manager/tree/debian/latest
+Vcs-Git: https://github.com/dev-jam/opensesame-plugin-experiment_manager.git -b debian/latest
+Directory: pool/experimentation
+Package-List:
+ python3-opensesame-plugin-experiment-manager deb python optional arch=all
+Files:
+ 6efe4009e8a451a5de5a85af971d276b 1396 opensesame-plugin-experiment-manager_4.0.6-1.dsc
+ 3cbcd6be2204bf6518e5d8ab11d788c5 22100 opensesame-plugin-experiment-manager_4.0.6.orig.tar.xz
+ 683c7e609bdc3045e78c1645436404c8 2460 opensesame-plugin-experiment-manager_4.0.6-1.debian.tar.xz
+Checksums-Sha1:
+ 0872fc2422cb0e9e324b9e0646af307530188d0d 1396 opensesame-plugin-experiment-manager_4.0.6-1.dsc
+ 769edcb99d285f409bac627adce41da1a18420d6 22100 opensesame-plugin-experiment-manager_4.0.6.orig.tar.xz
+ 70ed9ca1062082cd2b1b452d43284ab2ff387420 2460 opensesame-plugin-experiment-manager_4.0.6-1.debian.tar.xz
+Checksums-Sha256:
+ 336533be9aeab6cb51f591633e8af2a5136de7c919bb04d0a337a31e321b2eb2 1396 opensesame-plugin-experiment-manager_4.0.6-1.dsc
+ bd964774a94a930f988f072510131712417a309640cc511f32e147decc99b3a0 22100 opensesame-plugin-experiment-manager_4.0.6.orig.tar.xz
+ 2e8402391c90213636fe22536ceba057e10f09cfbfa2cffbc8f061e05baf3b47 2460 opensesame-plugin-experiment-manager_4.0.6-1.debian.tar.xz
+Checksums-Sha512:
+ d158012989da6e5ddc827a8bfbbd5dce4edc3c7b61232d0e024b43c81f0a95bc742add948603d06b15b5f31109999385c1edadfa0d799340a092761fc6199904 1396 opensesame-plugin-experiment-manager_4.0.6-1.dsc
+ f40847359e63d56a4b2a76e5f8d22d5f7221a7fff68e1acc87a16265bde7614381be9336cfeaaaf274c704be115ee9432fcdb09eb799490896d8f55d7d1fea07 22100 opensesame-plugin-experiment-manager_4.0.6.orig.tar.xz
+ ef8cababdfb33fd201c9079fecde4d0ca52a0fb04bb62e2f4fcd1c4366394cef791df095d0b61ec6ad86038512476d6d16951e1007cbb86258516cc98eba9a89 2460 opensesame-plugin-experiment-manager_4.0.6-1.debian.tar.xz
+
+Package: opensesame-plugin-media-player-mpy
+Format: 3.0 (quilt)
+Binary: python3-opensesame-plugin-media-player-mpy
+Architecture: all
+Version: 0.2.3-0+devjam3
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Standards-Version: 4.7.2
+Build-Depends: debhelper-compat (= 13), dh-sequence-python3, pybuild-plugin-pyproject, python3-all, python3-poetry-core
+Homepage: https://github.com/open-cogsci/opensesame-plugin-media_player_mpy
+Vcs-Browser: https://github.com/open-cogsci/opensesame-plugin-media_player_mpy
+Directory: pool/experimentation
+Package-List:
+ python3-opensesame-plugin-media-player-mpy deb python optional arch=all
+Files:
+ 50aba67dba55c358448290adac0f0198 1301 opensesame-plugin-media-player-mpy_0.2.3-0+devjam3.dsc
+ aecdfa788ce96ec6c51cfd2371cdfc15 62565 opensesame-plugin-media-player-mpy_0.2.3.orig.tar.gz
+ 56b8bcf313563c5cfcf491d2eaca3586 5016 opensesame-plugin-media-player-mpy_0.2.3-0+devjam3.debian.tar.xz
+Checksums-Sha1:
+ ad0567c83321faa34eef216928cbe13c37fbc309 1301 opensesame-plugin-media-player-mpy_0.2.3-0+devjam3.dsc
+ d9a9ca1c545f99029cfccb8939a14708f6113312 62565 opensesame-plugin-media-player-mpy_0.2.3.orig.tar.gz
+ 6b79e56367972278065ac654515d3a792bf6513e 5016 opensesame-plugin-media-player-mpy_0.2.3-0+devjam3.debian.tar.xz
+Checksums-Sha256:
+ 5360045802ff19235b7c5344cec3f2bb9ffb8fd1818286dd91e6477a69084962 1301 opensesame-plugin-media-player-mpy_0.2.3-0+devjam3.dsc
+ d1eeb4ffaea6136da888a00c61f6bd4333ef1ba9e776676fb44881b6fad4e5c2 62565 opensesame-plugin-media-player-mpy_0.2.3.orig.tar.gz
+ ec37f8163ccd1ace2a53a178fdb021c13c34ce3a1f19fb67799b88005335da88 5016 opensesame-plugin-media-player-mpy_0.2.3-0+devjam3.debian.tar.xz
+Checksums-Sha512:
+ 16d38e3164dd1bc0a3e04ec0ace1532ea96abd308c72710f5a3d50236e3be774da2361fe4ddabf04db62f2b8fdd1301c20b5470fc4b2208e169e6c09a0003d98 1301 opensesame-plugin-media-player-mpy_0.2.3-0+devjam3.dsc
+ 01c03595d1517dffa2ef95a6b3666db0435cf48e1ca6def3a81418b2eb3f050c8a5504ebb752e006fb8be18d79a9f883dfb7f25b702933071b81a19757187cf1 62565 opensesame-plugin-media-player-mpy_0.2.3.orig.tar.gz
+ 2ecb645b5dc3507427d3477db75f37d453a3c92789d3cc953aeb4b8969a913593c0d02f78ad17f0b2b0c3e35a51cd4d57564792ce08363407453b5388d9e0913 5016 opensesame-plugin-media-player-mpy_0.2.3-0+devjam3.debian.tar.xz
+
+Package: opensesame-plugin-parallel-port-trigger
+Format: 3.0 (quilt)
+Binary: python3-opensesame-plugin-parallel-port-trigger
+Architecture: all
+Version: 5.1.3-1
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Standards-Version: 4.7.2
+Build-Depends: debhelper-compat (= 13), dh-sequence-python3, pybuild-plugin-pyproject, python3-all, python3-poetry-core
+Homepage: https://github.com/dev-jam/opensesame-plugin-parallel_port_trigger
+Vcs-Browser: https://github.com/dev-jam/opensesame-plugin-parallel_port_trigger/tree/debian/latest
+Vcs-Git: https://github.com/dev-jam/opensesame-plugin-parallel_port_trigger.git -b debian/latest
+Directory: pool/experimentation
+Package-List:
+ python3-opensesame-plugin-parallel-port-trigger deb python optional arch=all
+Files:
+ 457c1149a3d6e6ff41c594a768328efb 1432 opensesame-plugin-parallel-port-trigger_5.1.3-1.dsc
+ 2838f80a6268ef672fa6d0b5478257a6 25928 opensesame-plugin-parallel-port-trigger_5.1.3.orig.tar.xz
+ 6781e5773e5a60303df75ee4c7243158 2976 opensesame-plugin-parallel-port-trigger_5.1.3-1.debian.tar.xz
+Checksums-Sha1:
+ d219aae034b87173362f353ee9f243d39ea4e183 1432 opensesame-plugin-parallel-port-trigger_5.1.3-1.dsc
+ 4ef1c883201cf853980c17a82e8df78a9100d719 25928 opensesame-plugin-parallel-port-trigger_5.1.3.orig.tar.xz
+ 7bc102dcee52320866afb4561b951cb54a2b9930 2976 opensesame-plugin-parallel-port-trigger_5.1.3-1.debian.tar.xz
+Checksums-Sha256:
+ b9d2558136073c32dee689a4726b672b1df0c4fca08dcc9989de1bf49a038037 1432 opensesame-plugin-parallel-port-trigger_5.1.3-1.dsc
+ 3e9ecef18313c6d6452513497eb22312390fa52de1592c75a1e0eb89c00ec7f0 25928 opensesame-plugin-parallel-port-trigger_5.1.3.orig.tar.xz
+ c84d2ec05f0710ae36708591f913aaf9a31dd7bd1bcd0e29ee5630d97f19fcfa 2976 opensesame-plugin-parallel-port-trigger_5.1.3-1.debian.tar.xz
+Checksums-Sha512:
+ e8656abe5f553325d7e44ce35e27e05594e419971397de6c1cb0d2f9644950313b7f24482cf6156e6a4a7a5eacc8604284117f5bc59f09743ff9e4f33136a9b7 1432 opensesame-plugin-parallel-port-trigger_5.1.3-1.dsc
+ 1c43bdad0889119db0cd9d10420230bb11d51301ef4a34eff144d71da42b8d86c777f4d838542c88a45f0e890713e733b8039fb473c6922f4a8641f93809090e 25928 opensesame-plugin-parallel-port-trigger_5.1.3.orig.tar.xz
+ b75f39ff86afc340d3de1360ceb064dcfdefba6d02f55e86c3a8732b20f5d801ffd01e05d5985eeb12dd497c429bce95c6690da2b0ac856ad98b540b2aa1a62b 2976 opensesame-plugin-parallel-port-trigger_5.1.3-1.debian.tar.xz
+
+Package: opensesame-plugin-psychopy
+Format: 3.0 (quilt)
+Binary: python3-opensesame-plugin-psychopy
+Architecture: all
+Version: 0.8.0-0+devjam1
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Standards-Version: 4.7.2
+Build-Depends: debhelper-compat (= 13), dh-sequence-python3, pybuild-plugin-pyproject, python3-all, python3-poetry-core
+Homepage: https://github.com/open-cogsci/opensesame-plugin-psychopy
+Vcs-Browser: https://github.com/open-cogsci/opensesame-plugin-psychopy
+Directory: pool/experimentation
+Package-List:
+ python3-opensesame-plugin-psychopy deb python optional arch=all
+Files:
+ 275ae9c637ffec62611d4fbbb9d97270 1213 opensesame-plugin-psychopy_0.8.0-0+devjam1.dsc
+ ba9fe9018e6a9a29fe4be14fd43f6a1c 76291 opensesame-plugin-psychopy_0.8.0.orig.tar.gz
+ 371d9883cebf658117dea05df7ac1072 2004 opensesame-plugin-psychopy_0.8.0-0+devjam1.debian.tar.xz
+Checksums-Sha1:
+ 8486a185f1fb49958cc3e4973231dc974391dbff 1213 opensesame-plugin-psychopy_0.8.0-0+devjam1.dsc
+ 1e26f5da96c208aa42a6a7f049d62788f07a403a 76291 opensesame-plugin-psychopy_0.8.0.orig.tar.gz
+ 33d8585a813bdb2669a49217588625ef9ec979da 2004 opensesame-plugin-psychopy_0.8.0-0+devjam1.debian.tar.xz
+Checksums-Sha256:
+ 234961e6cf9a937a74ec51d81f1d5ac0edcb0d3e2f1f74336600a5bbcbb7641a 1213 opensesame-plugin-psychopy_0.8.0-0+devjam1.dsc
+ d82e9c3cebfad68d7162eb639caee60ccdef50910e33768b302cac42abee5017 76291 opensesame-plugin-psychopy_0.8.0.orig.tar.gz
+ 9f83880ad421f27f41ce713434df639e145661352cc3f29c1daaf27b28cb2dc7 2004 opensesame-plugin-psychopy_0.8.0-0+devjam1.debian.tar.xz
+Checksums-Sha512:
+ aec43357e36ad2e36e3e11c3e2e8149ea643d1b683e44f6cdfa48927bb71ab342c68c5f2ae56247a0034abc0cf3980de06dcdc5b86beeac278877d3d4bf69aa2 1213 opensesame-plugin-psychopy_0.8.0-0+devjam1.dsc
+ c65e3e2cfc43a3e38379269b145933c8f2fe2e572e0d5dd313f60a16d39198b62d13e1683925011d6b770c679c7d3f40abba0ff1db5a197afdd2a53e18800187 76291 opensesame-plugin-psychopy_0.8.0.orig.tar.gz
+ 73db6f92ffe2c30d3e3cb2db76065c1f4133dcba9eb089fb2d3852d796951f81eab7d408c83eb0aaae3b041d6c155f675a578e9b699ce529768f666976ab4d27 2004 opensesame-plugin-psychopy_0.8.0-0+devjam1.debian.tar.xz
+
+Package: opensesame-plugin-radboudbox
+Format: 3.0 (quilt)
+Binary: python3-opensesame-plugin-radboudbox
+Architecture: all
+Version: 7.1.4-1
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Standards-Version: 4.7.2
+Build-Depends: debhelper-compat (= 13), dh-sequence-python3, pybuild-plugin-pyproject, python3-all, python3-poetry-core
+Homepage: https://github.com/dev-jam/opensesame-plugin-radboudbox
+Vcs-Browser: https://github.com/dev-jam/opensesame-plugin-radboudbox/tree/debian/latest
+Vcs-Git: https://github.com/dev-jam/opensesame-plugin-radboudbox.git -b debian/latest
+Directory: pool/experimentation
+Package-List:
+ python3-opensesame-plugin-radboudbox deb python optional arch=all
+Files:
+ 55f4260a6791b59b5a0db2072403c113 1300 opensesame-plugin-radboudbox_7.1.4-1.dsc
+ d2028369fe2ffea5da4635d2f88c041f 56664 opensesame-plugin-radboudbox_7.1.4.orig.tar.xz
+ b7158a258e7d1d860a35956923f76fca 2536 opensesame-plugin-radboudbox_7.1.4-1.debian.tar.xz
+Checksums-Sha1:
+ 5b056b8b074c4278b7138779ff47102a59af2373 1300 opensesame-plugin-radboudbox_7.1.4-1.dsc
+ 36092091d1e65c14a87d094f30570f22bc35be3d 56664 opensesame-plugin-radboudbox_7.1.4.orig.tar.xz
+ 431103fe86861f8e3be2cc7c701a342d8c2b346d 2536 opensesame-plugin-radboudbox_7.1.4-1.debian.tar.xz
+Checksums-Sha256:
+ 0ab56e59ed5e79ac913673c99dec6e72e26ae3fe910f3042b026a5ca54ed2e57 1300 opensesame-plugin-radboudbox_7.1.4-1.dsc
+ d002f7a1a109bbb4261572feb01fe631fe5f16130b046635650e2fc7c49221a0 56664 opensesame-plugin-radboudbox_7.1.4.orig.tar.xz
+ 57c5e675a32eed4c085a520aca51fa413aa48d420f99d569b99641365eab85f2 2536 opensesame-plugin-radboudbox_7.1.4-1.debian.tar.xz
+Checksums-Sha512:
+ dede59015e7f590e7fb69e848054d070e8622f6213012c3b6950369b2259baa2cdb6517fb81d32c9f46abc598e643d2d62ad508701e796d591586704f6585390 1300 opensesame-plugin-radboudbox_7.1.4-1.dsc
+ f0b0ce98ba30f9cecdc2d74a381acd7245a754464af44136484de81492eb25241da01ac12db4d8e6d43c3a0ada5a840de0eec3eb44ff3bb712ac6cc07070821f 56664 opensesame-plugin-radboudbox_7.1.4.orig.tar.xz
+ a02827ad420752db197fe7fc2214d09fec9afb1245f892e6204d9e800a9d2a4420580789a017ac322c68d08f64524d3d92f2b1e36195948f45e0a380d1159678 2536 opensesame-plugin-radboudbox_7.1.4-1.debian.tar.xz
+
+Package: opensesame-plugin-screenshot
+Format: 3.0 (quilt)
+Binary: python3-opensesame-plugin-screenshot
+Architecture: all
+Version: 0.8.3-1
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Standards-Version: 4.7.2
+Build-Depends: debhelper-compat (= 13), dh-sequence-python3, pybuild-plugin-pyproject, python3-all, python3-poetry-core
+Homepage: https://github.com/dev-jam/opensesame-plugin-screenshot
+Vcs-Browser: https://github.com/dev-jam/opensesame-plugin-screenshot/tree/debian/latest
+Vcs-Git: https://github.com/dev-jam/opensesame-plugin-screenshot.git -b debian/latest
+Directory: pool/experimentation
+Package-List:
+ python3-opensesame-plugin-screenshot deb python optional arch=all
+Files:
+ e885524fdd6414939af1271a7c61ca5e 1300 opensesame-plugin-screenshot_0.8.3-1.dsc
+ e479f57194ec5a971373f6543be43746 21368 opensesame-plugin-screenshot_0.8.3.orig.tar.xz
+ 405d61c01799d6be8c7c20dd4f3d1b4a 2424 opensesame-plugin-screenshot_0.8.3-1.debian.tar.xz
+Checksums-Sha1:
+ ec6faccf939ba14396b59809758e4133afa47da9 1300 opensesame-plugin-screenshot_0.8.3-1.dsc
+ a0be3df34b5c9aeea69fab35c1d2983d10476a5d 21368 opensesame-plugin-screenshot_0.8.3.orig.tar.xz
+ 89abb3a873ffb749b56a1b72166a031a755280c4 2424 opensesame-plugin-screenshot_0.8.3-1.debian.tar.xz
+Checksums-Sha256:
+ 3cdb34d0c35e77c9c8abd10ca920b9eded693b83d654d7b5bdfb545e3e4957f3 1300 opensesame-plugin-screenshot_0.8.3-1.dsc
+ 92925cb3dbfa74e75327c795b73dacbcd56ca7a161b82e6572bb983aa828adb6 21368 opensesame-plugin-screenshot_0.8.3.orig.tar.xz
+ 3553214b2a887d9a1fd2953051603ced9a9f6146f0f6c8b5a401bd55e7506124 2424 opensesame-plugin-screenshot_0.8.3-1.debian.tar.xz
+Checksums-Sha512:
+ 2fe481dacdf5fb41072c766a37b509725be77647b777014c8ec0d84216f9676fe4ddce25e6564b72ee1eaf5df1d95ade2fce2daab96043153e74c2d91ec071ff 1300 opensesame-plugin-screenshot_0.8.3-1.dsc
+ 390c356142b15ed38af3f579da296cd6dd76078a08a36fd6d7890f6a43edd887543ab9004035b4f3afe92cd0a33fef07470e8c4667bd4be8b0828bc35c894060 21368 opensesame-plugin-screenshot_0.8.3.orig.tar.xz
+ 5bb1c950f9c8d748022d3f8285471bafae32193c6279472dea62aa172e29c6ab7fbe8b52534b14d4414752bc366ccb6aae8e33509c04ed0790231b630e37bdc1 2424 opensesame-plugin-screenshot_0.8.3-1.debian.tar.xz
+
+Package: opensesame-plugin-titta-eyetracking
+Format: 3.0 (quilt)
+Binary: python3-opensesame-plugin-titta-eyetracking
+Architecture: all
+Version: 7.1.1-1
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Standards-Version: 4.7.2
+Build-Depends: debhelper-compat (= 13), dh-sequence-python3, pybuild-plugin-pyproject, python3-all, python3-poetry-core
+Homepage: https://github.com/dev-jam/opensesame-plugin-titta_eyetracking
+Vcs-Browser: https://github.com/dev-jam/opensesame-plugin-titta_eyetracking/tree/debian/latest
+Vcs-Git: https://github.com/dev-jam/opensesame-plugin-titta_eyetracking.git -b debian/latest
+Directory: pool/experimentation
+Package-List:
+ python3-opensesame-plugin-titta-eyetracking deb python optional arch=all
+Files:
+ c8e777a36e76ddf56335ff5e9a8aaf20 1390 opensesame-plugin-titta-eyetracking_7.1.1-1.dsc
+ 38aaa88e031408330d6aa0c7b9f12d1a 4377948 opensesame-plugin-titta-eyetracking_7.1.1.orig.tar.xz
+ 0967c9a24ed2cd90127cc73549e7e302 2580 opensesame-plugin-titta-eyetracking_7.1.1-1.debian.tar.xz
+Checksums-Sha1:
+ e52f8b8de5c43024b2b21dadf3910244e768046e 1390 opensesame-plugin-titta-eyetracking_7.1.1-1.dsc
+ 977513c2c6263af1ef2f39ebd97cec720181432e 4377948 opensesame-plugin-titta-eyetracking_7.1.1.orig.tar.xz
+ 711d4668296a75c839580c01675cb3e05c41d559 2580 opensesame-plugin-titta-eyetracking_7.1.1-1.debian.tar.xz
+Checksums-Sha256:
+ df253d15005b57f42c73c7b8840591584bab5978158f66ad095b520473de400d 1390 opensesame-plugin-titta-eyetracking_7.1.1-1.dsc
+ 2275fd9b4a75bbcfcae24bc1e8acefec0401348ebb7afe580de1e39454589c30 4377948 opensesame-plugin-titta-eyetracking_7.1.1.orig.tar.xz
+ 994314aaca3462cfba7086e4cec4cb4e1a5fb39bbc4805a83eada26c97c8edea 2580 opensesame-plugin-titta-eyetracking_7.1.1-1.debian.tar.xz
+Checksums-Sha512:
+ d5af9dae45ed3882fa85c5bd1d27adb89bcd9de1fef867650c15c6ff1eec6dc7571f7cc573bf54cdf0eb71ee15512d19a3232303c9e652ce86ab260816a88628 1390 opensesame-plugin-titta-eyetracking_7.1.1-1.dsc
+ 4f5ab11bd88f63367e5b12b186355d739a0bacc2b2f3af473e6252b075f1328a279b9a1f6d50d1153fd68a6582bed3e7fc89221f366bc40735e301fb23001a48 4377948 opensesame-plugin-titta-eyetracking_7.1.1.orig.tar.xz
+ 4210a138c8f36f65d5d97227625e0bcd167f11e508a04a1e5a4575433cb45ddf070f70b593afa867f44f6c4aac4011680bc237bd6b3400df641e2a2b025336d5 2580 opensesame-plugin-titta-eyetracking_7.1.1-1.debian.tar.xz
+
+Package: psychopy-radboudbox
+Format: 3.0 (quilt)
+Binary: python3-psychopy-radboudbox
+Architecture: all
+Version: 0.1.3-1
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Standards-Version: 4.7.2
+Build-Depends: debhelper-compat (= 13), dh-sequence-python3, pybuild-plugin-pyproject, python3-all, python3-poetry-core
+Homepage: https://github.com/dev-jam/psychopy-radboudbox
+Vcs-Browser: https://github.com/dev-jam/psychopy-radboudbox/tree/debian/latest
+Vcs-Git: https://github.com/dev-jam/psychopy-radboudbox.git -b debian/latest
+Directory: pool/experimentation
+Package-List:
+ python3-psychopy-radboudbox deb python optional arch=all
+Files:
+ 43be3a1cf19dc31f66b10c597fa2b705 1195 psychopy-radboudbox_0.1.3-1.dsc
+ be02e4283bb0221221a3206e53ee1344 102596 psychopy-radboudbox_0.1.3.orig.tar.xz
+ 2113028a751be58b8b46af5f13844474 2352 psychopy-radboudbox_0.1.3-1.debian.tar.xz
+Checksums-Sha1:
+ 6bc6f2f24671fac8fd4770a6f8d3b84c649f7f48 1195 psychopy-radboudbox_0.1.3-1.dsc
+ 6a792ba839216c22b2b5f7c4ae3fd62c213e2001 102596 psychopy-radboudbox_0.1.3.orig.tar.xz
+ e0e515bba6f6a90f32c7add3bb95099518e736b2 2352 psychopy-radboudbox_0.1.3-1.debian.tar.xz
+Checksums-Sha256:
+ 5135a3ce3f19eecc54bda06a09245651ff7b4dc7a344411c1e8296e42222bed1 1195 psychopy-radboudbox_0.1.3-1.dsc
+ 2cf9e96b4a4f224cc8c6e24e7362db0e17173c7b784387e2e3ce1b4c5d8211b4 102596 psychopy-radboudbox_0.1.3.orig.tar.xz
+ a0ccbd9d1505a3c505c3825b52a37cc2216c43120c2e1b6b4424dcc963fbbe44 2352 psychopy-radboudbox_0.1.3-1.debian.tar.xz
+Checksums-Sha512:
+ 268d3592812dd87999cb18625c05f0168f5bfcb75c146649e5e9db9771828c29e16a68158f5a0d45d5d2182a3ea1c0e44c4224c7afb801de349d9cda2278a6c3 1195 psychopy-radboudbox_0.1.3-1.dsc
+ 3dfb8d70f6438b5ebe169cb9cc12fe0070cc30052a3a80556d35096baaa52f7af910c9940a2643c537496d8a3ce11a9111f2dbb3f7556d1e412ea5d5d4810486 102596 psychopy-radboudbox_0.1.3.orig.tar.xz
+ c185b596c0dc69eb36466d12adbe4fd6c46f2e957181061e92023ea4d5faadd28d9ec6b1788c9feae142517eec811c53b90f9ae38b4e542e25ef3451cad57f6c 2352 psychopy-radboudbox_0.1.3-1.debian.tar.xz
+
+Package: psychopy-titta-eyetracking
+Format: 3.0 (quilt)
+Binary: python3-psychopy-titta-eyetracking
+Architecture: all
+Version: 0.2.1-1
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Standards-Version: 4.7.2
+Build-Depends: debhelper-compat (= 13), dh-sequence-python3, pybuild-plugin-pyproject, python3-all, python3-poetry-core
+Homepage: https://github.com/dev-jam/psychopy-titta-eyetracking
+Vcs-Browser: https://github.com/dev-jam/psychopy-titta-eyetracking/tree/debian/latest
+Vcs-Git: https://github.com/dev-jam/psychopy-titta-eyetracking.git -b debian/latest
+Directory: pool/experimentation
+Package-List:
+ python3-psychopy-titta-eyetracking deb python optional arch=all
+Files:
+ fb9802d749bac2328675fd2b9b9f4d2b 1282 psychopy-titta-eyetracking_0.2.1-1.dsc
+ 0f3c40b14c68ea00a78532b24008f0cf 1255556 psychopy-titta-eyetracking_0.2.1.orig.tar.xz
+ c80c086d0fe8d606ffb6ae8553881de5 2316 psychopy-titta-eyetracking_0.2.1-1.debian.tar.xz
+Checksums-Sha1:
+ b73e7519d1b4be29a32190f1f34575b8f1417bb2 1282 psychopy-titta-eyetracking_0.2.1-1.dsc
+ 6209909b8dbedae93521f11fed205d52fa270c81 1255556 psychopy-titta-eyetracking_0.2.1.orig.tar.xz
+ 9b086caf2b1caadffb2b1e648a1b290de163ce8a 2316 psychopy-titta-eyetracking_0.2.1-1.debian.tar.xz
+Checksums-Sha256:
+ d823e2fe9eca7e9233e4b9fedec83035975a66dd945752e642a2fed22aacfeb3 1282 psychopy-titta-eyetracking_0.2.1-1.dsc
+ da83d4e8a36512186f8863e38bf96cd393c39852e14a80fc9139bfc62577944f 1255556 psychopy-titta-eyetracking_0.2.1.orig.tar.xz
+ d29758fc8d79d585dad948b89658ffbedfd18070b79400844ee8413e9862d59d 2316 psychopy-titta-eyetracking_0.2.1-1.debian.tar.xz
+Checksums-Sha512:
+ bd8b4030351bfd66458fe9673714fbdb09f5583b1b69166af9e320c5e5062a2e247062bb0d408264aee8ff00127780c44cc6330e3b7c82ca026d34074be41ea8 1282 psychopy-titta-eyetracking_0.2.1-1.dsc
+ 8648344134ddcb617f7f37bfc56b1b479a195642a83601ae1a86282c77954662b97715d981ab47b87c822dcb10123d4b06c5fb098eee07d3618aeef025206c1c 1255556 psychopy-titta-eyetracking_0.2.1.orig.tar.xz
+ 414c4fb586c56d773d1d29b6718bf202b286b4b236a3eb2fd9f609ad73fd17bb5158c07051dd41e54df03560610e81dae2d97a36b7e56be8b3dea1d073e304df 2316 psychopy-titta-eyetracking_0.2.1-1.debian.tar.xz
+
+Package: psychopy
+Format: 3.0 (quilt)
+Binary: psychopy
+Architecture: all
+Version: 2027.1.0~git20261126.958ba8f-0+devjam2
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Standards-Version: 4.7.2
+Build-Depends: debhelper-compat (= 13), dh-sequence-python3, pybuild-plugin-pyproject, python3-all, python3-pdm-backend
+Homepage: https://www.psychopy.org/
+Vcs-Browser: https://github.com/psychopy/psychopy
+Directory: pool/experimentation
+Package-List:
+ psychopy deb science optional arch=all
+Files:
+ 4067032a007a46b136dbd4829d4bcd07 1153 psychopy_2027.1.0~git20261126.958ba8f-0+devjam2.dsc
+ 6d029a816857a128b252d7b74d986da8 36467708 psychopy_2027.1.0~git20261126.958ba8f.orig.tar.xz
+ 5617a1ffd64f26d093b5624eee3d2ecd 4764 psychopy_2027.1.0~git20261126.958ba8f-0+devjam2.debian.tar.xz
+Checksums-Sha1:
+ c1802be710d7b83819fa85ee7f750d8a08123e6d 1153 psychopy_2027.1.0~git20261126.958ba8f-0+devjam2.dsc
+ af6da14eafb1f38ee6b1f1bf63811d37c52f868d 36467708 psychopy_2027.1.0~git20261126.958ba8f.orig.tar.xz
+ df11f40aa6f29d08e0fab3c9d21c706349f187d3 4764 psychopy_2027.1.0~git20261126.958ba8f-0+devjam2.debian.tar.xz
+Checksums-Sha256:
+ c45513eb4ba56043d4a02d540cdb12e3b84bf9f29b24d2bb672f051db423ad87 1153 psychopy_2027.1.0~git20261126.958ba8f-0+devjam2.dsc
+ d7a8c9097a48459e4faa21be13662972a6c117cd48b5294cd45c52ff281fe119 36467708 psychopy_2027.1.0~git20261126.958ba8f.orig.tar.xz
+ f6157f1e70e368495eb78aca922c1ac75fac408a76da066e795ab677402dce73 4764 psychopy_2027.1.0~git20261126.958ba8f-0+devjam2.debian.tar.xz
+Checksums-Sha512:
+ 7638565e9f30de64cf985efaf7e666cdb05ad73a50538f5735d858b833984e808d554e87ffc250f9bfd166c03433f382df2bb00e98bd37300cad140f6d7b8bf3 1153 psychopy_2027.1.0~git20261126.958ba8f-0+devjam2.dsc
+ a3e76a91569848cb20eb637edfeac117d6bcc0d477e84c40c5080dae13f84b5828e56077547af5355ef3cfbc24c8c0d31f398aee2e474cb2ba1f07f40e47ab94 36467708 psychopy_2027.1.0~git20261126.958ba8f.orig.tar.xz
+ bb26d6d1bd6a5f5feb5902a3d84eefec6c68caec093b3a30f6c8af84290858044fd60d9a9e26b8197244b643be4e49e0177624c0a4b9a14ce351bdf0f93d637b 4764 psychopy_2027.1.0~git20261126.958ba8f-0+devjam2.debian.tar.xz
+
+Package: pyqt-code-editor
+Format: 3.0 (quilt)
+Binary: python3-pyqt-code-editor
+Architecture: all
+Version: 1.2.0-0+devjam1
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Standards-Version: 4.7.2
+Build-Depends: debhelper-compat (= 13), dh-sequence-python3, flit, pybuild-plugin-pyproject, python3-all
+Homepage: https://github.com/open-cogsci/sigmund-analyst
+Vcs-Browser: https://github.com/open-cogsci/sigmund-analyst
+Directory: pool/experimentation
+Package-List:
+ python3-pyqt-code-editor deb python optional arch=all
+Files:
+ cea2d9ff7967b67613eb26511ccb9668 1089 pyqt-code-editor_1.2.0-0+devjam1.dsc
+ b1f8a8b613d5ae06bba8baf529b22637 331940 pyqt-code-editor_1.2.0.orig.tar.gz
+ a1e8eb54ba087cf5b264071ef1ca12f7 3656 pyqt-code-editor_1.2.0-0+devjam1.debian.tar.xz
+Checksums-Sha1:
+ e20845cea4f2a03a80a3b25c1b5a6bc32af6d93a 1089 pyqt-code-editor_1.2.0-0+devjam1.dsc
+ bbdd704771a6abc2e0aaa9171fc7f75cd9f7565b 331940 pyqt-code-editor_1.2.0.orig.tar.gz
+ bf7196f3094e0e00905da00de64b2b8d46aeab1b 3656 pyqt-code-editor_1.2.0-0+devjam1.debian.tar.xz
+Checksums-Sha256:
+ 2f14a55088f93d980f8c70d05567f6cfc01ce0268e32e4c645c39ec365b16bfe 1089 pyqt-code-editor_1.2.0-0+devjam1.dsc
+ 6ef1be365c22bb76eabd1c3acc29143c9728d6712c09bd394e547b7301a858c1 331940 pyqt-code-editor_1.2.0.orig.tar.gz
+ 3919cb96110edf7933e19b125e9cb4c506c494bf2689f70545eb622e1bfc0ecc 3656 pyqt-code-editor_1.2.0-0+devjam1.debian.tar.xz
+Checksums-Sha512:
+ bda2c4b3695fc792de39a5cc298cb6e1e28704a3bf1e2871d7868e4e4a65c5ae665c61b7131fb86dcb2306401b11c0fa253fae0385168301f641553e00c65dcf 1089 pyqt-code-editor_1.2.0-0+devjam1.dsc
+ 2db586262c82d78f13a60b2ab3d1a1018041d8c2a117166fa36fcddad3aa11b27d37b4fdc255fefe4a3d15e72a0d0d3e74554b48ea672624c61780a8e925c7e1 331940 pyqt-code-editor_1.2.0.orig.tar.gz
+ 7034d2f74ec85e767a571df706450d692ec49092e0481cd22930169ee0c4e6322114cc82fe9a54e1156935d97d625961a67fee6ae07bbdb64250a0b926433ed6 3656 pyqt-code-editor_1.2.0-0+devjam1.debian.tar.xz
 
 Package: python-esprima
 Format: 3.0 (quilt)
@@ -56,4 +574,184 @@ Checksums-Sha512:
  0c57dc8c9ba9f6cb291ba1d5b944ec1f21ea66afaed6f86316c2b771cacf310f724574304877224dddd24f194c79f4680ebb12ddcae84f74fc0f37ac955ed07d 1284 python-esprima_4.0.1-2~bpo13+1.dsc
  9e22e2fd127ed5a5a4cd20b51190f8b89dc99e914d9f990879247c81bfb9e651af621bc864fc8b5bea6d9332d1b4b42b01a749671f7024694090815aedda18fd 6142548 python-esprima_4.0.1.orig.tar.gz
  a63745ffe31996bf7ca678e6b11a50eed85f949b4b408338e8aa4e7e603440f9e3bae668fd4a3e0c47b31e7868929d0e3623b1915dc342c37af03017608cfd8d 6272 python-esprima_4.0.1-2~bpo13+1.debian.tar.xz
+
+Package: python-fileinspector
+Format: 3.0 (quilt)
+Binary: python3-fileinspector
+Architecture: all
+Version: 1.0.2-0+devjam1
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Standards-Version: 4.7.2
+Build-Depends: debhelper-compat (= 13), dh-sequence-python3, python3-all, python3-setuptools
+Homepage: https://github.com/open-cogsci/fileinspector
+Vcs-Browser: https://github.com/open-cogsci/fileinspector
+Directory: pool/experimentation
+Package-List:
+ python3-fileinspector deb python optional arch=all
+Files:
+ b624982ab78a4175126bb049fef294f3 1089 python-fileinspector_1.0.2-0+devjam1.dsc
+ 224a7ac55b6dcbef06dd17727073210c 4499 python-fileinspector_1.0.2.orig.tar.gz
+ 1f2a4da9a1c03abd7824d449b54f2a92 1716 python-fileinspector_1.0.2-0+devjam1.debian.tar.xz
+Checksums-Sha1:
+ e086e9bce118d9bf9c1a425984a163855a68fcf4 1089 python-fileinspector_1.0.2-0+devjam1.dsc
+ 1575064cc45ee0c3ea0b7e93a091d26cc2127ef6 4499 python-fileinspector_1.0.2.orig.tar.gz
+ 3a089561467436e7e54053c59b29135a9fffb168 1716 python-fileinspector_1.0.2-0+devjam1.debian.tar.xz
+Checksums-Sha256:
+ a006af79a7eb88cace35dad7de7b7297ebf742c3683cd2ef2f0b7bda7b9312fb 1089 python-fileinspector_1.0.2-0+devjam1.dsc
+ 76a635617e6240a16c33721dcaaca72a5d6092a8132d7003356c1dd3ef07a874 4499 python-fileinspector_1.0.2.orig.tar.gz
+ 6cf1e4b8a7c9f16e20a424dc2c60a55eeb9db5ed11f5d8f28c3c60871b08c03f 1716 python-fileinspector_1.0.2-0+devjam1.debian.tar.xz
+Checksums-Sha512:
+ 8da7f9423d88cfce9e5e0b08677624d7c6c167fc466ee6cd4f767c41f99f0e1bd397a0a4e444b23c201f67f349a2fe5120ca901302ee7d09bb52b660b82c2baf 1089 python-fileinspector_1.0.2-0+devjam1.dsc
+ 878eda20a6eb9bb2994113fa2d0788938a812c0a17decb34eeff402c067e4e1c17a3606fa92edfbb69ac473f2c88cd360db0a823acc87504fe590aae0aad81e0 4499 python-fileinspector_1.0.2.orig.tar.gz
+ 5d73f4f22419ef2d3bf436e4cacd6848bf12afddd67854e465847127d1550010e48b6eee1b73012f293c710b365d8e520b81d1a4c53c6e65e3f9f4257ce1e839 1716 python-fileinspector_1.0.2-0+devjam1.debian.tar.xz
+
+Package: python-mediadecoder
+Format: 3.0 (quilt)
+Binary: python3-mediadecoder
+Architecture: all
+Version: 0.2.3-0+devjam1
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Standards-Version: 4.7.2
+Build-Depends: debhelper-compat (= 13), dh-sequence-python3, flit, pybuild-plugin-pyproject, python3-all
+Homepage: https://github.com/open-cogsci/python-mediadecoder
+Vcs-Browser: https://github.com/open-cogsci/python-mediadecoder
+Directory: pool/experimentation
+Package-List:
+ python3-mediadecoder deb python optional arch=all
+Files:
+ 179746fea694d71a51492c90cd650697 1107 python-mediadecoder_0.2.3-0+devjam1.dsc
+ 032a826a10122b456cf594f86edf1259 15269 python-mediadecoder_0.2.3.orig.tar.gz
+ 9f0f503e8918a628ac90ef88ddf3a0cd 2392 python-mediadecoder_0.2.3-0+devjam1.debian.tar.xz
+Checksums-Sha1:
+ a3b3865401d5b579cffceacf48a274806c88587e 1107 python-mediadecoder_0.2.3-0+devjam1.dsc
+ f358628d52a9f45047ae0f4484b5ab8201f6f07b 15269 python-mediadecoder_0.2.3.orig.tar.gz
+ ba928d110be36e440f504127d3063f0abc3b085f 2392 python-mediadecoder_0.2.3-0+devjam1.debian.tar.xz
+Checksums-Sha256:
+ 28f35b03897bf2e62a4139aba414941f7a07405808387b2455cc467a26a6ab62 1107 python-mediadecoder_0.2.3-0+devjam1.dsc
+ 5cded368d5a7f4bb1314fd5fcfb1e74e09f8e3fdbf6263c8d9fbd63758a8b41a 15269 python-mediadecoder_0.2.3.orig.tar.gz
+ 586cadd63cc3924f457bb4e8b679e11a24dc63984674c2432e3007b80abf308e 2392 python-mediadecoder_0.2.3-0+devjam1.debian.tar.xz
+Checksums-Sha512:
+ 8b31033909463cf987ed636e2c1ab760084c61c37026030cfb8b05ef1fb7ff417517036c9c3424633703b32568181e68c7da22728deb4ab87e3ca43d3e2f99ca 1107 python-mediadecoder_0.2.3-0+devjam1.dsc
+ dca948dafa61ff03fd6d1b5d6de01ea43af5ef8809543dbc9cdb6e815cd3c709620626b5428f29075c0839d8347eaba7b6ec3c0f2dce35318c66f9c5aef18b11 15269 python-mediadecoder_0.2.3.orig.tar.gz
+ 09caf3edff8bee7e3eee85a5d3a28f2ca7803171fbb663b03cc670fade8d8ad23858a26f317228f0787ff74612661007399660198e6a8c516b6189905ddf214c 2392 python-mediadecoder_0.2.3-0+devjam1.debian.tar.xz
+
+Package: python-pseudorandom
+Format: 3.0 (quilt)
+Binary: python3-pseudorandom
+Architecture: all
+Version: 0.3.2-0+devjam1
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Standards-Version: 4.7.2
+Build-Depends: debhelper-compat (= 13), dh-sequence-python3, flit, pybuild-plugin-pyproject, python3-all, python3-datamatrix <!nocheck>, python3-pytest <!nocheck>
+Homepage: https://github.com/open-cogsci/pseudorandom
+Vcs-Browser: https://github.com/open-cogsci/pseudorandom
+Directory: pool/experimentation
+Package-List:
+ python3-pseudorandom deb python optional arch=all
+Files:
+ db2820b0c0bfbfc886a78a87360aa090 1151 python-pseudorandom_0.3.2-0+devjam1.dsc
+ 6e964e7f06ed009d8daa0119463c6584 17618 python-pseudorandom_0.3.2.orig.tar.gz
+ e1f29e104bb6a81107946bff8fd25ad6 1972 python-pseudorandom_0.3.2-0+devjam1.debian.tar.xz
+Checksums-Sha1:
+ 65db99b3df9735c65a3ff9e0b92827cb8fda9b3c 1151 python-pseudorandom_0.3.2-0+devjam1.dsc
+ 8e32faa3fa2d6896093a108c7321b12bdd56c472 17618 python-pseudorandom_0.3.2.orig.tar.gz
+ 550abc678d4abb3e84ffbdf679a38a8ef2dc7feb 1972 python-pseudorandom_0.3.2-0+devjam1.debian.tar.xz
+Checksums-Sha256:
+ 72bf8abb8705e1a9cc44a1dabefdd1da110f403dcc72d02e4c89b1f6855917ed 1151 python-pseudorandom_0.3.2-0+devjam1.dsc
+ a0c4a5b85229724aca5beab0057ef517495dc9f2714f9c4c02ca08d57fe3c8cc 17618 python-pseudorandom_0.3.2.orig.tar.gz
+ dac1c21df70fddc69e09783775cd15281a7022cc74c3be54e25d56f663398d59 1972 python-pseudorandom_0.3.2-0+devjam1.debian.tar.xz
+Checksums-Sha512:
+ b3b9b7fbb1a76a89a6a70f528180dc10db4c87ad109d55bae0fafc6749bec9669e412b7c425c67d5dc5eb5c0540cfae942e1c912bda97e5c86b1f40d4098ef2f 1151 python-pseudorandom_0.3.2-0+devjam1.dsc
+ 77725faf27bb95d358c870355bf5e2599f8ed48f26ec3ef028b4d07b33927de0208771b7bc0a8b62432e0a9180f6faae2f9fe78bd5db175fc89902baa0e50d77 17618 python-pseudorandom_0.3.2.orig.tar.gz
+ 4c8e40e617da96e24365c72539b55a78c906d15a86351b18d2eba0c888a412b8d5865526d2434c57bf4fdd623e04e84aac9020e0510ce9756146fdd8f47aaf72 1972 python-pseudorandom_0.3.2-0+devjam1.debian.tar.xz
+
+Package: python-pygaze
+Format: 3.0 (quilt)
+Binary: python3-pygaze
+Architecture: all
+Version: 0.8.8-0+devjam2
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Standards-Version: 4.7.2
+Build-Depends: debhelper-compat (= 13), dh-sequence-python3, pybuild-plugin-pyproject, python3-all, python3-poetry-core
+Homepage: https://pygaze.org
+Vcs-Browser: https://github.com/smathot/PyGaze
+Directory: pool/experimentation
+Package-List:
+ python3-pygaze deb python optional arch=all
+Files:
+ 77a63f3d8918974607637815f29091d8 1025 python-pygaze_0.8.8-0+devjam2.dsc
+ 4622e95251fc5fe5a73bb612945522dc 4055023 python-pygaze_0.8.8.orig.tar.gz
+ 0b7665906d2c9f81b314a418b9f6a8f2 4712 python-pygaze_0.8.8-0+devjam2.debian.tar.xz
+Checksums-Sha1:
+ 32a81a16ce65b437b3ab71cf8c6e177cccb04a4a 1025 python-pygaze_0.8.8-0+devjam2.dsc
+ aea118a08df5eaae4587b23a5966c063cf70d133 4055023 python-pygaze_0.8.8.orig.tar.gz
+ 4fb44ba593b831aab604b649c1e91d9417b77e32 4712 python-pygaze_0.8.8-0+devjam2.debian.tar.xz
+Checksums-Sha256:
+ f2e9eaba34a722b92fc8005b6c55752ec8a6db40a23f0326c2f30ffea00a6653 1025 python-pygaze_0.8.8-0+devjam2.dsc
+ 254baeb75ccaec2e33a365ab5064adddda5c68e4163d79a04b0a99ee11b24498 4055023 python-pygaze_0.8.8.orig.tar.gz
+ b5c7456988010c859b63a61bb2b7fff393e051c9c08fb4c6b9a5f179abcbcb06 4712 python-pygaze_0.8.8-0+devjam2.debian.tar.xz
+Checksums-Sha512:
+ e2324219112de700b1a49713b8398217b0c96923f840b490c1c6d64d2ab5ef79d47e4d3b057484ab3840476326de2f39d51cc21ca1ea498bea866cde441c0887 1025 python-pygaze_0.8.8-0+devjam2.dsc
+ 3446c166bc9d51f5255150e41f170a9d4a3465be7a1aac3d621cf9a7f46f38a5eb964c9472a8d5d8cbd87619cb3cc0ab4f4a8faef429de3fc8f76dcf92e8881b 4055023 python-pygaze_0.8.8.orig.tar.gz
+ 2b7c7016a34561dcd729dabe8a28a743a8a40524efaf11822011e2fd6972d1441fae6d920ff69b5c3db390109c9c4c1ec180b7658a8deb79a968fdce6f9cea70 4712 python-pygaze_0.8.8-0+devjam2.debian.tar.xz
+
+Package: python-qnotifications
+Format: 3.0 (quilt)
+Binary: python3-qnotifications
+Architecture: all
+Version: 2.0.6-0+devjam1
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Standards-Version: 4.7.2
+Build-Depends: debhelper-compat (= 13), dh-sequence-python3, python3-all, python3-setuptools, python3-qtpy, python3-pyqt6
+Homepage: https://github.com/open-cogsci/QNotifications
+Vcs-Browser: https://github.com/open-cogsci/QNotifications
+Directory: pool/experimentation
+Package-List:
+ python3-qnotifications deb python optional arch=all
+Files:
+ 7571cd2d316ecbf1e3f0717d188eb462 1141 python-qnotifications_2.0.6-0+devjam1.dsc
+ ba59cf0968f0c0fe87906bd43437ad41 11119173 python-qnotifications_2.0.6.orig.tar.gz
+ 9c195c213d1a9b472f9ba453348f1c0f 2120 python-qnotifications_2.0.6-0+devjam1.debian.tar.xz
+Checksums-Sha1:
+ 23cd53825f6ddc597fef4bd9ac37dbae3dced766 1141 python-qnotifications_2.0.6-0+devjam1.dsc
+ 6a53e0580eff6c2de835d17cf368490eea94d94e 11119173 python-qnotifications_2.0.6.orig.tar.gz
+ 13e99d164eab67bf6b88aa926402b805bb2d2452 2120 python-qnotifications_2.0.6-0+devjam1.debian.tar.xz
+Checksums-Sha256:
+ 4fc0d94bda911379049c97569210235e3fb85b932158ceb34a2444d5681c857d 1141 python-qnotifications_2.0.6-0+devjam1.dsc
+ ffbbd78c6884eb524c6fc7516eee4a1b1252919f405d0aedd5ca24ed63efb538 11119173 python-qnotifications_2.0.6.orig.tar.gz
+ e64eb9ca2408027b1e7bcfd525c67a75c4e767b86b6b03b56a5e8655585051d4 2120 python-qnotifications_2.0.6-0+devjam1.debian.tar.xz
+Checksums-Sha512:
+ 19617a5a76a86a07d79fa63456a497245dbddcc774f8cdf17f94a2625dac4f76203093d1c01a6f1c0f10b73e2bab4990beb8c6e1450e82211d5f2a4fb88faba6 1141 python-qnotifications_2.0.6-0+devjam1.dsc
+ f5f5596e53ab90cab24295612e8a11eb7287bb7e8229b68afe62cb8b1ec18ab6856542125af0cf391b57ecd8404e385ca9f9e06f191bffe179b1230db1a0e4cd 11119173 python-qnotifications_2.0.6.orig.tar.gz
+ de790918df7f89758248e4bae9054c58060b8b0a332cbf5c1e115c8f15491a3317cd8321d0c5134f5dc6f7b7d1ca7ed11d2a8c5e1657b71c8ba15f15f36fe503 2120 python-qnotifications_2.0.6-0+devjam1.debian.tar.xz
+
+Package: qdatamatrix
+Format: 3.0 (quilt)
+Binary: python3-qdatamatrix
+Architecture: all
+Version: 0.1.35-0+devjam1
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Standards-Version: 4.7.2
+Build-Depends: debhelper-compat (= 13), dh-sequence-python3, flit, pybuild-plugin-pyproject, python3-all
+Homepage: https://github.com/open-cogsci/qdatamatrix
+Vcs-Browser: https://github.com/open-cogsci/qdatamatrix
+Directory: pool/experimentation
+Package-List:
+ python3-qdatamatrix deb python optional arch=all
+Files:
+ c2e08612a85b65eeb92384e24347edfa 1040 qdatamatrix_0.1.35-0+devjam1.dsc
+ 777384731d7572823c413d997c387045 19712 qdatamatrix_0.1.35.orig.tar.gz
+ 8088dcb1fdf8c40905a0ced40e9b95b2 1680 qdatamatrix_0.1.35-0+devjam1.debian.tar.xz
+Checksums-Sha1:
+ 387056add79f70bbc0357b7ccfb65d051b858f98 1040 qdatamatrix_0.1.35-0+devjam1.dsc
+ b164f36dde47da40993215455cda65a858b500b8 19712 qdatamatrix_0.1.35.orig.tar.gz
+ 298e51152f4dc65a3ed39e9e89016a4e49cd94ab 1680 qdatamatrix_0.1.35-0+devjam1.debian.tar.xz
+Checksums-Sha256:
+ 89fe081ca33d6fe72bc0b31ccad8f5bcbb88f19f50e949406c6bf9e7b325729b 1040 qdatamatrix_0.1.35-0+devjam1.dsc
+ 9d198d727e348350c7ee7eb98152fbb7ae2d6d02fab785efb769e40f7eb46b2a 19712 qdatamatrix_0.1.35.orig.tar.gz
+ 14aba1e075c8563e640a2a7a9893d5cfd030d7c76530824da0a6237190edb947 1680 qdatamatrix_0.1.35-0+devjam1.debian.tar.xz
+Checksums-Sha512:
+ 007f8adae3f7dd8892bc73c409fcd7bbf35b63d7d0180a0a07bbef363f06e81b01e725b1b2b6c2ca20b6c3bd1854cfed580dfce61f08533395a78e1da5c1b961 1040 qdatamatrix_0.1.35-0+devjam1.dsc
+ f6a0208412ff603f696789781e36b265addcf03882d6603d0599400e4343f50e22cf36991f35f9ddf21843a3f5038ac3d217af9d2b7a415cef419ed0f9c824a9 19712 qdatamatrix_0.1.35.orig.tar.gz
+ b654b89acec8faf97725241944a6fe21aadc9e6fa48a013803e7e81bc1716d24359030d277ec01e3aedd1e89b9828c2ebf3ceb8bb1911c0e51704eba4daf2b73 1680 qdatamatrix_0.1.35-0+devjam1.debian.tar.xz
 

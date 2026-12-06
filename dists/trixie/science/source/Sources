@@ -237,6 +237,36 @@ Checksums-Sha512:
  9b27ce18f668958013e01af9a336b75725c0624711d888985c009e93ab7e2865c3a135e863cdfad0f5c807c19c547f20a9a3de8e9b4a5f9baf5278135a6ee098 811 devjam-science-wallpapers_1.0.4.dsc
  ebbe46cd4a5364319fc2831001358ec8cb69d9b217708f5d2ddc5d2418ad791756cfb005a6318d5fb0b76abcc73acae24cd69e7427bea479654c0ff9b65a25ed 1954268 devjam-science-wallpapers_1.0.4.tar.xz
 
+Package: pyalsaaudio
+Format: 3.0 (quilt)
+Binary: python3-alsaaudio
+Architecture: linux-any
+Version: 0.11.0-2+devjam1
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Standards-Version: 4.7.2
+Build-Depends: debhelper-compat (= 13), dh-sequence-python3, dh-sequence-sphinxdoc <!nodoc>, libasound2-dev, python3-alabaster <!nodoc>, python3-all-dev, python3-setuptools, python3-sphinx <!nodoc>
+Testsuite: autopkgtest
+Homepage: https://larsimmisch.github.io/pyalsaaudio/
+Directory: pool/science
+Package-List:
+ python3-alsaaudio deb python optional arch=linux-any
+Files:
+ 5985ddad724f7c9d8db428f9b12f153d 1111 pyalsaaudio_0.11.0-2+devjam1.dsc
+ 8c11664f8787e3d9900d666f15565713 311152 pyalsaaudio_0.11.0.orig.tar.gz
+ 0e1a279daaddb341bc6a5ef3c7a847c3 6620 pyalsaaudio_0.11.0-2+devjam1.debian.tar.xz
+Checksums-Sha1:
+ f4b08b0a9df3a59fe1f1f42c60d530faf8226978 1111 pyalsaaudio_0.11.0-2+devjam1.dsc
+ ebcdf3c207eac1a514c55ed7ae0f2c80902ab6dc 311152 pyalsaaudio_0.11.0.orig.tar.gz
+ eb0ab31d6a06f67fb8641193a09d974e1c3e0716 6620 pyalsaaudio_0.11.0-2+devjam1.debian.tar.xz
+Checksums-Sha256:
+ 9a34f16dcb1ac5e74aaf7c02007126a704a5585846e2258b46df90e1111ce2d9 1111 pyalsaaudio_0.11.0-2+devjam1.dsc
+ a78a9dca33524b2c9064b34e21f5ab874272313cf324a9a77592f396a5e0fddc 311152 pyalsaaudio_0.11.0.orig.tar.gz
+ 728eede2cd27e04be3b7db1ff86395dc44d8be09289262743e22ac4a710db0b5 6620 pyalsaaudio_0.11.0-2+devjam1.debian.tar.xz
+Checksums-Sha512:
+ 076e9a4e4a73f3f5ea0befa0c879b40919ebf2a4f3e9afb3b23f601c23630abe6981024c230d287d3483767004f3b8ee78d7193a5ae3824664062f9d37a3d87d 1111 pyalsaaudio_0.11.0-2+devjam1.dsc
+ 38c69077beda280734479607828748f2b9a2dfaf8f5954670450ada5d55162b81e59f97e7b0d80ae4204163ea4cbfd604780f1894d5fbddc5740e09b9eb04f49 311152 pyalsaaudio_0.11.0.orig.tar.gz
+ 2177e46172011a3701c2f243d5ee274901337e86f9c182ebbf2bf55547a6e026dc16a0864adc3a226af37ac458f6e0a19041ef37064376a70540a3aef5559dfe 6620 pyalsaaudio_0.11.0-2+devjam1.debian.tar.xz
+
 Package: python-sounddevice
 Format: 3.0 (quilt)
 Binary: python3-sounddevice, python-sounddevice-doc
