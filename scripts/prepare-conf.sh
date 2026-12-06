@@ -9,6 +9,7 @@ for c in $COMPONENTS; do
   for a in $ARCHS; do
     mkdir -p "dists/$SUITE/$c/binary-$a"
   done
+  mkdir -p "dists/$SUITE/$c/source"
 done
 mkdir -p .cache
 
@@ -21,16 +22,20 @@ Dir {
 
 Default {
   Packages::Compress ". gzip";
+  Sources::Compress ". gzip";
 };
 
 TreeDefault {
   Directory "pool/\$(SECTION)";
   BinCacheDB "packages-\$(ARCH).db";
+  # Source packages (.dsc) sit in the same pool directory as the debs
+  SrcDirectory "pool/\$(SECTION)";
 };
 
 Tree "dists/$SUITE" {
   Sections "$COMPONENTS";
-  Architectures "$ARCHS";
+  # "source" adds a Sources index per component, for deb-src and apt source
+  Architectures "$ARCHS source";
 };
 EOF
 

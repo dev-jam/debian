@@ -84,6 +84,14 @@ Edit the `Components:` line in `/etc/apt/sources.list.d/dev-jam.sources` and run
 sudo apt-get install devjam-tools
 ```
 
+### Source packages
+
+Some own packages are also published as source packages. To use `apt source`, change `Types: deb` to `Types: deb deb-src` in `/etc/apt/sources.list.d/dev-jam.sources` and run `sudo apt-get update`:
+
+```sh
+apt source devjam-mpv-config
+```
+
 ## Remove the repository
 
 ```sh
@@ -98,7 +106,8 @@ Packages installed from this repository stay installed. Remove them separately w
 
 ```text
 dists/trixie/<component>/binary-amd64/   package indexes
-pool/<component>/                        the .deb files
+dists/trixie/<component>/source/         source package indexes
+pool/<component>/                        the .deb files and source packages (.dsc, .tar.xz)
 dev-jam.asc                                              public signing key
 dev-jam.sources                                          ready-made APT source file
 scripts/                                                 scripts that update the repository
