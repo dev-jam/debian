@@ -1526,6 +1526,7 @@ usr/share/Thunar-custom-actions/uca.d/0203_-_To_WAV.xml	    xfce/devjam-thunar-a
 usr/share/Thunar-custom-actions/uca.d/0204_-_Open_Folder_with_Easytag.xml xfce/devjam-thunar-actions
 usr/share/Thunar-custom-actions/uca.d/0205_-_Check_FLAC_files_recursively.xml xfce/devjam-thunar-actions
 usr/share/Thunar-custom-actions/uca.d/0206_-_convert_audio_mono2stereo.xml xfce/devjam-thunar-actions
+usr/share/Thunar-custom-actions/uca.d/0207_-_convert_audio_stereo2mono.xml xfce/devjam-thunar-actions
 usr/share/Thunar-custom-actions/uca.d/0307_-_Concatenate_images_into_matrix.xml xfce/devjam-thunar-actions
 usr/share/Thunar-custom-actions/uca.d/0308_-_extract_microvideo_from_MVIMG.xml xfce/devjam-thunar-actions
 usr/share/Thunar-custom-actions/uca.d/0400_-_mediainfo.xml  xfce/devjam-thunar-actions

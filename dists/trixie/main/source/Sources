@@ -1077,7 +1077,7 @@ Package: devjam-thunar-actions
 Format: 3.0 (quilt)
 Binary: devjam-thunar-actions
 Architecture: all
-Version: 3.10-1
+Version: 3.11-1
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
 Standards-Version: 4.7.4
 Build-Depends: debhelper-compat (= 13), desktop-file-utils <!nocheck>, libxml2-utils <!nocheck>
@@ -1088,27 +1088,27 @@ Directory: pool/main
 Package-List:
  devjam-thunar-actions deb xfce optional arch=all
 Files:
- e3976decbe7e68b888b3b718bdf7cc4d 1176 devjam-thunar-actions_3.10-1.dsc
- e15a8bd4f35fd893e24236e711fb2e5b 22823 devjam-thunar-actions_3.10.orig.tar.gz
- c9f09a677186134ff48ec86f29c50e76 2604 devjam-thunar-actions_3.10-1.debian.tar.xz
+ 8cb65f7ddf20400c5959c2ca967dada8 1176 devjam-thunar-actions_3.11-1.dsc
+ 5a3d035ce6b70e6b39eae98b05cccfc1 22888 devjam-thunar-actions_3.11.orig.tar.gz
+ 2bc3eab9ef71b9d589b931152b56d6fc 2808 devjam-thunar-actions_3.11-1.debian.tar.xz
 Checksums-Sha1:
- 033cbfd9d218f059692530a7e458debaae4d0253 1176 devjam-thunar-actions_3.10-1.dsc
- 80207cd7296ef02d31fecdfe4979ba4078c6aeb3 22823 devjam-thunar-actions_3.10.orig.tar.gz
- c70ccbc8aa4cfb738f6e77bf3560ff797077c674 2604 devjam-thunar-actions_3.10-1.debian.tar.xz
+ 9f7db3ad1a5877aacc1e7fc18a2f765a18442f14 1176 devjam-thunar-actions_3.11-1.dsc
+ 9fc01acb3d61ca8dad5937abc80a517aa2e5c507 22888 devjam-thunar-actions_3.11.orig.tar.gz
+ c021d1b43839b013ec02e0f97800dee190f75051 2808 devjam-thunar-actions_3.11-1.debian.tar.xz
 Checksums-Sha256:
- 376e26738882cd7b98e733d2ea9ce0cb15c46f5eed95de478490263e22a20189 1176 devjam-thunar-actions_3.10-1.dsc
- 0b2ed6e15c591a6ca0f05ec3d8abe775e026982eaf8bfb409939fb2158d2060a 22823 devjam-thunar-actions_3.10.orig.tar.gz
- 31b995cb8b11c267c69a0116e9c4f1718dc00d17728ba34ac25a2243cb007e48 2604 devjam-thunar-actions_3.10-1.debian.tar.xz
+ c96ce93fc68b875704e4e72a30eff3969912692d9d685f3d4a3f2b53b61f0169 1176 devjam-thunar-actions_3.11-1.dsc
+ 16cd5853d79180b65bf6b9033be8374fdc99af5a6c97dfc1d272512e86c15ce0 22888 devjam-thunar-actions_3.11.orig.tar.gz
+ 6029b4ec747a76701a34a98880881118a6ca783edf5dc37c7476e41141255004 2808 devjam-thunar-actions_3.11-1.debian.tar.xz
 Checksums-Sha512:
- 93a5c5da1374d107e05dac5244690f7d839d41d9675872964f85960ffa446ac35c5622085bf7005cb03180365a6bb7c37c4bbd6f3ea94d98d5b1ee79abfa9ebf 1176 devjam-thunar-actions_3.10-1.dsc
- b893df9a391f6ad4f592fb6b9e22c185bbb5387438c4d9f5ea72665aadaf1030cd2efe066fdd53d849742c01920bbab2f73460a629b7ec7e01a3b73c4851d982 22823 devjam-thunar-actions_3.10.orig.tar.gz
- ffe1e2145ec2bef7e482e8d953fc3d889d049175bbcff26ecfe55b57345faca506366e69904da9408fa8edea374e80fce549e82c9142c3177fe6fe6a4d856e44 2604 devjam-thunar-actions_3.10-1.debian.tar.xz
+ eff7b5a9d7d31953de9d0ac1130322a5977f1e4d931ce0eb9d22df7fe0eada468964d3215622cb1f380e2945b23bd7ab2a30416d21440daef2f76701c15b64ca 1176 devjam-thunar-actions_3.11-1.dsc
+ 503aa86f769d6cf8cab0ba5218ac0a1881098fa5649bbb8e7037b2a5a63647feec1e9d014cb527d978dbc3057996dc6f00a472895e4dadd44ddd45ab05800b4c 22888 devjam-thunar-actions_3.11.orig.tar.gz
+ c8d755193000b943da6eb597ffbdd6f73de4d10e0d2b157121c3463b82b2b9505c384a7957c71289061173b4b665e702ac1b6acd92798b4491802705f76c2d41 2808 devjam-thunar-actions_3.11-1.debian.tar.xz
 
 Package: devjam-tools
 Format: 3.0 (quilt)
 Binary: devjam-tools
 Architecture: all
-Version: 3.0-1
+Version: 3.1-1
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
 Standards-Version: 4.7.4
 Build-Depends: debhelper-compat (= 13)
@@ -1119,21 +1119,21 @@ Directory: pool/main
 Package-List:
  devjam-tools deb utils optional arch=all
 Files:
- b685e8f1447eb386fa2a6c6b25003f30 1012 devjam-tools_3.0-1.dsc
- e5a5cb2d9c52aa7a838e18e6acb36c6b 30054 devjam-tools_3.0.orig.tar.gz
- 69d9af97cabb520ec8fbe375ab44c089 2668 devjam-tools_3.0-1.debian.tar.xz
+ e55483a15300669ba4178f2b228c81fa 1012 devjam-tools_3.1-1.dsc
+ faec15a3690982a435967f313765f82d 30051 devjam-tools_3.1.orig.tar.gz
+ 81519259a06be31b123bd98136afb29d 2780 devjam-tools_3.1-1.debian.tar.xz
 Checksums-Sha1:
- ae532a3fdd7dc5a45f3edecab6b5bbfb8b3e9820 1012 devjam-tools_3.0-1.dsc
- 6079de5bf746418662756e429c06c40c1e0540bb 30054 devjam-tools_3.0.orig.tar.gz
- 2cc6bf3b27e10257959d24e99e13bbc9fe43ed61 2668 devjam-tools_3.0-1.debian.tar.xz
+ 47c043ab1dc56be0b97a66ff2a1af2011056f001 1012 devjam-tools_3.1-1.dsc
+ 9abfe5d7d7e983e765eb6bce4e7a2595d02965ae 30051 devjam-tools_3.1.orig.tar.gz
+ 65737d4a5fb49db17ac784dd05931de9ec7258a6 2780 devjam-tools_3.1-1.debian.tar.xz
 Checksums-Sha256:
- 42d923b3c6f458ded52ed80b91713f8785adf3d2c4c7b11393b72e87a579c607 1012 devjam-tools_3.0-1.dsc
- daa38427b770c1f57b1710e92eae6e990dee0df2fe6311fd36207c10ddbaf41e 30054 devjam-tools_3.0.orig.tar.gz
- 054cd5666af2b2c22b114a8c0a9a8b96e9b08c26a416628ee3841ea499bf40c6 2668 devjam-tools_3.0-1.debian.tar.xz
+ ac3efcc05b6148e0fbe65b220a58c591d6fefb051981d41bacf69f29ff6a59c7 1012 devjam-tools_3.1-1.dsc
+ 96857b267165d367c90464a8af8d1d44268afbdfadfea96fc5691aff1550759d 30051 devjam-tools_3.1.orig.tar.gz
+ f6865c5e65872d903bb246f095436dd0487cc5a09ea6ea5af63daed21dcdb9c5 2780 devjam-tools_3.1-1.debian.tar.xz
 Checksums-Sha512:
- 418f69784dbad983802dd9ed1a4b3c3d830939b991e75404d384c5ed01c148a135881cb1899a9088b4fb67e6cb8925425bf779691569feb0d0efe8f7caab98d3 1012 devjam-tools_3.0-1.dsc
- 48e006462b89dcaae50649b279844da5bf25add4bbfcdce1d8cce85c8b2505d583a7a57e696cec8266d8feb3f0964753bdb698d66fb7ee03c895852be4ab261f 30054 devjam-tools_3.0.orig.tar.gz
- 6ccf2ee77bc8fffb3d9b8f2c6556822e17342fbd29a8e571e96a9c31278c0c58bbb51fc8ed0f47128d5b3432871a9cdf77bbd6fbc2ecb5a17dbdc658f2f50406 2668 devjam-tools_3.0-1.debian.tar.xz
+ c7df57d1f484bb862b8aead94ad189ff1df0cd663f00fed6273a82e4a5aa4188d82e725ce6c9bcd10e83a1e8657c97f7c7412b060ad3c2893737fcdf05cee832 1012 devjam-tools_3.1-1.dsc
+ b2c58dbca6ff20e30e3b94fc369ae3973ae0a6f20ebc38b925bc9ef79d4dbb342e06a8023c4c2cac0bd0580cb54f5f3afdfa938b814a2cb8901fee8aa857cf52 30051 devjam-tools_3.1.orig.tar.gz
+ ac1c66d3f442181709ca4b05ca5638b9a9cb9658e5d5c1a4128d23aa988a1280e72fd62ebc0500490c504c40b5c1ebc969badc7bd8f938561cd77ae14a576c4b 2780 devjam-tools_3.1-1.debian.tar.xz
 
 Package: devjam-wallpapers
 Format: 3.0 (native)

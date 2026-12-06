@@ -4,7 +4,7 @@ Hash: SHA512
 Architectures: amd64
 Codename: trixie
 Components: main tools science xlibre xlibre-rc xlibre-beta experimentation
-Date: Sun, 06 Dec 2026 21:32:00 +0000
+Date: Sun, 06 Dec 2026 21:41:18 +0000
 Label: dev-jam
 Origin: dev-jam
 Suite: trixie
@@ -15,12 +15,12 @@ MD5Sum:
  528b0cd6d453a2bd41c0550a16730416            15425 experimentation/binary-amd64/Packages.gz
  04f1ff38eafe20104e4d0d938653401e             1498 experimentation/source/Sources
  2404eaa8b8364f21dc466a8950e7c679              734 experimentation/source/Sources.gz
- ab883e1a2083ea80dd05118443e76a0f          1069680 main/Contents-amd64
- 9d617f779275b3e791fb55c19712e7c3            51560 main/Contents-amd64.gz
- e8b7fd79a32dd804bc90618315d41ecb            67565 main/binary-amd64/Packages
- b7f45db1b17c00eb19c44d52df5ba65f            27278 main/binary-amd64/Packages.gz
- 8e1e73ef91296ff7ec6204ac478bf04d            70029 main/source/Sources
- bd56cf11b22ea29e3ce9b06e4e8f9178            20431 main/source/Sources.gz
+ 42f2c41fff9e1756233ff898a6d7f334          1069782 main/Contents-amd64
+ 502bfddec35a0fbc1ef770b86db9f485            51567 main/Contents-amd64.gz
+ 1cc1e93aab0bb3ecafc4bfbc7eb45090            67565 main/binary-amd64/Packages
+ 34af58981c45f9c315c547d0b77ba7e3            27285 main/binary-amd64/Packages.gz
+ 225710b56919e57e8bdf0a9b2ff40e6d            70029 main/source/Sources
+ 21099e59f011f0ebbc32da2f1d875bc0            20430 main/source/Sources.gz
  b4d8a68c1616b6f93fa8d55b004dac86            43259 science/Contents-amd64
  138faba35055b09db1e596d5dfaa1aff             4817 science/Contents-amd64.gz
  06539893d9565682d4b8b4e60f8954bd            37037 science/binary-amd64/Packages
@@ -58,12 +58,12 @@ SHA1:
  b28123951b33dae28fb6d6d8eb18c09529a27468            15425 experimentation/binary-amd64/Packages.gz
  7c9dc9bcb5684fb54a3c06ac9be593f7202b7bdc             1498 experimentation/source/Sources
  0ef8252933a790732e8e48aed4924b97d20bbc16              734 experimentation/source/Sources.gz
- f7d1c5f522af2eda189de0d81c47852067a630dc          1069680 main/Contents-amd64
- 8838e8ff4e72574089b161d11b906b0b3c51b6d4            51560 main/Contents-amd64.gz
- ea08c3fa25b30e7bb49a021aea07537b05e6c059            67565 main/binary-amd64/Packages
- 088ab7c9e85529000bd2cad073c24783e77a7a0f            27278 main/binary-amd64/Packages.gz
- 616e62c8d213fc6a7886eb4236e0dce4aa75653a            70029 main/source/Sources
- 53f0d2dd92d73d7f13661e409fdffceb066a0173            20431 main/source/Sources.gz
+ 46bf05cf3166d7ecdbf57057afedb9f0419261a2          1069782 main/Contents-amd64
+ 3ded0bc232c9508da5f2334316146624c20ce3db            51567 main/Contents-amd64.gz
+ 34444db96aa58e4dcf48aab0529a3e1573c1afec            67565 main/binary-amd64/Packages
+ 7ffb6389c15596bb9f803a98834f48fd23a0daf9            27285 main/binary-amd64/Packages.gz
+ 036b3927f067df532603d3901b0c823bbce36a74            70029 main/source/Sources
+ fe7c413761112f5986ec871859643ae77afa4ca7            20430 main/source/Sources.gz
  f3e4ed13bc43da4ce54e7d32e95ca1b215b52486            43259 science/Contents-amd64
  370657c875d479efee4f50b5973399dad51d3fbb             4817 science/Contents-amd64.gz
  89174d8b1ae0152530ca8086893a22fc27ba009d            37037 science/binary-amd64/Packages
@@ -101,12 +101,12 @@ SHA256:
  9c6f7bb96af6a8a9ecc81a692a81413bfdd30cef0ac1bf038912bb46c34e4f34            15425 experimentation/binary-amd64/Packages.gz
  3ba993a1578d98d2a9f0ef520c42d47e4ce50360ddd5bd4b1e619e08f026d61c             1498 experimentation/source/Sources
  2d499fa393f8ae2b052d89599e2f5ef99010b8a0ea3358a140e9029e2c8e48b5              734 experimentation/source/Sources.gz
- 9e99c7b39243bec91b4b7d81c1bae2a81cdf753be252094ef2cc81be851842d0          1069680 main/Contents-amd64
- 36a462d4230ff6b5552f5294d7ea0b8da0df0f42ae901b2d49e865d7088438c7            51560 main/Contents-amd64.gz
- 62419321275f1e6ff52edab509104a0e6405b9d33d464a6998ebabe08dbb2fda            67565 main/binary-amd64/Packages
- 1b93ee37c454467208d6f733926d29e5afe83ce39068336ea1df63b04a510a6d            27278 main/binary-amd64/Packages.gz
- 467480e51530ed9aab3ef3b3e7fb932a3562f7087510fa1d8b9fe01ac3044825            70029 main/source/Sources
- ae0861e1da6e142e6d4f82d2d6df4a08bf613f4733ae7a399e554555c7b5c95b            20431 main/source/Sources.gz
+ 0ccca4b7c64da7ddef0f97cd1953b11a1ebeec528646aa2e9c23f9500cfc82de          1069782 main/Contents-amd64
+ fc8fb8e364dada3c81711b81cfd470c586972fad5545b18a7f20a988ea46fede            51567 main/Contents-amd64.gz
+ ca531c1cbfc5d95015a605f5f140fa118ff04fb551ac436bb8e52593701e2c11            67565 main/binary-amd64/Packages
+ 60de22a38cdb317499d8c154ba4851d9b469f6138b625e84867aef6fdb8f21cc            27285 main/binary-amd64/Packages.gz
+ 0e5e36f6a4d12ca6860f9a421c2757e5fa74cef7d693066d5939da2a1a386db0            70029 main/source/Sources
+ 64c01cebd2bfc414ab66dd151415460ca7a3f8d797225e3bf18df99cd498f3d1            20430 main/source/Sources.gz
  cd72e7790dc856985e5f4f25b09b20f54470a5da61570f7a45f00a0486de6afb            43259 science/Contents-amd64
  76d42c648052b86f42df3379804a30f65d82e8612b7d52a767029f6132fa87de             4817 science/Contents-amd64.gz
  fb9407275b4c45ba5f2cd6644776d33ffafe5c988d943b93180879fb755c2597            37037 science/binary-amd64/Packages
@@ -144,12 +144,12 @@ SHA512:
  021466490bc201ab17bc416d1137eb96d0bcf58446b59e3ea34377411b7dbfc4022b001a572eb374d3b21eff5ceeafec0cb76844989522f2a34a971a2836bfb5            15425 experimentation/binary-amd64/Packages.gz
  c8cb80d1aecf6df6efec66ded04ca7bdff0f76b21c8ab652f33279a38b27f574e3d007d00ee06abfdfedee6317466bed1891f43ed780193e5e1cc0b94ffbd78d             1498 experimentation/source/Sources
  57a5b75b9e0cc7a230e25b1361948d89f8e57db6d7167aa8f40dcdd76f23193738319e57f42fba7a6457c8b774f332b4b716fcffcbc69741d541f7e51cae5fb2              734 experimentation/source/Sources.gz
- c340e5c910f30477a1e26b9630f4819c89997bb1903cffa9b0506503e69ef3d7c735d6da8bcbc92c7319551f7ff6ced0db964d5ec2b26957f7eebe3773f34b2e          1069680 main/Contents-amd64
- 3f94097860eedd0a42265a1bc65a423e889a51c07b2ea7fb8071db1c590616d2f857293731bdd4c2c960870649daa7a6bc43110a3343addea31a3803f2a64e98            51560 main/Contents-amd64.gz
- fcdfb4d0aa1da82b3297ab32924ae98c06cccc4e6bb4b9219bc230baf396773d4e41e8539f798264c89dab12cc01f27442b1cbf97b2ed0b404f699c5f7b50e55            67565 main/binary-amd64/Packages
- d638326a2466143c4e6350acf00c9f76a63f2e17bf28c04a73ad7918e8ddc433c39534014e4c59d14be7a20e475275957db1c6038f465e644e1a790486681838            27278 main/binary-amd64/Packages.gz
- f433c92e3a8bb213a77ce12ec7eee6c04c50068fcb908852d4f58ecdc626fb882ba677a955d41478d10cc5b47aed2615b7a2e4b57fcc40db1faa2d01652adf22            70029 main/source/Sources
- 001d91d8b586107ac7925da38e9f28625c6d0cf8d65cb296994e5ba0fc03fd4306542704c28066890e9c6b0ac5ad1920a500b29ade6513d5de5eeb0485e728bb            20431 main/source/Sources.gz
+ 5c1465d420a978558be5ffa7a98016eb2868ab1f137cb70b59224b22278bd5e771887262407a923a4645ddfebe9bb5edee6f9efdfef072e9fd1a81a0a929e64e          1069782 main/Contents-amd64
+ 642479658123987669014de6e1ac8f016f1aacd20215639d229ee600e2d3b93a6f5669c17a56fb835ae9f326e5715ad1f39afd4e6748652be7b574725196d796            51567 main/Contents-amd64.gz
+ 8f851d7e44833493b7cd3671cafe4498e806b1072029368cd4c0a23bc772841cc99fc115d288c914ebff6e4309a93e266cff07d59df617b05c5295d8f45b15f8            67565 main/binary-amd64/Packages
+ ee42d00322d85cb0634014e74cdf514ddddd26b0faec62d14845907caf5fe4abe647f01be2f3da022c231f7b318318fa9947636f164ad6904840ebcb41000e79            27285 main/binary-amd64/Packages.gz
+ f3a95b690ef0eefed382324ebcd6501e0fade9bdb04e6737078aa8417ef98a7ba2df7d0688576a7ce430d3be50d36a1a60262cb53aaebb22da6e4ead00750f17            70029 main/source/Sources
+ 77bfb1ad27722ab5005d98b9d86f1f0b63adf0bad33be5eec3705910072733014a95ccfa064ad275af8c41164e819827ede24faf428059575d44f660051eb52c            20430 main/source/Sources.gz
  be0f5d2c09a57879e1d28c5647107db22aeb415d978daed6a318e888ce12d6dc4d3ffc87bf49330fb48f252224bd18dad9fbe33fea68edfb1cdf190e5ef3fff6            43259 science/Contents-amd64
  e26de8b9fdf6b9f402c4dfa1a494fbb28ab214f315d2f848932f6d0af5d9f5692d184c17d854af3efc121dadda12d62b2db5814e5f193ca537620ec7059cc719             4817 science/Contents-amd64.gz
  fd3fda4c6c482caab46344096386e5b9b869133407e163d2d0cc6801ea7ac39c6981c6e1c80e19c43f8776e15b920db106a3a1079b5c5994573f7034eddcfbc8            37037 science/binary-amd64/Packages
@@ -182,18 +182,18 @@ SHA512:
  4837cb0c747b88cd66d2e8a7cb7fe2808a8fd9f967e467810a0dddfee9befdef8891f3be5c26e319d2ac8a869cb9e39d5ba1fb484db73231cec9fd66d1d5df33               40 xlibre/source/Sources.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQJIBAEBCgAyFiEEexp+HAVxGI9+atgPi19wb+ePuyQFAmsV1FEUHGRlYmlhbkBi
-b2Jyb3NiYWcubmwACgkQi19wb+ePuySrsw//ffgCAXf12xf5D4agWeE4ThQA70EV
-iQJUR7XQTVTG/uc862anotoNJnSH0f2vSpV9zM3WCoDQaI4VSqn+MZanAPrWd4zc
-UvWmGs2mTUa1JxltaMKLOuz/KaBZYVxGDy+s1wULqwFD6MuMljcou5sE2Tk/y/s6
-OBpsIl399/vnz1VYm4biOaq0PjdniydNCCUdKWBf1eK1X0WUGr0BTVwhLPwskXDt
-IOlr01Kmkqnvyjxph9EIhjCKDZg6maPdK4dDvmOMlxSz0r0JP79GDJLk8iwEGlNd
-F+qtMpzUZ4CC1zPpOjIMfXvjAx+Y26ErK8qkX41PB5IIA0/8mcPS+sve8Y69R0A1
-230ylVhZ3nQkTSye8ASn9NQ7q8BgciId4Uhknn5Bv29aJSnh+ti+gMQnfNcQMgSH
-3bFwulGubJfjaqCq4TJjtpB33txlOOLOpISqfxzlI2udMdmG2EXPflkCTBi3GK1f
-yPhxq+n40hUa8I/Rx2VS0d/ez9DDIq9clCdh+LjLqDlSnmKJH7qfNPK4JopHjWq1
-RLBJA0NNkQE+7Wv+/fv7gTAsJ+Q+myHu3EYWEYW0YwCuI+ifcI2jI+s71aGtpEAt
-3lx3HIdcOuvKPGgHSOm8cgnHMoU7VJ7Vw7qcoYEQaHsaCVoagmnqwlYNcrSmFS0d
-nwwi9rpM+Pugddg=
-=Egui
+iQJIBAEBCgAyFiEEexp+HAVxGI9+atgPi19wb+ePuyQFAmsV1n4UHGRlYmlhbkBi
+b2Jyb3NiYWcubmwACgkQi19wb+ePuyQA6w/9HV19F4K2/bzNFKhtfK7lyqiQuO22
+Qs41svHn7XbzTTz8YQ1xZEaoYDuW2eOPVMaVghmeIQZ+PqWlH+zdnt80sTGkEQOb
+UV0+7Gv5T6LJhY7/dL1rA9/EG1+f+knV82Az590aoNShXTbGjKTDCQJwq6ApN1bs
+yFD0Hp+Ec+tNlcRjNV1Wjs/tpYk3fenVt3D/spf7pHNRYgkvx/fnfCcLOqDCmXwa
+tVX6Z/Azrm1VxsaU38qc+6LHcL53GiwfvPD9aFbAX15/mc17Dz25HJjmJ9ll5wKf
+kZWvgnuDjRWbZYivWuueos/k4ChRnWjkGpKU2a0m6HSCgvu1u2hnRxFfmUW3vLyP
+9zg+kxwrzJaEZmnmOZdRtB+xG4Kxbw9w+2VdVgHowt0gf/ZnGwP9DcZYqlLgKj39
+3dsdCAOl6UM8p4uRNdkbIwnp+oImidB6ra7Cplf7K96tN0+X/Wv207RjDRqbbTM9
+wbm3S2WeBbUuGJoaQpvnlIGZcgo0fqe5ZcqJG7PIvCuGJ/SEv2i7VnTuFs3wphIQ
+XJvCnXJX5O7hHa1aQmzlXh0QFXYl63Ndp+s2F28bSjYpD7PZ691s9dgH0NH38P2n
+zKiXP3i3yoAp5pRRgipIovFNjRE/8YdjJFGIkBLL8//KVhhIaG/oSmu18oDsG0+Q
+PC1opG81pkEXbAU=
+=zJEs
 -----END PGP SIGNATURE-----

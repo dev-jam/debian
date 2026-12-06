@@ -942,20 +942,20 @@ Description: Generic configs by devjam
 
 Package: devjam-thunar-actions
 Architecture: all
-Version: 3.10-1
+Version: 3.11-1
 Priority: optional
 Section: xfce
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
-Installed-Size: 69
+Installed-Size: 71
 Recommends: thunar, thunar-archive-plugin, thunar-gtkhash, catfish, imagemagick, zenity, mediainfo-gui, baobab, inotify-tools, pacpl, meld, genisoimage, mkvtoolnix, cfourcc, mediainfo, ffmpeg, devjam-tools, fclones, zstd, pkexec
 Breaks: devjam-tools (<< 3.0-1~)
 Replaces: devjam-tools (<< 3.0-1~)
-Filename: pool/main/devjam-thunar-actions_3.10-1_all.deb
-Size: 10952
-MD5sum: 4c242c4c215468f81679c7c5a7098e48
-SHA1: c314fd8d1f6f3f7caef75d69b43130028655472b
-SHA256: bd5022d787f598abd561b6376c52d3197c6f3f1deb60701646f831a1d01ffe42
-SHA512: c05ee2209b6e8d7e772f64c2cb8bacc6b569cbb89d26e2b941385ff7e63c17fdb9e07f32f6a140181574d06d8c1f1655b266291005b69184b6db4ea59d742e11
+Filename: pool/main/devjam-thunar-actions_3.11-1_all.deb
+Size: 11268
+MD5sum: 961088fe1e62039f939cb743b6be1d59
+SHA1: 2be091288caa3665714d8cc2870f5b6a74123a76
+SHA256: 04f09bad22c5cb2d8e5ed62495bd9e47e5d276096bbcb6705bc01f6782e06eb2
+SHA512: 9d987b04cd92e24cce9fff196b63d5124a25a3677ac90fe7a64f09535f4e0a17dd8253c4db7e02491a3d2d616a43da1c627c0adc2284171e9c592914eb456fdc
 Homepage: https://github.com/dev-jam/thunar-actions
 Description: Thunar custom actions collection
  Collection of Thunar custom actions for audio and video conversion,
@@ -966,19 +966,19 @@ Description: Thunar custom actions collection
 
 Package: devjam-tools
 Architecture: all
-Version: 3.0-1
+Version: 3.1-1
 Priority: optional
 Section: utils
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
 Installed-Size: 93
 Depends: mawk | gawk, devjam-debian-tools, devjam-alsa-capabilities, devjam-smt-manager
 Recommends: sudo, sox, flac, wl-clipboard, cfourcc, fclones, ffmpeg, mediainfo, mkvtoolnix, genisoimage, csvtool, libevtx-utils, systemd-container
-Filename: pool/main/devjam-tools_3.0-1_all.deb
-Size: 17740
-MD5sum: 794b58073eb86e74cc8ee8f8e70b0f55
-SHA1: 7275ea16bbe48f6f6dbdfea5426b8b899401e9f4
-SHA256: bc21da3b8b62d394c520a2b1b1bff02a0241e2a6cae5c42dd1c1f8b9dd3a378c
-SHA512: 15e431b4ac2e39e8bde51e4ed2d75e6113afad850221a066811bead770bb0d45e6caee0da54becd69677d4b49ed77caa7a318a478e7bb7e3436186b4f4a6ef3a
+Filename: pool/main/devjam-tools_3.1-1_all.deb
+Size: 17876
+MD5sum: fb218e2be170f66ebba4c22dfabb7528
+SHA1: e93841ceb93f7fac60024c01674f3658eaf6e9d4
+SHA256: 2313b4fadeb43e1e80c3967525b0ea92c465cdd999aca6d6f2f2c971a91d8fb0
+SHA512: d63102a7959c18c3f0b9e59ef8b99a16e916ee623798e7b99b2b3df4552bca8a5c2704957fe9d3dc0df5466cb9020d83d05e38ca656ab8374ea7ba5417fc7b39
 Homepage: https://github.com/dev-jam/devjam-tools
 Description: Scripts for audio and video, files and system upkeep
  Command line tools by devjam, grouped by task:
