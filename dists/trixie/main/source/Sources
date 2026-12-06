@@ -81,6 +81,99 @@ Checksums-Sha512:
  2855f7a5fef83025b41b2edcd41617a087f03defec4c8e0c8cfa5ca9a68b7030cae5ed84b31fbee81a351ae5966a04e5bc94a7eebc1f951e03419a6f6778623b 735 devjam-mpv-config_1.2-2.dsc
  11fa5a37e75a1ecafc61381f372d771c1438f2d39d016df1332892b0f2ce511f84bd26234d96706f9e371b525b353e330cfd2d8c2f1179f1c8a9ab8bfef09311 3416 devjam-mpv-config_1.2-2.tar.xz
 
+Package: devjam-pipewire-scripts
+Format: 3.0 (quilt)
+Binary: devjam-pipewire-scripts
+Architecture: all
+Version: 1.4-2
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Standards-Version: 4.7.4
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/dev-jam/pipewire-alsa-switch
+Vcs-Browser: https://github.com/dev-jam/debian-packages/tree/main/devjam-pipewire-scripts
+Vcs-Git: https://github.com/dev-jam/debian-packages.git -b main [devjam-pipewire-scripts]
+Directory: pool/main
+Package-List:
+ devjam-pipewire-scripts deb sound optional arch=all
+Files:
+ da617b8d45547e4afc39f3985166d53c 1141 devjam-pipewire-scripts_1.4-2.dsc
+ 70de8a8f6609bd2966c1cade999ed02c 15635 devjam-pipewire-scripts_1.4.orig.tar.gz
+ 22b99d490a607a8c94e11623b0eca79e 1728 devjam-pipewire-scripts_1.4-2.debian.tar.xz
+Checksums-Sha1:
+ 6e02bdcd0ee68d794c2a7b494345dae9f12be389 1141 devjam-pipewire-scripts_1.4-2.dsc
+ e16a66e981ee13c36757baeb13b00c152c2b360b 15635 devjam-pipewire-scripts_1.4.orig.tar.gz
+ a161fef246edbdcb2431fcf9815b7dd535db14e1 1728 devjam-pipewire-scripts_1.4-2.debian.tar.xz
+Checksums-Sha256:
+ effdcf7d3df2cf7c8279d80227880bc5d1b4dcbf85fc1248514a79e26f99f7d6 1141 devjam-pipewire-scripts_1.4-2.dsc
+ 0815d628dc814f72b9af939d296f9c86880b404852834a030aa3cec00f98090e 15635 devjam-pipewire-scripts_1.4.orig.tar.gz
+ 2803e47bcf195bdf5af9e27bc9d52feb6383091e6cf535ee3b986a761140197b 1728 devjam-pipewire-scripts_1.4-2.debian.tar.xz
+Checksums-Sha512:
+ dc4fbe21c2adb54c295063b7e180061743b9ad255eeec521574658020a50ca3df9cf97ee3bcb78b039002e388c77c29b5fb61907c74f5fca984d7f47320baa83 1141 devjam-pipewire-scripts_1.4-2.dsc
+ 177f9d75319c3ee5db50728ed4e6f745797ff555fa60d38d4b7bae0b314972a09fea01caf5c84a41e143be51a62f09ff2eff6d3989e8c0bda55babc4486a01bd 15635 devjam-pipewire-scripts_1.4.orig.tar.gz
+ a9c128a4fbb005c287143ebbf772ec4f976f740a1c1c2e906d7d1e8be682e501b4e6958d744753a18a1062d99adef46eaa73c1eeaded695dfeb5fef4d82bfc70 1728 devjam-pipewire-scripts_1.4-2.debian.tar.xz
+
+Package: devjam-rt-launcher
+Format: 3.0 (quilt)
+Binary: devjam-rt-launcher
+Architecture: all
+Version: 1.0-2
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Standards-Version: 4.7.4
+Build-Depends: debhelper-compat (= 13), python3:any <!nocheck>
+Homepage: https://github.com/dev-jam/rt-launcher
+Vcs-Browser: https://github.com/dev-jam/debian-packages/tree/main/devjam-rt-launcher
+Vcs-Git: https://github.com/dev-jam/debian-packages.git -b main [devjam-rt-launcher]
+Directory: pool/main
+Package-List:
+ devjam-rt-launcher deb utils optional arch=all
+Files:
+ 7e25f8f705b8ce0576ca1c5bbc395568 1101 devjam-rt-launcher_1.0-2.dsc
+ d58827bf29e5ba2f63f2a545e5838415 22683 devjam-rt-launcher_1.0.orig.tar.gz
+ ada2392d8b80373a65a4658e58ca018d 1796 devjam-rt-launcher_1.0-2.debian.tar.xz
+Checksums-Sha1:
+ 3e5f5555825af502296992472d3f5da38dcf66d8 1101 devjam-rt-launcher_1.0-2.dsc
+ e5f0ac0b129b74a222640bc8a7f8f6cb5d401645 22683 devjam-rt-launcher_1.0.orig.tar.gz
+ 01ec8f42deb4427256e9f184a67eb254763454bf 1796 devjam-rt-launcher_1.0-2.debian.tar.xz
+Checksums-Sha256:
+ 27e31272ad3a96a9a6768481513c58adb83f3f45a49f29609e7825d06dc4ff4f 1101 devjam-rt-launcher_1.0-2.dsc
+ 92c7805a534a9cc721f69d17f8b3f165b389d76205c8642e314e088486d506b3 22683 devjam-rt-launcher_1.0.orig.tar.gz
+ a093f91a7f6a42d86ed1c0ee529c69a0c590c4dc4716fd89adb3a2f4ae773e7a 1796 devjam-rt-launcher_1.0-2.debian.tar.xz
+Checksums-Sha512:
+ e0083bbb7cd993f9e38d4ba3bc258cf56fa5bae9e1567af64030ffacd7653edbd2802831e66ffef1c495969966a2a3cbc6af2ca3c33445e125ece8e74fb100e4 1101 devjam-rt-launcher_1.0-2.dsc
+ 41330fb1b7848b294ddabcfb54d731f6761bbbe140ca51ed8170a0da2010a7eb8ae84d51ed6db255f4be632b4f5d6b484a672da9f728a9c1c2bee36c9bbec1f6 22683 devjam-rt-launcher_1.0.orig.tar.gz
+ 7487f96d26446be46e5c48c5350701c0bb559d903d1b0d605d4f5415f94239cef979e6a0bd10e89ac0bf9e2b7de015d6aa0cfb536ca86130cce6116b69872bd3 1796 devjam-rt-launcher_1.0-2.debian.tar.xz
+
+Package: devjam-s-benchmark
+Format: 3.0 (quilt)
+Binary: devjam-s-benchmark
+Architecture: all
+Version: 2021.01.08+git27fa2b2-1
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Standards-Version: 4.7.4
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/Algodev-github/S
+Vcs-Browser: https://github.com/dev-jam/debian-packages/tree/main/devjam-s-benchmark
+Vcs-Git: https://github.com/dev-jam/debian-packages.git -b main [devjam-s-benchmark]
+Directory: pool/main
+Package-List:
+ devjam-s-benchmark deb utils optional arch=all
+Files:
+ b81bf592e518da03bd78267a370774f2 1209 devjam-s-benchmark_2021.01.08+git27fa2b2-1.dsc
+ da510e86ea98bbb982f6ba0ea9df2d37 24652788 devjam-s-benchmark_2021.01.08+git27fa2b2.orig.tar.xz
+ ec5965ff3871fcf41d9357c5ffd2a473 2872 devjam-s-benchmark_2021.01.08+git27fa2b2-1.debian.tar.xz
+Checksums-Sha1:
+ a15448bbbe9cfe76576a1ad9f6c3670eb8ccb079 1209 devjam-s-benchmark_2021.01.08+git27fa2b2-1.dsc
+ 614a91f2f9d4be15c2790731ef72ebc52fb16a58 24652788 devjam-s-benchmark_2021.01.08+git27fa2b2.orig.tar.xz
+ cc8d71a052d22c27397ee7c8917aecd8ce4fccd1 2872 devjam-s-benchmark_2021.01.08+git27fa2b2-1.debian.tar.xz
+Checksums-Sha256:
+ 604969723691f4e3c1eb768687b041cdd613560f5a3bdfa28490e80ec195a743 1209 devjam-s-benchmark_2021.01.08+git27fa2b2-1.dsc
+ b78efef1a0f8050f567287fc47517d5a5f9ed6e1b172a3d62b08828c789d22c6 24652788 devjam-s-benchmark_2021.01.08+git27fa2b2.orig.tar.xz
+ 3f3c0fb2141ddee8b5a08a836aa6e32640844de1ab6b683ab6a37bf896b8a5b7 2872 devjam-s-benchmark_2021.01.08+git27fa2b2-1.debian.tar.xz
+Checksums-Sha512:
+ d35aa757cd22724de59e7cedb015f1d51464a39cb5a5b24126c32348758f32a9791bba653341e82ca39b3d406f1171969565bdc1d6b3a572bde71c050b3dbee0 1209 devjam-s-benchmark_2021.01.08+git27fa2b2-1.dsc
+ 4e64fec18d689a0640d657f37231bee346ec5bd9dc1b544cbb4133fa40be1be10190381385036397029a13fa40122f8c05e2dd1ab00589dc12b722a30ea1e7ab 24652788 devjam-s-benchmark_2021.01.08+git27fa2b2.orig.tar.xz
+ 5120ce3724904f19e3067f0994b9ba768e0039e07a97ba6a8d14bf1a556500a423056fe5193a000681153cd53bfee82d92c3fba4751f23e451ac110b187865e2 2872 devjam-s-benchmark_2021.01.08+git27fa2b2-1.debian.tar.xz
+
 Package: devjam-wallpapers
 Format: 3.0 (native)
 Binary: devjam-wallpapers

@@ -1170,7 +1170,6 @@ usr/bin/kim_webexport					    kde/kde-servicemenu-kim5
 usr/bin/lb						    misc/live-build
 usr/bin/live-build					    misc/live-build
 usr/bin/mediainfo-gui-multi				    utils/devjam-tools
-usr/bin/mkvdts2ac3					    utils/devjam-tools
 usr/bin/payload-dumper-go				    utils/payload-dumper-go
 usr/bin/phoronix-test-suite				    Utilities/phoronix-test-suite
 usr/bin/pipewire-restart				    sound/devjam-pipewire-scripts
@@ -1537,7 +1536,6 @@ usr/share/Thunar-custom-actions/uca.d/0403_-_Convert_video_files_to_MP4.xml xfce
 usr/share/Thunar-custom-actions/uca.d/0405_-_Convert_video_files_to_MP4_lossy.xml xfce/devjam-thunar-actions
 usr/share/Thunar-custom-actions/uca.d/0406_-_Convert_video_files_to_AVI_lossy.xml xfce/devjam-thunar-actions
 usr/share/Thunar-custom-actions/uca.d/0408_-_Convert_VIDEO-TS_to_iso.xml xfce/devjam-thunar-actions
-usr/share/Thunar-custom-actions/uca.d/0409_-_Convert_DTS_to_AC3_in_a_MKV_file.xml xfce/devjam-thunar-actions
 usr/share/Thunar-custom-actions/uca.d/0600_-_Run_Matlab_in_the_background.xml xfce/devjam-thunar-actions
 usr/share/Thunar-custom-actions/uca.d/0601_-_Run_Matlab_Experiment.xml xfce/devjam-thunar-actions
 usr/share/Thunar-custom-actions/uca.d/0602_-_EDF2ASC.xml    xfce/devjam-thunar-actions
@@ -1636,7 +1634,6 @@ usr/share/devjam/s-benchmark/utilities/plot_bar_errbar_subplots.py utils/devjam-
 usr/share/devjam/s-benchmark/utilities/plot_stacked_bar_subplots.py utils/devjam-s-benchmark
 usr/share/devjam/s-benchmark/utilities/plot_stats.sh	    utils/devjam-s-benchmark
 usr/share/devjam/s-benchmark/utilities/tracing.sh	    utils/devjam-s-benchmark
-usr/share/devjam/s-benchmark/version			    utils/devjam-s-benchmark
 usr/share/devjam/s-benchmark/video_playing_vs_commands/WALL-E HD 1080p Trailer.mp4 utils/devjam-s-benchmark
 usr/share/devjam/s-benchmark/video_playing_vs_commands/video_play_vs_comms.sh utils/devjam-s-benchmark
 usr/share/devjam/s-benchmark/video_streaming/README	    utils/devjam-s-benchmark
