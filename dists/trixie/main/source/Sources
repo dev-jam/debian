@@ -1,3 +1,34 @@
+Package: devjam-conky-system-monitor
+Format: 3.0 (quilt)
+Binary: devjam-conky-system-monitor
+Architecture: all
+Version: 1.18-2
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Standards-Version: 4.7.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/dev-jam/conky-system-monitor
+Vcs-Browser: https://github.com/dev-jam/debian-packages/tree/main/devjam-conky-system-monitor
+Vcs-Git: https://github.com/dev-jam/debian-packages.git -b main [devjam-conky-system-monitor]
+Directory: pool/main
+Package-List:
+ devjam-conky-system-monitor deb utils optional arch=all
+Files:
+ f7d6f2e591d3c5d067c24bc6da297769 1192 devjam-conky-system-monitor_1.18-2.dsc
+ 9686dcb405d0b1b7208906e328418976 22880 devjam-conky-system-monitor_1.18.orig.tar.gz
+ 94305db8596ccd872d107b236185bd86 1628 devjam-conky-system-monitor_1.18-2.debian.tar.xz
+Checksums-Sha1:
+ 49d83d873366ab39e110fcb0dbcfec79ffbab60f 1192 devjam-conky-system-monitor_1.18-2.dsc
+ 03d0003f4614e71f3c465bc93a30640b9989c1c6 22880 devjam-conky-system-monitor_1.18.orig.tar.gz
+ 27bc6c07bcf694a3dbaa61b82b67215d7631f45c 1628 devjam-conky-system-monitor_1.18-2.debian.tar.xz
+Checksums-Sha256:
+ 81e5307f08038fb02003edc8c118bd5deca8304f5b633e559cc78dec1a1b7de3 1192 devjam-conky-system-monitor_1.18-2.dsc
+ af9f1596debe684d3c2eab423aef6dc81db7c89e74c1d25eaf73dd6000314ee8 22880 devjam-conky-system-monitor_1.18.orig.tar.gz
+ aed15494404c2eb291314fee72c7efb57a1d0ac61be99185f12e4e8eb90bc2b5 1628 devjam-conky-system-monitor_1.18-2.debian.tar.xz
+Checksums-Sha512:
+ d360ceb2628923d5a057323d97d74b22682deba7ed3999e35c5d2ff9d4a32e15164c86696513573f9690fc5581b863938d1fb1e735f62488a067039ada0cb04b 1192 devjam-conky-system-monitor_1.18-2.dsc
+ d90424b819ccfb834dcb729537468f24f355cdc9532aeffe9ac744d606b77b089faa444b1d604c155f837169ff237424bcd18a18befa0ad7169e2769b8ba8c30 22880 devjam-conky-system-monitor_1.18.orig.tar.gz
+ 91523a8c16f11fce4446909eac7ce33f431f0f5990ee3b922d0863fc0539182b912806bc74242ed73cc6c2b031da050874ee11a967b0c9d5947e9ac8308c3525 1628 devjam-conky-system-monitor_1.18-2.debian.tar.xz
+
 Package: devjam-gpu-x11-gtk4-vulkan
 Format: 3.0 (native)
 Binary: devjam-gpu-x11-gtk4-vulkan
