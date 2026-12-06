@@ -41,16 +41,17 @@ Description: Audacity 4 - Sound Editor (repackaged AppImage)
 
 Package: brave-flags-wrapper
 Architecture: all
-Version: 2.2.1-1
+Version: 2.2.2
 Priority: optional
 Section: web
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
-Filename: pool/main/brave-flags-wrapper_2.2.1-1_all.deb
-Size: 3728
-MD5sum: 3c8f495edc87df74436e52261159075c
-SHA1: 6ab8c72e3b70f50f2d73e5133adc0924fa733df2
-SHA256: 5c365a7118a74de0da97981c7bcced37b52b1c2970e16dde82c79839f904cb24
-SHA512: 854e9600ac817c029df3146d9d1d464463dd79c918c5fd77442d0c0f89b8e400d2a23c282a91f6c7d904d4cc899a648f28c22b9191f019f32fb52a5b2f5b5a7a
+Installed-Size: 23
+Filename: pool/main/brave-flags-wrapper_2.2.2_all.deb
+Size: 4128
+MD5sum: c8fae4eb12b387bc08d04f62922d256b
+SHA1: 403957716d07886606b188f0eea26e6a8f26f3b8
+SHA256: 04abc55367fce0c998dd35502deeac13448dace981c5e0788d147b60a119238a
+SHA512: 4671f2e22778fd01c03d672d069e7e1f857fa85d3a5e1ef5c8ecedb9716c6706ca8ce26ed47fce28696e60e6980086ffc1cdf8d3b17fd629f6d710b6c1d8bb99
 Description: Wrapper that applies persistent command-line flags to Brave and Brave Origin
  Diverts the launchers /usr/bin/brave-browser-stable and
  /usr/bin/brave-origin-stable and wraps them so flags from
@@ -192,16 +193,17 @@ Description: Conky system monitor theme
 
 Package: devjam-cpu-powercap
 Architecture: all
-Version: 1.5-4
+Version: 1.5.5
 Priority: optional
 Section: admin
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
-Filename: pool/main/devjam-cpu-powercap_1.5-4_all.deb
-Size: 2212
-MD5sum: aeb7c96fb36d645b599897f2eed78fee
-SHA1: 2680363394603964bf405ddc7fad5f0bcda1779a
-SHA256: 7a3653b1bb863152b3fa61ce322e0a1534bf5282bd430dfdcc5d702265ed138f
-SHA512: 6de8d19e68cb325ebac5fe2bc74cca8e9ef2644dce2e022064d2c49fae42dbe69af3ac867d1b6cbea74b833a0e1686e7b7b8173048e67f0b51d82132ca5562be
+Installed-Size: 14
+Filename: pool/main/devjam-cpu-powercap_1.5.5_all.deb
+Size: 2516
+MD5sum: b0a022aa473c02b1839b09720a7c65b9
+SHA1: 2afac413651e654c7269d634ab5f855d8c95e946
+SHA256: 99414181aaebc72d1c5a8dea4af11afbb70341d8a6ce41e003bb8fe6a558e558
+SHA512: ec060a186c2dc799dfc34771978a3096db33aeecaa68d6382b9f2a5bf012504f64051ec6e10e8899a2677fe542b21635c382cd99af07a02540d6ead1d9f451d6
 Description: Read access to Intel RAPL energy counters
  udev rule that makes the Intel RAPL powercap energy_uj attributes
  readable for the monitoring group, so CPU power use can be shown without
@@ -209,21 +211,21 @@ Description: Read access to Intel RAPL energy counters
 
 Package: devjam-debian-tools
 Architecture: all
-Version: 1.1.0
+Version: 1.2.0
 Priority: optional
 Section: devel
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
-Installed-Size: 145
+Installed-Size: 146
 Depends: curl, jq, ca-certificates, python3:any, mawk | gawk
 Recommends: sudo, gh, git, debian-keyring, devscripts, lintian, equivs, live-build, perl, dkms, debsecan
 Breaks: devjam-tools (<< 3.0-1~)
 Replaces: devjam-tools (<< 3.0-1~)
-Filename: pool/main/devjam-debian-tools_1.1.0_all.deb
-Size: 32244
-MD5sum: 5a3b8822e6d766ba141411cbc57f3b64
-SHA1: 23ba770902bbb860cb81ba9bc32bc7ed54ca846c
-SHA256: 0c008361f1b6a9546629fec02fdd1ebad8f6281be0dcd9a6e5c1816c9d8093e2
-SHA512: 1c1eca94b069cc23300ea6bd8b4f449d7ddd93875e65e193a5984010fd3ca0c1566af32a82a588b46b8964fa6c0122ecc23152fb8421375c824bb17ffd434a20
+Filename: pool/main/devjam-debian-tools_1.2.0_all.deb
+Size: 32508
+MD5sum: 4963b75cd0c207acd98bf54d1d20d6a4
+SHA1: 22f613e47f26636f446b312c79e33a8d923d845c
+SHA256: e9854afdb35a9fe269ef548f2a92782945c0e8dcce8f163c6d6b28fa69ed8e63
+SHA512: 16c285099827562b38a742255f24167ab2b9c18a34103c1369eabad412e5f0412f48a523ba4b3becedf87712ded7ad43dc98f1501afe0e8cd5c8fd3bfe97e57f
 Description: Scripts for Debian package builds, apt repositories and live images
  Debian-specific command line tools by devjam, split off from devjam-tools:
   - package builds: build-deb-package, check-versions, bpo-build,
@@ -237,16 +239,17 @@ Description: Scripts for Debian package builds, apt repositories and live images
 
 Package: devjam-desktop-kernel-hardening
 Architecture: all
-Version: 1.0-5
+Version: 1.0.6
 Priority: optional
 Section: admin
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
-Filename: pool/main/devjam-desktop-kernel-hardening_1.0-5_all.deb
-Size: 2936
-MD5sum: 0beb5745a6acd6b0c1b7385ceaad6f8a
-SHA1: b61e2c6b7f5e4745069cedf28cf5cc8b75be4e28
-SHA256: 330542742d342be0f1806044cfcf452791f447f8f3e87ba1d8f98eac9c56d4a7
-SHA512: 402aa705083b8da6bb42f45e11bf3c284cf69a715a38294b0f3425537eb7ce8571be64147dfccbcdc539972de05013eedb500904f3a35466b6ec4ad33b15581d
+Installed-Size: 15
+Filename: pool/main/devjam-desktop-kernel-hardening_1.0.6_all.deb
+Size: 3240
+MD5sum: 938c40d2bee296bdf3b40b8af1f67cb8
+SHA1: 2e98581f3a3a2b4f7061452d549f854dc4cd7676
+SHA256: b264fcf6ded036f2e23d815783c09be74ac40e4c18bc0d4711e2f09ae579d838
+SHA512: b9004bc704f93f850b109ff7316e39bfcd22faa8b5af7c118c02f948d329590f75f9b0932d04476d8e0f4acf60e33a62d94b892c8958c9bf9fcbd26b19feca0a
 Description: Kernel hardening sysctl settings for desktops
  sysctl settings that harden the kernel without affecting latency: they
  hide kernel pointers, harden the BPF JIT, restrict perf events,
@@ -352,16 +355,17 @@ Description: Optimizations for the i915 Intel driver
 
 Package: devjam-gpu-mesa-config
 Architecture: all
-Version: 1.3-1
+Version: 1.3.2
 Priority: optional
 Section: graphics
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
-Filename: pool/main/devjam-gpu-mesa-config_1.3-1_all.deb
-Size: 2552
-MD5sum: dc84e2be7b11aca169010b44409b01ac
-SHA1: 48f46f9da04f0df2edc81b64c93799563c84dbc8
-SHA256: 6554e3e0301bd58111d6ed773b1e12d7691c0456808ac4242423f2013777f28f
-SHA512: 8788c9e7902eeae4ee5786c92dceb12c73893e38f7fa08da28b33d66cbdf73217a89f0de7de24e18213c4fd50136c7c4a671291b2813948663a7cef321c36eef
+Installed-Size: 19
+Filename: pool/main/devjam-gpu-mesa-config_1.3.2_all.deb
+Size: 2800
+MD5sum: 1835859e124e19bd65b07eee340a4ff7
+SHA1: 8394210876032054f531322328f141931b7ac0dd
+SHA256: 747b4031c064db9d225d49d8dc5a7386080d5e5fc2dce3185bde4b424d07069a
+SHA512: 1d1c41f00dc18d281d054c2dc95686e6aba3ae5818df70a44391ec2c21d698aab9c1a51bcebe539e744259f7b8b456781feb1484ebc8274b467a21af841f2b95
 Description: Mesa optimizations for gl threads, DRI and video decoding/encoding
  Mesa settings through drirc and environment variables: threaded GL,
  no-error contexts, Intel compute class, MPEG-4 VA-API and Vulkan video
@@ -386,17 +390,18 @@ Description: Use Vulkan as GTK4 renderer
 
 Package: devjam-gpu-x11-synaptics-config
 Architecture: all
-Version: 1.1-2
+Version: 1.1.3
 Priority: optional
 Section: x11
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Installed-Size: 18
 Recommends: xserver-xlibre-input-synaptics | xserver-xorg-input-synaptics
-Filename: pool/main/devjam-gpu-x11-synaptics-config_1.1-2_all.deb
-Size: 3120
-MD5sum: bb3bf1a2b82b53d6362dc3a1c84425d2
-SHA1: ae0c95e38690504f94af4ffc87ad62401a6a2f49
-SHA256: 470dd6cb189a9052c0e101d7673347b7289eba747b341ba4b785892889d7299f
-SHA512: 303b59922f66c59c2f30bf53f0e5654f02c9b7285fd13b78a3f15de7928abef1fdb3a14a1bae1a69fb2845fe746bcc1178bdaf714bfcaee832386d70f37a32c7
+Filename: pool/main/devjam-gpu-x11-synaptics-config_1.1.3_all.deb
+Size: 3384
+MD5sum: 442276073bceb12702191d0bc414c632
+SHA1: f1494bf2f4ab465b4d57a4d80dc127d52d907532
+SHA256: ef35112d7075a1f9a965e93e03d7acb4e181dd454e80ebf874caef3ab82f209b
+SHA512: 971a577883300e04bf50db5c9062d1e7ad2cc50d2efb05f0972063b3bc75a84fc7e44de8ba3f4987b7ba3d9c738c325062e34129100539492389b1a695ef6489
 Description: Inertial scrolling (aka kinetic scrolling) for synaptics
  X11 configuration for the synaptics touchpad driver with inertial
  (kinetic) scrolling and tuned touchpad edges.
@@ -451,19 +456,20 @@ Description: Async flips on secondary outputs for modesetting and amdgpu
 
 Package: devjam-gpu-x11-xlibre-dmabuf
 Architecture: all
-Version: 1.1-2
+Version: 1.1.3
 Priority: optional
 Section: x11
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Installed-Size: 15
 Recommends: xlibre
 Breaks: devjam-gpu-x11-xlibre-tearfree-amdgpu (<< 1.5-4), devjam-gpu-x11-xlibre-tearfree-modesetting (<< 1.6-4)
 Replaces: devjam-gpu-x11-xlibre-tearfree-amdgpu (<< 1.5-4), devjam-gpu-x11-xlibre-tearfree-modesetting (<< 1.6-4)
-Filename: pool/main/devjam-gpu-x11-xlibre-dmabuf_1.1-2_all.deb
-Size: 2140
-MD5sum: 0d4b45acaa9b3ad7dd09e469f36329c8
-SHA1: 79df61059eab7755501665b3ea486db11f80500a
-SHA256: b48a723f0e795039c4df73205e2ff88092fb7bc5266588d24e1b7b3021024f6e
-SHA512: 2fcdbfbba40a8a4f2087475f3d2dea75863daf49e1342336d331eb6b163e9fc15c55d295b67a208214374e6eb6d16b47959c6b98249761aa8e87274f0dcfa2df
+Filename: pool/main/devjam-gpu-x11-xlibre-dmabuf_1.1.3_all.deb
+Size: 2392
+MD5sum: 359dc0e907755076ad4ab9a7ed85a005
+SHA1: 91cfcd55b3df19db5c21bf8e81698b74b8efd1d0
+SHA256: 70205f8a4d020cff9428ecd039cb191dd635376eafd6f0243c353d0de345640a
+SHA512: f1d86ee5447d7f6d31e7e6bc9e956fa2fa3a0707959e4116dc91fbad88627a6fe56dd874b079c2be230f9970012b777d32e7faa3e0ed2567cde0b431619d8b2a
 Description: DMA-BUF support for the XLibre server
  Enables DMA-BUF support in the XLibre server. Recommended by the
  modesetting configuration package devjam-gpu-x11-xlibre-modesetting.
@@ -568,16 +574,17 @@ Description: Variable refresh rate for the modesetting and amdgpu drivers
 
 Package: devjam-grub-theme
 Architecture: all
-Version: 1.1-8
+Version: 1.1.9
 Priority: optional
 Section: admin
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
-Filename: pool/main/devjam-grub-theme_1.1-8_all.deb
-Size: 166480
-MD5sum: dbf4e3627396c2122fa670326101fd48
-SHA1: 7fff1d801fc0521567f4969ef3dac3e82dd639ec
-SHA256: 85298a1b72c1d926d028e806f94b4eedf41e56619a40b517372c250b4a66d4ed
-SHA512: 975892b0cd07f4438a775f6b7394e8252396016ed40d40b34774dcda2b964d7d148261cf9a943b7463b205033a4fc1d952ae8b49c5d60046b5f38767d62fe8c6
+Installed-Size: 394
+Filename: pool/main/devjam-grub-theme_1.1.9_all.deb
+Size: 166676
+MD5sum: 94e4eaf7b85d4df298314a8a720edf28
+SHA1: 3f80bb3920895fecfdfbc2db5d811d256206ff25
+SHA256: 0b2e67c4a16fcaf4347318facdd1d4dfc98804183651cd248bc0380d20753080
+SHA512: 6b071eb2939bab259d92701ea139856cc89933008e5849bbe3ad88d61d9cb4ee3cda9881cbc4732bd0db54d773fb645ea32014c957d4466e8167d18dee575d35
 Description: Grub boot theme by devjam
  GRUB theme with fonts and distribution icons, installed in
  /boot/grub/themes/debian and enabled through /etc/default/grub.d.

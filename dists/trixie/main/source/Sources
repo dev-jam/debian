@@ -24,6 +24,32 @@ Checksums-Sha512:
  ae4d7f641cd1c80146bfa3c7b850141ae7994182e35c717648d437abf0fc08065aa91fa97138e64f8418bfa4376e8a5d0fdb0f70887e53588c49ee6a6b7a78bc 687 apt-cleaner_1.1.2.dsc
  8455f3a261495234e84fb10a6f4c85bf224869045144e584e2179b434b21abf2ec7660e1ace71d1c0862b495f4ca4c46378a0dc8559b96b64b97b98b00b1f0ba 2036 apt-cleaner_1.1.2.tar.xz
 
+Package: brave-flags-wrapper
+Format: 3.0 (native)
+Binary: brave-flags-wrapper
+Architecture: all
+Version: 2.2.2
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Standards-Version: 4.7.4
+Build-Depends: debhelper-compat (= 13)
+Vcs-Browser: https://github.com/dev-jam/debian-packages/tree/main/brave-flags-wrapper
+Vcs-Git: https://github.com/dev-jam/debian-packages.git -b main [brave-flags-wrapper]
+Directory: pool/main
+Package-List:
+ brave-flags-wrapper deb web optional arch=all
+Files:
+ 34d3badcd31138b551e61c307022d372 749 brave-flags-wrapper_2.2.2.dsc
+ c0ee508ee887be3b0608c70335eb800d 3384 brave-flags-wrapper_2.2.2.tar.xz
+Checksums-Sha1:
+ fcac6ab89942b9ed4a58d4a7ff0d1ad94e6829f3 749 brave-flags-wrapper_2.2.2.dsc
+ 1561334af7c1a2fe654c13bc6bd514cf205ccb40 3384 brave-flags-wrapper_2.2.2.tar.xz
+Checksums-Sha256:
+ c8d5d61d48d7ecfa6c11ae20ab0d93c30d029555881ffd62934db1479798c2d5 749 brave-flags-wrapper_2.2.2.dsc
+ 7286a983480b28866806bc5f1c996539b337b2660568d56c93fe66beea49fc9e 3384 brave-flags-wrapper_2.2.2.tar.xz
+Checksums-Sha512:
+ 1f474d2ce225d2bced48c9d6146b6d98542248be5421775ba724d9e2e9d17baf1247ec0c997a135b342b9b6b8c78802b39b1803c561d55b97377da612045948a 749 brave-flags-wrapper_2.2.2.dsc
+ adbc3ce059c74287a89dc6e750b1c0f9f18993f906c949a84bfdc45fc4cf09a4119870cc8e256533593343b052bf7338803c27eef105fc3f56051b350c11ad73 3384 brave-flags-wrapper_2.2.2.tar.xz
+
 Package: devjam-alsa-capabilities
 Format: 3.0 (quilt)
 Binary: devjam-alsa-capabilities
@@ -138,11 +164,37 @@ Checksums-Sha512:
  d90424b819ccfb834dcb729537468f24f355cdc9532aeffe9ac744d606b77b089faa444b1d604c155f837169ff237424bcd18a18befa0ad7169e2769b8ba8c30 22880 devjam-conky-system-monitor_1.18.orig.tar.gz
  91523a8c16f11fce4446909eac7ce33f431f0f5990ee3b922d0863fc0539182b912806bc74242ed73cc6c2b031da050874ee11a967b0c9d5947e9ac8308c3525 1628 devjam-conky-system-monitor_1.18-2.debian.tar.xz
 
+Package: devjam-cpu-powercap
+Format: 3.0 (native)
+Binary: devjam-cpu-powercap
+Architecture: all
+Version: 1.5.5
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Standards-Version: 4.7.4
+Build-Depends: debhelper-compat (= 13)
+Vcs-Browser: https://github.com/dev-jam/debian-packages/tree/main/devjam-cpu-powercap
+Vcs-Git: https://github.com/dev-jam/debian-packages.git -b main [devjam-cpu-powercap]
+Directory: pool/main
+Package-List:
+ devjam-cpu-powercap deb admin optional arch=all
+Files:
+ 0019a3127a83185f7cd9e16f984c9c8c 751 devjam-cpu-powercap_1.5.5.dsc
+ 901c83076fe7189f8b283e6f9e5d1ace 1920 devjam-cpu-powercap_1.5.5.tar.xz
+Checksums-Sha1:
+ 47352a190142bc2160a14b8e4b6e6a74cc41c5fe 751 devjam-cpu-powercap_1.5.5.dsc
+ a751580670a9a976ab948a1e55ee1bb5866d180c 1920 devjam-cpu-powercap_1.5.5.tar.xz
+Checksums-Sha256:
+ 895b997cc9b64b0a5d95ca09dd4b6fa6b61bff0ddd0475daea5ea61455286dd8 751 devjam-cpu-powercap_1.5.5.dsc
+ 0d7952da455cf8d775fe0d5ef3f11f33381eac82d419c1c173e5259ee7b6b49c 1920 devjam-cpu-powercap_1.5.5.tar.xz
+Checksums-Sha512:
+ 95a04c6950ff8734d9d179adc53a60ca88ed3d9f10ac5d367a7259b05309511b0c7c5fd6c52d868cbec7a6773ef23c2fe10325ee4423c4db0d63b8ff82e9be9a 751 devjam-cpu-powercap_1.5.5.dsc
+ 76a2d93c66c44bfb4692d6cf2ce9ef32cb536a0171948feb42b2dfae92115c4248d385dab77628c4285f20b4803a6ee11aeadb60ad85cca8fa4909619571df2f 1920 devjam-cpu-powercap_1.5.5.tar.xz
+
 Package: devjam-debian-tools
 Format: 3.0 (native)
 Binary: devjam-debian-tools
 Architecture: all
-Version: 1.1.0
+Version: 1.2.0
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
 Standards-Version: 4.7.4
 Build-Depends: debhelper-compat (= 13)
@@ -152,17 +204,43 @@ Directory: pool/main
 Package-List:
  devjam-debian-tools deb devel optional arch=all
 Files:
- ea93219cdbc49d51bf61d1c1df598f9b 754 devjam-debian-tools_1.1.0.dsc
- 64c68ac478fc62322d360bd1d9144443 30940 devjam-debian-tools_1.1.0.tar.xz
+ 826738e2bd16f37797e0476c44fc0cfe 754 devjam-debian-tools_1.2.0.dsc
+ 3b9bbed947f0223e4d46784d00d44dce 31160 devjam-debian-tools_1.2.0.tar.xz
 Checksums-Sha1:
- 751dfe459e8e42f860b5115cc59f261f3b79117f 754 devjam-debian-tools_1.1.0.dsc
- dafeb9c99cd0455766010cb047e2cc9335a00a31 30940 devjam-debian-tools_1.1.0.tar.xz
+ ce183b76219df34b93cb8c79fae6d4a13c50be92 754 devjam-debian-tools_1.2.0.dsc
+ 946ff7c2d3545eb3f5f5f7df9359e27b26d3d75e 31160 devjam-debian-tools_1.2.0.tar.xz
 Checksums-Sha256:
- 4e2768379bf6481fa9fec669d1df55fdd32655148a8f075a2331dd1b811e4ce8 754 devjam-debian-tools_1.1.0.dsc
- b1a96b6142e134a2ac774a92634ebd060b09c7fd43811bb7667da43098e29a1f 30940 devjam-debian-tools_1.1.0.tar.xz
+ 06d8a2f3abed70c5f26f662848058d4b12628f687a32d02023fc7334fb43e9e3 754 devjam-debian-tools_1.2.0.dsc
+ 503a9ae0ebb9e8ed4a2ed16ada6672027965c7af53b55b2c388b692bc48252fe 31160 devjam-debian-tools_1.2.0.tar.xz
 Checksums-Sha512:
- e1a313cca18a0147f892004dfad5b2848ff6efbc1bac54360b677df24513571b13d870601aa994751968ac06aee0b80e9449dc376d30a26e571cc03a864740c9 754 devjam-debian-tools_1.1.0.dsc
- 99f10b35c7805fb02c0d41c53bd6ca9599c4854259e885bb14fe2a22a1961132a6122f670c790f4d4f5c195e7dfa58f74343b3748fb3b9e3a2bdbaa9206f34f9 30940 devjam-debian-tools_1.1.0.tar.xz
+ ff6a4f28a2fd6a39586f9765b69420911acc9fc6381e3cd4e7e4d958308c60593ddfc77c2602f7dc72256385f84981502100b13657f33d435d2c0c2a378cdfb1 754 devjam-debian-tools_1.2.0.dsc
+ dcf4567a5d984208cc6b5aaf8574af9c8895ca13a1305535f45e36a771676e49b61836d9f573da83f4461fe95c8886ac2cb24d09e6cd115bd1dd3b15d4037f56 31160 devjam-debian-tools_1.2.0.tar.xz
+
+Package: devjam-desktop-kernel-hardening
+Format: 3.0 (native)
+Binary: devjam-desktop-kernel-hardening
+Architecture: all
+Version: 1.0.6
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Standards-Version: 4.7.4
+Build-Depends: debhelper-compat (= 13)
+Vcs-Browser: https://github.com/dev-jam/debian-packages/tree/main/devjam-desktop-kernel-hardening
+Vcs-Git: https://github.com/dev-jam/debian-packages.git -b main [devjam-desktop-kernel-hardening]
+Directory: pool/main
+Package-List:
+ devjam-desktop-kernel-hardening deb admin optional arch=all
+Files:
+ af05c5b829409105e43b6aac3ac448f7 847 devjam-desktop-kernel-hardening_1.0.6.dsc
+ 064f447652cb4389940f54f906cde0f1 2552 devjam-desktop-kernel-hardening_1.0.6.tar.xz
+Checksums-Sha1:
+ 4d646cb03559de26e1314e9f85333419e6d2b279 847 devjam-desktop-kernel-hardening_1.0.6.dsc
+ 2c163ddaa69c18d8c8043cb6fce203d83ccae4cf 2552 devjam-desktop-kernel-hardening_1.0.6.tar.xz
+Checksums-Sha256:
+ 34f78254b3b2c6f4a74e40a3d042feb9f12cd434d9bcfba9bef7f3e835739dc0 847 devjam-desktop-kernel-hardening_1.0.6.dsc
+ d7e2bb6ce4e44952577080e36b2dbce45d9880cbe7eb16a84844386af100c4b2 2552 devjam-desktop-kernel-hardening_1.0.6.tar.xz
+Checksums-Sha512:
+ 33560bcd1e2960431f751a5ebea6f496ac268b5e080890511a7592f9e32790ad177946e519a903a5e6719f1c262833ee2d15ed100fadfa9b434a438c438cb5dd 847 devjam-desktop-kernel-hardening_1.0.6.dsc
+ 0b32e253189b7150ede77cd380c2c6c1b9b495876aef3853599af6348d9a494f5618e23dc9ea85ef19f9486c675a869c154bd7819d5c59cbb7ab364c73b1e5ea 2552 devjam-desktop-kernel-hardening_1.0.6.tar.xz
 
 Package: devjam-external-keyring-legacy
 Format: 3.0 (native)
@@ -294,6 +372,32 @@ Checksums-Sha512:
  50bf36bb15eff3eb4536c19f4722254f741f86318278e0699337779106c6af4dec0a45a5ebf22f1900cc5cfb3e38d31724b903d4a7dcceccda91b677e75132c8 786 devjam-gpu-intel-config_1.1.2.dsc
  85f6f6b6d9eeacae1bf432b53e30f360475de9b373b57290fc3b394819d71daade8eb1a944a2d6241dd6fe63db8f11408b4587bad8b37e47be7e9282d8ee400e 1584 devjam-gpu-intel-config_1.1.2.tar.xz
 
+Package: devjam-gpu-mesa-config
+Format: 3.0 (native)
+Binary: devjam-gpu-mesa-config
+Architecture: all
+Version: 1.3.2
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Standards-Version: 4.7.4
+Build-Depends: debhelper-compat (= 13)
+Vcs-Browser: https://github.com/dev-jam/debian-packages/tree/main/devjam-gpu-mesa-config
+Vcs-Git: https://github.com/dev-jam/debian-packages.git -b main [devjam-gpu-mesa-config]
+Directory: pool/main
+Package-List:
+ devjam-gpu-mesa-config deb graphics optional arch=all
+Files:
+ 9a407dc1d20dbd66580f1b77039f6801 778 devjam-gpu-mesa-config_1.3.2.dsc
+ 5652f4d495d1d61c87763ad030fa3cc5 2052 devjam-gpu-mesa-config_1.3.2.tar.xz
+Checksums-Sha1:
+ 81b66862a5caa6d15f66b6755a4cfaef678d6ebf 778 devjam-gpu-mesa-config_1.3.2.dsc
+ 404a13e98e7e390c1ce869cdc7755d5c4e6e718f 2052 devjam-gpu-mesa-config_1.3.2.tar.xz
+Checksums-Sha256:
+ 14014eb53a4fecdfc241edae2063082896ed250afc75d5334a24cf09fa4b8063 778 devjam-gpu-mesa-config_1.3.2.dsc
+ 8c60f204ecb2bb30b7f496eb22f9a9a0057d58d8a33829f0ef5438151f448fd6 2052 devjam-gpu-mesa-config_1.3.2.tar.xz
+Checksums-Sha512:
+ 362f77ae7c6e7330efc5c9ba7e095190f55ef6af2918dd4f1d2a118cc5a3e12d2595957952cb35100acb9ccfd613f9a63751bc76a3b9051122eb022c6a908602 778 devjam-gpu-mesa-config_1.3.2.dsc
+ 2d8a9f9ba878175dbc4aadbaebd76ed0d9c6058b1717346ade9af29ed24105a5aace31cb27332cfbabfe37033bd2bd0c4f7b86675be837c43cfb2462e92ab61b 2052 devjam-gpu-mesa-config_1.3.2.tar.xz
+
 Package: devjam-gpu-x11-gtk4-vulkan
 Format: 3.0 (native)
 Binary: devjam-gpu-x11-gtk4-vulkan
@@ -319,6 +423,32 @@ Checksums-Sha256:
 Checksums-Sha512:
  3b6c3ac06d71374a43d2d1a980f5f2750ba30405e823fc5c4d480be8358be77c790d0e9fe485095e22ce60d2ca9d4f1316a2e16e21565347159e155b6b822e02 805 devjam-gpu-x11-gtk4-vulkan_1.0.8.dsc
  4c841530a61e478ec32722a3640ade9d6dbd7a629cd06f89880fe2e73fe81c8a43c628f6119fd75bcc4a4cac7547aaf0c086f389e31d5625203cd88945f13f20 1624 devjam-gpu-x11-gtk4-vulkan_1.0.8.tar.xz
+
+Package: devjam-gpu-x11-synaptics-config
+Format: 3.0 (native)
+Binary: devjam-gpu-x11-synaptics-config
+Architecture: all
+Version: 1.1.3
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Standards-Version: 4.7.4
+Build-Depends: debhelper-compat (= 13)
+Vcs-Browser: https://github.com/dev-jam/debian-packages/tree/main/devjam-gpu-x11-synaptics-config
+Vcs-Git: https://github.com/dev-jam/debian-packages.git -b main [devjam-gpu-x11-synaptics-config]
+Directory: pool/main
+Package-List:
+ devjam-gpu-x11-synaptics-config deb x11 optional arch=all
+Files:
+ b706e47a172ce7b465b8cb6e854fbd2c 845 devjam-gpu-x11-synaptics-config_1.1.3.dsc
+ 3e034b09a120042f7bc3d5a67f92231d 2628 devjam-gpu-x11-synaptics-config_1.1.3.tar.xz
+Checksums-Sha1:
+ 0f7512170eeee81336f823e201057a340fd2583b 845 devjam-gpu-x11-synaptics-config_1.1.3.dsc
+ 4178b5a1e928e7098199a173219bfae84e8c2fa1 2628 devjam-gpu-x11-synaptics-config_1.1.3.tar.xz
+Checksums-Sha256:
+ b9210c8b99e870eb685d4eb75d963a84e22ec068cbcd34715ae6245086a8ccc6 845 devjam-gpu-x11-synaptics-config_1.1.3.dsc
+ f73a9cae2ee84b0793568f1f2c89706b3c3307475a596f9d124bcb430c158bb2 2628 devjam-gpu-x11-synaptics-config_1.1.3.tar.xz
+Checksums-Sha512:
+ 9219a06201e6f14f00322aedef41357fa5ce9979a81d453a8961a3b7136d074a88382a225dbb864c741cb2b92eca4c653b0d499819c8144b26ec68f1cc2d9508 845 devjam-gpu-x11-synaptics-config_1.1.3.dsc
+ f55c1542c254c86fc7b6620d062e8e7dd73841d00d1c847547a1efac1c21ed36b7944394afb5310b974465a6b7544109e6eb1d99587352b6fcfbf082a7c34235 2628 devjam-gpu-x11-synaptics-config_1.1.3.tar.xz
 
 Package: devjam-gpu-x11-xlibre-amdgpu
 Format: 3.0 (native)
@@ -371,6 +501,32 @@ Checksums-Sha256:
 Checksums-Sha512:
  3737a5c52d26ea7895822620209939db5c751cee7aeb156c322da9e80da79c21eb29065c7307b5f6973520c9b615debcfb1ee9be541346e91c61c979192b10e1 845 devjam-gpu-x11-xlibre-asyncflip_1.0.3.dsc
  343cdf4707a74ed1699753f3fce74577250b0efb48d741b683d68fca03805f31b4441200f4c676595926a11ec92b372a3d6739c007a952fec9be3980d003a681 1724 devjam-gpu-x11-xlibre-asyncflip_1.0.3.tar.xz
+
+Package: devjam-gpu-x11-xlibre-dmabuf
+Format: 3.0 (native)
+Binary: devjam-gpu-x11-xlibre-dmabuf
+Architecture: all
+Version: 1.1.3
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Standards-Version: 4.7.4
+Build-Depends: debhelper-compat (= 13)
+Vcs-Browser: https://github.com/dev-jam/debian-packages/tree/main/devjam-gpu-x11-xlibre-dmabuf
+Vcs-Git: https://github.com/dev-jam/debian-packages.git -b main [devjam-gpu-x11-xlibre-dmabuf]
+Directory: pool/main
+Package-List:
+ devjam-gpu-x11-xlibre-dmabuf deb x11 optional arch=all
+Files:
+ 5b5b2a4518b19a16996ab5de2756507a 821 devjam-gpu-x11-xlibre-dmabuf_1.1.3.dsc
+ ed4e5b9c13a78a1ca8315889c9f83dbb 1712 devjam-gpu-x11-xlibre-dmabuf_1.1.3.tar.xz
+Checksums-Sha1:
+ 8c7de35dcd2158db8d64c45ba0e992672a52ce30 821 devjam-gpu-x11-xlibre-dmabuf_1.1.3.dsc
+ ef68aee6bd4b27e3d7b2190fa0f9144dc7dd467d 1712 devjam-gpu-x11-xlibre-dmabuf_1.1.3.tar.xz
+Checksums-Sha256:
+ 89e56ea9efd7e0faa322b52fd695a237eab8fdd413cf417983d00b804aab5bca 821 devjam-gpu-x11-xlibre-dmabuf_1.1.3.dsc
+ b7ffda67f8b85b9f7104e939b746282f85e9bb0a24528f518bc22dca69027d00 1712 devjam-gpu-x11-xlibre-dmabuf_1.1.3.tar.xz
+Checksums-Sha512:
+ ccfb59ae1371914fd9507b918049bf328cc6fac9cd19511aa0eba0f554ba296e6b854f86f32221dbc8dfd888df620f3e1248e892fdf2f902bee0ccb9f2dacd0b 821 devjam-gpu-x11-xlibre-dmabuf_1.1.3.dsc
+ 32dcaf55f5d3a2e4dd2485562ecdd842b523f71f3c8e56b7f8381b1e195023323e3421f91160bf152dd6e6880eb79df81e2d8a8d4a2909956c3048bc327b5078 1712 devjam-gpu-x11-xlibre-dmabuf_1.1.3.tar.xz
 
 Package: devjam-gpu-x11-xlibre-modesetting-atomic
 Format: 3.0 (native)
@@ -501,6 +657,32 @@ Checksums-Sha256:
 Checksums-Sha512:
  9d7a547b6888f65982dc2265b8a58cc17c67206ac3840b9163c2f4df510349d5a4a915deb6d3f4d6b41cdc656894775cdd0745bc039716207d02ea274bf2c9b4 797 devjam-gpu-x11-xlibre-vrr_1.0.3.dsc
  e13b790d0ff065634ced0e6c326884ed71693cf171cc1f9d737fa6ccf3a348b40803e4f9c5b3d2fc79adeb14268e4fc49779462a465a743564d159994d20b4ac 1680 devjam-gpu-x11-xlibre-vrr_1.0.3.tar.xz
+
+Package: devjam-grub-theme
+Format: 3.0 (native)
+Binary: devjam-grub-theme
+Architecture: all
+Version: 1.1.9
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Standards-Version: 4.7.4
+Build-Depends: debhelper-compat (= 13)
+Vcs-Browser: https://github.com/dev-jam/debian-packages/tree/main/devjam-grub-theme
+Vcs-Git: https://github.com/dev-jam/debian-packages.git -b main [devjam-grub-theme]
+Directory: pool/main
+Package-List:
+ devjam-grub-theme deb admin optional arch=all
+Files:
+ 401eca693c9f5ab1bb03af14dc1ea853 741 devjam-grub-theme_1.1.9.dsc
+ 55f4ddd080819ad90d4c2189f1722891 163756 devjam-grub-theme_1.1.9.tar.xz
+Checksums-Sha1:
+ 6726d616d9796fb08956a24da0ec64c8a911a011 741 devjam-grub-theme_1.1.9.dsc
+ 7a56639f1b8a4338f39f2fb763a87d6cb6b228d2 163756 devjam-grub-theme_1.1.9.tar.xz
+Checksums-Sha256:
+ 2c9b145d9970239ba14a9438ad2e444763298cbf93de058e2f20d452a88b64eb 741 devjam-grub-theme_1.1.9.dsc
+ 03e1e01d3bb9764785219126a5ec541c44990a1a9dca08e162034a741231eb90 163756 devjam-grub-theme_1.1.9.tar.xz
+Checksums-Sha512:
+ 0bbc25627988fffec6681454db9caba5bc20f49a688748f354f5ecb5d7bcda8965f714b000be5c4079c8e365e68523da639a62267c34a0d578784487bdbc7e19 741 devjam-grub-theme_1.1.9.dsc
+ c7843ca445cfd61e2d6c7e3f90902e0ae1b874d9a7412d40d54d73b221c26d3d603192b759d67d5700b9e46c828c7b2fb44a44f1c3d774dbdc1ffbd6098adab2 163756 devjam-grub-theme_1.1.9.tar.xz
 
 Package: devjam-kde-servicemenus
 Format: 3.0 (quilt)
