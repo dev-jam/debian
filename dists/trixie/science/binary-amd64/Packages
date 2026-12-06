@@ -52,22 +52,25 @@ Description: Experiment mode with isolated CPU cores for lab timing
 
 Package: devjam-science-kde-servicemenus
 Architecture: all
-Version: 1.1.2
+Version: 1.2.0
 Priority: optional
 Section: kde
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
-Installed-Size: 11
+Installed-Size: 12
 Depends: devjam-science-tools
-Recommends: dolphin, krusader
-Filename: pool/science/devjam-science-kde-servicemenus_1.1.2_all.deb
-Size: 2168
-MD5sum: 26fda635dbb730b3faf50bc236c304cf
-SHA1: d16b6984e635b0c3626fb0246745b9666cd9bc3e
-SHA256: 589891361df02c54765b44db49417a91ac5ce0ea5b7c4715b68d745e22875806
-SHA512: 639997275603b42ddceb48b284a7813c02a6e3badaa0df95d364c27b4e674c8c39be6fa84d02dcffb341aa95f464a315ad7c65652fb4b391210788a7b3338102
+Recommends: dolphin, krusader, eyelink-edf2asc
+Breaks: devjam-kde-servicemenus (<< 1.39-1~)
+Replaces: devjam-kde-servicemenus (<< 1.39-1~)
+Filename: pool/science/devjam-science-kde-servicemenus_1.2.0_all.deb
+Size: 2544
+MD5sum: b6e710ab599872c23dc182734e367f68
+SHA1: 5ff059baeeaefd3c80a0535edbf89e8dc33cf207
+SHA256: 16ec9c38555952bf01ce72d3a498c205f363e2283e5466728cf3165ba2e8334d
+SHA512: 72b87f349fa797899ab4b1c096aab979828d4f6a23568da15f36a85c39b11b62e83f960576806a4a0bd25a0d58c0a7f8e79f783c9f89a739a11548ea7a6d7bd7
 Description: KDE Service Menu items for science by devjam
- Dolphin and Krusader service menu that packs a folder as an OpenSesame
- experiment (.osexp).
+ Dolphin and Krusader service menus for the lab: pack a folder as an
+ OpenSesame experiment (.osexp), and convert EyeLink EDF files to ASC
+ (edf2asc from SR Research's eyelink-edf2asc).
 
 Package: devjam-science-opensesame-psychopy-dev
 Architecture: all
@@ -122,6 +125,30 @@ Description: OpenSesame Launcher with PsychoPy
  opensesamerun-psychopy runs an experiment without the GUI, as a
  replacement for opensesamerun, which no longer works in OpenSesame 4.1.
  It needs the Experiment Manager plugin in the PsychoPy environment.
+
+Package: devjam-science-thunar-actions
+Architecture: all
+Version: 1.0.0
+Priority: optional
+Section: xfce
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Installed-Size: 13
+Depends: devjam-thunar-actions
+Recommends: devjam-science-tools-matlab, eyelink-edf2asc, xfce4-terminal, zenity
+Breaks: devjam-thunar-actions (<< 3.10-1~)
+Replaces: devjam-thunar-actions (<< 3.10-1~)
+Filename: pool/science/devjam-science-thunar-actions_1.0.0_all.deb
+Size: 2416
+MD5sum: 71e4d3e9970f27d15ff7e163ac990ede
+SHA1: 9ad08fc8111ca1700456074fbb64214446c82c4b
+SHA256: d62bef4c9d6a1979820e33a139a87760cf63f40f2c2c2c4fa1c82bf15f0f9894
+SHA512: 9aade7211b1ee512de16e6d168c79dd29785bbd9148a49dd27a8ed0e4d98756b303ce0b2f37d6b8a9be7bcdce0081df0bead4c980b7aed89a1f533933b5f6e8f
+Description: Thunar custom actions for science by devjam
+ Thunar custom actions for the lab: run a MATLAB script in the background
+ or as an experiment (matlab-run-cli-bg and matlab-run-cli-exp from
+ devjam-science-tools-matlab), and convert EyeLink EDF files to ASC
+ (edf2asc from SR Research's eyelink-edf2asc). The wrapper of
+ devjam-thunar-actions merges them into ~/.config/Thunar/uca.xml.
 
 Package: devjam-science-titta-demo
 Architecture: all

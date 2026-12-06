@@ -28,7 +28,7 @@ Package: devjam-science-kde-servicemenus
 Format: 3.0 (native)
 Binary: devjam-science-kde-servicemenus
 Architecture: all
-Version: 1.1.2
+Version: 1.2.0
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
 Standards-Version: 4.7.4
 Build-Depends: debhelper-compat (= 13)
@@ -38,17 +38,43 @@ Directory: pool/science
 Package-List:
  devjam-science-kde-servicemenus deb kde optional arch=all
 Files:
- 242a0cb0adef84855bc3774666051de5 845 devjam-science-kde-servicemenus_1.1.2.dsc
- 5d4b0a89b1abffe537bddc178a367a71 1612 devjam-science-kde-servicemenus_1.1.2.tar.xz
+ 9d4ab66b6600e5742b4a393e695cd75e 845 devjam-science-kde-servicemenus_1.2.0.dsc
+ 886528615676a721f48bd41ae316c7ce 1880 devjam-science-kde-servicemenus_1.2.0.tar.xz
 Checksums-Sha1:
- 4e1beb4f8531919cb3a54cc1956adf763f043c8d 845 devjam-science-kde-servicemenus_1.1.2.dsc
- 64c561ced61948aaee78c34415fe7be48eaf96d2 1612 devjam-science-kde-servicemenus_1.1.2.tar.xz
+ 06bbf16ab19815f074b73c324ac40c402455945a 845 devjam-science-kde-servicemenus_1.2.0.dsc
+ d516ba14dacca9ab49760be54337403dc843030e 1880 devjam-science-kde-servicemenus_1.2.0.tar.xz
 Checksums-Sha256:
- bed187ec55ee2edb7626437b539cd58b59e8c13c4d972f4c8c107d678ba9fbc4 845 devjam-science-kde-servicemenus_1.1.2.dsc
- efd0d464d6e3e2730f34e3db9de70161a1aae8ff98cbf2dc5146efbacbcf6071 1612 devjam-science-kde-servicemenus_1.1.2.tar.xz
+ a5458333117feaf9ec52e03cc314aac7a9059ecfeb3e19cd29fee8748701de96 845 devjam-science-kde-servicemenus_1.2.0.dsc
+ fc51cd4989d261fea72a864d2dde32dab45b2e7dcecd7f0f9bea07cfa9ea4ec4 1880 devjam-science-kde-servicemenus_1.2.0.tar.xz
 Checksums-Sha512:
- ab43a8be7443471d2096b002088d41d73fcfccd8fe63fa665696f4d0b7677769528e8a95d96f3044af401d8091737c840cca4a30964c370d70dc6c6d791b1178 845 devjam-science-kde-servicemenus_1.1.2.dsc
- 86662cd771febb5a2449e0567d65268374e1916be7f25ecaca1491745c6b6608afd01c53c2a02bdb8d6a1526b1e9c5429f98aa477d46d0f9c7de26f870545a36 1612 devjam-science-kde-servicemenus_1.1.2.tar.xz
+ 02ab543ed78273c2221ccdff05742539d9a0783294ca80e2dee34d0036edc72c63916afca23c4e7061ecce9ac0f54b41bee9fcd336082594adb4b0935a412bfb 845 devjam-science-kde-servicemenus_1.2.0.dsc
+ 51dc8936b6c87235617c76e8342f773da4fe1b1dd2c734bcd114ead9f7fe50c9395fef3c5d5b128c5cca83b6acc4e4a521cf70528b6e9be9675d6d4d04af36ce 1880 devjam-science-kde-servicemenus_1.2.0.tar.xz
+
+Package: devjam-science-thunar-actions
+Format: 3.0 (native)
+Binary: devjam-science-thunar-actions
+Architecture: all
+Version: 1.0.0
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Standards-Version: 4.7.4
+Build-Depends: debhelper-compat (= 13)
+Vcs-Browser: https://github.com/dev-jam/debian-packages/tree/main/devjam-science-thunar-actions
+Vcs-Git: https://github.com/dev-jam/debian-packages.git -b main [devjam-science-thunar-actions]
+Directory: pool/science
+Package-List:
+ devjam-science-thunar-actions deb xfce optional arch=all
+Files:
+ 944d998343b04b593456037bee77f16e 830 devjam-science-thunar-actions_1.0.0.dsc
+ b703bde033af12b40f52155d1213c1d4 1760 devjam-science-thunar-actions_1.0.0.tar.xz
+Checksums-Sha1:
+ 36eaf7e445e954fb487750fd64b11cf2171af090 830 devjam-science-thunar-actions_1.0.0.dsc
+ a734c8ed1e731eed9743bb405fbe12016da7d0ce 1760 devjam-science-thunar-actions_1.0.0.tar.xz
+Checksums-Sha256:
+ 124a3a175e784d5b39b5cba65cd35847bf5f3e8e7201cf8c2e118a3fc3632490 830 devjam-science-thunar-actions_1.0.0.dsc
+ 7df9376f1b9a98b026698e84fe05125f14b6a0080fd07b73311d46588f76a172 1760 devjam-science-thunar-actions_1.0.0.tar.xz
+Checksums-Sha512:
+ 3bb2d8dcee03eab1da46cc09421684727f9fb3640ba3d8b43cf9871cf548d760fad2c6e5ab4307641684f20a817422372fbde54230452f0c48a2a4af7097463b 830 devjam-science-thunar-actions_1.0.0.dsc
+ 7b1d9484edc75e3c8c1018af72dd602d2682cf90ce35e1f4204f113e0789b7335f96353c3e3c06b67bca8335d12156c85958743861c305b5781fa2e1b4517ba2 1760 devjam-science-thunar-actions_1.0.0.tar.xz
 
 Package: devjam-science-titta-demo
 Format: 3.0 (quilt)

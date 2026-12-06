@@ -200,6 +200,9 @@ usr/lib/x86_64-linux-gnu/libjpeg.so.8			    libs/libjpeg8
 usr/lib/x86_64-linux-gnu/libjpeg.so.8.4.0		    libs/libjpeg8
 usr/sbin/ptb-update					    science/devjam-science-tools
 usr/sbin/switch-rtirq					    science/devjam-science-experiment-mode
+usr/share/Thunar-custom-actions/uca.d/0600_-_Run_Matlab_in_the_background.xml xfce/devjam-science-thunar-actions
+usr/share/Thunar-custom-actions/uca.d/0601_-_Run_Matlab_Experiment.xml xfce/devjam-science-thunar-actions
+usr/share/Thunar-custom-actions/uca.d/0602_-_EDF2ASC.xml    xfce/devjam-science-thunar-actions
 usr/share/applications/devjam-science-titta-demo.desktop    science/devjam-science-titta-demo
 usr/share/applications/matlab-edit.desktop		    science/devjam-science-tools-matlab
 usr/share/applications/matlab-ptb-edit.desktop		    science/devjam-science-tools-matlab
@@ -229,6 +232,8 @@ usr/share/doc/devjam-science-opensesame-psychopy-dev/changelog.Debian.gz science
 usr/share/doc/devjam-science-opensesame-psychopy-dev/copyright science/devjam-science-opensesame-psychopy-dev
 usr/share/doc/devjam-science-opensesame-psychopy/changelog.Debian.gz science/devjam-science-opensesame-psychopy
 usr/share/doc/devjam-science-opensesame-psychopy/copyright  science/devjam-science-opensesame-psychopy
+usr/share/doc/devjam-science-thunar-actions/changelog.gz    xfce/devjam-science-thunar-actions
+usr/share/doc/devjam-science-thunar-actions/copyright	    xfce/devjam-science-thunar-actions
 usr/share/doc/devjam-science-titta-demo/changelog.Debian.gz science/devjam-science-titta-demo
 usr/share/doc/devjam-science-titta-demo/copyright	    science/devjam-science-titta-demo
 usr/share/doc/devjam-science-tools-matlab/changelog.gz	    science/devjam-science-tools-matlab
@@ -393,6 +398,7 @@ usr/share/icons/psychopy.png				    science/devjam-science-tools
 usr/share/icons/psychopy_studio.png			    science/devjam-science-tools
 usr/share/icons/sigmund-analyst.png			    science/devjam-science-tools
 usr/share/keyrings/neurodebian-archive-keyring.gpg	    science/neurodebian-archive-keyring
+usr/share/kio/servicemenus/edf2asc.desktop		    kde/devjam-science-kde-servicemenus
 usr/share/kio/servicemenus/make-osexp.desktop		    kde/devjam-science-kde-servicemenus
 usr/share/kio/servicemenus/matlab-background.desktop	    science/devjam-science-tools-matlab
 usr/share/kio/servicemenus/matlab-experiment-terminal.desktop science/devjam-science-tools-matlab

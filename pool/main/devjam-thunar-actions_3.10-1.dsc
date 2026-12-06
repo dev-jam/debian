@@ -2,7 +2,7 @@ Format: 3.0 (quilt)
 Source: devjam-thunar-actions
 Binary: devjam-thunar-actions
 Architecture: all
-Version: 3.9-1
+Version: 3.10-1
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
 Homepage: https://github.com/dev-jam/thunar-actions
 Standards-Version: 4.7.4
@@ -12,11 +12,11 @@ Build-Depends: debhelper-compat (= 13), desktop-file-utils <!nocheck>, libxml2-u
 Package-List:
  devjam-thunar-actions deb xfce optional arch=all
 Checksums-Sha1:
- dffcc0ff8b7db002d094f46ab203eddba1975940 23066 devjam-thunar-actions_3.9.orig.tar.gz
- 172960d3e39ab4579464b7d02b84e2b974d4c18d 2412 devjam-thunar-actions_3.9-1.debian.tar.xz
+ 80207cd7296ef02d31fecdfe4979ba4078c6aeb3 22823 devjam-thunar-actions_3.10.orig.tar.gz
+ c70ccbc8aa4cfb738f6e77bf3560ff797077c674 2604 devjam-thunar-actions_3.10-1.debian.tar.xz
 Checksums-Sha256:
- 3b514f8a7d8a6f3224293867340e960ffc58515a1ee9eecf6b38735de65e9f0c 23066 devjam-thunar-actions_3.9.orig.tar.gz
- 3b0cc078b96e6c2ae2a14eeb891c608eb0182529b4166cd4acc5e588eb4f0f0b 2412 devjam-thunar-actions_3.9-1.debian.tar.xz
+ 0b2ed6e15c591a6ca0f05ec3d8abe775e026982eaf8bfb409939fb2158d2060a 22823 devjam-thunar-actions_3.10.orig.tar.gz
+ 31b995cb8b11c267c69a0116e9c4f1718dc00d17728ba34ac25a2243cb007e48 2604 devjam-thunar-actions_3.10-1.debian.tar.xz
 Files:
- 9a4e5e4d24d27ccd3952f2f9a870cd73 23066 devjam-thunar-actions_3.9.orig.tar.gz
- 2755a90132b1c8a5ed4452566e0047ba 2412 devjam-thunar-actions_3.9-1.debian.tar.xz
+ e15a8bd4f35fd893e24236e711fb2e5b 22823 devjam-thunar-actions_3.10.orig.tar.gz
+ c9f09a677186134ff48ec86f29c50e76 2604 devjam-thunar-actions_3.10-1.debian.tar.xz

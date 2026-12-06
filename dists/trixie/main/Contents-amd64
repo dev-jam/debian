@@ -1535,9 +1535,6 @@ usr/share/Thunar-custom-actions/uca.d/0403_-_Convert_video_files_to_MP4.xml xfce
 usr/share/Thunar-custom-actions/uca.d/0405_-_Convert_video_files_to_MP4_lossy.xml xfce/devjam-thunar-actions
 usr/share/Thunar-custom-actions/uca.d/0406_-_Convert_video_files_to_AVI_lossy.xml xfce/devjam-thunar-actions
 usr/share/Thunar-custom-actions/uca.d/0408_-_Convert_VIDEO-TS_to_iso.xml xfce/devjam-thunar-actions
-usr/share/Thunar-custom-actions/uca.d/0600_-_Run_Matlab_in_the_background.xml xfce/devjam-thunar-actions
-usr/share/Thunar-custom-actions/uca.d/0601_-_Run_Matlab_Experiment.xml xfce/devjam-thunar-actions
-usr/share/Thunar-custom-actions/uca.d/0602_-_EDF2ASC.xml    xfce/devjam-thunar-actions
 usr/share/Thunar-custom-actions/uca.d/0700_-_tar_to_zstd.xml xfce/devjam-thunar-actions
 usr/share/Thunar-custom-actions/uca.d/0701_-_tar_to_gzip.xml xfce/devjam-thunar-actions
 usr/share/Thunar-custom-actions/uca.d/0702_-_tar_to_lz4.xml xfce/devjam-thunar-actions
@@ -1923,7 +1920,6 @@ usr/share/kio/servicemenus/convert-video.desktop	    kde/devjam-kde-servicemenus
 usr/share/kio/servicemenus/csv2tsv.desktop		    kde/devjam-kde-servicemenus
 usr/share/kio/servicemenus/diffoscope-compare.desktop	    kde/devjam-kde-servicemenus
 usr/share/kio/servicemenus/disk-usage.desktop		    kde/devjam-kde-servicemenus
-usr/share/kio/servicemenus/edf2asc.desktop		    kde/devjam-kde-servicemenus
 usr/share/kio/servicemenus/evtx2xml.desktop		    kde/devjam-kde-servicemenus
 usr/share/kio/servicemenus/find-files-kfind.desktop	    kde/devjam-kde-servicemenus
 usr/share/kio/servicemenus/identify-image.desktop	    kde/devjam-kde-servicemenus
