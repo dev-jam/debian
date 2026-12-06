@@ -175,26 +175,28 @@ Description: MATLAB launchers and service menus
 
 Package: devjam-science-tools
 Architecture: all
-Version: 2.8-1
+Version: 2.9-1
 Priority: optional
 Section: science
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
 Depends: inxi, hardinfo2, fastfetch, udev, shared-mime-info, desktop-file-utils, hicolor-icon-theme, curl, ca-certificates, mawk | gawk
 Recommends: sudo
-Suggests: git
-Filename: pool/science/devjam-science-tools_2.8-1_all.deb
-Size: 338464
-MD5sum: 2a24d081e5ac8f5d0e28e567e9fb1b99
-SHA1: 94c29d2bbd31bfe510be3bb20bc0584b109d1363
-SHA256: b2a0bde804130fad9ad7fe555d4d151cc221303a83129f4b6e8aa41ca10138e2
-SHA512: a658b34c8b9e8fb209fcc99d18081bd64d6a4d09fe56102a9b14e33646cdee33deccb1116564bd9a8bb9c7ff62cff490ef2f36c5dd9d67130d895cb36254293f
+Suggests: git, psychtoolbox-3
+Breaks: devjam-tools (<< 3.0-1~)
+Replaces: devjam-tools (<< 3.0-1~)
+Filename: pool/science/devjam-science-tools_2.9-1_all.deb
+Size: 337848
+MD5sum: aeec627b2684e23dba046f521508b2d0
+SHA1: e84a36188c4374d3a76d8ac495edbb709d507b10
+SHA256: 70c32fee81fbf7162792e6c8d3e578f86597b605fb65813a6578d1fd4fa8761b
+SHA512: e51674b7460fbd3a6c674e97d0c8185835f5ab526e440bf85b59ebf9e5dbdf4556518fa88dd1ec618c0c9935b92d39092a189540f7d0cf249206ac4e900ad1c4
 Description: Tools and file types for lab computers
  Tools for lab computers: print-system-information (hardware and
  software report), install-psychopy-opensesame, update-psychopy-installer,
- update-tobii-etm, update-titta-demo (refreshes the payload of
- devjam-science-titta-demo), make-osexp and setup-user-links. It also
- provides MIME types and icons for OpenSesame and PsychoPy experiments,
- udev rules for Teensy boards and a fixed desktop entry for Tobii Pro Eye
+ update-tobii-etm, make-osexp, setup-user-links and ptb-update (installs
+ the udev rules and limits of Psychtoolbox in /etc). It also provides
+ MIME types and icons for OpenSesame and PsychoPy experiments, udev
+ rules for Teensy boards and a fixed desktop entry for Tobii Pro Eye
  Tracker Manager.
 
 Package: devjam-science-wallpapers

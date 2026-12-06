@@ -27,7 +27,6 @@ usr/bin/sigmund-analyst-psychopy-dev-launch		    science/devjam-science-opensesa
 usr/bin/sigmund-analyst-psychopy-launch			    science/devjam-science-opensesame-psychopy
 usr/bin/titta-demo-setup				    science/devjam-science-titta-demo
 usr/bin/update-psychopy-installer			    science/devjam-science-tools
-usr/bin/update-titta-demo				    science/devjam-science-tools
 usr/bin/update-tobii-etm				    science/devjam-science-tools
 usr/bin/usb-affinity					    science/devjam-science-experiment-mode
 usr/include/jerror.h					    libdevel/libjpeg8-dev
@@ -199,6 +198,7 @@ usr/lib/x86_64-linux-gnu/libjpeg.a			    libdevel/libjpeg8-dev
 usr/lib/x86_64-linux-gnu/libjpeg.so			    libdevel/libjpeg8-dev
 usr/lib/x86_64-linux-gnu/libjpeg.so.8			    libs/libjpeg8
 usr/lib/x86_64-linux-gnu/libjpeg.so.8.4.0		    libs/libjpeg8
+usr/sbin/ptb-update					    science/devjam-science-tools
 usr/sbin/switch-rtirq					    science/devjam-science-experiment-mode
 usr/share/applications/devjam-science-titta-demo.desktop    science/devjam-science-titta-demo
 usr/share/applications/matlab-edit.desktop		    science/devjam-science-tools-matlab

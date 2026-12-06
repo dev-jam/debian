@@ -1,3 +1,34 @@
+Package: devjam-alsa-capabilities
+Format: 3.0 (quilt)
+Binary: devjam-alsa-capabilities
+Architecture: all
+Version: 2.2.2-1
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Standards-Version: 4.7.4
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://gitlab.com/sonida/alsa-capabilities
+Vcs-Browser: https://github.com/dev-jam/debian-packages/tree/main/devjam-alsa-capabilities
+Vcs-Git: https://github.com/dev-jam/debian-packages.git -b main [devjam-alsa-capabilities]
+Directory: pool/main
+Package-List:
+ devjam-alsa-capabilities deb sound optional arch=all
+Files:
+ 675aa6a3e29347e69eee863f751f209e 1162 devjam-alsa-capabilities_2.2.2-1.dsc
+ c9af96d14c00defabe5687d12d31ce80 42538 devjam-alsa-capabilities_2.2.2.orig.tar.gz
+ d7fd7fdb69106f574c5b96ba93a35e72 1908 devjam-alsa-capabilities_2.2.2-1.debian.tar.xz
+Checksums-Sha1:
+ a3568875569a7a87b561f80e4cf94a0faa0bca81 1162 devjam-alsa-capabilities_2.2.2-1.dsc
+ af1c062f8861065c7429c3bc0b424dde208078f7 42538 devjam-alsa-capabilities_2.2.2.orig.tar.gz
+ dd6bc461b085214438b8e1dd1717c5e65503d0a2 1908 devjam-alsa-capabilities_2.2.2-1.debian.tar.xz
+Checksums-Sha256:
+ 35e46de295f69e58ee8443cbec08a764c971f58847aefaba495df2cd2d6cc355 1162 devjam-alsa-capabilities_2.2.2-1.dsc
+ 398869cf88bcf394c084d6150b5116638e8a4c7517b5426e3433fcb0a8822813 42538 devjam-alsa-capabilities_2.2.2.orig.tar.gz
+ 1baacce19a50a6325974ab95edea8706e066e226b495ccd55d7c139f2a70eba5 1908 devjam-alsa-capabilities_2.2.2-1.debian.tar.xz
+Checksums-Sha512:
+ eaa8c1a58a477ba7243d9a9e569052a35f480f4350d4ef3eaa4a8be2c8a398097f4cd55cd4c47b31e5ee9597ba0527224410bb12b39eafc3df7666629b184483 1162 devjam-alsa-capabilities_2.2.2-1.dsc
+ 2f9445538d79a870c067cb3a1498e5b3defae61b662cec1a22f2f87e7a5b1b7d7fb30ffde8f4c8ad5421d494017f9febb5af948b7b5051dad9ea951c79b8d427 42538 devjam-alsa-capabilities_2.2.2.orig.tar.gz
+ 93e0ffd3f97cc65a79d98cb4247c6aabb99227b261a28e42c900dfb12b0d4a529823927e9c3c8164926a15c3d5c87b3d01b046c3e144f419e0b379b3699978ed 1908 devjam-alsa-capabilities_2.2.2-1.debian.tar.xz
+
 Package: devjam-conky-system-monitor
 Format: 3.0 (quilt)
 Binary: devjam-conky-system-monitor
@@ -173,6 +204,68 @@ Checksums-Sha512:
  d35aa757cd22724de59e7cedb015f1d51464a39cb5a5b24126c32348758f32a9791bba653341e82ca39b3d406f1171969565bdc1d6b3a572bde71c050b3dbee0 1209 devjam-s-benchmark_2021.01.08+git27fa2b2-1.dsc
  4e64fec18d689a0640d657f37231bee346ec5bd9dc1b544cbb4133fa40be1be10190381385036397029a13fa40122f8c05e2dd1ab00589dc12b722a30ea1e7ab 24652788 devjam-s-benchmark_2021.01.08+git27fa2b2.orig.tar.xz
  5120ce3724904f19e3067f0994b9ba768e0039e07a97ba6a8d14bf1a556500a423056fe5193a000681153cd53bfee82d92c3fba4751f23e451ac110b187865e2 2872 devjam-s-benchmark_2021.01.08+git27fa2b2-1.debian.tar.xz
+
+Package: devjam-smt-manager
+Format: 3.0 (quilt)
+Binary: devjam-smt-manager
+Architecture: all
+Version: 2026.07.31+git6d40919-1
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Standards-Version: 4.7.4
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/damentz/smt-manager
+Vcs-Browser: https://github.com/dev-jam/debian-packages/tree/main/devjam-smt-manager
+Vcs-Git: https://github.com/dev-jam/debian-packages.git -b main [devjam-smt-manager]
+Directory: pool/main
+Package-List:
+ devjam-smt-manager deb admin optional arch=all
+Files:
+ 9f8953b1d5c8635aedf87bb83726aa7a 1200 devjam-smt-manager_2026.07.31+git6d40919-1.dsc
+ 247b28b9090b3c12e01c43e1b0e0ef6c 9232 devjam-smt-manager_2026.07.31+git6d40919.orig.tar.xz
+ ebe687d06de4060094cf676ccbda3c3e 2196 devjam-smt-manager_2026.07.31+git6d40919-1.debian.tar.xz
+Checksums-Sha1:
+ ece8591b4203abe08d4ac73967faa59e5108f50b 1200 devjam-smt-manager_2026.07.31+git6d40919-1.dsc
+ 16b9e29145dd46b3419035b956143c3ace125ede 9232 devjam-smt-manager_2026.07.31+git6d40919.orig.tar.xz
+ e166c50e6f783ee8864fe4d493dca110ea51019e 2196 devjam-smt-manager_2026.07.31+git6d40919-1.debian.tar.xz
+Checksums-Sha256:
+ 60a9052ad21247ddba8aba9c8397e3b4d9e07d2b7873ff8556080983eb217692 1200 devjam-smt-manager_2026.07.31+git6d40919-1.dsc
+ c002cc12faf38615f82f5df5b7f53ceb84ff0972a75a7a109623784533c24605 9232 devjam-smt-manager_2026.07.31+git6d40919.orig.tar.xz
+ b0919fa7197597b15dd675febf380aa783cfb2fec01b84c5fd7a777011eaa8f9 2196 devjam-smt-manager_2026.07.31+git6d40919-1.debian.tar.xz
+Checksums-Sha512:
+ 5f2327d934242cc2f1ae2f8a47f502ed9996e8232960ab20f9c22dd0703f383ea63dbb78fab410bb9a51b79a26a0fbbbada75a9adf3808c9fe8a906881bd987f 1200 devjam-smt-manager_2026.07.31+git6d40919-1.dsc
+ 900f8d6b45fcbfe28b7dd455a85eabc3692b91759659eaace9b4e935e185cf07db20f1415d6a8283057d146953c9034a9d8bec9d577c3bf963bfcf7d1389fedc 9232 devjam-smt-manager_2026.07.31+git6d40919.orig.tar.xz
+ 502ba5f2378acea15c8c01532bb67fcd2b08ecdfd78e66c203ed7fd23f39a2f336ac02485826c1806db908e2905085c743edef8dc7ea7d9b3793bc4ec969aa04 2196 devjam-smt-manager_2026.07.31+git6d40919-1.debian.tar.xz
+
+Package: devjam-tools
+Format: 3.0 (quilt)
+Binary: devjam-tools
+Architecture: all
+Version: 3.0-1
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Standards-Version: 4.7.4
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/dev-jam/devjam-tools
+Vcs-Browser: https://github.com/dev-jam/debian-packages/tree/main/devjam-tools
+Vcs-Git: https://github.com/dev-jam/debian-packages.git -b main [devjam-tools]
+Directory: pool/main
+Package-List:
+ devjam-tools deb utils optional arch=all
+Files:
+ b685e8f1447eb386fa2a6c6b25003f30 1012 devjam-tools_3.0-1.dsc
+ e5a5cb2d9c52aa7a838e18e6acb36c6b 30054 devjam-tools_3.0.orig.tar.gz
+ 69d9af97cabb520ec8fbe375ab44c089 2668 devjam-tools_3.0-1.debian.tar.xz
+Checksums-Sha1:
+ ae532a3fdd7dc5a45f3edecab6b5bbfb8b3e9820 1012 devjam-tools_3.0-1.dsc
+ 6079de5bf746418662756e429c06c40c1e0540bb 30054 devjam-tools_3.0.orig.tar.gz
+ 2cc6bf3b27e10257959d24e99e13bbc9fe43ed61 2668 devjam-tools_3.0-1.debian.tar.xz
+Checksums-Sha256:
+ 42d923b3c6f458ded52ed80b91713f8785adf3d2c4c7b11393b72e87a579c607 1012 devjam-tools_3.0-1.dsc
+ daa38427b770c1f57b1710e92eae6e990dee0df2fe6311fd36207c10ddbaf41e 30054 devjam-tools_3.0.orig.tar.gz
+ 054cd5666af2b2c22b114a8c0a9a8b96e9b08c26a416628ee3841ea499bf40c6 2668 devjam-tools_3.0-1.debian.tar.xz
+Checksums-Sha512:
+ 418f69784dbad983802dd9ed1a4b3c3d830939b991e75404d384c5ed01c148a135881cb1899a9088b4fb67e6cb8925425bf779691569feb0d0efe8f7caab98d3 1012 devjam-tools_3.0-1.dsc
+ 48e006462b89dcaae50649b279844da5bf25add4bbfcdce1d8cce85c8b2505d583a7a57e696cec8266d8feb3f0964753bdb698d66fb7ee03c895852be4ab261f 30054 devjam-tools_3.0.orig.tar.gz
+ 6ccf2ee77bc8fffb3d9b8f2c6556822e17342fbd29a8e571e96a9c31278c0c58bbb51fc8ed0f47128d5b3432871a9cdf77bbd6fbc2ecb5a17dbdc658f2f50406 2668 devjam-tools_3.0-1.debian.tar.xz
 
 Package: devjam-wallpapers
 Format: 3.0 (native)
