@@ -221,8 +221,6 @@ usr/share/applications/sigmund-analyst-psychopy.desktop	    science/devjam-scien
 usr/share/applications/tobiiproeyetrackermanager.desktop    science/devjam-science-tools
 usr/share/devjam/rtirq/experiment_mode.conf		    science/devjam-science-experiment-mode
 usr/share/doc-base/python-sounddevice-doc.python-sounddevice doc/python-sounddevice-doc
-usr/share/doc/devjam-science-experiment-mode-rtirq/changelog.gz oldlibs/devjam-science-experiment-mode-rtirq
-usr/share/doc/devjam-science-experiment-mode-rtirq/copyright oldlibs/devjam-science-experiment-mode-rtirq
 usr/share/doc/devjam-science-experiment-mode/README.md	    science/devjam-science-experiment-mode
 usr/share/doc/devjam-science-experiment-mode/changelog.gz   science/devjam-science-experiment-mode
 usr/share/doc/devjam-science-experiment-mode/copyright	    science/devjam-science-experiment-mode

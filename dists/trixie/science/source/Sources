@@ -1,29 +1,3 @@
-Package: devjam-science-experiment-mode-rtirq
-Format: 3.0 (native)
-Binary: devjam-science-experiment-mode-rtirq
-Architecture: all
-Version: 1.47.3
-Maintainer: Bob Rosbag <debian@bobrosbag.nl>
-Standards-Version: 4.7.4
-Build-Depends: debhelper-compat (= 13)
-Vcs-Browser: https://github.com/dev-jam/debian-packages/tree/main/devjam-science-experiment-mode-rtirq
-Vcs-Git: https://github.com/dev-jam/debian-packages.git -b main [devjam-science-experiment-mode-rtirq]
-Directory: pool/science
-Package-List:
- devjam-science-experiment-mode-rtirq deb oldlibs optional arch=all
-Files:
- 3957c66d4b413a7cb65b891cf3a4791c 893 devjam-science-experiment-mode-rtirq_1.47.3.dsc
- 4f7b216bd2cb08c63565533cf999a463 1520 devjam-science-experiment-mode-rtirq_1.47.3.tar.xz
-Checksums-Sha1:
- 63fbeb479672bfdacee4b32afe30576459887755 893 devjam-science-experiment-mode-rtirq_1.47.3.dsc
- 16c4e2dd71225b764ec7282595f843c5632fa17a 1520 devjam-science-experiment-mode-rtirq_1.47.3.tar.xz
-Checksums-Sha256:
- 391c749e129606d935e65bba9369c6df35cfb1e9d88d7edee78d9353f857ba15 893 devjam-science-experiment-mode-rtirq_1.47.3.dsc
- a333578e96254e44e6fcc28c2c514eb67d2687769202c65bd5206481b092d035 1520 devjam-science-experiment-mode-rtirq_1.47.3.tar.xz
-Checksums-Sha512:
- 3b9f4e007f60276ab200e03547083cc5622699d6beffa09a94c0617fa6fb4723f05a83a4d6f4ea3953a288447325ce503f3bbe07f43064f3120dab7198fe9c44 893 devjam-science-experiment-mode-rtirq_1.47.3.dsc
- 7f462b8bd7699ca7f8c1fc183f5c4362b2f9e3e8d21805345522504e470631fed31de86153116f8fa1af8707c78d0fcb95478834d935f1324feaae81791179c4 1520 devjam-science-experiment-mode-rtirq_1.47.3.tar.xz
-
 Package: devjam-science-experiment-mode
 Format: 3.0 (native)
 Binary: devjam-science-experiment-mode

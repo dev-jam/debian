@@ -211,7 +211,7 @@ Description: Read access to Intel RAPL energy counters
 
 Package: devjam-debian-tools
 Architecture: all
-Version: 1.2.0
+Version: 1.3.0
 Priority: optional
 Section: devel
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
@@ -220,12 +220,12 @@ Depends: curl, jq, ca-certificates, python3:any, mawk | gawk
 Recommends: sudo, gh, git, debian-keyring, devscripts, lintian, equivs, live-build, perl, dkms, debsecan
 Breaks: devjam-tools (<< 3.0-1~)
 Replaces: devjam-tools (<< 3.0-1~)
-Filename: pool/main/devjam-debian-tools_1.2.0_all.deb
-Size: 32508
-MD5sum: 4963b75cd0c207acd98bf54d1d20d6a4
-SHA1: 22f613e47f26636f446b312c79e33a8d923d845c
-SHA256: e9854afdb35a9fe269ef548f2a92782945c0e8dcce8f163c6d6b28fa69ed8e63
-SHA512: 16c285099827562b38a742255f24167ab2b9c18a34103c1369eabad412e5f0412f48a523ba4b3becedf87712ded7ad43dc98f1501afe0e8cd5c8fd3bfe97e57f
+Filename: pool/main/devjam-debian-tools_1.3.0_all.deb
+Size: 32888
+MD5sum: 7bc113595d1acad9b674681a5b9869ef
+SHA1: 20b65075ae71d5db2ab8ca920a1fa83a9edc0f8f
+SHA256: 8f7ce29d46017652ad1d3fadf9ff5ffe434cb0996f0b9aa22041920f7e9e74be
+SHA512: 4f61ec8239560a91b31ce9a4ee4020322859c0aff19dea7cedb7dc6ea7738278eb9707dcf6e65131a3b3fc8587b292c398f8b1bdf678a074cc74562149532e4d
 Description: Scripts for Debian package builds, apt repositories and live images
  Debian-specific command line tools by devjam, split off from devjam-tools:
   - package builds: build-deb-package, check-versions, bpo-build,
@@ -1453,19 +1453,19 @@ Description: Linux audio performance analyzer
 
 Package: rtirq
 Architecture: all
-Version: 20240905-48.1+devjam1
+Version: 20240905-48.1+devjam2
 Priority: optional
 Section: misc
 Maintainer: Rui Nuno Capela <rncbc@rncbc.org>
 Installed-Size: 49
 Breaks: rtirq-init
 Replaces: rtirq-init
-Filename: pool/main/rtirq_20240905-48.1+devjam1_all.deb
-Size: 15940
-MD5sum: 1648f1a309992b5af59a48769228b12d
-SHA1: 8001991403929a2cdda26373f064808c28a858b5
-SHA256: 359b2c8f3c44ca7b7f3b651c6d0aa993961bfcc6fc7b29a4566706aa1cfdb943
-SHA512: 4a134e35b95cd1f2700c53893f62be55ecba79366bf5ddc96a351993aac874b1185a0d717af0eb141116af6b0693c33409c43091824d57fb3630604688f7a1a6
+Filename: pool/main/rtirq_20240905-48.1+devjam2_all.deb
+Size: 16260
+MD5sum: 03d8bd9145273f04a4931659c154f7c2
+SHA1: 48ab2b23b78ad42ec658442f5f7fd4229aad41d9
+SHA256: 41a6c3d534c99cf1187a7acceb67670f1b194691556e269a83795aa9f56f5f3d
+SHA512: 49a10a729293ce1603a25adbb29f83ab1754db009020566bea5234a797496833cb3e6fb9e2f2c1a6b3c728db45d51d25902e9c3b6cb9d8794552c422a819b162
 Homepage: https://www.rncbc.org/archive/#rtirq
 Description: Realtime IRQ thread system tunning
  Startup scripts for tunning the realtime scheduling policy and priority

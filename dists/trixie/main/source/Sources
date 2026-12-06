@@ -194,7 +194,7 @@ Package: devjam-debian-tools
 Format: 3.0 (native)
 Binary: devjam-debian-tools
 Architecture: all
-Version: 1.2.0
+Version: 1.3.0
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
 Standards-Version: 4.7.4
 Build-Depends: debhelper-compat (= 13)
@@ -204,17 +204,17 @@ Directory: pool/main
 Package-List:
  devjam-debian-tools deb devel optional arch=all
 Files:
- 826738e2bd16f37797e0476c44fc0cfe 754 devjam-debian-tools_1.2.0.dsc
- 3b9bbed947f0223e4d46784d00d44dce 31160 devjam-debian-tools_1.2.0.tar.xz
+ e570bcc1a61fe541f1393909c0323bfe 754 devjam-debian-tools_1.3.0.dsc
+ a316614e6d3488f1ea2f05da3351225a 31456 devjam-debian-tools_1.3.0.tar.xz
 Checksums-Sha1:
- ce183b76219df34b93cb8c79fae6d4a13c50be92 754 devjam-debian-tools_1.2.0.dsc
- 946ff7c2d3545eb3f5f5f7df9359e27b26d3d75e 31160 devjam-debian-tools_1.2.0.tar.xz
+ c322eeb3eaf238643653cceb5a60d4cfcd078cfb 754 devjam-debian-tools_1.3.0.dsc
+ 3c8ce413ccdb41e28f90889227dad97e069ab4b2 31456 devjam-debian-tools_1.3.0.tar.xz
 Checksums-Sha256:
- 06d8a2f3abed70c5f26f662848058d4b12628f687a32d02023fc7334fb43e9e3 754 devjam-debian-tools_1.2.0.dsc
- 503a9ae0ebb9e8ed4a2ed16ada6672027965c7af53b55b2c388b692bc48252fe 31160 devjam-debian-tools_1.2.0.tar.xz
+ 8c8b2169531565acca1cc04882ceee641314f425f2fb04e05d7b7300346a6275 754 devjam-debian-tools_1.3.0.dsc
+ 5ee1f50709226c9a093f862ab6b9c49dd72085ae9cac58f16cd21e1f94c8dde9 31456 devjam-debian-tools_1.3.0.tar.xz
 Checksums-Sha512:
- ff6a4f28a2fd6a39586f9765b69420911acc9fc6381e3cd4e7e4d958308c60593ddfc77c2602f7dc72256385f84981502100b13657f33d435d2c0c2a378cdfb1 754 devjam-debian-tools_1.2.0.dsc
- dcf4567a5d984208cc6b5aaf8574af9c8895ca13a1305535f45e36a771676e49b61836d9f573da83f4461fe95c8886ac2cb24d09e6cd115bd1dd3b15d4037f56 31160 devjam-debian-tools_1.2.0.tar.xz
+ a1af63560c78b1e0702d85cd8d258114fbef7f25f1e7fa05768f93494d4ecc677a62657624ef8de98b84043ce998d4fd7a1307ad7307f1e323606064f7608ead 754 devjam-debian-tools_1.3.0.dsc
+ ab3fe4c875aed5573da5eacac8d858d3f674b6e0420778ab98c8657901cfd2b4efea0eadb556c9afed9c90ff350f400ffdba5ed1f9f4575dc179f49e5baa50f8 31456 devjam-debian-tools_1.3.0.tar.xz
 
 Package: devjam-desktop-kernel-hardening
 Format: 3.0 (native)
