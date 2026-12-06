@@ -1,0 +1,582 @@
+Package: audacity
+Format: 3.0 (quilt)
+Binary: audacity, audacity-data
+Architecture: any all
+Version: 3.7.8+dfsg-1~bpo13+2
+Maintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>
+Uploaders: Free Ekanayaka <freee@debian.org>, Benjamin Drung <bdrung@debian.org>, David Henningsson <diwic@ubuntu.com>, Jaromír Mikeš <mira.mikes@seznam.cz>, Dennis Braun <snd@debian.org>
+Standards-Version: 4.7.4
+Build-Depends: cmake (>= 3.15), debhelper-compat (= 14), gettext, libasound2-dev [linux-any], libavcodec-dev, libavformat-dev, libavutil-dev, libexpat1-dev, libexpat1-dev:native, libflac++-dev, libgtk-3-dev, libgtk-3-dev:native, libid3tag0-dev, libjack-dev | libjack-jackd2-dev, liblilv-dev, libmp3lame-dev (>= 3.100-5~), libmp3lame-dev:native, libmpg123-dev, libogg-dev, libopusfile-dev, libportmidi-dev, libportmidi-dev:native, libportsmf-dev, libsbsms-dev (>= 2.2.0~), libsndfile1-dev, libsndfile1-dev:native, libsoundtouch-dev, libsoxr-dev, libsoxr-dev:native, libsqlite3-dev, libsqlite3-dev:native, libsratom-dev, libsuil-dev, libtwolame-dev, libvorbis-dev, libvst3sdk-dev, libwavpack-dev (>= 5.2.0), libwxgtk3.2-dev, libwxgtk3.2-dev:native, lv2-dev, portaudio19-dev, portaudio19-dev:native, rapidjson-dev, uuid-dev, uuid-dev:native, vamp-plugin-sdk, zlib1g-dev, zlib1g-dev:native
+Homepage: https://www.audacityteam.org/
+Vcs-Browser: https://salsa.debian.org/multimedia-team/audacity
+Vcs-Git: https://salsa.debian.org/multimedia-team/audacity.git
+Directory: pool/tools
+Package-List:
+ audacity deb sound optional arch=any
+ audacity-data deb sound optional arch=all
+Files:
+ 17007c764324c998274557ed57b3e50b 2160 audacity_3.7.8+dfsg-1~bpo13+2.dsc
+ bdb78f273d365deba7d1b7776a87e4f6 45171704 audacity_3.7.8+dfsg.orig.tar.xz
+ 17610d973df5be0cb35b953336e336d1 30872 audacity_3.7.8+dfsg-1~bpo13+2.debian.tar.xz
+Checksums-Sha1:
+ ee8d30010e689b370fbdf66f966295be30e259fa 2160 audacity_3.7.8+dfsg-1~bpo13+2.dsc
+ 5c069b4fa1fe79b5b43446e016b682a32bdef823 45171704 audacity_3.7.8+dfsg.orig.tar.xz
+ 179bfa7a2f6b7ef2273f4b9b3e1ad11a658d28ac 30872 audacity_3.7.8+dfsg-1~bpo13+2.debian.tar.xz
+Checksums-Sha256:
+ 7583597dbbd816e41c2f5940200d9ba1ae70bf380a49641ab7bcafe0bd1803fc 2160 audacity_3.7.8+dfsg-1~bpo13+2.dsc
+ 53df136a82f5258cda28b3da4557598b98bae043dc82d7e4af3d8fb8bfe138d2 45171704 audacity_3.7.8+dfsg.orig.tar.xz
+ 26d633f8b9766ceb89cb261cb3234fa7db8c37e1d78c0da91633dec9a998dae9 30872 audacity_3.7.8+dfsg-1~bpo13+2.debian.tar.xz
+Checksums-Sha512:
+ d44dbb4be26b23837f5fc4397797d37f658fcb125e96b5ec1171d47a4b33df758bd8595154a9c6cec5eab6baa536b1c22bd18d8ac695f42e6134f7bc53f04367 2160 audacity_3.7.8+dfsg-1~bpo13+2.dsc
+ 9490fd537a4e91c2b63c836d565f5446adf224b458fc196f109194e17b0fb9de34e73910482f3532931c2c3f10061917a7f2978c97b196c32cedc3fb417e0ae8 45171704 audacity_3.7.8+dfsg.orig.tar.xz
+ c9f3990c2de616c1c29808adfb1b5703c39249eee8c92089d3ccca14248c63617356cdab00a001d9a942da6ef5a75518426075dfb699c828801464c6324393db 30872 audacity_3.7.8+dfsg-1~bpo13+2.debian.tar.xz
+
+Package: bleachbit
+Format: 3.0 (quilt)
+Binary: bleachbit
+Architecture: all
+Version: 6.0.6-1~bpo13+1
+Maintainer: Debian Python Team <team+python@tracker.debian.org>
+Uploaders: Fabio Fantoni <fantonifabio@tiscali.it>
+Standards-Version: 4.7.4
+Build-Depends: debhelper-compat (= 13), desktop-file-utils, dh-sequence-python3, gettext, python3-all, python3-psutil <!nocheck>, python3-pytest <!nocheck>, python3-requests <!nocheck>, python3-setuptools, python3-urllib3 <!nocheck>
+Testsuite: autopkgtest
+Testsuite-Triggers: binutils, python3-pytest, xauth, xvfb
+Homepage: https://www.bleachbit.org/
+Vcs-Browser: https://salsa.debian.org/python-team/packages/bleachbit
+Vcs-Git: https://salsa.debian.org/python-team/packages/bleachbit.git
+Directory: pool/tools
+Package-List:
+ bleachbit deb admin optional arch=all
+Files:
+ 3e44ea403ee8188b86220dbf2bc03379 1602 bleachbit_6.0.6-1~bpo13+1.dsc
+ 8dc8e4e3c7d447ac66a382d48324780e 2492659 bleachbit_6.0.6.orig.tar.gz
+ bbb7a61355f7c3926b9d573c62e839d3 659 bleachbit_6.0.6.orig.tar.gz.asc
+ ada42e5f5c21a3e233f9515fd25c4fa1 18076 bleachbit_6.0.6-1~bpo13+1.debian.tar.xz
+Checksums-Sha1:
+ 4922702d1eb668c8d368b86903e84ee9bf29e3dc 1602 bleachbit_6.0.6-1~bpo13+1.dsc
+ cbfd012bda83682d356a4672a1807e0daa7f82a6 2492659 bleachbit_6.0.6.orig.tar.gz
+ dd694770c5f14a098a6074988e4fefc60138d160 659 bleachbit_6.0.6.orig.tar.gz.asc
+ e7652cf39201d42f79f8f0e5d5ab9e6dafac6716 18076 bleachbit_6.0.6-1~bpo13+1.debian.tar.xz
+Checksums-Sha256:
+ d5af8c037edb94a7f727795b2fa1f187cb4e1cc751a28f4d0dbebe512eea710e 1602 bleachbit_6.0.6-1~bpo13+1.dsc
+ 258d82a8b6b6b86c59526b64524cbe5920d3131d35f20c603cb4969abddcab55 2492659 bleachbit_6.0.6.orig.tar.gz
+ a7f8d4c0b18dda2c5af7cca05578c2384d1d76c092c0fb827dfed261b4efcd6c 659 bleachbit_6.0.6.orig.tar.gz.asc
+ 06d445b0f480ae31c8d89b745e7ec07dceeb8f97711a9ed9549033dea9fe4a0e 18076 bleachbit_6.0.6-1~bpo13+1.debian.tar.xz
+Checksums-Sha512:
+ f2955dbbc12a76581024c51172433835cbd33001d4a4f19dce769922052a781a230f8477d6a0a32367932340b6a4e50f9fb94f1187dda29b737501d3954366d5 1602 bleachbit_6.0.6-1~bpo13+1.dsc
+ 4559d6fa889469a3f8048e98f8c268f4b3f820bd6b707928e304cce7c010d570009eb3ca00de748283516b4cf2f216e0dcfcfe603f087befb2f796f89a021acf 2492659 bleachbit_6.0.6.orig.tar.gz
+ 3910061e518361941ecd2604622a42e9084ed6c865f73f91fdb13c2a0901a36c174c16b8c6c7732df8bd6d7e61075f52dde48f4cbda7b2daf283143c8bfb467b 659 bleachbit_6.0.6.orig.tar.gz.asc
+ 71cdf4373cd9458ba94026fd16b825d3092d7ccc2b07ec7ae14f0931d7dd82ff46e9284e63225f5e77eff75d49d0625e6b40a4549619a39dbdb830c36e80cb77 18076 bleachbit_6.0.6-1~bpo13+1.debian.tar.xz
+
+Package: ccd2iso
+Format: 3.0 (quilt)
+Binary: ccd2iso
+Architecture: any
+Version: 0.3-8~bpo13+2
+Maintainer: Package Salvaging Team <team+salvage@tracker.debian.org>
+Uploaders: Asheesh Laroia <asheesh@asheesh.org>, Andreas Tille <tille@debian.org>
+Standards-Version: 4.7.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://sourceforge.net/projects/ccd2iso/
+Vcs-Browser: https://salsa.debian.org/salvage-team/ccd2iso
+Vcs-Git: https://salsa.debian.org/salvage-team/ccd2iso.git
+Directory: pool/tools
+Package-List:
+ ccd2iso deb otherosfs optional arch=any
+Files:
+ 40e0a37c5290855b2affcc423c32a7b3 1074 ccd2iso_0.3-8~bpo13+2.dsc
+ a7df1c46cb710f2fc8ebd88c2e64ce65 158221 ccd2iso_0.3.orig.tar.gz
+ 8b684ffdeeb2be497b40f0332c2a42f0 3260 ccd2iso_0.3-8~bpo13+2.debian.tar.xz
+Checksums-Sha1:
+ 93b339344ee86db7263adacf2682420bb955c076 1074 ccd2iso_0.3-8~bpo13+2.dsc
+ cbefdc086adf45138d921a4a7c0ff012dd7c9ca7 158221 ccd2iso_0.3.orig.tar.gz
+ 692dbd57b22e872b40371b179516175d74c8e50a 3260 ccd2iso_0.3-8~bpo13+2.debian.tar.xz
+Checksums-Sha256:
+ aace83363e70da0bf56abfdb90a36ac584c8c10d604db22bb2a4ba773d38e375 1074 ccd2iso_0.3-8~bpo13+2.dsc
+ f874b8fe26112db2cdb016d54a9f69cf286387fbd0c8a55882225f78e20700fc 158221 ccd2iso_0.3.orig.tar.gz
+ 556feccd860e0c8051e9fc6896e03da3a4a27278ac944b84c1b05d66772917ff 3260 ccd2iso_0.3-8~bpo13+2.debian.tar.xz
+Checksums-Sha512:
+ 1c60d89ab9216dd6eb66dd43ecaa5c2f46c3d279d788dbe21cb29fd1540a040afae97e8ce9763ae33cc80fd086ae956164e61f53a20687d388382b09be8937e2 1074 ccd2iso_0.3-8~bpo13+2.dsc
+ 40e0e5bd792c851dd0549a08a3a0d7226cc05893316dc9575d4c9131dce758d992081355de569e3e66dca310545bf3a17c1cd6431ab97e790fdbe5b19c09adc1 158221 ccd2iso_0.3.orig.tar.gz
+ 1a75b22f3a317a75aba0fdec61edf0834d4ca00ee05b516a0003b2a2bdd729a7c23e33ebff7940a64fb6cebeb83f8185ade172b22395944924ab3677c800e478 3260 ccd2iso_0.3-8~bpo13+2.debian.tar.xz
+
+Package: digikam
+Format: 3.0 (quilt)
+Binary: digikam-private-libs, digikam, showfoto, digikam-data
+Architecture: amd64 arm64 armhf i386 all
+Version: 4:9.1.0-1~bpo13+2
+Maintainer: Debian KDE Extras Team <pkg-kde-extras@lists.alioth.debian.org>
+Uploaders: Steve M. Robbins <smr@debian.org>
+Standards-Version: 4.7.4
+Build-Depends: debhelper-compat (= 13), appstream, bison, cmake, extra-cmake-modules, flex, gphoto2, help2man, libkf6calendarcore-dev, libkf6contacts-dev, libkf6filemetadata-dev, libkf6iconthemes-dev, libkf6kio-dev, libkf6notifyconfig-dev, libkf6service-dev, libkf6solid-dev, libkf6sonnet-dev, libkf6threadweaver-dev, libkf6windowsystem-dev, libkf6xmlgui-dev, qt6-multimedia-dev, qt6-networkauth-dev, qt6-scxml-dev, qt6-svg-dev, qt6-webengine-dev, libavcodec-dev, libavdevice-dev, libavfilter-dev, libavformat-dev, libavutil-dev, libswresample-dev, libswscale-dev, libboost-graph-dev, libeigen3-dev, libexiv2-dev, libexpat1-dev | libexpat-dev, libheif-dev, libgphoto2-dev, libjpeg-dev, libjxl-dev, libksane-dev, liblcms2-dev, liblensfun-dev, liblqr-1-0-dev, libmagick++-dev, imagemagick-7.q16, libmarble-dev, libopencv-dev (>= 4.10), libpng-dev, libpulse-dev, libtiff-dev, libusb-1.0-0-dev [linux-any], libx265-dev, libxslt1-dev, libxml2-dev, libxv-dev, pkgconf, pkg-kde-tools, portaudio19-dev
+Build-Conflicts: imagemagick-6-common (<< 7.0), libboost1.62-dev (<< 1.62.0+dfsg-4), libgraphicsmagick1-dev
+Homepage: http://www.digikam.org
+Vcs-Browser: https://salsa.debian.org/debian/digikam
+Vcs-Git: https://salsa.debian.org/debian/digikam.git
+Directory: pool/tools
+Package-List:
+ digikam deb graphics optional arch=amd64,arm64,armhf,i386
+ digikam-data deb graphics optional arch=all
+ digikam-private-libs deb libs optional arch=amd64,arm64,armhf,i386
+ showfoto deb graphics optional arch=amd64,arm64,armhf,i386
+Files:
+ 24b3b0f590776174fa0b87f72e505d8d 2361 digikam_9.1.0-1~bpo13+2.dsc
+ 37f020c1aaebd99288ee2d9c586419ac 76237588 digikam_9.1.0.orig.tar.xz
+ 3924088fbed7b13b7994d71b30eacaee 39740 digikam_9.1.0-1~bpo13+2.debian.tar.xz
+Checksums-Sha1:
+ 419f00856f7ac7261a3c7eee88c56283efe10bb2 2361 digikam_9.1.0-1~bpo13+2.dsc
+ a99844fe11bd44d227a2676cf1df0bc00e2022d2 76237588 digikam_9.1.0.orig.tar.xz
+ 614321a6b4a36c47bd4e43c6584c3adcb49985f1 39740 digikam_9.1.0-1~bpo13+2.debian.tar.xz
+Checksums-Sha256:
+ 841e02eb9c7312bb0dcc502393f86945888f5dde504b1f66a6e0333b11c96b3b 2361 digikam_9.1.0-1~bpo13+2.dsc
+ 25eac03e084c3221b951a4b0b2ebbc47a93fc521e2b8f24dbf1da31f73756290 76237588 digikam_9.1.0.orig.tar.xz
+ f1dc0f629aa1c7b93f00506a525d5026d7073f01d8e38ce77fbd19ea4e84ac2a 39740 digikam_9.1.0-1~bpo13+2.debian.tar.xz
+Checksums-Sha512:
+ 3dd5093d4ec687b1ab7833f88f1fa16a9519fd1842df0e6989edd98bccdfc63b2d152a37c86b2b157f8c09a20f89753c385aacc9d94322d413f110c6ae520f38 2361 digikam_9.1.0-1~bpo13+2.dsc
+ 74afdafba35fb068a33b4a136be5fcff7f91e3c2fbf2d580b402755c1541e2fbee5bf6c30fdcc93d2a022772c995bbcdfae4fba7a613c9ca03c456b6c2bfe91c 76237588 digikam_9.1.0.orig.tar.xz
+ 1d9359b99016ce2bd866ba327102b242f3807511ebbb551460e316d163a1e12b2584546b44f7b0dd82e86b4606565dc04674de5192a80414f9c6a015c1380b40 39740 digikam_9.1.0-1~bpo13+2.debian.tar.xz
+
+Package: gprename
+Format: 3.0 (quilt)
+Binary: gprename
+Architecture: all
+Version: 20210415-1+devjam1
+Maintainer: Thiago Pezzo <pezzo@protonmail.com>
+Standards-Version: 4.6.0.1
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://sourceforge.net/projects/gprename/
+Vcs-Browser: https://salsa.debian.org/debian/gprename
+Vcs-Git: https://salsa.debian.org/debian/gprename.git
+Directory: pool/tools
+Package-List:
+ gprename deb utils optional arch=all
+Files:
+ c964b7fad73ff1689874967fa9d01ff0 1004 gprename_20210415-1+devjam1.dsc
+ db867d550253a92e247157196bfcc909 57524 gprename_20210415.orig.tar.bz2
+ 3de0bb6c8cef23ed18cf64ac3bec5e95 6520 gprename_20210415-1+devjam1.debian.tar.xz
+Checksums-Sha1:
+ 09a977fef0c7b8bd6f12b4611bff7e33d073d7d0 1004 gprename_20210415-1+devjam1.dsc
+ 4c754cb0c446aa77e1b9b11c2b1c9e01e57a803b 57524 gprename_20210415.orig.tar.bz2
+ ed1542ec78d10fe5ca9145b4d34838cb757c7c91 6520 gprename_20210415-1+devjam1.debian.tar.xz
+Checksums-Sha256:
+ a688ad4286c61f887460e7edfeb355dc71d677a73ccec085c7f54b9ed4738e87 1004 gprename_20210415-1+devjam1.dsc
+ 9b86979a7b8d884ad6b2b9ff63c9c1b383b9f44368d4164cc533ac92d1f95382 57524 gprename_20210415.orig.tar.bz2
+ 463ec5cdd12d344374b74f161400703cfcd53a46686a565ed7099834c44a9d32 6520 gprename_20210415-1+devjam1.debian.tar.xz
+Checksums-Sha512:
+ e347e89a1410a067e8999e21560d6a01d2abd2e7cc591bc83b626979d335f2e4b076f5e5d93ca85d3ec8a2a4abbc61867061db6c2a4325352595abc855eafe64 1004 gprename_20210415-1+devjam1.dsc
+ bbdb297590f3dc8a522202ca738a3c59cbad3e573cfcc6783cd579dc02c153d0a1861105dd6d959eabb8df97a0bad6ebfd337b93147bc1decf7d442e6e1d3cce 57524 gprename_20210415.orig.tar.bz2
+ 3ef19e65e6df3c99cbdb35a8921bef7f087a8a39ee0b419f0855a6333c6ec2bf64d1600cf87511a33aeff850518ee97c56eaca4d42a5bd04cf69344e39016f57 6520 gprename_20210415-1+devjam1.debian.tar.xz
+
+Package: kdiskmark
+Format: 3.0 (quilt)
+Binary: kdiskmark
+Architecture: any
+Version: 3.3.0+ds-4~bpo13+1
+Maintainer: Debian QA Group <packages@qa.debian.org>
+Standards-Version: 4.7.4
+Build-Depends: debhelper-compat (= 14), dh-sequence-single-binary, cmake, extra-cmake-modules, libaio-dev, libpolkit-qt6-1-dev, qt6-base-dev, qt6-tools-dev, qt6-tools-dev-tools
+Homepage: https://github.com/JonMagon/KDiskMark
+Description: simple disk benchmark tool
+ This is an HDD and SSD benchmark tool with a very friendly
+ graphical user interface. KDiskMark with its presets and powerful
+ GUI calls Flexible I/O Tester and handles the output to provide an
+ easy to view and interpret comprehensive benchmark result.
+Vcs-Browser: https://salsa.debian.org/debian/kdiskmark
+Vcs-Git: https://salsa.debian.org/debian/kdiskmark.git
+Directory: pool/tools
+Package-List:
+ kdiskmark deb utils optional arch=any
+Files:
+ 051fe3edf033758bd5cf3b29a9cb464f 1446 kdiskmark_3.3.0+ds-4~bpo13+1.dsc
+ e89d918f402b0361cd3c333f5cc9c0bb 208648 kdiskmark_3.3.0+ds.orig.tar.xz
+ 9d3f0519f133fb5c3f21ee8fe2dc9b27 3748 kdiskmark_3.3.0+ds-4~bpo13+1.debian.tar.xz
+Checksums-Sha1:
+ e6a210b2146479bb92fb555dcb4b2fc45ff760b6 1446 kdiskmark_3.3.0+ds-4~bpo13+1.dsc
+ 759c7316b0bcc1cd02a309a4a2507c98a41ea2d9 208648 kdiskmark_3.3.0+ds.orig.tar.xz
+ 6feeebfc9f277f9e42a951835855d7effbf72d92 3748 kdiskmark_3.3.0+ds-4~bpo13+1.debian.tar.xz
+Checksums-Sha256:
+ 9680e9b78eea09a98f8d9389dd89a839a181c3f1288e63c917b771312d93f307 1446 kdiskmark_3.3.0+ds-4~bpo13+1.dsc
+ 3098e0048647bddd2895f48348c633a6fefe2a826898bbb51a7bb9440fc8bc88 208648 kdiskmark_3.3.0+ds.orig.tar.xz
+ 2c15450dd9e12357058d4542ffbfa76f18af45bfce42c3cac369bb1b0129f7af 3748 kdiskmark_3.3.0+ds-4~bpo13+1.debian.tar.xz
+Checksums-Sha512:
+ 4e3696fd6aeefd0f8aed6d39941cc5b0558d54c124cbe0898a93c37798dc3a1156fba84aac2a257c341ab8a309421af03e6b663d5441431684645981e11ff406 1446 kdiskmark_3.3.0+ds-4~bpo13+1.dsc
+ 8f921daeed623d39571f7fc94401a1256b57d44a47f04b70d5c054e7ede7e3e5fc579e57da0501aacc1ec27bc39ee5eaa2ee714edd366834aceffb13383fc081 208648 kdiskmark_3.3.0+ds.orig.tar.xz
+ 0eaf5f4d4ea25360163955c83ca634b976b982bfe2b9963a9f74c68e8e5b0a6b215edc463bee5fb80a065a235774ef5316e6b8854bb89eb7eb2206259834cbde 3748 kdiskmark_3.3.0+ds-4~bpo13+1.debian.tar.xz
+
+Package: kwin
+Format: 3.0 (quilt)
+Binary: kwin-common, kwin-data, kwin-dev, kwin-wayland, kwin-x11, libkwin6
+Architecture: any all
+Version: 4:6.3.6-1+deb13u1+devjam1
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Uploaders: Aurélien COUDERC <coucouf@debian.org>, Patrick Franz <deltaone@debian.org>
+Standards-Version: 4.7.2
+Build-Depends: debhelper-compat (= 13), dh-sequence-kf6, breeze-dev (>= 4:6.3.4~), cmake (>= 3.16~), extra-cmake-modules (>= 6.10.0~), gettext, hwdata, kscreenlocker-dev (>= 6.3.4~), kwayland-dev (>= 4:6.3.4~), libcanberra-dev, libcap-dev [linux-any], libcap2-bin [linux-any], libdisplay-info-dev, libdrm-dev (>= 2.4.116~), libegl-dev (>= 1.2~), libeis-dev, libepoxy-dev (>= 1.3), libfontconfig-dev, libfreetype-dev, libgbm-dev, libice-dev, libinput-dev (>= 1.26~), libkdecorations3-dev (>= 4:6.3.4~), libkf6auth-dev (>= 6.10.0~), libkf6colorscheme-dev (>= 6.10.0~), libkf6config-dev (>= 6.10.0~), libkf6configwidgets-dev (>= 6.10.0~), libkf6coreaddons-dev (>= 6.10.0~), libkf6crash-dev (>= 6.10.0~), libkf6dbusaddons-dev (>= 6.10.0~), libkf6declarative-dev (>= 6.10.0~), libkf6doctools-dev (>= 6.10.0~), libkf6globalaccel-dev (>= 6.10.0~), libkf6guiaddons-dev (>= 6.10.0~), libkf6i18n-dev (>= 6.10.0~), libkf6idletime-dev (>= 6.10.0~), libkf6itemviews-dev (>= 6.2.0~), libkf6kcmutils-dev (>= 6.10.0~), libkf6newstuff-dev (>= 6.10.0~), libkf6notifications-dev (>= 6.10.0~), libkf6package-dev (>= 6.10.0~), libkf6runner-dev (>= 6.2.0~), libkf6service-dev (>= 6.10.0~), libkf6svg-dev (>= 6.10.0~), libkf6widgetsaddons-dev (>= 6.10.0~), libkf6windowsystem-dev (>= 6.10.0~), libkf6xmlgui-dev (>= 6.10.0~), libkglobalacceld-dev (>= 6.3.4~), libkirigami-dev (>= 6.10.0~), liblcms2-dev, libpipewire-0.3-dev (>= 0.3.29), libplasma-dev (>= 6.3.4~), libplasmaactivities-dev (>= 6.3.4~), libqaccessibilityclient-qt6-dev, libsm-dev, libsystemd-dev, libudev-dev [linux-any], libwayland-dev (>= 1.22~), libx11-xcb-dev, libxcb-composite0-dev (>= 1.10~), libxcb-cursor-dev, libxcb-damage0-dev (>= 1.10~), libxcb-dri3-dev (>= 1.10~), libxcb-glx0-dev (>= 1.10~), libxcb-icccm4-dev, libxcb-image0-dev, libxcb-keysyms1-dev, libxcb-present-dev (>= 1.10~), libxcb-randr0-dev (>= 1.10~), libxcb-render0-dev (>= 1.10~), libxcb-shape0-dev (>= 1.10~), libxcb-shm0-dev (>= 1.10~), libxcb-sync-dev (>= 1.10~), libxcb-util-dev, libxcb-xfixes0-dev (>= 1.10~), libxcb-xinerama0-dev (>= 1.10~), libxcb-xinput-dev (>= 1.10~), libxcb-xkb-dev (>= 1.10~), libxcb-xtest0-dev, libxcb1-dev (>= 1.10~), libxcursor-dev, libxcvt-dev (>= 0.1.1~), libxkbcommon-dev (>= 0.7.0~), libxkbcommon-x11-dev, pkgconf, plasma-wayland-protocols (>= 1.14.0~), qt6-5compat-dev (>= 6.7.0~), qt6-base-dev (>= 6.7.0~), qt6-base-private-dev (>= 6.6.0+dfsg~), qt6-declarative-dev (>= 6.7.0~), qt6-declarative-private-dev, qt6-sensors-dev (>= 6.7.0~), qt6-svg-dev (>= 6.7.0~), qt6-tools-dev (>= 6.7.0~), qt6-wayland-dev (>= 6.7.0~), qt6-wayland-dev-tools, wayland-protocols (>= 1.38~), xwayland (>= 2:22.1.7-1~)
+Homepage: https://projects.kde.org/projects/kde/workspace/kwin
+Vcs-Browser: https://salsa.debian.org/qt-kde-team/kde/kwin
+Vcs-Git: https://salsa.debian.org/qt-kde-team/kde/kwin.git
+Directory: pool/tools
+Package-List:
+ kwin-common deb kde optional arch=any
+ kwin-data deb kde optional arch=all
+ kwin-dev deb libdevel optional arch=any
+ kwin-wayland deb kde optional arch=any
+ kwin-x11 deb kde optional arch=any
+ libkwin6 deb libs optional arch=any
+Files:
+ a1f4cc1950cb8ce646ca58a4fe19bb90 4222 kwin_6.3.6-1+deb13u1+devjam1.dsc
+ 11ca2b004df382075b80cc92d8267c5e 8949768 kwin_6.3.6.orig.tar.xz
+ c5c08ffaacad1b8c634462ec77d9a36f 488 kwin_6.3.6.orig.tar.xz.asc
+ 07d5d237e7b19f772a80c27e2dfb1ba4 60784 kwin_6.3.6-1+deb13u1+devjam1.debian.tar.xz
+Checksums-Sha1:
+ e336c6a19ca4480d329a6d90e08ba4bbf3b8637b 4222 kwin_6.3.6-1+deb13u1+devjam1.dsc
+ ededcb8c1268c2745ff7d5e6cbddbd8cf8fa9b69 8949768 kwin_6.3.6.orig.tar.xz
+ 81aa8f530bda26c4641777b48fa357ceeebb76bd 488 kwin_6.3.6.orig.tar.xz.asc
+ a5690162e31a2817757ee0a25dd87c80de21a227 60784 kwin_6.3.6-1+deb13u1+devjam1.debian.tar.xz
+Checksums-Sha256:
+ bd814169a1708a5522e6aeffbdca7f997cccb0480657e0e0620150b1db9ac6cc 4222 kwin_6.3.6-1+deb13u1+devjam1.dsc
+ 27f2205f06d58f1d1f480d2a94ae24022c2f95b9c1fdc5a549f8e143713fce12 8949768 kwin_6.3.6.orig.tar.xz
+ d5828ad8ac94bfdf10a7bc8e05a335064d3be3e548cf86fbcb89e645aa4b35eb 488 kwin_6.3.6.orig.tar.xz.asc
+ d58bff2c5e3a2fdee0652a430e1dd7ace427ae34673ee91b792e5f65f5d3a39a 60784 kwin_6.3.6-1+deb13u1+devjam1.debian.tar.xz
+Checksums-Sha512:
+ 20af1a7b3ba69f43aece838c2b51c6ff1f1c91ac97fbc5dd8eacf3976eac6142276d6684f74e0a227307f7d3ea59a8552a3afb93ef350686c36da146c2c04d8a 4222 kwin_6.3.6-1+deb13u1+devjam1.dsc
+ ee753c94172b7a9997ea0a78a97b75de3ef9b616015c75058045bf302759184591e61aa1ebd541f1b01add2f748d515b9e019fff2ccf55cefd894b032ec6e788 8949768 kwin_6.3.6.orig.tar.xz
+ fcead57f6b3db65caabae8d940b1da1d839b3ffe544adf624eff6ec76769bcdc6f21e491b3f49a024f79cb16f56830480e4cc6d3e09a89c209433fd8d5fd8699 488 kwin_6.3.6.orig.tar.xz.asc
+ 7189c3290e17a1b57a8a6cc00ae111f169c2a9a29d5ce4e429432e518af398436319e6e09b199820c523aa53362cdbd36eb07b9978d67066dd16a1c925ab1a4d 60784 kwin_6.3.6-1+deb13u1+devjam1.debian.tar.xz
+
+Package: memtest86+
+Format: 3.0 (quilt)
+Binary: memtest86+
+Architecture: amd64 i386 kfreebsd-amd64 kfreebsd-i386 loong64
+Version: 8.10-2~bpo13+2
+Maintainer: Fabio Fantoni <fantonifabio@tiscali.it>
+Uploaders: Felix Zielcke <fzielcke@z-51.de>
+Standards-Version: 4.7.2
+Build-Depends: debhelper-compat (= 13), dh-exec, dosfstools, gcc-multilib [!hurd-any !kfreebsd-any !loong64], mtools, xorriso
+Homepage: https://www.memtest.org/
+Vcs-Browser: https://salsa.debian.org/debian/memtest86plus
+Vcs-Git: https://salsa.debian.org/debian/memtest86plus.git
+Directory: pool/tools
+Package-List:
+ memtest86+ deb misc optional arch=amd64,i386,kfreebsd-amd64,kfreebsd-i386,loong64
+Files:
+ 670d9e198c0a633f55238fda5d46d3c1 1209 memtest86+_8.10-2~bpo13+2.dsc
+ 828dff2d92e70618bc6fdba82f68656c 285489 memtest86+_8.10.orig.tar.gz
+ 47a6c0cdb3f81f80b165dfbe3afd143b 13032 memtest86+_8.10-2~bpo13+2.debian.tar.xz
+Checksums-Sha1:
+ a10a7476f09393e8c87a449f613fc7baa1802984 1209 memtest86+_8.10-2~bpo13+2.dsc
+ 3681ec288f7f69f5190c1dfbab5604df73777a9d 285489 memtest86+_8.10.orig.tar.gz
+ fb6623bde78c337a7c7a4dc5b9970967d107621c 13032 memtest86+_8.10-2~bpo13+2.debian.tar.xz
+Checksums-Sha256:
+ 383b3bbfc6846577881d5a5b0ba7c94f5025dea6e76a089b8ed2ecdd91e4c8b0 1209 memtest86+_8.10-2~bpo13+2.dsc
+ 5a823ed5da95bd86f5147c8faa8096a70fc47b212bb4a8e018929042cc368a1e 285489 memtest86+_8.10.orig.tar.gz
+ bf6c92621b38d565c979d15ef3ff50b0e284d83782335577780ce85fa31bb216 13032 memtest86+_8.10-2~bpo13+2.debian.tar.xz
+Checksums-Sha512:
+ 860b383becf269337fc8e20d425312d475ca409c4f34b79677c303948f596f3846c643d6d0061bb7f7f89ca0fe477c0c383261d4e64f1bd03805fe05bb94c3ef 1209 memtest86+_8.10-2~bpo13+2.dsc
+ 61ced91bec8210d7e85056841c40dec6c4a5f12d3aa0bf274176873f0333faf1655101b1b2bd9974ee5a67523eb354a598ce2f1fe7af3524a8c89745b5c1d74b 285489 memtest86+_8.10.orig.tar.gz
+ 564ecf8e1165727ec3515f2303692c10180796f334d06dcd926a5273811bb975a4c251aad86868372b73ef689fa26ab543b0127fac1a6655af761f5a1a1b213f 13032 memtest86+_8.10-2~bpo13+2.debian.tar.xz
+
+Package: mpv
+Format: 3.0 (quilt)
+Binary: mpv, libmpv2, libmpv-dev
+Architecture: any
+Version: 0.41.0-2~bpo13+2
+Maintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>
+Uploaders: Alessandro Ghedini <ghedo@debian.org>, Reinhard Tartler <siretart@tauware.de>, James Cowgill <jcowgill@debian.org>, Sebastian Ramacher <sramacher@debian.org>
+Standards-Version: 4.7.3
+Build-Depends: debhelper-compat (= 13), libarchive-dev (>= 3.4), libasound2-dev [linux-any], libass-dev, libavcodec-dev (>= 7:7.0), libavdevice-dev (>= 7:7.0), libavfilter-dev (>= 7:7.0), libavformat-dev (>= 7:7.0), libavutil-dev (>= 7:7.0), libbluray-dev, libcdio-dev, libcdio-paranoia-dev, libdisplay-info-dev, libdrm-dev (>= 2.4.75), libdvdnav-dev, libegl-dev [linux-any], libffmpeg-nvenc-dev [amd64 arm64 i386], libgbm-dev, libgl-dev, libjack-dev, libjpeg-dev, liblcms2-dev (>= 2.6~), liblua5.2-dev, libmujs-dev, libpipewire-0.3-dev [linux-any], libplacebo-dev (>= 6.338), libpulse-dev, librubberband-dev, libsixel-dev, libsndio-dev, libswscale-dev (>= 7:7.0), libuchardet-dev, libva-dev, libvdpau-dev, libvulkan-dev, libwayland-dev (>= 1.15.0) [linux-any], libx11-dev, libxinerama-dev, libxkbcommon-dev [linux-any], libxpresent-dev, libxrandr-dev, libxss-dev, libxv-dev, libzimg-dev, meson, ninja-build, pkgconf, python3-docutils, wayland-protocols
+Homepage: https://mpv.io/
+Vcs-Browser: https://salsa.debian.org/multimedia-team/mpv
+Vcs-Git: https://salsa.debian.org/multimedia-team/mpv.git
+Directory: pool/tools
+Package-List:
+ libmpv-dev deb libdevel optional arch=any
+ libmpv2 deb libs optional arch=any
+ mpv deb video optional arch=any
+Files:
+ 993cd14054b0f0fdae5c5da32e97ba34 2145 mpv_0.41.0-2~bpo13+2.dsc
+ 16532461e5987cc6620bd774cceb3721 7262377 mpv_0.41.0.orig.tar.gz
+ aed7915ccbb031dc3d2dfca196e11c32 13976 mpv_0.41.0-2~bpo13+2.debian.tar.xz
+Checksums-Sha1:
+ 1d623e25231889b6ca2e3780433d34bd1cd58766 2145 mpv_0.41.0-2~bpo13+2.dsc
+ 48d61050eea2378cc25c9032f95f2794317118db 7262377 mpv_0.41.0.orig.tar.gz
+ d2e4006160590dd9796d3ee96c52bb42faf5d35a 13976 mpv_0.41.0-2~bpo13+2.debian.tar.xz
+Checksums-Sha256:
+ 9fce202bd13907fc36423e7f24e21fc89929110532b54d9829c98c1bb04e9b5e 2145 mpv_0.41.0-2~bpo13+2.dsc
+ 4f900c91f9fdb36bc6442968775910aa8c0f67dade72a3d51a4b0c2b39af02da 7262377 mpv_0.41.0.orig.tar.gz
+ 130349e085150abf807c0fbe7a307c52fd68ed9da78aae58f68343c4a3044cb3 13976 mpv_0.41.0-2~bpo13+2.debian.tar.xz
+Checksums-Sha512:
+ 6a2da4327312e4fa895babc440c7904d563eaf99921147b5a3372853531d7e12cd0ea2e85846415c405f99877596adbbcc5c19aae10d757eadc5e3027cde3e38 2145 mpv_0.41.0-2~bpo13+2.dsc
+ 7517ac91ab6cf621a5365f09882acc790909c8abdb18b4284610feae249f5ba4c110eb627967d5325a3664cc79d4eeece3ab11112afb7bbeeb306d2850bc0675 7262377 mpv_0.41.0.orig.tar.gz
+ 20be61a70e4404fc02312c79478d7189e1ba6c0963c447363270e0ab84677be3f96a2d60b5d182a7bd80ae128d9a0cb5fa4f801aca7758829e6b395a04dc5766 13976 mpv_0.41.0-2~bpo13+2.debian.tar.xz
+
+Package: par2cmdline-turbo
+Format: 3.0 (quilt)
+Binary: par2-turbo
+Architecture: any
+Version: 1.5.0-1~bpo13+2
+Maintainer: Jeroen Ploemen <jcfp@debian.org>
+Standards-Version: 4.7.4
+Build-Depends: debhelper-compat (= 13), unsupported-architecture [hurd-any]
+Testsuite: autopkgtest
+Homepage: https://github.com/animetosho/par2cmdline-turbo
+Vcs-Browser: https://salsa.debian.org/jcfp/par2cmdline-turbo
+Vcs-Git: https://salsa.debian.org/jcfp/par2cmdline-turbo.git
+Directory: pool/tools
+Package-List:
+ par2-turbo deb utils optional arch=any
+Files:
+ 0adcf89fd5e1604293fd8044b3c878b3 1127 par2cmdline-turbo_1.5.0-1~bpo13+2.dsc
+ 332277cd421831011381561206782e53 3988259 par2cmdline-turbo_1.5.0.orig.tar.gz
+ d91ca2a534dd942a28504b2b4652c13d 4992 par2cmdline-turbo_1.5.0-1~bpo13+2.debian.tar.xz
+Checksums-Sha1:
+ 0430fe2f0ee0eb1f08f4026a65972432cc3ae3ed 1127 par2cmdline-turbo_1.5.0-1~bpo13+2.dsc
+ b793a7edf87d1955105eebcbf5422169374aa716 3988259 par2cmdline-turbo_1.5.0.orig.tar.gz
+ 829ebbaf1a45dd0ce5d8dce839c5e19f987df7c2 4992 par2cmdline-turbo_1.5.0-1~bpo13+2.debian.tar.xz
+Checksums-Sha256:
+ eec57b0511ef64a136d29e26c907e316ba9e2d6a494a0722db9547d8cea6aeb1 1127 par2cmdline-turbo_1.5.0-1~bpo13+2.dsc
+ 38ae0b5158c496c5fe60dfdfdc05ea18516a2efa9c3ea0dc2cd477df498937a3 3988259 par2cmdline-turbo_1.5.0.orig.tar.gz
+ 5e1a8db69d44274d3a458f820b21636e7d382ac61a0d3f813e11e06478654b76 4992 par2cmdline-turbo_1.5.0-1~bpo13+2.debian.tar.xz
+Checksums-Sha512:
+ 3d00173e80c113dceaa1a80454cd5f8232422262bcc5b6032cbab5ed6101fbe241b4f53496d89870af4ab77fbdbeb99224986ca1af23a111d81b70836bbdd9a8 1127 par2cmdline-turbo_1.5.0-1~bpo13+2.dsc
+ 0458f6efa4521433e8b0bf3d7916bf4f62db6c7d9d0dbba4c35fbfaaf8eef735562a038906aed47c55f8d7a61480d7d2e12f83e8b6a9f708a91df518a5e06142 3988259 par2cmdline-turbo_1.5.0.orig.tar.gz
+ a64bf47ecacc30eea9e77c11e53f0a57b18e784db1aea2ad2d673a2fba54876900092a179682dc46d3bfbbcaa7e1bbc9e7dfde3f8dceece4524f9dadbbe6c475 4992 par2cmdline-turbo_1.5.0-1~bpo13+2.debian.tar.xz
+
+Package: profile-sync-daemon
+Format: 3.0 (quilt)
+Binary: profile-sync-daemon
+Architecture: all
+Version: 7.04-1+devjam1
+Maintainer: Debian QA Group <packages@qa.debian.org>
+Standards-Version: 4.7.4
+Build-Depends: debhelper-compat (= 14)
+Homepage: https://github.com/graysky2/profile-sync-daemon
+Description: Symlink and sync browser profile directories into RAM
+ Profile-sync-daemon (psd) is a tiny pseudo-daemon designed
+ to manage your browsers profile in tmpfs and periodically
+ sync it back to disk.
+ .
+ This is accomplished by symlinking and the innovative use
+ of rsync to maintain a backup and synchronization between
+ tmpfs and disk. One of the major design goals of psd is a
+ completely transparent user experience.
+Vcs-Browser: https://salsa.debian.org/debian/profile-sync-daemon
+Vcs-Git: https://salsa.debian.org/debian/profile-sync-daemon.git
+Directory: pool/tools
+Package-List:
+ profile-sync-daemon deb utils optional arch=all
+Files:
+ 42af191cc1590995dc44888d3c4791d3 1532 profile-sync-daemon_7.04-1+devjam1.dsc
+ f7aa9d1a345eb507d123b969d1c0b3c1 20740 profile-sync-daemon_7.04.orig.tar.gz
+ b623a1cb4c0acf8547c5c2a55496c5b3 3952 profile-sync-daemon_7.04-1+devjam1.debian.tar.xz
+Checksums-Sha1:
+ 46e83813e552120e3e6ce8eda5a6af5078e80eb7 1532 profile-sync-daemon_7.04-1+devjam1.dsc
+ 8fdc043538a3d3de34b7229d5660c0c5cd55f66c 20740 profile-sync-daemon_7.04.orig.tar.gz
+ d5fa322e8731558b40dd1aa4d85befe9225a4545 3952 profile-sync-daemon_7.04-1+devjam1.debian.tar.xz
+Checksums-Sha256:
+ 826fdc00522205b4e8de17a64ad294420a3b7aa11ed940ff712e4b6af0fc480e 1532 profile-sync-daemon_7.04-1+devjam1.dsc
+ dd2fe2944c4ce5579057052c02a51ed4373bc84c0b19c1b60258e3084bafc9b5 20740 profile-sync-daemon_7.04.orig.tar.gz
+ d9d6a4af7064a28e6f48dcece43253a0507531e4b2580f65bf96abfcdbd81264 3952 profile-sync-daemon_7.04-1+devjam1.debian.tar.xz
+Checksums-Sha512:
+ 6d65ec0ce097b92c2ab2d0a5f242e9259cdb3e5459de4a861481ed92581cf963486b9dd92e22268340ff84eb1d3cadab24c868c86c82adb84586da1e6a66b913 1532 profile-sync-daemon_7.04-1+devjam1.dsc
+ dad0884fee4af76073c87f0bf694e6c0895bdae5dde56a45b5de14518f243bab4e4b03dc795396da5f7b1c79a69d270e1717b3ee7678c4fe0de9f166830dbe17 20740 profile-sync-daemon_7.04.orig.tar.gz
+ 240f3ad2216ef101c096835246018373332fafcc75dcd31aecd4da11cd56b7c8d82b93c0a3affa8a345af262f0120da43fa197590c918906f441d5a90dc6f845 3952 profile-sync-daemon_7.04-1+devjam1.debian.tar.xz
+
+Package: psensor
+Format: 3.0 (quilt)
+Binary: psensor, psensor-server, psensor-common
+Architecture: any all
+Version: 1.2.1-4~bpo13+1
+Maintainer: xiao sheng wen <atzlinux@sina.com>
+Standards-Version: 4.7.4
+Build-Depends: asciidoc-base, autoconf, automake, autopoint, cppcheck, debhelper-compat (= 13), gettext, help2man, libayatana-appindicator3-dev, libatasmart-dev [!hurd-any], libcurl4-gnutls-dev, libgtk-3-dev, libgtop2-dev, libjson-c-dev, libmicrohttpd-dev, libnotify-dev, libsensors-dev, libudisks2-dev, libxnvctrl-dev [i386 amd64] | nvidia-settings [i386 amd64], perl:native
+Homepage: https://wpitchoune.net/psensor
+Vcs-Browser: https://salsa.debian.org/atzlinux-guest/psensor
+Vcs-Git: https://salsa.debian.org/atzlinux-guest/psensor.git -b debian/latest
+Directory: pool/tools
+Package-List:
+ psensor deb utils optional arch=any
+ psensor-common deb utils optional arch=all
+ psensor-server deb utils optional arch=any
+Files:
+ c83d8028c78e7773ccb4c7907c073c6d 1698 psensor_1.2.1-4~bpo13+1.dsc
+ 9ccbfb4b928e1b8e3827918778d4d857 768310 psensor_1.2.1.orig.tar.gz
+ 94116ebb98ada91209ea0f8f004ba763 488 psensor_1.2.1.orig.tar.gz.asc
+ 4c7b87ccc9a5b3f3579ba8233823e0ef 11440 psensor_1.2.1-4~bpo13+1.debian.tar.xz
+Checksums-Sha1:
+ 0f69f6cae262f16feda5b4271371ba5a49165f46 1698 psensor_1.2.1-4~bpo13+1.dsc
+ 2f149e910bceb614ce66dbc3f40a9e5bfc0a5e54 768310 psensor_1.2.1.orig.tar.gz
+ 9ad077c992f9f2e22de3214430fe9e184613a278 488 psensor_1.2.1.orig.tar.gz.asc
+ 320968b4e17bafdf576141b7437d053b882de178 11440 psensor_1.2.1-4~bpo13+1.debian.tar.xz
+Checksums-Sha256:
+ c828b4448c9787d1c67b9b6f98a7d0e061d2a5141b6e5866e5e1cbe0ff5d60b5 1698 psensor_1.2.1-4~bpo13+1.dsc
+ 084f785d169f533d3010e50c5933436ed427afc70d41740b762f1db5034833ab 768310 psensor_1.2.1.orig.tar.gz
+ 2b7828f2ca725c4d87e621c2e85536acfdde5fb87fa7898fd43a13a88145c6a3 488 psensor_1.2.1.orig.tar.gz.asc
+ 74d165149856b9761810099d4f8ef3862ff824ab24fdc6fde384b1bbea7da491 11440 psensor_1.2.1-4~bpo13+1.debian.tar.xz
+Checksums-Sha512:
+ 770745caa853c6f6076a9ce20ec600e47975bfa3857f55dcdd1270ede53e13ce922e3b32a8339a2e7b0c32f35a10d743f1adfe9fa097136e0db9de893d45fd5d 1698 psensor_1.2.1-4~bpo13+1.dsc
+ 931b8ab654cd708d128e0a659e94049fa69dd33dc354b17ef08e05b8da65588f5c5c1c2a4a42f7341a7990f999152c9aebf3c58484eea38e476034d60ac2ff41 768310 psensor_1.2.1.orig.tar.gz
+ 32206057fe7b2b21f87e1bb96601519dda6f7a815dbef3e6ac10b6a776e6e9f073d91c07848e98bca0b3aa16b9d9d4ab5522a192fff18e094fbc465092ee803a 488 psensor_1.2.1.orig.tar.gz.asc
+ 274ec32ff79d69f52b0088ec3b8d786fd37fb3662830e6c8794bdf4cb2c70a857464b263a1d94e1b6628d9fd955d71633775f98bd6d8fcb3b5e8aa3c78c23b03 11440 psensor_1.2.1-4~bpo13+1.debian.tar.xz
+
+Package: s-tui
+Format: 3.0 (quilt)
+Binary: s-tui
+Architecture: all
+Version: 1.5.0-1~bpo13+2
+Maintainer: Jonathan Carter <jcc@debian.org>
+Standards-Version: 4.7.2
+Build-Depends: debhelper-compat (= 13), dh-sequence-python3, python3, python3-setuptools, python3-pytest, python3-psutil, python3-urwid, python3-pytest-mock
+Homepage: https://github.com/amanusk/s-tui
+Vcs-Browser: https://salsa.debian.org/python-team/packages/s-tui
+Vcs-Git: https://salsa.debian.org/python-team/packages/s-tui.git
+Directory: pool/tools
+Package-List:
+ s-tui deb utils optional arch=all
+Files:
+ 87e1b9098335c41aee14b34bd0a78dd8 1084 s-tui_1.5.0-1~bpo13+2.dsc
+ d425b8313e846eebf1f311ef19af9be2 2554388 s-tui_1.5.0.orig.tar.xz
+ 677e0b255160309337f3940585dfa0a3 3556 s-tui_1.5.0-1~bpo13+2.debian.tar.xz
+Checksums-Sha1:
+ 9a6978f461502b001beea8ee54369e84de76bfd8 1084 s-tui_1.5.0-1~bpo13+2.dsc
+ cd9610d0d5864283e450f2c02189cf6b51cb9c00 2554388 s-tui_1.5.0.orig.tar.xz
+ a43de0479d8202b2c87713072bd6b4df9bdf1020 3556 s-tui_1.5.0-1~bpo13+2.debian.tar.xz
+Checksums-Sha256:
+ e25ed6d3daa45828c9310157d5e78ba0748d9d3d364451ca70668db9a2abc6fb 1084 s-tui_1.5.0-1~bpo13+2.dsc
+ 51547a3387755626d84cd5c6ce754d337572cdeaff87f5ea0b9ee68b9578155c 2554388 s-tui_1.5.0.orig.tar.xz
+ e4a44992be123a56af9c5142a350df8e6c45100f76963f37770063a451b7b68d 3556 s-tui_1.5.0-1~bpo13+2.debian.tar.xz
+Checksums-Sha512:
+ 885e9e69f2f293abc88bdbc58fedb1248b15c100ca29853cf6d02ccd539eb971b8149f8346712f02c52ba5e2185b43c820439ad21561d51e3176460dee8ab144 1084 s-tui_1.5.0-1~bpo13+2.dsc
+ 986cdc62f3558bd1acc5a9656cdbe1ba87521960dd1e55ddf6a0e45f6b408de43ab83d4825253b8efabd836dec319502b3a0c1366e7d5cd6a001754a2e07fc45 2554388 s-tui_1.5.0.orig.tar.xz
+ 5de38b7bb32e21da4a15296f29d34233cc68830e23cb45a951b0590cfdc71009aee8cabd8d0d0850608044aafa61448eeef0bcecade8c3fdee064e1464b9d416 3556 s-tui_1.5.0-1~bpo13+2.debian.tar.xz
+
+Package: simplescreenrecorder
+Format: 3.0 (quilt)
+Binary: simplescreenrecorder, simplescreenrecorder-lib
+Architecture: any
+Version: 0.4.4-8+devjam1
+Maintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>
+Uploaders: Olivier Humbert <trebmuh@tuxfamily.org>, Petter Reinholdtsen <pere@debian.org>
+Standards-Version: 4.7.3
+Build-Depends: debhelper-compat (= 13), appstream, cmake, libasound2-dev [linux-any], libavcodec-dev, libavformat-dev, libavutil-dev, libgl-dev [any-amd64 any-i386], libglu1-mesa-dev [any-amd64 any-i386], libjack-dev | libjack-jackd2-dev, liboss4-salsa-dev [!linux-any], libpulse-dev, libqt5x11extras5-dev, qtbase5-dev, qttools5-dev, qttools5-dev-tools, libswscale-dev, libx11-dev, libxext-dev, libxfixes-dev, libxi-dev, libxinerama-dev, libv4l-dev, pkgconf
+Homepage: https://www.maartenbaert.be/simplescreenrecorder/
+Vcs-Browser: https://salsa.debian.org/multimedia-team/simplescreenrecorder
+Vcs-Git: https://salsa.debian.org/multimedia-team/simplescreenrecorder.git
+Directory: pool/tools
+Package-List:
+ simplescreenrecorder deb video optional arch=any
+ simplescreenrecorder-lib deb libs optional arch=any-i386,any-amd64
+Files:
+ 90762f20e047e5d92c44af038a6d19f1 1778 simplescreenrecorder_0.4.4-8+devjam1.dsc
+ 6360ff633bcb88b0c221d56fd52b7dac 1961269 simplescreenrecorder_0.4.4.orig.tar.gz
+ f19b1dc5b7062eecf60cefed55a39f1b 30244 simplescreenrecorder_0.4.4-8+devjam1.debian.tar.xz
+Checksums-Sha1:
+ b703552d10f4e91949016c38a1edce585a8832eb 1778 simplescreenrecorder_0.4.4-8+devjam1.dsc
+ dbc04ff50d36ad6af40982d9e44ea2980279a9f3 1961269 simplescreenrecorder_0.4.4.orig.tar.gz
+ f99b77a03d9bd876a4e9c957576e1242fa811e20 30244 simplescreenrecorder_0.4.4-8+devjam1.debian.tar.xz
+Checksums-Sha256:
+ e6a57c5d087ce622d8db9c40e3f04b8055da85d4f98b538530561e4a97f508a0 1778 simplescreenrecorder_0.4.4-8+devjam1.dsc
+ 69fccf8df6e7285d4df5033eed8748f4eae13b407488906dcf4810a277d557b8 1961269 simplescreenrecorder_0.4.4.orig.tar.gz
+ e82aa2a2c24bef15223e152450d695031e595b91a4949a07a9f4904be4cf56c9 30244 simplescreenrecorder_0.4.4-8+devjam1.debian.tar.xz
+Checksums-Sha512:
+ 02bc543ddf20f59fa423857aa599540a828a54adfe04d2806fc6e5f9e4f07910d21d042b5384e569294d55a7178bea302491c763ed98b36fc27781e913804669 1778 simplescreenrecorder_0.4.4-8+devjam1.dsc
+ a90549a2709490482d70559073e505e669417a93abf16124b98c021e6d2bf08b91b53eb68e006df4f80fcee9fe4da2624bf8de979618953adb3f37eb1d471525 1961269 simplescreenrecorder_0.4.4.orig.tar.gz
+ e91c119f575629126bdf47240c83761a4964d21aeab587798fb97416226b7efe1e09a139b8907f54c9927cd7d335befbb414bde1f0f203815b8d7d3be22b0839 30244 simplescreenrecorder_0.4.4-8+devjam1.debian.tar.xz
+
+Package: solaar
+Format: 3.0 (quilt)
+Binary: solaar
+Architecture: all
+Version: 1.1.20-3~bpo13+1
+Maintainer: Stephen Kitt <skitt@debian.org>
+Standards-Version: 4.7.4
+Build-Depends: debhelper-compat (= 13), dh-python
+Build-Depends-Indep: gir1.2-gtk-3.0, po-debconf, python3, python3-cairo, python3-dbus, python3-evdev, python3-gi, python3-psutil, python3-pytest, python3-pytest-mock, python3-pyudev, python3-setuptools, python3-typing-extensions, python3-yaml, python3-xlib, x11proto-dev
+Homepage: https://pwr-solaar.github.io/Solaar/
+Vcs-Browser: https://salsa.debian.org/debian/solaar
+Vcs-Git: https://salsa.debian.org/debian/solaar.git
+Directory: pool/tools
+Package-List:
+ solaar deb misc optional arch=all
+Files:
+ fe8cfca85e0c98b56e78d4469543cf5b 1243 solaar_1.1.20-3~bpo13+1.dsc
+ 18708bef44557074eb09f72c917bc4f6 2061247 solaar_1.1.20.orig.tar.gz
+ 38fa82891bbde1c87347f5a5b220e1f3 27344 solaar_1.1.20-3~bpo13+1.debian.tar.xz
+Checksums-Sha1:
+ f9cfc18c0d4778d76745e5efceeaa28ddda27ddd 1243 solaar_1.1.20-3~bpo13+1.dsc
+ b9dda9f14823932d48019b9b43b7d7b9f08a6909 2061247 solaar_1.1.20.orig.tar.gz
+ 8730ddb5ee9d8eb8152d903e5b4284a05265b4c9 27344 solaar_1.1.20-3~bpo13+1.debian.tar.xz
+Checksums-Sha256:
+ fc98fcb2e9319fb55d9a97b2d64466ba9026d0b47785d6e8030de55d634210e8 1243 solaar_1.1.20-3~bpo13+1.dsc
+ faf3e1bf86a97766c1c0ad443cd4272bf23a77f5a2555c796e6d80e535cc7aeb 2061247 solaar_1.1.20.orig.tar.gz
+ aba08020146adc17015ed4ef3fde992bc6382ef874939e6fdf907a0de574b706 27344 solaar_1.1.20-3~bpo13+1.debian.tar.xz
+Checksums-Sha512:
+ 660327c0324cabfaa9c82f7add72a9c354d4f8c4de361ce989edb93e7a0f95ae5efac14151bfac8ef271ef109219735a34add8a27445b62398b883fc48c4950a 1243 solaar_1.1.20-3~bpo13+1.dsc
+ 40d02868ba946a1e855c0ee61aaf57d176db364dd963f91e8a87abb91f511df725acfb3403046e84a5824de950ad2c1f022c52e43f03d7e42df60f506d3d371a 2061247 solaar_1.1.20.orig.tar.gz
+ 9967354c13fcc00bc90cec7604716a9a4a3eed551eb76a82d4dd096f2c900a2e9aaa994d708a557099df666083ac30071b7b87b6428ff685f62c765c82aa7356 27344 solaar_1.1.20-3~bpo13+1.debian.tar.xz
+
+Package: strawberry
+Format: 3.0 (quilt)
+Binary: strawberry
+Architecture: any
+Version: 1.2.31-1~bpo13+1
+Maintainer: Peter Blackman <peterb@debian.org>
+Standards-Version: 4.7.4
+Build-Depends: cmake, debhelper-compat (= 13), libglib2.0-dev, libssl-dev, libboost-dev, libsqlite3-dev, libasound2-dev, libpulse-dev, libsecret-1-dev, libtag-dev | libtag1-dev, libicu-dev, libuchardet-dev, libxkbcommon-dev, qt6-base-dev, qt6-base-private-dev, qt6-base-dev-tools, qt6-tools-dev, qt6-tools-dev-tools, qt6-l10n-tools, libkdsingleapplication-qt6-dev, libgstreamer1.0-dev, libgstreamer-plugins-base1.0-dev, libcdio-dev, libgpod-dev, libmtp-dev, libchromaprint-dev, libfftw3-dev, libebur128-dev, libsparsehash-dev
+Homepage: https://strawberrymusicplayer.org
+Vcs-Browser: https://salsa.debian.org/debian/strawberry
+Vcs-Git: https://salsa.debian.org/debian/strawberry.git
+Directory: pool/tools
+Package-List:
+ strawberry deb sound optional arch=any
+Files:
+ ca841e83fe9ba2f413fc9b54b4aa432d 1493 strawberry_1.2.31-1~bpo13+1.dsc
+ 0dc681f85ceafd310fa14f992cbfb9f9 11781896 strawberry_1.2.31.orig.tar.xz
+ bdb84384bc102aabf206cd9879e4ef88 8268 strawberry_1.2.31-1~bpo13+1.debian.tar.xz
+Checksums-Sha1:
+ a685c9afc6bfee0ba4e49f9cdbf65b3e5e6eb658 1493 strawberry_1.2.31-1~bpo13+1.dsc
+ 24b909a03765288820041a78a07e5f154b7cabe4 11781896 strawberry_1.2.31.orig.tar.xz
+ 3994835ab940a5e04973f01c6ed1d44c50646168 8268 strawberry_1.2.31-1~bpo13+1.debian.tar.xz
+Checksums-Sha256:
+ 3de9f3c34f70134bd4dc29787c82b390e5eadf5ad8b59e88cc4b9eb57b0355c0 1493 strawberry_1.2.31-1~bpo13+1.dsc
+ cffc0cd453f3126a930b9e67f547e54d9fde0c8754fdead8185d2b2f5c68c037 11781896 strawberry_1.2.31.orig.tar.xz
+ f4c8f737e16b51edbbf95a752e3b146a7b7ef349b35e5246219b82b8d0d66579 8268 strawberry_1.2.31-1~bpo13+1.debian.tar.xz
+Checksums-Sha512:
+ 3879dcad2d28800f5b8e497623bf6351e5c698fe7b1147e8f6861875dadfdde8a5c00ac680b3ddd0d99656140df855a7c8a6d0fa990928e5689824615900112f 1493 strawberry_1.2.31-1~bpo13+1.dsc
+ 694e79a8cce0fbb71758850a0aa985630a5ca475e71007eaf1e66244e8da7769aec50d8f65787f40ce72d6cd40d6c7a7e231035024e26a0ab3492e506fcee399 11781896 strawberry_1.2.31.orig.tar.xz
+ 4e3069c8ba32721555eb15e4b39692e4f9958cc9544ebb65ffbe9860f3701f0ebb687804806864e7cd360b917cb510f2139f504a74e898895db47bae842bff30 8268 strawberry_1.2.31-1~bpo13+1.debian.tar.xz
+
+Package: trove-classifiers
+Format: 3.0 (quilt)
+Binary: python3-trove-classifiers
+Architecture: all
+Version: 2026.9.21.13-1~bpo13+1
+Maintainer: Debian Python Team <team+python@tracker.debian.org>
+Uploaders: Gudjon I. Gudjonsson <gudjon@gudjon.org>
+Standards-Version: 4.7.4
+Build-Depends: debhelper-compat (= 14), dh-sequence-python3, python3-setuptools, python3-all, pybuild-plugin-pyproject, python3-pytest <!nocheck>
+Testsuite: autopkgtest-pkg-pybuild
+Homepage: https://github.com/pypa/trove-classifiers
+Vcs-Browser: https://salsa.debian.org/python-team/packages/trove-classifiers
+Vcs-Git: https://salsa.debian.org/python-team/packages/trove-classifiers.git
+Directory: pool/tools
+Package-List:
+ python3-trove-classifiers deb python optional arch=all
+Files:
+ fb40d51c67b908e1642893fb48a3ee2e 1380 trove-classifiers_2026.9.21.13-1~bpo13+1.dsc
+ 324ececd374709a4b267d77af0dfba9a 16227 trove-classifiers_2026.9.21.13.orig.tar.gz
+ 292a8f0c8cb4cc8f4a85278b34ed3aef 3796 trove-classifiers_2026.9.21.13-1~bpo13+1.debian.tar.xz
+Checksums-Sha1:
+ 1d7605f56f630abc14c83b5041475cd577ec7f3e 1380 trove-classifiers_2026.9.21.13-1~bpo13+1.dsc
+ b4e59510db9706600619effe41f09287f4598684 16227 trove-classifiers_2026.9.21.13.orig.tar.gz
+ 4e3fa9bb9bac4f169e8fd380e6d5e6f1e8a77fb4 3796 trove-classifiers_2026.9.21.13-1~bpo13+1.debian.tar.xz
+Checksums-Sha256:
+ a72edb7531d60b437f8f6741464f4a7b6b7dcdc1aad818f7c7f8c33e6e15631e 1380 trove-classifiers_2026.9.21.13-1~bpo13+1.dsc
+ 20d820f0f24c4d9446c6513c56c52a1ed0510354fd9b6626931ca266334accc1 16227 trove-classifiers_2026.9.21.13.orig.tar.gz
+ 1de76183bec4f63ea383461235ab35d95647efa83e343cc77d43e77d30c09675 3796 trove-classifiers_2026.9.21.13-1~bpo13+1.debian.tar.xz
+Checksums-Sha512:
+ 8a3c8297ea847ff4a7d09c886079e169a6a5356cb45e505e2fb1663d9a61df3f1f916581a5e9309d61d2d6b3682b2c0abfe961f369169caf3dfa3f0def1f1109 1380 trove-classifiers_2026.9.21.13-1~bpo13+1.dsc
+ 48666e10aea1de65d9f721c4042ebb3718503d8d27ee029a311109b3fb256d7481ff2cdc64fa242db1e94bdfd7de32e8689d64e8ca0b531503ef0bd98320d083 16227 trove-classifiers_2026.9.21.13.orig.tar.gz
+ 5bb460db003d53fc043b3b42532ba0513169a6f2d1dacbc862d496ce0eac54a7630acfa094861f1c8179c8a5c28dd16add4d004348efbf29cd5463b4e03a5e88 3796 trove-classifiers_2026.9.21.13-1~bpo13+1.debian.tar.xz
+

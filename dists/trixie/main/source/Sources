@@ -1213,6 +1213,35 @@ Checksums-Sha512:
  af8338cdb9f2c6f34de17ecdc34c8b11f431d28cf6cb3d653c1fd98ad8de53f6c5f337a7401b4fb0f0ea1d3715812f9b9c32d0bb7ef5b96720aa9a7674a9cff5 762 fclones-gui-launcher_1.2.2.dsc
  052fbe15d388a47d82034b6ea480c4c0382f0e8be3532559471576090850b0d95ab4222e2da1b78a5336540e7b7c9ef88164a93c54bf0d724030f946c9b23d40 24412 fclones-gui-launcher_1.2.2.tar.xz
 
+Package: live-build
+Format: 3.0 (native)
+Binary: live-build
+Architecture: all
+Version: 1:20261118+devjam1
+Maintainer: Debian Live <debian-live@lists.debian.org>
+Uploaders: Raphaël Hertzog <raphael@offensive-security.com>, Luca Boccassi <bluca@debian.org>, Johannes Schauer Marin Rodrigues <josch@debian.org>
+Standards-Version: 4.7.0
+Build-Depends: debhelper-compat (= 13), devscripts, gettext, po4a
+Testsuite: autopkgtest
+Homepage: https://wiki.debian.org/DebianLive
+Vcs-Browser: https://salsa.debian.org/live-team/live-build
+Vcs-Git: https://salsa.debian.org/live-team/live-build.git
+Directory: pool/main
+Package-List:
+ live-build deb misc optional arch=all
+Files:
+ f286162f0b86c4781ff011ecedeb642f 947 live-build_20261118+devjam1.dsc
+ 62d5bee2d7a189ce6627950123abf60b 262372 live-build_20261118+devjam1.tar.xz
+Checksums-Sha1:
+ 7c6b8c83602ae5a63b6dace801c99cbbef785a2b 947 live-build_20261118+devjam1.dsc
+ a2382b0e29a26748966aabf2140bb1d70679521f 262372 live-build_20261118+devjam1.tar.xz
+Checksums-Sha256:
+ f8e7e726c5ef317f343bb0503922967f0c6f11dff99e8d81294d901922478e1b 947 live-build_20261118+devjam1.dsc
+ ad203c9541f73955a79b46c293d8550beb9552a4e501ef70ff57620e84c0d3d2 262372 live-build_20261118+devjam1.tar.xz
+Checksums-Sha512:
+ a6cb82f3b777a62aedeb4283be1e92c917d03376d6cf1f190d210464cdf40a91d9ad90525a0eaf7eb7bf6b8d1cfdeea07a1dc0eb0e93b4c91f183266bdaeeba6 947 live-build_20261118+devjam1.dsc
+ ea2cf801ad3c031a0c97b8520be581a8dbc021ea8b102b9baba44217b1a5167e5e86a98adcf555de0d6d77e9101b91e341ff889edb047950da3ffa854fa0ace5 262372 live-build_20261118+devjam1.tar.xz
+
 Package: rtirq
 Format: 3.0 (quilt)
 Binary: rtirq

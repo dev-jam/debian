@@ -237,3 +237,38 @@ Checksums-Sha512:
  9b27ce18f668958013e01af9a336b75725c0624711d888985c009e93ab7e2865c3a135e863cdfad0f5c807c19c547f20a9a3de8e9b4a5f9baf5278135a6ee098 811 devjam-science-wallpapers_1.0.4.dsc
  ebbe46cd4a5364319fc2831001358ec8cb69d9b217708f5d2ddc5d2418ad791756cfb005a6318d5fb0b76abcc73acae24cd69e7427bea479654c0ff9b65a25ed 1954268 devjam-science-wallpapers_1.0.4.tar.xz
 
+Package: python-sounddevice
+Format: 3.0 (quilt)
+Binary: python3-sounddevice, python-sounddevice-doc
+Architecture: all
+Version: 0.5.6-1~bpo13+2
+Maintainer: Debian Python Team <team+python@tracker.debian.org>
+Uploaders: Alexander Sulfrian <alexander@sulfrian.net>
+Standards-Version: 4.7.4
+Build-Depends: debhelper-compat (= 14), dh-sequence-python3, pybuild-plugin-pyproject, python3-all, python3-cffi, python3-setuptools
+Build-Depends-Indep: dh-sequence-sphinxdoc, python-numpy-doc, python3-doc, python3-sphinx, python3-sphinx-rtd-theme
+Testsuite: autopkgtest-pkg-python
+Homepage: https://github.com/spatialaudio/python-sounddevice
+Vcs-Browser: https://salsa.debian.org/python-team/packages/python-sounddevice
+Vcs-Git: https://salsa.debian.org/python-team/packages/python-sounddevice.git
+Directory: pool/science
+Package-List:
+ python-sounddevice-doc deb doc optional arch=all
+ python3-sounddevice deb python optional arch=all
+Files:
+ a1baa17498a78ff5ad6be5d240ff6653 1519 python-sounddevice_0.5.6-1~bpo13+2.dsc
+ c34b2714ef93e7f103f1cd5b2ef0159c 144854 python-sounddevice_0.5.6.orig.tar.gz
+ bd4c889cd71ea348c0b4a58bbd8d25dc 4080 python-sounddevice_0.5.6-1~bpo13+2.debian.tar.xz
+Checksums-Sha1:
+ dd33ce687b467b4ca0e02acc250e452d3fd951d7 1519 python-sounddevice_0.5.6-1~bpo13+2.dsc
+ 3f37f063a9b8bae70551ffc117641d8aa614c544 144854 python-sounddevice_0.5.6.orig.tar.gz
+ ed36c6279ab614e06e56f580ea9a6e5c1318300d 4080 python-sounddevice_0.5.6-1~bpo13+2.debian.tar.xz
+Checksums-Sha256:
+ 9bf39ca5aabc7f54abb294e05e9885e7074777d3567a20cd808e9566d094e54c 1519 python-sounddevice_0.5.6-1~bpo13+2.dsc
+ 4dd480035e5fdb346944fdeb6db925b705979ee384356ed7d49d195c98f937ef 144854 python-sounddevice_0.5.6.orig.tar.gz
+ 353e10b3c42dd7d102a08c4f448003e2ec08d3649c341b262fa962892d976616 4080 python-sounddevice_0.5.6-1~bpo13+2.debian.tar.xz
+Checksums-Sha512:
+ 9c5305688b4e8ea1e76467101b291c15d78994f98062b90026d649df622789b20d6a462ea16591adc63347b185da19e2e02aba614a23a09a782eafed7b29adef 1519 python-sounddevice_0.5.6-1~bpo13+2.dsc
+ b03947084f73d27d0a1a655e61bb6c6f329937c2cb84f4cd988490b10ae95411a484e650fff0d1d7daf0db15d2a9952e0a12dacd4f08c34119a852e4c535febf 144854 python-sounddevice_0.5.6.orig.tar.gz
+ 1c49a4c48c2f42fb8a1adf0c5577eb6fb69246f02aac11c658c41f46da8aac2168115b325bf39cf5c20c399ee0e60d17fad4b996683e8efd99da2d47c1513ccb 4080 python-sounddevice_0.5.6-1~bpo13+2.debian.tar.xz
+
