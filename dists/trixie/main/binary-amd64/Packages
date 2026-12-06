@@ -295,18 +295,19 @@ Description: OpenPGP keys for external apt repositories
 
 Package: devjam-gpu-brave-config
 Architecture: all
-Version: 1.5-6
+Version: 1.5.7
 Priority: optional
 Section: web
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Installed-Size: 13
 Depends: brave-flags-wrapper
 Suggests: brave-origin | brave-browser
-Filename: pool/main/devjam-gpu-brave-config_1.5-6_all.deb
-Size: 2348
-MD5sum: 71169217b73ad4852b618684fa39cd7c
-SHA1: eabc3cad7335583a827f60f4ef75152ef8a0746d
-SHA256: 51c402c791f559768a201592ad445b1b0c90dd738089b4fe8d7024e52dff45a0
-SHA512: 5e719404c4a8a6b2fca4a51e8a3271477b2a98485c9d3bfcdc1ee273910f870e32774107f26fa1366df69a3e7bb98e91c41edae5c2875ccbec46f2ba4ecc758a
+Filename: pool/main/devjam-gpu-brave-config_1.5.7_all.deb
+Size: 2592
+MD5sum: 922bf2aa1586de160339bf423f164d76
+SHA1: 517d9c6469d41a44971240f802e9c17c3eee0995
+SHA256: b9368f174cb40bef4ece33fa4b9043ff2adbfb3dd0e0cfccdc212cf16f2e15e8
+SHA512: 9edd1dd1fac85464f302791f0208779a16397855cee495c9199373afe986139400fab5398571dd8e28c84337822ce7e9d8d05ed087b219380f85fbebe130ae37
 Description: GPU acceleration flags for Brave
  Default command line flags for brave-browser, read through
  brave-flags-wrapper, that enable VA-API video decoding and encoding,
@@ -314,17 +315,18 @@ Description: GPU acceleration flags for Brave
 
 Package: devjam-gpu-chromium-config
 Architecture: all
-Version: 1.3-6
+Version: 1.3.7
 Priority: optional
 Section: web
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Installed-Size: 13
 Recommends: chromium
-Filename: pool/main/devjam-gpu-chromium-config_1.3-6_all.deb
-Size: 2360
-MD5sum: 92bb6edea2b3bad652a64331d43ef89c
-SHA1: 90918d12e11266aa5dac84e6e21dd1ad90c80865
-SHA256: ef61c179c2cca43736355226305f072bd65f8b00433c5d3deff43611b473a9dc
-SHA512: 9b2c01dcb69ccd644f29bd49ce38710c5e3784eef991f1df7b0fb955ec3c715dd61d849f154879befdf21c106f73678fe994ec34ecdfd1855349f9de8eeace00
+Filename: pool/main/devjam-gpu-chromium-config_1.3.7_all.deb
+Size: 2608
+MD5sum: b7643b6bde310cfef5975917719d0fe3
+SHA1: 54a061ccedf7d93ed2e23780710fa448f512bfd0
+SHA256: 6d63663d5d18deb94b3e8da9fe22df3383a74576ed28e06a3c6cc32e33cd2ec1
+SHA512: 18fc219432ecab1c03727ce900cb3e591d19d257f83da4310f9acf063a38fe4cf29ad0f39b3ed076cfa045667387832e3884c7cc9ecc9eb8e54079cb5be1776d
 Description: GPU acceleration flags for Chromium
  Default command line flags for Chromium in /etc/chromium.d that enable
  VA-API video decoding and encoding, GPU compositing and rasterization,
@@ -332,16 +334,17 @@ Description: GPU acceleration flags for Chromium
 
 Package: devjam-gpu-intel-config
 Architecture: all
-Version: 1.1-1
+Version: 1.1.2
 Priority: optional
 Section: graphics
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
-Filename: pool/main/devjam-gpu-intel-config_1.1-1_all.deb
-Size: 1860
-MD5sum: 1857b0ba4ed5ae9157125318d94236d8
-SHA1: d574d72305eb8ba5dc7787026220e97024695795
-SHA256: b4d44e7bd553fe05829148848ac4c895324466e93e7dc08d83584759006096a2
-SHA512: a7d0e0d688fef99dd6dd701a7fcb9dddde8c224b887d1ad7f772049798df67e3709b3133bd9dc14df42e8cd55b5d2e320763b8078794178f800318cbacc04694
+Installed-Size: 12
+Filename: pool/main/devjam-gpu-intel-config_1.1.2_all.deb
+Size: 2104
+MD5sum: cea900943a97882cf7d3852ef28e2221
+SHA1: fc82f231109b174306c71d2be5672e37583dd393
+SHA256: a764e0eba8abcefdd2e266c5bd30236f2443381b18ab1625244ce9e66c34d90d
+SHA512: 0fc52f7e62269b75c371da814e4081c68d527603ecb74b3fab18fd574de6abcdfc305916d32d6ac8f31b5362547e4f81801cb21aad7faaad0dd3aef3ed7d1e9e
 Description: Optimizations for the i915 Intel driver
  modprobe options for the i915 driver that enable GuC/HuC firmware
  loading, frame buffer compression, atomic (nuclear) page flips and
@@ -507,34 +510,36 @@ Description: Use the modesetting driver of XLibre on Intel and AMD GPUs
 
 Package: devjam-gpu-x11-xlibre-tearfree-plasma-egl
 Architecture: all
-Version: 1.4-6
+Version: 1.4.7
 Priority: optional
 Section: x11
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
-Recommends: xlibre,devjam-gpu-x11-xlibre-tearfree-plasma
-Filename: pool/main/devjam-gpu-x11-xlibre-tearfree-plasma-egl_1.4-6_all.deb
-Size: 1948
-MD5sum: 54fc5ccc0d9e89213a0a798985490c93
-SHA1: 61b7d1881e456a0492c2149bf939bd777aad8e90
-SHA256: 658f6694d0085ffb446a94c2e85ed0c857e7c90afd29821084ffd94945454a60
-SHA512: f77e9569a980e142469073deede85bdd3e65fee2c820fcc91ff9377e4b54e62c4644e7af10d4c8803fd6634984a7d325e2a1c3a631076d3e13ee2748ca88532d
+Installed-Size: 12
+Recommends: xlibre, devjam-gpu-x11-xlibre-tearfree-plasma
+Filename: pool/main/devjam-gpu-x11-xlibre-tearfree-plasma-egl_1.4.7_all.deb
+Size: 2188
+MD5sum: c600a22541f3ed99e8d084cde6436a1d
+SHA1: 5f11c04adde25d9b2757e479938b5358e907df77
+SHA256: b580414e8f18f67113005f7005054f0110a3926e400de7804274e33c52686d8e
+SHA512: 5e1893d62e0cdb0953d1efaa82850640157d1e02f8956b1f99a7053dc567f5b4eedadb727f56bb02a6ac64cade9d34d116bae7028c38831ef388096ae0419f61
 Description: Use EGL instead of GLX for KWin and Qt
  Environment settings that make KWin, Qt (XCB) and GStreamer use EGL
  instead of GLX on X11, and run QtWebEngine with ANGLE on Vulkan.
 
 Package: devjam-gpu-x11-xlibre-tearfree-plasma
 Architecture: all
-Version: 1.5-1
+Version: 1.5.2
 Priority: optional
 Section: x11
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Installed-Size: 17
 Recommends: xlibre
-Filename: pool/main/devjam-gpu-x11-xlibre-tearfree-plasma_1.5-1_all.deb
-Size: 2204
-MD5sum: 2fcbd89762c04ba4082095b17b04fc93
-SHA1: 5a84bbc755f2a923eb23399ba41e0f68e7bc4bd6
-SHA256: 4d3f0a99de442c5336d795b2059ded9a9f128bc915b071cf7671244733cd2148
-SHA512: 68a027ef1365e37ac4ee80b59cdf4f729097b46c2c1ca3ca8dc194f960d52a33a637541a639461e6d2c046598064cd29568f99105c8e646eec4b806f48a3ce02
+Filename: pool/main/devjam-gpu-x11-xlibre-tearfree-plasma_1.5.2_all.deb
+Size: 2448
+MD5sum: c9006180659853fc846e2023b420035e
+SHA1: 3268e5dd9b6877ec5bd86996799570fed5cb9b60
+SHA256: bf296444493a318420d808087215fc249837fbafbc8fd6a8625a804b0f39d0d7
+SHA512: e1b3ad62f7e596deb8896195000b869f4851b737f9fbad5544a5749fea98d3c2c0e506e04402781dfff6c20488d020a18dae9f4c81d1c98ff0af3ea005fac6d5
 Description: Let the X server handle vsync for KWin
  Disables sync to vblank in KWin and Qt Quick on X11, so the modesetting
  driver of XLibre (or a recent unreleased Xorg) handles vsync and
@@ -643,17 +648,18 @@ Description: Boot hooks for dev-jam Debian Live images
 
 Package: devjam-live-config
 Architecture: all
-Version: 1.1-1
+Version: 1.1.2
 Priority: optional
 Section: admin
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Installed-Size: 19
 Depends: live-config
-Filename: pool/main/devjam-live-config_1.1-1_all.deb
-Size: 3368
-MD5sum: cd8fab3aea45199714a56df32fe7bd8a
-SHA1: 1b4789dfb47075c3f3d9a2f8c04791e231842976
-SHA256: 110cd36657e10fb7d55e51b509300b9c338237b284daa130fb4afc9cce107680
-SHA512: f5242f4e88f81d5ce11652f71db56fb0715620fc915ad9bfa05b38445a0766ad6433a30ea7c758daa1a3ef0fdd88123b1c1be72df3d1b91ed8ab9d9ac51968ea
+Filename: pool/main/devjam-live-config_1.1.2_all.deb
+Size: 3620
+MD5sum: 61551db066b43f02d0e65f0026453e8d
+SHA1: 1e5d756deed8e18a65482f4d99f95af72ec1ceda
+SHA256: e2b2ff805ca820263fc934e4f8f3b38b4f0b6d0a30dbd6963940623a4e634c46
+SHA512: 1492d7506eba0418aad7c26e2c8fc6cf454d73827e2627b8aea8f5b4b9f5a89be47d095ae65aef3397e1731509ffcfa23e50e1218b273720d730700aa8b66aaf
 Description: Debian Live session settings by devjam
  Settings that only apply to a Debian Live session, through live-config:
  .
@@ -716,21 +722,22 @@ Description: Scripts to switch between PipeWire and ALSA-only mode
 
 Package: devjam-plasma-defaults
 Architecture: all
-Version: 1.2-1
+Version: 1.2.2
 Priority: optional
 Section: kde
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Installed-Size: 29
 Depends: devjam-wallpapers
 Recommends: sddm-theme-breeze
 Breaks: devjam-tools (<< 3.0-1~)
 Replaces: devjam-tools (<< 3.0-1~)
 Enhances: plasma-desktop
-Filename: pool/main/devjam-plasma-defaults_1.2-1_all.deb
-Size: 4036
-MD5sum: 1413bb084a9d13dd989c16978009d64a
-SHA1: 0ae736bdda12d1cb462e95ed78a1f32411060937
-SHA256: 9828546f5dcea8d6135207e3b85090b4b04b6f999ab10e6577c3316820d46f37
-SHA512: 804eebc5d485e483d005199f6ef0e7eab4091b01a3be47c7116aaaf29c0ad738fd20cd0bcb832413ef73194b94ea5986b987afb923194515a3fbf65300dfbacc
+Filename: pool/main/devjam-plasma-defaults_1.2.2_all.deb
+Size: 4272
+MD5sum: ed3086b1a7f2946c087da6e6503dc231
+SHA1: e320d405b702df3a3e64c3ccc483ed2a83b51214
+SHA256: 33fdc9c9bd2444965a53f0122a4a2bf80d2db2b34888d508f6651b4a61310dfa
+SHA512: 9a6c1a8d32398f24db45b6fb5c66c7116bfba452b8bc1ffe43c33fb4822c96904bcf5a484b360202647ba1695e8c7ca31c0f402d9d012f18905f89dc876717a2
 Description: KDE Plasma defaults by devjam
  System-wide defaults in /etc/xdg for KDE Plasma and its applications.
  KConfig reads these before ~/.config, so every user starts with them and
