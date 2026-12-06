@@ -1,3 +1,55 @@
+Package: devjam-science-experiment-mode-rtirq
+Format: 3.0 (native)
+Binary: devjam-science-experiment-mode-rtirq
+Architecture: all
+Version: 1.47.2
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Standards-Version: 4.7.4
+Build-Depends: debhelper-compat (= 13)
+Vcs-Browser: https://github.com/dev-jam/debian-packages/tree/main/devjam-science-experiment-mode-rtirq
+Vcs-Git: https://github.com/dev-jam/debian-packages.git -b main [devjam-science-experiment-mode-rtirq]
+Directory: pool/science
+Package-List:
+ devjam-science-experiment-mode-rtirq deb oldlibs optional arch=all
+Files:
+ f3c00c037f734da4ab2b99c3c347bee2 893 devjam-science-experiment-mode-rtirq_1.47.2.dsc
+ 5fdcfa14fac1140663168aa92f9e88c2 1468 devjam-science-experiment-mode-rtirq_1.47.2.tar.xz
+Checksums-Sha1:
+ 5c79511349ef217a6178c91dc2f6ddcfaf129c85 893 devjam-science-experiment-mode-rtirq_1.47.2.dsc
+ 5c0030426b5ab55d8712068161ab598d812b3f0c 1468 devjam-science-experiment-mode-rtirq_1.47.2.tar.xz
+Checksums-Sha256:
+ 5d75837feb3544f5c4dfb2b67585042bc2b24b44145836cde29fc52b94222173 893 devjam-science-experiment-mode-rtirq_1.47.2.dsc
+ 1374653d97c47471974b74b146ae3cba925e845a1148525946be03f1ae600a83 1468 devjam-science-experiment-mode-rtirq_1.47.2.tar.xz
+Checksums-Sha512:
+ e48ba0c2b6bfc485c05d82abcf7343296f7b1b83bc265383ce3f55f29b6722d2b6fe0a27a02db4295ad3146b6378b434811c03fc8666402325811bf558ce6983 893 devjam-science-experiment-mode-rtirq_1.47.2.dsc
+ 9793ea5fde0b2daabcd419d77670a34a5022757209241c1e48f049a4225e20cd02e5261fc635b51efcdec8662f7deaf9cc65726df001e158841c879f1dd8830e 1468 devjam-science-experiment-mode-rtirq_1.47.2.tar.xz
+
+Package: devjam-science-kde-servicemenus
+Format: 3.0 (native)
+Binary: devjam-science-kde-servicemenus
+Architecture: all
+Version: 1.1.2
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Standards-Version: 4.7.4
+Build-Depends: debhelper-compat (= 13)
+Vcs-Browser: https://github.com/dev-jam/debian-packages/tree/main/devjam-science-kde-servicemenus
+Vcs-Git: https://github.com/dev-jam/debian-packages.git -b main [devjam-science-kde-servicemenus]
+Directory: pool/science
+Package-List:
+ devjam-science-kde-servicemenus deb kde optional arch=all
+Files:
+ 242a0cb0adef84855bc3774666051de5 845 devjam-science-kde-servicemenus_1.1.2.dsc
+ 5d4b0a89b1abffe537bddc178a367a71 1612 devjam-science-kde-servicemenus_1.1.2.tar.xz
+Checksums-Sha1:
+ 4e1beb4f8531919cb3a54cc1956adf763f043c8d 845 devjam-science-kde-servicemenus_1.1.2.dsc
+ 64c561ced61948aaee78c34415fe7be48eaf96d2 1612 devjam-science-kde-servicemenus_1.1.2.tar.xz
+Checksums-Sha256:
+ bed187ec55ee2edb7626437b539cd58b59e8c13c4d972f4c8c107d678ba9fbc4 845 devjam-science-kde-servicemenus_1.1.2.dsc
+ efd0d464d6e3e2730f34e3db9de70161a1aae8ff98cbf2dc5146efbacbcf6071 1612 devjam-science-kde-servicemenus_1.1.2.tar.xz
+Checksums-Sha512:
+ ab43a8be7443471d2096b002088d41d73fcfccd8fe63fa665696f4d0b7677769528e8a95d96f3044af401d8091737c840cca4a30964c370d70dc6c6d791b1178 845 devjam-science-kde-servicemenus_1.1.2.dsc
+ 86662cd771febb5a2449e0567d65268374e1916be7f25ecaca1491745c6b6608afd01c53c2a02bdb8d6a1526b1e9c5429f98aa477d46d0f9c7de26f870545a36 1612 devjam-science-kde-servicemenus_1.1.2.tar.xz
+
 Package: devjam-science-titta-demo
 Format: 3.0 (quilt)
 Binary: devjam-science-titta-demo
@@ -28,4 +80,56 @@ Checksums-Sha512:
  0b91c58b9d95f9eb2b7da9fa2f133742b12f31f1e3d9914867b8c911523cd88962ca76dab338fd9fe76418860f17d5e5ac65957f6f536e2a4b73444b39d504d5 1310 devjam-science-titta-demo_2.2.2+git20261115.0777ba7-1.dsc
  37fd564413880bdb56da4d43b7e764f2e5bcbb9749b2de83f6d4139a61784bf9ec06e5f809cd3e333869ff40e9d0e6b1256599b47000c1724705ba8b3be0ae88 9345496 devjam-science-titta-demo_2.2.2+git20261115.0777ba7.orig.tar.xz
  dcb96ed5f0ae47a648196fc6a5f24e502ead1871839a8360c1c99477a68cee6d7178de504b9d21f74e948afef972d8a2a7af7bc23e12fcfbf82b5e7dbf42b6f4 5492 devjam-science-titta-demo_2.2.2+git20261115.0777ba7-1.debian.tar.xz
+
+Package: devjam-science-tools-matlab
+Format: 3.0 (native)
+Binary: devjam-science-tools-matlab
+Architecture: all
+Version: 1.1.2
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Standards-Version: 4.7.4
+Build-Depends: debhelper-compat (= 13)
+Vcs-Browser: https://github.com/dev-jam/debian-packages/tree/main/devjam-science-tools-matlab
+Vcs-Git: https://github.com/dev-jam/debian-packages.git -b main [devjam-science-tools-matlab]
+Directory: pool/science
+Package-List:
+ devjam-science-tools-matlab deb science optional arch=all
+Files:
+ 2910e7b1b6c26670cf0f4b67b8fd396e 820 devjam-science-tools-matlab_1.1.2.dsc
+ e15d47dae02f0e3aa8a9294ebfb5567a 49828 devjam-science-tools-matlab_1.1.2.tar.xz
+Checksums-Sha1:
+ b139aa53e4d76f63da0861628d183dc24cfaeda3 820 devjam-science-tools-matlab_1.1.2.dsc
+ e360c2528a84303eb412a82c26cc5970b553a810 49828 devjam-science-tools-matlab_1.1.2.tar.xz
+Checksums-Sha256:
+ b3c63427a792d27de0c06249576a5aff62ec39f003c44da2acaac0ae4775db89 820 devjam-science-tools-matlab_1.1.2.dsc
+ f5ce2b6599a2f37b49a6a2d179ab5f7b1aeca11b53c2613fbaabdcb8fce22696 49828 devjam-science-tools-matlab_1.1.2.tar.xz
+Checksums-Sha512:
+ cca90d5c4c1f7b094b83ede124a75ae0d3da655af16252c54e2af4a61f2fc6b04eb64117e35eafd915eb187a37fc474ef6d5807c562e7fbd0e7f33f7954dad07 820 devjam-science-tools-matlab_1.1.2.dsc
+ 83db056bb577f4c94ee04e079b2afbd2ab019e018203c5b9b077db25c7aa3738536b59701a91c696e763327fc42db493c53e3c08242fad3e6c3901b198817f10 49828 devjam-science-tools-matlab_1.1.2.tar.xz
+
+Package: devjam-science-wallpapers
+Format: 3.0 (native)
+Binary: devjam-science-wallpapers
+Architecture: all
+Version: 1.0.4
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Standards-Version: 4.7.4
+Build-Depends: debhelper-compat (= 13)
+Vcs-Browser: https://github.com/dev-jam/debian-packages/tree/main/devjam-science-wallpapers
+Vcs-Git: https://github.com/dev-jam/debian-packages.git -b main [devjam-science-wallpapers]
+Directory: pool/science
+Package-List:
+ devjam-science-wallpapers deb graphics optional arch=all
+Files:
+ 156be8d2cc9cd12f8880491b60626d5b 811 devjam-science-wallpapers_1.0.4.dsc
+ 989ff157ac66370eba26492d076d87c9 1954268 devjam-science-wallpapers_1.0.4.tar.xz
+Checksums-Sha1:
+ 4bfeb406b010fe7d9999049add52232e09267780 811 devjam-science-wallpapers_1.0.4.dsc
+ 641619d8629a0b98f507769de66eea7d7077c625 1954268 devjam-science-wallpapers_1.0.4.tar.xz
+Checksums-Sha256:
+ f0330586d5fa75daf5e08e6d50dcaf4ae78069812d5e0e78be8908f63ecb5d3a 811 devjam-science-wallpapers_1.0.4.dsc
+ 5172280f423dc16517147fcef726c0342690d71a96229e4b47736f289f65c48f 1954268 devjam-science-wallpapers_1.0.4.tar.xz
+Checksums-Sha512:
+ 9b27ce18f668958013e01af9a336b75725c0624711d888985c009e93ab7e2865c3a135e863cdfad0f5c807c19c547f20a9a3de8e9b4a5f9baf5278135a6ee098 811 devjam-science-wallpapers_1.0.4.dsc
+ ebbe46cd4a5364319fc2831001358ec8cb69d9b217708f5d2ddc5d2418ad791756cfb005a6318d5fb0b76abcc73acae24cd69e7427bea479654c0ff9b65a25ed 1954268 devjam-science-wallpapers_1.0.4.tar.xz
 

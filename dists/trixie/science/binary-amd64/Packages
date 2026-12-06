@@ -1,16 +1,17 @@
 Package: devjam-science-experiment-mode-rtirq
 Architecture: all
-Version: 1.47-1
+Version: 1.47.2
 Priority: optional
 Section: oldlibs
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Installed-Size: 8
 Depends: devjam-science-experiment-mode
-Filename: pool/science/devjam-science-experiment-mode-rtirq_1.47-1_all.deb
-Size: 1736
-MD5sum: 91df3730fe717786b49fe56e87774eb4
-SHA1: fa84bab2c708e77f7f813d38fce65113683f51d4
-SHA256: ffe79c1c4a1188ff6e8a19d32807d072b74e852b9fabdedfb2925efd812b345f
-SHA512: 30bde7ed52a00e4ae216e4e3171e9beba7658aba5382368272fe2ff2c76b0af9860c2ebac0818ff0d6470c3628e7dab9baff9a435ea359ac08e36a4c4f4a98b5
+Filename: pool/science/devjam-science-experiment-mode-rtirq_1.47.2_all.deb
+Size: 1972
+MD5sum: 326a7fea970b8a1ab4ee705b333f2618
+SHA1: 1fc2c6709e5cb81db30a8183ddcb1f09f15acbf8
+SHA256: 3786adef26cf5adc843cd8cebc6032b96e835b117c5b23fed155044c7cbfb178
+SHA512: 898eacf9b1d94f03333e80077c4775be0e648d8e082db042f032f58ca59c5f0093299b1279fa847d99d90b596bd8c9e4ed224d47399d8f6239a6124c4df40901
 Description: Transitional package for devjam-science-experiment-mode
  This package has been split into devjam-science-experiment-mode
  (experiment mode, including switch-rtirq) and
@@ -51,18 +52,19 @@ Description: Experiment mode with isolated CPU cores for lab timing
 
 Package: devjam-science-kde-servicemenus
 Architecture: all
-Version: 1.1-1
+Version: 1.1.2
 Priority: optional
 Section: kde
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Installed-Size: 11
 Depends: devjam-science-tools
 Recommends: dolphin, krusader
-Filename: pool/science/devjam-science-kde-servicemenus_1.1-1_all.deb
-Size: 1920
-MD5sum: d93c2993cd508939d4fb819cf5a4a231
-SHA1: 579d57b2381c5c4d8c31d6a04e71f2267f2215d0
-SHA256: 244060863ec7b760a981621951d4be6007659b4304b975caa895c667aba38c9d
-SHA512: e40defb348e73a011c7f3889ea58dbd0f26005505f26ed890c45adb345d8baf8fbab523dc3cecc161eb5d10c980363a6ba8fe3e4f5997fad06c60e6074b38956
+Filename: pool/science/devjam-science-kde-servicemenus_1.1.2_all.deb
+Size: 2168
+MD5sum: 26fda635dbb730b3faf50bc236c304cf
+SHA1: d16b6984e635b0c3626fb0246745b9666cd9bc3e
+SHA256: 589891361df02c54765b44db49417a91ac5ce0ea5b7c4715b68d745e22875806
+SHA512: 639997275603b42ddceb48b284a7813c02a6e3badaa0df95d364c27b4e674c8c39be6fa84d02dcffb341aa95f464a315ad7c65652fb4b391210788a7b3338102
 Description: KDE Service Menu items for science by devjam
  Dolphin and Krusader service menu that packs a folder as an OpenSesame
  experiment (.osexp).
@@ -158,16 +160,17 @@ Description: Titta demo experiments and analyses for eye-tracking studies
 
 Package: devjam-science-tools-matlab
 Architecture: all
-Version: 1.1-1
+Version: 1.1.2
 Priority: optional
 Section: science
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
-Filename: pool/science/devjam-science-tools-matlab_1.1-1_all.deb
-Size: 50528
-MD5sum: 3e57f02e06e52d7810352e379fadc09e
-SHA1: c0fda07abf87412bbb9c95be1f3992131d912852
-SHA256: 5aebac737c34fd05d8bf47fe784bd5eda5b7d0af60ff67fffea1f5078bb797b6
-SHA512: 92160bb15c62925c258857754b27788a39c742b4de40ccbea71c67386056be522f253607f2f49e4448ac35b3b00b2de1c3a5a2faaec67ca016b16f6284a147ca
+Installed-Size: 73
+Filename: pool/science/devjam-science-tools-matlab_1.1.2_all.deb
+Size: 50992
+MD5sum: 8ae3102b25a1094302349afd8d21d999
+SHA1: 02f877ac7962c75e99350a3949d447734664ceac
+SHA256: e54842959bad20eaac32dd449ad88286d3adc3535de37a9c9c6b3df00108968e
+SHA512: fb715bd421755654fc91f058d9c6e7db4e996af823f5d3322d4cc7fb93c04ca49d8e14088572175b5d56a5223a3617c200a04822bb929b4d0ac20225e31a7c17
 Description: MATLAB launchers and service menus
  Desktop launchers for MATLAB with and without Psychtoolbox and OpenGL,
  service menus to run a MATLAB script in the background or as a
@@ -201,16 +204,17 @@ Description: Tools and file types for lab computers
 
 Package: devjam-science-wallpapers
 Architecture: all
-Version: 1.0-3
+Version: 1.0.4
 Priority: optional
 Section: graphics
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
-Filename: pool/science/devjam-science-wallpapers_1.0-3_all.deb
-Size: 1954580
-MD5sum: 477fca9cea0b3f3680a66779e46892cc
-SHA1: 829be7a09ed54bd754969ba5cada56eac9ba8eb0
-SHA256: 3f9e94eab51b0e1c726203dc1b2ca7a2ec38da10b6e43ad7616ad473a2e8d1c7
-SHA512: af45605ab4d26a9e622966aa2530c5c4ac09fcd6bf616cd98f6274e73358c62d473cfdff247572831f46f35e4fbb2d45c4bcace0082334c8d6c7ecece2973eee
+Installed-Size: 2149
+Filename: pool/science/devjam-science-wallpapers_1.0.4_all.deb
+Size: 1954788
+MD5sum: 55de99cc6ae279ea35a28320f34c8acb
+SHA1: 10bc2633f888bb3d72005f1536d31042fdbd430f
+SHA256: a6607694240cdcf8d41922717f8f7a93892db7995583eede3c907288766fcedc
+SHA512: df4bb0c4cccb7feb0d0f0c8a47bb84d52cb096a5f2ef2e5aa4c894cec8e78fd2e03c6001db48f5800b926e040531e1670805b0c0840e9270183f92721db679be
 Description: CLS lab desktop wallpapers for normal and experiment mode
  Desktop wallpapers for the lab computers that show whether the system
  runs in normal mode or in experiment mode, with short instructions on

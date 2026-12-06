@@ -1,16 +1,17 @@
 Package: apt-cleaner
 Architecture: all
-Version: 1.1-1
+Version: 1.1.2
 Priority: optional
 Section: admin
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Installed-Size: 15
 Depends: apt, sudo
-Filename: pool/main/apt-cleaner_1.1-1_all.deb
-Size: 2452
-MD5sum: b0423b663530388ded617d38a054e8dc
-SHA1: d561585b9abee81c6dba99eef725c0b88e17c8e8
-SHA256: 6b25789d259dc32995d6236446a92fc98cfe7adfff1d133a1c44727fe06e62d2
-SHA512: cf70cbfd010f0af8b0531c263876dfca1d59bd9b36b48ef6c2fb3ed0a4d98332dec39ea14286aa897117ea75e775e5c50acf982dc03bb0edff32d97920510d5e
+Filename: pool/main/apt-cleaner_1.1.2_all.deb
+Size: 2700
+MD5sum: 386e3253bdd9eae636e7f6aab8f2073d
+SHA1: 7bbf08ba62a2c00d1fd81a80e8f41af0c23bfc56
+SHA256: 3cd70d2a34983fe0a33772f7d12c7645b5d73eb0d1d094db8e43cb28028efa9a
+SHA512: 5e338267da42ad8b32fd9dd54ff0121f58c4e28f4d3e3f4670c1178c009129688bfd79c5a57c895c31192935fe24decc8f952953fb65b34cd44bd5ffb0fd927e
 Description: APT package cleanup tool for KDE Plasma
  Opens a terminal window to run apt-get autoremove --purge and apt-get
  clean, displays a completion status message, and waits for user
@@ -147,16 +148,17 @@ Description: Signing keys for the dev-jam apt repositories (legacy)
 
 Package: devjam-archive-keyring
 Architecture: all
-Version: 1.43-1
+Version: 1.43.2
 Priority: optional
 Section: misc
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
-Filename: pool/main/devjam-archive-keyring_1.43-1_all.deb
-Size: 6880
-MD5sum: af64935f0b98a05d792873521a1cce81
-SHA1: 3876213b2e9a4da3b24c6a00cba748c1758b3d36
-SHA256: 2accd2abf0d65d3e6e800dcd2760dce942ae0748b44486aec34be21443353d58
-SHA512: f4ce247640c4634b3d8babae8b897d26899398fcc390d2c7f9bc9a1266101d7626741ce875cc63d57a5304122b555ea1edc50d4f7ac0aabb3d7d4332f79fc1ee
+Installed-Size: 16
+Filename: pool/main/devjam-archive-keyring_1.43.2_all.deb
+Size: 7120
+MD5sum: e9cb3dd5046a2c2bdf09082c99c38942
+SHA1: a74d8ac5abba409d24026d79a0b4fad4eaadc465
+SHA256: 22b4e3605acddb4ac06b9aafac4c2dd19545f3a145190313f392e4d437843332
+SHA512: 681a5a708387f881063c0607a7b06c2d313dacdf5417856123f3e156092696c33d66f339f509148666850dcc89b9363f01a68b442c0c607c4b699c26ac402604
 Description: Signing keys for the dev-jam apt repositories
  OpenPGP keys that sign the dev-jam apt repository
  (https://dev-jam.github.io/debian/, dev-jam.asc) and the dev-jam
@@ -206,20 +208,21 @@ Description: Read access to Intel RAPL energy counters
 
 Package: devjam-debian-tools
 Architecture: all
-Version: 1.0-1
+Version: 1.1.0
 Priority: optional
 Section: devel
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Installed-Size: 145
 Depends: curl, jq, ca-certificates, python3:any, mawk | gawk
 Recommends: sudo, gh, git, debian-keyring, devscripts, lintian, equivs, live-build, perl, dkms, debsecan
 Breaks: devjam-tools (<< 3.0-1~)
 Replaces: devjam-tools (<< 3.0-1~)
-Filename: pool/main/devjam-debian-tools_1.0-1_all.deb
-Size: 31700
-MD5sum: e33d9733c6809867998bdfecff733ab9
-SHA1: 1d779514111aa2b1b4154447a8faeeffc00d2e03
-SHA256: 2d837755c4479a21ee83511a849cc048735c2428c1c98a720e16ded26ef44cfd
-SHA512: 76331f61e73eb39f0e3a20776ce4f1ed64c46ef8d625847a1805310cc04861b0ee070c1e5d0c9cf04cdea215196ba8f95071800c4d5d1ae1b7c0e51f2767bc35
+Filename: pool/main/devjam-debian-tools_1.1.0_all.deb
+Size: 32244
+MD5sum: 5a3b8822e6d766ba141411cbc57f3b64
+SHA1: 23ba770902bbb860cb81ba9bc32bc7ed54ca846c
+SHA256: 0c008361f1b6a9546629fec02fdd1ebad8f6281be0dcd9a6e5c1816c9d8093e2
+SHA512: 1c1eca94b069cc23300ea6bd8b4f449d7ddd93875e65e193a5984010fd3ca0c1566af32a82a588b46b8964fa6c0122ecc23152fb8421375c824bb17ffd434a20
 Description: Scripts for Debian package builds, apt repositories and live images
  Debian-specific command line tools by devjam, split off from devjam-tools:
   - package builds: build-deb-package, check-versions, bpo-build,
@@ -270,16 +273,17 @@ Description: OpenPGP keys for external apt repositories (legacy)
 
 Package: devjam-external-keyring
 Architecture: all
-Version: 1.6-1
+Version: 1.6.2
 Priority: optional
 Section: misc
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
-Filename: pool/main/devjam-external-keyring_1.6-1_all.deb
-Size: 48412
-MD5sum: 60657c2e7ef69da5e21fa992b86e9c91
-SHA1: 4bd2a8783617353aa71b19b0423349eeebed557c
-SHA256: 27bc0bbf1b1365f451ac3030ff0bde467ecb6b6cac3beb3716239172031edf18
-SHA512: c1890259b3b7980ed94f26221708e57dd1de9c2932b4c86f29b4e4d478ef55ae4748d69db51b27846f38cdd575461314890f33ba36e182fc00dcbd47c1a65783
+Installed-Size: 73
+Filename: pool/main/devjam-external-keyring_1.6.2_all.deb
+Size: 48664
+MD5sum: 6bb339b34a931f9fa5611011b8c01c93
+SHA1: 9ff41871999c92e70269c0b93411694f3a1baab8
+SHA256: f4d3af836c320ea16d151caf017bdad7516f94dda636e28f9737e0cf254d8eb7
+SHA512: 9149dad949216b9ef785627c40f908a3ff05df696949b11842f83d05b9507ee95ce2f8f85d9f227f0ad2539de8262b692b2a72330f170ae299915de0177259ab
 Description: OpenPGP keys for external apt repositories
  Signing keys of third-party apt repositories used on dev-jam systems,
  such as Signal, Syncthing, OnlyOffice, Nextcloud Office, XanMod,
@@ -360,17 +364,17 @@ Description: Mesa optimizations for gl threads, DRI and video decoding/encoding
 
 Package: devjam-gpu-x11-gtk4-vulkan
 Architecture: all
-Version: 1.0-7
+Version: 1.0.8
 Priority: optional
 Section: x11
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
 Installed-Size: 12
-Filename: pool/main/devjam-gpu-x11-gtk4-vulkan_1.0-7_all.deb
-Size: 1848
-MD5sum: 50297c776df87cd3ac5b24af8e36e50e
-SHA1: 2360101e974fb7b181e22193c5e17a6d6efa1045
-SHA256: c8fe08c00e36b0cde9622d7404452d57444f37781e08116f68660d893c8e7f56
-SHA512: cfc8126ec8e1a62d7463d47a38f9825c8a28ef5ca70b28a0c5beaafb12c6515ac491ccd1fde27db31cfa2d9cce637fce36e0ba7a5bcace51157ffcfbfa521c07
+Filename: pool/main/devjam-gpu-x11-gtk4-vulkan_1.0.8_all.deb
+Size: 2084
+MD5sum: 0e2effef65f9e485ca780ada2b7b637e
+SHA1: fc43dcce8d1354075d48045cd80810fa632a467a
+SHA256: 3f7a2e1d475c963aa3e59c15ece06e92111dc04d2d1a2a97ebe4756c1a1f643e
+SHA512: 2a442b3f96bcf8f25e40cb741222994f1eae128abceaea60390a6f2f862203b8ab8a9c30f32e87f5feb6ec0b3a86612b2200df320129c220259c7efde9feed30
 Description: Use Vulkan as GTK4 renderer
  Sets GSK_RENDERER=vulkan in /etc/profile.d, so GTK4 applications render
  with Vulkan instead of OpenGL.
@@ -394,19 +398,20 @@ Description: Inertial scrolling (aka kinetic scrolling) for synaptics
 
 Package: devjam-gpu-x11-xlibre-amdgpu
 Architecture: all
-Version: 1.1-1
+Version: 1.1.2
 Priority: optional
 Section: x11
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Installed-Size: 11
 Depends: xserver-xlibre-video-amdgpu | xserver-xorg-video-amdgpu
 Recommends: xlibre, devjam-gpu-x11-xlibre-dmabuf
 Conflicts: devjam-gpu-x11-xlibre-modesetting
-Filename: pool/main/devjam-gpu-x11-xlibre-amdgpu_1.1-1_all.deb
-Size: 2268
-MD5sum: 985424912e39074e95e8b0df75cf4492
-SHA1: 679518b99f69897376c5446160bdc3a45353b7eb
-SHA256: faedafde8dd69b94bd712eb8c6e1f18797cd53e5726cfa593abc86f0e771d19c
-SHA512: 49daf3713228790cf9330cc80c60ee74ff0132e2782d860e4711c27d1cc8bcee9cb65f47dc4c54d59174276851e09cebd5a256847500e616573ead7df4fe1f0a
+Filename: pool/main/devjam-gpu-x11-xlibre-amdgpu_1.1.2_all.deb
+Size: 2516
+MD5sum: 1f31f2111b89c93f22a7eea87292bff7
+SHA1: b2d083e09c48c93c9f697fc7535838acb99120a3
+SHA256: 7982feb0f7e912f37380e58c786786cf434e33450c10507c46c41ec589e34d04
+SHA512: 358c1095dcdc1d70df60c6f214e779ef7172ae27092bb2a56dc399a635f49342dacc4bcca8996e344884c82cdc57ddaf0fffdb2074df6315030da277c25c6303
 Description: Use the amdgpu DDX of XLibre on AMD GPUs
  X11 OutputClass section that selects the amdgpu DDX for GPUs on the
  amdgpu kernel driver, with TearFree enabled. This is the alternative
@@ -419,17 +424,18 @@ Description: Use the amdgpu DDX of XLibre on AMD GPUs
 
 Package: devjam-gpu-x11-xlibre-asyncflip
 Architecture: all
-Version: 1.0-2
+Version: 1.0.3
 Priority: optional
 Section: x11
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Installed-Size: 11
 Recommends: xlibre
-Filename: pool/main/devjam-gpu-x11-xlibre-asyncflip_1.0-2_all.deb
-Size: 2140
-MD5sum: 838967593c585856b77bf5d94c761752
-SHA1: 3780c4467e5d1c374b14b1e8ba01b0a8661f4626
-SHA256: 0f8ee814cd2c19637fb7acbc31de5d3d23366a482f0d7398f25ef59c83264f88
-SHA512: 9b80ef97989c5db2c4e72ab1fbbb540b5b32a062b734783c462438d0da8e7fffca4d6775589e4d44c0908e8f7a17d0217c52510361c524c0019c82f061b54393
+Filename: pool/main/devjam-gpu-x11-xlibre-asyncflip_1.0.3_all.deb
+Size: 2380
+MD5sum: 6122a698ca8b5af2e27c5aedb7fcc54b
+SHA1: 176c268c015d4442692318bb93ddb1abbf4defe9
+SHA256: dbfc60ab71169b23d9fa02a3c3c5aede0c2be57544461098db59882f908fe317
+SHA512: 0fa3500022deb5d4b54b87219c95b3d052f8c8e3eef0da97d7407eb072f0bc29a496e21246620d313b63138e44e10411db12ca88e9c101fcfb899785cf3ef89d
 Description: Async flips on secondary outputs for modesetting and amdgpu
  X11 OutputClass section that enables AsyncFlipSecondaries in the
  modesetting driver of XLibre or the amdgpu DDX (default: off). With
@@ -459,18 +465,19 @@ Description: DMA-BUF support for the XLibre server
 
 Package: devjam-gpu-x11-xlibre-modesetting-atomic
 Architecture: all
-Version: 1.0-2
+Version: 1.0.3
 Priority: optional
 Section: x11
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Installed-Size: 11
 Depends: devjam-gpu-x11-xlibre-modesetting
 Recommends: xlibre
-Filename: pool/main/devjam-gpu-x11-xlibre-modesetting-atomic_1.0-2_all.deb
-Size: 1948
-MD5sum: 9e89b34dbfe048fc96890e464b98be19
-SHA1: 16400a59f928c8bbcf31c029af18bf43c6a98ef3
-SHA256: e2857b5941acc20ff8907523637090e5f586ffbe7b995975cd7e92a5a3f97984
-SHA512: 4c8ddcf7856af23e5f0d4c2755b7c7326744a14a2fd20d7c64c187d8c2848372a2968116fd4f7eacba9dafaac8011aa4db26795465ef9c23eed628b5aa72cb1c
+Filename: pool/main/devjam-gpu-x11-xlibre-modesetting-atomic_1.0.3_all.deb
+Size: 2196
+MD5sum: ae2f99ae785b6c03142044e839cf1ba0
+SHA1: e653acab4fdf9d84712ca573b5078818216da4f7
+SHA256: 060ab0b2977efd5f5376f0a3279fbf6c35fbc6b0104292c08dfcf3485cb0afae
+SHA512: cef7aacac39235a50dc98a5a7d87aa3188cbdb9a274e05178a185d678e232b537b62627a1344d010383a76fa94340af90a8210049f786fea0e6ce2980fa24d1f
 Description: Atomic mode setting for the modesetting driver of XLibre
  X11 OutputClass section that enables atomic mode setting in the
  modesetting driver (default: off). Atomic mode setting needs XLibre or
@@ -478,17 +485,18 @@ Description: Atomic mode setting for the modesetting driver of XLibre
 
 Package: devjam-gpu-x11-xlibre-modesetting
 Architecture: all
-Version: 1.0-2
+Version: 1.0.3
 Priority: optional
 Section: x11
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Installed-Size: 11
 Recommends: xlibre, devjam-gpu-x11-xlibre-dmabuf
-Filename: pool/main/devjam-gpu-x11-xlibre-modesetting_1.0-2_all.deb
-Size: 2036
-MD5sum: 6968bb4bd227302f8c06fc779e46387d
-SHA1: a9f2ddb5ee873066bb156c3916dc2e81ddd090eb
-SHA256: 8115058ca016d7d96cbd77ad598fa8d75ec3a5d1bf7ef1fed9271dc1ef87bdaf
-SHA512: ed47b98ac884b546030296dc60cf80e2674733ac747de517f516dbfbb32c9e097a092bb80562ef230a9b5bcc6ac19ebfdc7862dc877b2407bf3b93a00c320d0c
+Filename: pool/main/devjam-gpu-x11-xlibre-modesetting_1.0.3_all.deb
+Size: 2296
+MD5sum: 0ceb605072078898d914911d7f4d85ec
+SHA1: 014cc6e436746370d4f38b73754bf4a11651831a
+SHA256: 61ba3c15dc9a447f56d90bdbed4d4dca62c69954c70fe4494a654bdfb0a2d260
+SHA512: 24622df4d982f1716513fea3415e14f0ab847c4bf3883be14bbe84eaaf85749e9559b1cda30502583c5cd6e8d6230b5bd88ab9c6003bfd238611e005dd1b3795
 Description: Use the modesetting driver of XLibre on Intel and AMD GPUs
  X11 OutputClass section that selects the built-in modesetting driver
  for GPUs on the i915, xe and amdgpu kernel drivers, instead of the
@@ -532,17 +540,18 @@ Description: Let the X server handle vsync for KWin
 
 Package: devjam-gpu-x11-xlibre-vrr
 Architecture: all
-Version: 1.0-2
+Version: 1.0.3
 Priority: optional
 Section: x11
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Installed-Size: 11
 Recommends: xlibre
-Filename: pool/main/devjam-gpu-x11-xlibre-vrr_1.0-2_all.deb
-Size: 2100
-MD5sum: ab02de98f1607f2433d06176f2fb3a6c
-SHA1: 75962e2b9998665af40221f4dd5d130fc9afb5ae
-SHA256: a530522a81f04737b2bd0bc6af390b5c920c22298ac298fc1ae8963fc211b2db
-SHA512: be836cc1851be21eaa72d4ebaa3733a17980319dfa2dc502e88898141e0c55a1a5fef2769759ac5470edf94daf4dc4fdc1e7031d831b648ba205cced524a6164
+Filename: pool/main/devjam-gpu-x11-xlibre-vrr_1.0.3_all.deb
+Size: 2348
+MD5sum: 5d8c0222c44147641a9f6f86f3070d2c
+SHA1: 57b2db42b86f353f7ae3afb4922a0be689464a99
+SHA256: 884ac6c5f49fe8752f5b83f91bd15a8ed1f3e081f3e93fcda607a63a81b7296c
+SHA512: 21b29597df48b22b30ff31a6407525e1da31e5b532a8e790cad4e7a462d20d8f74d645f57ea016ab686d89b01c90a3f87287c666073c14efd82273e3325504c6
 Description: Variable refresh rate for the modesetting and amdgpu drivers
  X11 OutputClass section that enables variable refresh rate in the
  modesetting driver of XLibre or the amdgpu DDX (default: off). VRR is
@@ -610,16 +619,17 @@ Description: Dolphin and Krusader service menus by devjam
 
 Package: devjam-live-boot-hooks
 Architecture: all
-Version: 1.22-1
+Version: 1.22.2
 Priority: optional
 Section: admin
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
-Filename: pool/main/devjam-live-boot-hooks_1.22-1_all.deb
-Size: 3680
-MD5sum: 2258b545ead7e76251665bac450f47b0
-SHA1: 5d13f5014f2b3c024dc396479ff8f797f5c36aab
-SHA256: d02a8c5397a8e526d47febffac93cb41eca04d84532c6f6350f80cba1c76eb8b
-SHA512: 096b341a13cdf68c24165b05cda932e30ac80b7e5acb999f6c789b48a2cef99652bfcda38b85934262858575897d3d3ac566d41b890ecca9ef3d507fea36f8f2
+Installed-Size: 30
+Filename: pool/main/devjam-live-boot-hooks_1.22.2_all.deb
+Size: 3932
+MD5sum: 5ae53c2cb79ff9464ad50e8fed641b48
+SHA1: f7a72007be3dbc0d1e65a9c26bbe88b857bcf018
+SHA256: 0092a44b185f93e9772ed70f26b866b190fb6d88c88a205f78e6374d5865876f
+SHA512: 6634e2ac9a651a714fbceebad815d41797f7e0fcc2b8fee7810f76e3722265389b4ce8167ac7be392ac37900dbf90aa0801966dfa0f27ef3025f06add6fb8b6b
 Description: Boot hooks for dev-jam Debian Live images
  Shell hooks for Debian Live images that configure autologin and the
  default session for several desktops (KDE, GNOME, Xfce, Cinnamon, MATE,
@@ -656,18 +666,18 @@ Description: Debian Live session settings by devjam
 
 Package: devjam-mpv-config
 Architecture: all
-Version: 1.2-2
+Version: 1.2.3
 Priority: optional
 Section: video
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
 Installed-Size: 21
 Recommends: mpv
-Filename: pool/main/devjam-mpv-config_1.2-2_all.deb
-Size: 3964
-MD5sum: 979904fa938b040ca25aab3867580bcf
-SHA1: 419626f2358d34c5ea1336c487db7d97cc2d1a44
-SHA256: 4bd70560e1557787409a1f54855e67af4325da135afcea69e7cc9f7a104c211e
-SHA512: ac6147daaeca7ac5bf3c9be803dc17692c417df642dab129c7402ea5a6c4a71f466dc1bd1588a7668e176a8fe5e801681f78d62e33135fde7a52d89a712d2157
+Filename: pool/main/devjam-mpv-config_1.2.3_all.deb
+Size: 4196
+MD5sum: ea4197f8bc74d6c21d63082cc08817f1
+SHA1: 90ca5896d07d1d014335292b4425f199311c2e54
+SHA256: bdddfb36c4d6fb50461eeb0ac10ce9cd4e30b6fbd0282942d3c89d795e1e8af4
+SHA512: 31e3441018224206d18b974bd2f2f8ab3c641fc4c7613cbc72326f71bc9a4baec01e666dc1c3bb5f898bd547a4342678c658fafaa106d9f23a960adb2efc20d4
 Description: mpv configs for the CLS lab monitors
  mpv configuration profiles for the monitors in the CLS lab and the
  switch-mpv-config command that installs the chosen profile as
@@ -966,33 +976,34 @@ Description: Scripts for audio and video, files and system upkeep
 
 Package: devjam-wallpapers
 Architecture: all
-Version: 1.0-4
+Version: 1.0.5
 Priority: optional
 Section: graphics
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
 Installed-Size: 885
-Filename: pool/main/devjam-wallpapers_1.0-4_all.deb
-Size: 836508
-MD5sum: 9eeb37f420dce09ba721c258217e6b1f
-SHA1: da5be7fa154bd88aa740579e5190faac4713f960
-SHA256: 09e965905b6fd43c022c864e60538e989b340ca4e622f974014ccd89f50f9047
-SHA512: 1ba81ce32cee3830aefeacb2f39d82c3c02d5e4c65cc9329d6af14d92cedf3c4b36b45c3852b1926e4347565063e6a552d426ca8a3c68630ec2a22a7f265689d
+Filename: pool/main/devjam-wallpapers_1.0.5_all.deb
+Size: 836760
+MD5sum: 878e9e76895a3d774228c5a8a35cc2b1
+SHA1: 818330b4271bfb8f32c93c136a9cb80a8ec561d6
+SHA256: 068956a98058216e6f8248cecd15915af28846a877ec4466ccf9ce563c57320a
+SHA512: 2b266a0fd199d6821b7ecde8e2b04ee323c1d89da5d49674475f3c12e745fa8d97f46bcd79c4086cad51a1601cd3f73b0fd2afcb012ac947c5383d43820b1129
 Description: CLS desktop wallpapers
  Dark desktop wallpaper with a red sphere above a red grid, in 1920x1080
  and 3840x2160, installed in /usr/share/wallpapers/cls.
 
 Package: devjam-x11-monitor-config
 Architecture: all
-Version: 1.2-1
+Version: 1.2.2
 Priority: optional
 Section: x11
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
-Filename: pool/main/devjam-x11-monitor-config_1.2-1_all.deb
-Size: 3584
-MD5sum: ad6e0a021e95e97d7b02c1a8d5a4d9af
-SHA1: 822310d96280c8f8d0a1515dcac1af713c537569
-SHA256: 3f9987f5a20d68fbcad01c20aafd6ca765fc73bdb5a834f21c14af3907e9ec48
-SHA512: 3c52df3ee8dbdf385cffbd3b53835a15f8b2c8bc3879150c1be7df46d9f8de37037428d71479c86b7244ac7ebc6ea42cda66478d1318042da6b3a93f643d9e3e
+Installed-Size: 20
+Filename: pool/main/devjam-x11-monitor-config_1.2.2_all.deb
+Size: 3840
+MD5sum: 222c95c1d62cc69704daf67b7d17c3ee
+SHA1: 2c51241551d68844a4d2e1b999ecf726dd112264
+SHA256: a6f3807388188e312b3695c1400bf546088d8cd0b6203b7e23cbe47cd77c3e09
+SHA512: 9c6b84c9a6067a45509d9f239f866ac9858ecc4bebcbf148f60951806f923ed02c52048533487a643970afb7d786a7475bf8e9d364ce760e803cb9578565a7e5
 Description: X11 display size confs for the CLS lab monitors
  X11 monitor profiles with the physical display size of the monitors in
  the CLS lab, for correct DPI, and the switch-x11-monitor command that
@@ -1000,16 +1011,17 @@ Description: X11 display size confs for the CLS lab monitors
 
 Package: fclones-gui-launcher
 Architecture: all
-Version: 1.2-1
+Version: 1.2.2
 Priority: optional
 Section: utils
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
-Filename: pool/main/fclones-gui-launcher_1.2-1_all.deb
-Size: 24756
-MD5sum: a5ffb9dcc219501d276fe40cd3e84ee4
-SHA1: 7cb0277811f4d091677f8cb99292afe79252f77e
-SHA256: 6e2e953c5441b71d02126afb0681357f35284a3faf6a6a4711c04c8d0088064a
-SHA512: bea9b85aadc6d244dad3f958e67e1dc9c4bfc08c2c70b0771f6189ca2d99d0a8ccc4f7cc6996d07bbd4975e0efbd9db7398c251c035bca26562c9050dc194cb7
+Installed-Size: 41
+Filename: pool/main/fclones-gui-launcher_1.2.2_all.deb
+Size: 25324
+MD5sum: d0c2f010ed5835b6950cb431b3c5501b
+SHA1: a905c998d273d880d2a95daec9dc282cbbaf29f7
+SHA256: 66810ea7e47fedbed49ee423e03ea99deed74fda98f23c7c597177c3c7ffb899
+SHA512: 265614ef5b75297a7af844901bb58e68f5b6d3395a9fbbdecd5c5a5aa0c76493a04b5f83e69d6f58c5bae64b0da27d1c8730f36fb804216cfadee477ceaf5053
 Description: Desktop launcher for fclones-gui
  Desktop entry and icon for fclones-gui, the graphical front end of the
  fclones duplicate file finder.
