@@ -1,17 +1,17 @@
 Package: devjam-science-experiment-mode-rtirq
 Architecture: all
-Version: 1.47.2
+Version: 1.47.3
 Priority: optional
 Section: oldlibs
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
 Installed-Size: 8
 Depends: devjam-science-experiment-mode
-Filename: pool/science/devjam-science-experiment-mode-rtirq_1.47.2_all.deb
-Size: 1972
-MD5sum: 326a7fea970b8a1ab4ee705b333f2618
-SHA1: 1fc2c6709e5cb81db30a8183ddcb1f09f15acbf8
-SHA256: 3786adef26cf5adc843cd8cebc6032b96e835b117c5b23fed155044c7cbfb178
-SHA512: 898eacf9b1d94f03333e80077c4775be0e648d8e082db042f032f58ca59c5f0093299b1279fa847d99d90b596bd8c9e4ed224d47399d8f6239a6124c4df40901
+Filename: pool/science/devjam-science-experiment-mode-rtirq_1.47.3_all.deb
+Size: 2104
+MD5sum: 1a7a5d91b32f174faa9c9b39697c925f
+SHA1: 586751380852237a9f86549f203f2f17d2bb401d
+SHA256: efb71343392dd99f29006dc4c4cbfcc0029f53caa8ecb2335a3a542e688fba94
+SHA512: 792579e319c138059f787b7f54ba8b6302aaf1079c75e1b651562583d1ce2f17b54177c52753cb9e4e7a50ebedd5ced802cb413fe8186576dfca9ba3f50ab86b
 Description: Transitional package for devjam-science-experiment-mode
  This package has been split into devjam-science-experiment-mode
  (experiment mode, including switch-rtirq) and

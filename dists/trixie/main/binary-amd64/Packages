@@ -130,17 +130,17 @@ Description: Show the audio formats each ALSA output supports
 
 Package: devjam-archive-keyring-legacy
 Architecture: all
-Version: 1.43.2
+Version: 1.43.3
 Priority: optional
 Section: misc
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
 Installed-Size: 22
-Filename: pool/main/devjam-archive-keyring-legacy_1.43.2_all.deb
-Size: 7632
-MD5sum: a6d35b7534da28fe7e976df11f8f5e2a
-SHA1: ca8ee53a593f726bd2a379bc9f9595dd74c37a57
-SHA256: 0144c02fe3658994fc451d0a4f1950c6d5a2ed9eef1fdb9408c4244f31d190ec
-SHA512: 4e5f47c4b89d66dc49ce304a81f1e55e1ec7a218a601147e617c186a9cf7a94323d54543dc580dcb4dda72d4dd4b83d5ffa875ee5169bf4d8e8d75208b364a8f
+Filename: pool/main/devjam-archive-keyring-legacy_1.43.3_all.deb
+Size: 7740
+MD5sum: 56dfccaa70f0261543cbb15aca756d7f
+SHA1: 991f7721402c89eaf4dcf871d329cd4189a9c175
+SHA256: 1a5efbec2bf57c4fe4738f39a36c70aa20ed2c37efb114ec4419d344f9d3186c
+SHA512: d15dc21afe25c274699a88bd0c5ba2d339651989275425c394f355d7f914c57aa457e9d455b00ca6d435251ab2e5788572dfe011d7c5718a67608a1b87d8f4fd
 Description: Signing keys for the dev-jam apt repositories (legacy)
  OpenPGP keys that sign the dev-jam apt repository and the dev-jam
  external repository, installed in /etc/apt/trusted.gpg.d for Debian
@@ -258,17 +258,17 @@ Description: Kernel hardening sysctl settings for desktops
 
 Package: devjam-external-keyring-legacy
 Architecture: all
-Version: 1.5.2
+Version: 1.5.3
 Priority: optional
 Section: misc
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
 Installed-Size: 74
-Filename: pool/main/devjam-external-keyring-legacy_1.5.2_all.deb
-Size: 43432
-MD5sum: bccb2368d9f78443c9770ae02257176c
-SHA1: 46ff91884c8c6505bc440a865a46f423efcd10b3
-SHA256: 963e9a8bb152c606bea0ec6c5711ba31909cfb15b412ae5856c0d033d8ec6e56
-SHA512: a2e9baffe1d0af3c786a936e06198d20d97c69135d9066750af0cb4f232fad48809410c62fa91516f5ef9f698b4234eb30cc52bcc90297b58b9192af7ac97036
+Filename: pool/main/devjam-external-keyring-legacy_1.5.3_all.deb
+Size: 43532
+MD5sum: f2ad869ca4dfe77226d8945653436742
+SHA1: f4c9c8a21932cf86674dada168fa480681644762
+SHA256: 4baced3bac66d733d7ac07226f69d4e7db9fe6ca3ae4f4e59e7d531b4602ddba
+SHA512: d04c0dcae5e8b5db1e0ed1d6392e4da1ae5b3be6a1cd7f800e0a3dfe206c312a6f5d2eb51ccf6d124987c9a5c600dce310b92a1453735bff06b06c69d03160e7
 Description: OpenPGP keys for external apt repositories (legacy)
  Signing keys of third-party apt repositories, installed in
  /etc/apt/trusted.gpg.d for Debian Live images that still use
@@ -298,19 +298,19 @@ Description: OpenPGP keys for external apt repositories
 
 Package: devjam-gpu-brave-config
 Architecture: all
-Version: 1.5.7
+Version: 1.5.8
 Priority: optional
 Section: web
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
 Installed-Size: 13
 Depends: brave-flags-wrapper
 Suggests: brave-origin | brave-browser
-Filename: pool/main/devjam-gpu-brave-config_1.5.7_all.deb
-Size: 2592
-MD5sum: 922bf2aa1586de160339bf423f164d76
-SHA1: 517d9c6469d41a44971240f802e9c17c3eee0995
-SHA256: b9368f174cb40bef4ece33fa4b9043ff2adbfb3dd0e0cfccdc212cf16f2e15e8
-SHA512: 9edd1dd1fac85464f302791f0208779a16397855cee495c9199373afe986139400fab5398571dd8e28c84337822ce7e9d8d05ed087b219380f85fbebe130ae37
+Filename: pool/main/devjam-gpu-brave-config_1.5.8_all.deb
+Size: 2692
+MD5sum: 4dec572cf158dc432e3a033af14a2fc5
+SHA1: d5f626fe3e27266bf3a5c028adc2f3015892c04c
+SHA256: a042f8b410ad96f4973de10c515a3c732b9038344a1119f8f80ca5a29d43588c
+SHA512: 8216b0626c7d6c843a4cbe30ae3ee496a636e7f26d5a29145fd690bccb0c5dd382571c7b0349c4db50a1ebca983352a5056c27f57789e164d643892d3cb35b83
 Description: GPU acceleration flags for Brave
  Default command line flags for brave-browser, read through
  brave-flags-wrapper, that enable VA-API video decoding and encoding,
@@ -318,18 +318,18 @@ Description: GPU acceleration flags for Brave
 
 Package: devjam-gpu-chromium-config
 Architecture: all
-Version: 1.3.7
+Version: 1.3.8
 Priority: optional
 Section: web
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
 Installed-Size: 13
 Recommends: chromium
-Filename: pool/main/devjam-gpu-chromium-config_1.3.7_all.deb
-Size: 2608
-MD5sum: b7643b6bde310cfef5975917719d0fe3
-SHA1: 54a061ccedf7d93ed2e23780710fa448f512bfd0
-SHA256: 6d63663d5d18deb94b3e8da9fe22df3383a74576ed28e06a3c6cc32e33cd2ec1
-SHA512: 18fc219432ecab1c03727ce900cb3e591d19d257f83da4310f9acf063a38fe4cf29ad0f39b3ed076cfa045667387832e3884c7cc9ecc9eb8e54079cb5be1776d
+Filename: pool/main/devjam-gpu-chromium-config_1.3.8_all.deb
+Size: 2708
+MD5sum: 19a2e7eed5e18fdaafbb44f9f7d3c0d9
+SHA1: 74b6d5c7e815ea4b0884f3c7e601f5943bce3d1f
+SHA256: 0019eaf143949af4eda8249e45dcdf15874c414b70cd3adc4fc250a7e3ccd784
+SHA512: 7cdcd589c2c4be9f69de61b0e5bd10e5c7d951ca8c6860a5f440b5b9f99c05745317d6296b074a0d712f686538d68e6d512fa5a231fa26d445970e212cc29cbe
 Description: GPU acceleration flags for Chromium
  Default command line flags for Chromium in /etc/chromium.d that enable
  VA-API video decoding and encoding, GPU compositing and rasterization,
@@ -516,18 +516,18 @@ Description: Use the modesetting driver of XLibre on Intel and AMD GPUs
 
 Package: devjam-gpu-x11-xlibre-tearfree-plasma-egl
 Architecture: all
-Version: 1.4.7
+Version: 1.4.8
 Priority: optional
 Section: x11
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
 Installed-Size: 12
 Recommends: xlibre, devjam-gpu-x11-xlibre-tearfree-plasma
-Filename: pool/main/devjam-gpu-x11-xlibre-tearfree-plasma-egl_1.4.7_all.deb
-Size: 2188
-MD5sum: c600a22541f3ed99e8d084cde6436a1d
-SHA1: 5f11c04adde25d9b2757e479938b5358e907df77
-SHA256: b580414e8f18f67113005f7005054f0110a3926e400de7804274e33c52686d8e
-SHA512: 5e1893d62e0cdb0953d1efaa82850640157d1e02f8956b1f99a7053dc567f5b4eedadb727f56bb02a6ac64cade9d34d116bae7028c38831ef388096ae0419f61
+Filename: pool/main/devjam-gpu-x11-xlibre-tearfree-plasma-egl_1.4.8_all.deb
+Size: 2296
+MD5sum: 2a8a02ce1000467c7b425ee97df09ce5
+SHA1: bb71fec315b5ef74bbb35ecf2956b798a0990540
+SHA256: 7c67513d120837e16a655b1a8c8b958060d8545880df54fd436e6a3adc7fe840
+SHA512: 246534a239c34948a012717ac46b4b8ab9201910737fda21537743f440da2abb4be5b554e08488dbc822c8112309624b883fe24109f268fd8dc8013989dfbc0f
 Description: Use EGL instead of GLX for KWin and Qt
  Environment settings that make KWin, Qt (XCB) and GStreamer use EGL
  instead of GLX on X11, and run QtWebEngine with ANGLE on Vulkan.
@@ -574,34 +574,34 @@ Description: Variable refresh rate for the modesetting and amdgpu drivers
 
 Package: devjam-grub-theme
 Architecture: all
-Version: 1.1.9
+Version: 1.2.0
 Priority: optional
 Section: admin
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
-Installed-Size: 394
-Filename: pool/main/devjam-grub-theme_1.1.9_all.deb
-Size: 166676
-MD5sum: 94e4eaf7b85d4df298314a8a720edf28
-SHA1: 3f80bb3920895fecfdfbc2db5d811d256206ff25
-SHA256: 0b2e67c4a16fcaf4347318facdd1d4dfc98804183651cd248bc0380d20753080
-SHA512: 6b071eb2939bab259d92701ea139856cc89933008e5849bbe3ad88d61d9cb4ee3cda9881cbc4732bd0db54d773fb645ea32014c957d4466e8167d18dee575d35
+Installed-Size: 424
+Filename: pool/main/devjam-grub-theme_1.2.0_all.deb
+Size: 184280
+MD5sum: a4c8d94aef12bceefc99d625e1242f52
+SHA1: a5ae4b1a4f70166050aa2d1a335fdc6c0f0f88ac
+SHA256: 0e71efdaabf9d9a79ee3762ba226acf0142ca4c2b1565d439a44f3ecc173bc53
+SHA512: fcaa8afe5dd3028bd2c420d366106e09cdb50871443ee2145c473a5981d1c581b9c7b9c3ce21c1e66015e99f61e7d1e768d738fa7b04441120d84f03b3b436f6
 Description: Grub boot theme by devjam
  GRUB theme with fonts and distribution icons, installed in
  /boot/grub/themes/debian and enabled through /etc/default/grub.d.
 
 Package: devjam-grub-tools
 Architecture: all
-Version: 1.30.2
+Version: 1.30.3
 Priority: optional
 Section: admin
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
 Installed-Size: 37425
-Filename: pool/main/devjam-grub-tools_1.30.2_all.deb
-Size: 5481476
-MD5sum: 20f05adb2e9b29577bd6ceb6b80866bb
-SHA1: 9d14ba180f0227e3dd6975fe54ac86397393ebae
-SHA256: 84edc6f95c65e029b8de262eb7bf9d93f9dc4c3c44164735964a435a8b71e860
-SHA512: 564e028a86f95586e361d279e8215551fb2fb7f9f60abf3c531fd52b669f7453c47bbaf425f2e27d80ee6ded4516142aff05ae5284ef5cd13ad5a608da8944dd
+Filename: pool/main/devjam-grub-tools_1.30.3_all.deb
+Size: 5481076
+MD5sum: 9eef32434d44320b5fe06c05fc1841ea
+SHA1: 335ef3f5acfd0cd0ad462526a35a8e8faf987310
+SHA256: f2d972edb92123b544827f02e117b6d43634dacb49df77a722e86171fc98cc67
+SHA512: 6ec76f8f9b3781cbaaa780e0cffd19ff19ecb93629a47f49930e41a19477d4a08db232c071beb47b1d16283ef9015623b34bdf352f88492d26457dbd416bdec4
 Description: Grub boot items by devjam
  Extra GRUB menu entries: Rescuezilla, Clonezilla, Super GRUB2 Disk,
  a hardware info screen, booting ISO images from a boot-isos directory
@@ -730,7 +730,7 @@ Description: Scripts to switch between PipeWire and ALSA-only mode
 
 Package: devjam-plasma-defaults
 Architecture: all
-Version: 1.2.2
+Version: 1.3.0
 Priority: optional
 Section: kde
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
@@ -740,12 +740,12 @@ Recommends: sddm-theme-breeze
 Breaks: devjam-tools (<< 3.0-1~)
 Replaces: devjam-tools (<< 3.0-1~)
 Enhances: plasma-desktop
-Filename: pool/main/devjam-plasma-defaults_1.2.2_all.deb
-Size: 4272
-MD5sum: ed3086b1a7f2946c087da6e6503dc231
-SHA1: e320d405b702df3a3e64c3ccc483ed2a83b51214
-SHA256: 33fdc9c9bd2444965a53f0122a4a2bf80d2db2b34888d508f6651b4a61310dfa
-SHA512: 9a6c1a8d32398f24db45b6fb5c66c7116bfba452b8bc1ffe43c33fb4822c96904bcf5a484b360202647ba1695e8c7ca31c0f402d9d012f18905f89dc876717a2
+Filename: pool/main/devjam-plasma-defaults_1.3.0_all.deb
+Size: 4456
+MD5sum: 6daec8aa5d206953ed4547848ac228cd
+SHA1: b3a88269cdc899fb9995f025d06e1e002512f9c7
+SHA256: b0c5982cec402e970699486755072aa771c9c16e1ef329779354fb0b516ca127
+SHA512: 40d53ebe9ca4b80a666247b568b6b768c484f93827a237258c39a98ae7095a8b47256f876e76f1a6d4fba02334f6cae3a3b8259ac86d4f402c1db1510a41dedc
 Description: KDE Plasma defaults by devjam
  System-wide defaults in /etc/xdg for KDE Plasma and its applications.
  KConfig reads these before ~/.config, so every user starts with them and
@@ -825,18 +825,18 @@ Description: S benchmark suite for storage I/O responsiveness
 
 Package: devjam-sensors-asus-z790-plus-wifi
 Architecture: all
-Version: 1.0.7
+Version: 1.0.8
 Priority: optional
 Section: utils
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
 Installed-Size: 17
 Recommends: lm-sensors
-Filename: pool/main/devjam-sensors-asus-z790-plus-wifi_1.0.7_all.deb
-Size: 3384
-MD5sum: be7120016f38cb1ac1d7f2d8d93cbea5
-SHA1: acc38fb491e0e10f1153c2a7599e4006c3f15c2e
-SHA256: 2bb03a3097a6015673523db713204cb5dc0171bd593330796f37e89ed1a1b9a6
-SHA512: c0726130166405a2294951293c74a25fe91be64165e62cc2987dad15759925e6051b1c13f0b6b7ecc190f06f35887117f34abd4833b0c2c0137eeefd153594c6
+Filename: pool/main/devjam-sensors-asus-z790-plus-wifi_1.0.8_all.deb
+Size: 3492
+MD5sum: 38d501713b1808d77d5c7ca7733e7615
+SHA1: bf7ce7b2a760fb5571d2e8fcbd9084f237b0b640
+SHA256: ae9d71ed5182fbd02f36ffb9d31bfb98ff116d8fb32c4b2ea9fdb637635a5b15
+SHA512: e0446b070cebcf47dc3a60643d6f0e42ac2ef839069b7bb76fec6aa79e838d3aa9afdadd568d747714e54908f4e2953c27ce2caffa3c42b1d0ee8d49e6d01b29
 Description: lm-sensor config for the ASUS TUF Gaming Z790-Plus WIFI mainboard
  lm-sensors configuration with labels, scale factors and limits for the
  sensors of the ASUS TUF Gaming Z790-Plus WIFI mainboard.
@@ -868,18 +868,17 @@ Description: Show the CPU topology and switch logical cores on or off
 
 Package: devjam-system-config-lowlatency
 Architecture: all
-Version: 1.28.5
+Version: 1.28.6
 Priority: optional
 Section: admin
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
 Installed-Size: 35
-Recommends: devjam-tools
-Filename: pool/main/devjam-system-config-lowlatency_1.28.5_all.deb
-Size: 3904
-MD5sum: 22662209ff41f928cc245ef4a1acfd4f
-SHA1: df7ab18edea7ebef97298ab384b2db20b9357cea
-SHA256: 3b275caea658d12f260116efd7a34fbea8ead08c9505e0ad8c7f8c3da3834359
-SHA512: 004c7d99a8875804eb9a2ef4363884ce30bcca0093d2eefa3c26bdd77f775742e197fb86f4f9fa738a01ab6221ca280cf180dd459d8b91c218a412e9fa4ddbe3
+Filename: pool/main/devjam-system-config-lowlatency_1.28.6_all.deb
+Size: 3996
+MD5sum: 7fcd12ced4aecefb97a67133dcc5aad8
+SHA1: 7f368543ef58c0263e35e97a693f8d04b93cf7fa
+SHA256: 1592ddb2217cb0c2104b8c4333be27ada45b429f41527804649a85c3591b095f
+SHA512: 6226267fec9c964b80ce504212dd5cadc761bbe887f6ed5cbfefb570ec5604f25491207553abf8552d54de933cc6fdf9e642c59244cc2f436c4b64f74f262989
 Description: Low latency tools and settings for Debian
  Real-time limits and memory locking for the audio group, real-time
  priority and CPU affinity for PipeWire, access to /dev/cpu_dma_latency,
@@ -915,20 +914,21 @@ Description: Real-time IRQ priorities (rtirq) for deterministic timing
 
 Package: devjam-system-config
 Architecture: all
-Version: 1.31.2
+Version: 1.31.3
 Priority: optional
 Section: admin
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
 Installed-Size: 64
+Depends: devjam-tools
 Recommends: hstr
 Breaks: devjam-tools (<< 3.0-1~)
 Replaces: devjam-tools (<< 3.0-1~)
-Filename: pool/main/devjam-system-config_1.31.2_all.deb
-Size: 8456
-MD5sum: 47ff46784b147857517a77508538ca7f
-SHA1: 9d0f9705bf9ff61e62e4f4dd36dcdbc08cee6883
-SHA256: 00a43e120f10b5e342ecd0b79d293ac29e7b691afa74017ea93c53931259c744
-SHA512: 89198b2cbd206457ccba42f5135814c92cb01bd6b0bf974b9c920bd42d5e2453687b13c417d081ec52bfd42d9c50680a94f17a70d0f50b2b9b59aa670953251b
+Filename: pool/main/devjam-system-config_1.31.3_all.deb
+Size: 8600
+MD5sum: 8d5735d826f76de605eed0407707baac
+SHA1: cca9e8e6661018ce8f9597f9e522c4ec775a9f54
+SHA256: 88b7f99ce1bc4dbe2967e2a3059d08acd0cf0ea3ca4211849cb90e40a388c059
+SHA512: a66ce66858a0f70e0cb06a982f6c6dbb4d2b95dac893c6ca337c012699588635a349c2162623ff69521e4623df8deb2df01fc4db7ee7c4747ed71d1546f966d6
 Description: Generic configs by devjam
  General system settings: timestamps in the shell history, default bash
  aliases and profile for new users, bash drop-in snippets in
@@ -966,19 +966,19 @@ Description: Thunar custom actions collection
 
 Package: devjam-tools
 Architecture: all
-Version: 3.1-1
+Version: 3.1-2
 Priority: optional
 Section: utils
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
 Installed-Size: 93
-Depends: mawk | gawk, devjam-debian-tools, devjam-alsa-capabilities, devjam-smt-manager
-Recommends: sudo, sox, flac, wl-clipboard, cfourcc, fclones, ffmpeg, mediainfo, mkvtoolnix, genisoimage, csvtool, libevtx-utils, systemd-container
-Filename: pool/main/devjam-tools_3.1-1_all.deb
-Size: 17876
-MD5sum: fb218e2be170f66ebba4c22dfabb7528
-SHA1: e93841ceb93f7fac60024c01674f3658eaf6e9d4
-SHA256: 2313b4fadeb43e1e80c3967525b0ea92c465cdd999aca6d6f2f2c971a91d8fb0
-SHA512: d63102a7959c18c3f0b9e59ef8b99a16e916ee623798e7b99b2b3df4552bca8a5c2704957fe9d3dc0df5466cb9020d83d05e38ca656ab8374ea7ba5417fc7b39
+Depends: mawk | gawk
+Recommends: devjam-alsa-capabilities, devjam-smt-manager, sudo, sox, flac, wl-clipboard, cfourcc, fclones, ffmpeg, mediainfo, mkvtoolnix, genisoimage, csvtool, libevtx-utils, systemd-container
+Filename: pool/main/devjam-tools_3.1-2_all.deb
+Size: 18040
+MD5sum: 34568249cc9e75f524704f072e3abac8
+SHA1: eb29ab01bcf9cb0e147b36781e68dfe695e1bdb8
+SHA256: 093b5926635ae54b0c43a61403eb54f452fbfb30710b90b6a28a3692ac84409e
+SHA512: 4a4046f7d413e61998b2dc49bdf5dae5354d0253cbacfaa5f3507cdb1c352ee03a7857d22cf320685d18a729fc99208f9434ec15f58bb97cad2a656bff1ed080
 Homepage: https://github.com/dev-jam/devjam-tools
 Description: Scripts for audio and video, files and system upkeep
  Command line tools by devjam, grouped by task:
