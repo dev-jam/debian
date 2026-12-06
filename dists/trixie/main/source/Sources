@@ -1,0 +1,78 @@
+Package: devjam-gpu-x11-gtk4-vulkan
+Format: 3.0 (native)
+Binary: devjam-gpu-x11-gtk4-vulkan
+Architecture: all
+Version: 1.0-7
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Standards-Version: 4.7.2
+Build-Depends: debhelper-compat (= 13)
+Vcs-Browser: https://github.com/dev-jam/debian-packages/tree/main/devjam-gpu-x11-gtk4-vulkan
+Vcs-Git: https://github.com/dev-jam/debian-packages.git -b main [devjam-gpu-x11-gtk4-vulkan]
+Directory: pool/main
+Package-List:
+ devjam-gpu-x11-gtk4-vulkan deb x11 optional arch=all
+Files:
+ 4e702eb3f5452cad7835ef6b96aba14c 805 devjam-gpu-x11-gtk4-vulkan_1.0-7.dsc
+ 8f5f1d353a51ea0d783d88b40b5f0b2d 1456 devjam-gpu-x11-gtk4-vulkan_1.0-7.tar.xz
+Checksums-Sha1:
+ 472e47847edd71ee5c4ab364fa79fe4785052798 805 devjam-gpu-x11-gtk4-vulkan_1.0-7.dsc
+ 4f7c69d32aa07218e0086c65a9d7ff1988fb6eff 1456 devjam-gpu-x11-gtk4-vulkan_1.0-7.tar.xz
+Checksums-Sha256:
+ 92570322a7980ff9cdf35b8b35b8e6d75dc7a8170e6c6fed895a563c9640c977 805 devjam-gpu-x11-gtk4-vulkan_1.0-7.dsc
+ 4e52e5f7cdb5e70d3377c7662863dfc98c10c826fa411165d8fc37a4ab6e03f1 1456 devjam-gpu-x11-gtk4-vulkan_1.0-7.tar.xz
+Checksums-Sha512:
+ 0755836ff27eced5735671232e42e60c0d2bc4ea34e6a56d157ef69b870e8bb22551208adaebc6a32cf194a4a77cedb903a3ca555849e783fce70b18bbe0cdbc 805 devjam-gpu-x11-gtk4-vulkan_1.0-7.dsc
+ a3b3ff522480ec4c50003ece7eea5b4ad826bb7da69ebd2e4d1be29cdb78b7760c0b1bd8d9a24fefcfee42c54611f4eaa223f5f8e9b8f6934459fba595aeaf78 1456 devjam-gpu-x11-gtk4-vulkan_1.0-7.tar.xz
+
+Package: devjam-mpv-config
+Format: 3.0 (native)
+Binary: devjam-mpv-config
+Architecture: all
+Version: 1.2-2
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Standards-Version: 4.7.2
+Build-Depends: debhelper-compat (= 13)
+Vcs-Browser: https://github.com/dev-jam/debian-packages/tree/main/devjam-mpv-config
+Vcs-Git: https://github.com/dev-jam/debian-packages.git -b main [devjam-mpv-config]
+Directory: pool/main
+Package-List:
+ devjam-mpv-config deb video optional arch=all
+Files:
+ d7ead40afa6437d3c825593b5737b42a 735 devjam-mpv-config_1.2-2.dsc
+ fafefc799b8c3b998818c984eb29d208 3416 devjam-mpv-config_1.2-2.tar.xz
+Checksums-Sha1:
+ 91baf476ca0c8cf81c990616333733ab6fb94caa 735 devjam-mpv-config_1.2-2.dsc
+ 30fc4de5e4cffa1aae2b471f7fb338b1a4c2a55f 3416 devjam-mpv-config_1.2-2.tar.xz
+Checksums-Sha256:
+ 6fb142504a1a67bb90ece217210d24ce3d09c8a50e8641f6224d1156c8d940e8 735 devjam-mpv-config_1.2-2.dsc
+ 62200783f2f72b7ab221157f0778fae9562bd2d458c25a509298800988168c67 3416 devjam-mpv-config_1.2-2.tar.xz
+Checksums-Sha512:
+ 2855f7a5fef83025b41b2edcd41617a087f03defec4c8e0c8cfa5ca9a68b7030cae5ed84b31fbee81a351ae5966a04e5bc94a7eebc1f951e03419a6f6778623b 735 devjam-mpv-config_1.2-2.dsc
+ 11fa5a37e75a1ecafc61381f372d771c1438f2d39d016df1332892b0f2ce511f84bd26234d96706f9e371b525b353e330cfd2d8c2f1179f1c8a9ab8bfef09311 3416 devjam-mpv-config_1.2-2.tar.xz
+
+Package: devjam-wallpapers
+Format: 3.0 (native)
+Binary: devjam-wallpapers
+Architecture: all
+Version: 1.0-4
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Standards-Version: 4.7.2
+Build-Depends: debhelper-compat (= 13)
+Vcs-Browser: https://github.com/dev-jam/debian-packages/tree/main/devjam-wallpapers
+Vcs-Git: https://github.com/dev-jam/debian-packages.git -b main [devjam-wallpapers]
+Directory: pool/main
+Package-List:
+ devjam-wallpapers deb graphics optional arch=all
+Files:
+ 8f374e2e3796df364dbc3d336a4d9959 744 devjam-wallpapers_1.0-4.dsc
+ a07ee9ef13f133732d47a3b6cd368d1f 836184 devjam-wallpapers_1.0-4.tar.xz
+Checksums-Sha1:
+ ac8617f6042d206ad68117055335c6b4c97ca52c 744 devjam-wallpapers_1.0-4.dsc
+ 8e5fd77be65543cb62b0cdfb42959b5f717e0e44 836184 devjam-wallpapers_1.0-4.tar.xz
+Checksums-Sha256:
+ d189e52ae713d8d9cf0c136a6854f3e10b84c9e093cd2ee8d2c80e169713dc52 744 devjam-wallpapers_1.0-4.dsc
+ f76e3418d090f6024ee313057d57982689da25debfef99b8dee5d98f756f7137 836184 devjam-wallpapers_1.0-4.tar.xz
+Checksums-Sha512:
+ 4568bd86aba458f30f1e221650e0d7ac967972a6e63dd56c47fde92f6cf9994d1fd98cc7819096f55acbb268fadd130dd3b94b49d7d0092e693870435f725732 744 devjam-wallpapers_1.0-4.dsc
+ b1f278363b6fcb58e9252ee0ad64a98fa9606481b614ade1214e85f27ee2fdfcf9848351c53a4ac7f3209e7829e632639290111c382c149aa1b9dede2261cd91 836184 devjam-wallpapers_1.0-4.tar.xz
+
