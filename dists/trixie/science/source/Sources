@@ -330,6 +330,37 @@ Checksums-Sha512:
  e593d7c23873ba873a456ebf34b369260e8c334f29f70e4701a4fc592198533f3107a948dac856eee7b9dbb98e097ad3b0c63602a5c1de5d2970b1f1d2606e98 1330816 python-i2mc_2.2.8.orig.tar.gz
  101439c409dadad3352530ba4ebe994941e05c514b4f94232778147b126b2291ae14ad6d49593d7b90d2f1a1174f4810803c7de37991be115012129a9a814ce8 3500 python-i2mc_2.2.8-1+devjam2.debian.tar.xz
 
+Package: python-pipewire
+Format: 3.0 (quilt)
+Binary: python3-pipewire
+Architecture: all
+Version: 0.2.3-2+devjam2
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Standards-Version: 4.7.2
+Build-Depends: debhelper-compat (= 13), dh-sequence-python3, flit, pybuild-plugin-pyproject, python3-all
+Testsuite: autopkgtest-pkg-python
+Homepage: https://github.com/pablodz/pipewire_python
+Vcs-Browser: https://github.com/pablodz/pipewire_python
+Directory: pool/science
+Package-List:
+ python3-pipewire deb python optional arch=all
+Files:
+ 7a73bef50cbd82e8b5b2bfcf5925f20e 1095 python-pipewire_0.2.3-2+devjam2.dsc
+ d4d2cb46f721c241a48ed0e532077454 1339198 python-pipewire_0.2.3.orig.tar.gz
+ 8a9913ff0ae63e811a5f46a3ceb100c6 2212 python-pipewire_0.2.3-2+devjam2.debian.tar.xz
+Checksums-Sha1:
+ a1cbf251c6e8a5b0a3d70ac3dee046c6f447b091 1095 python-pipewire_0.2.3-2+devjam2.dsc
+ c3eda4508cb413aacbcab14c7597b244d86d0ea0 1339198 python-pipewire_0.2.3.orig.tar.gz
+ 112ad6b6447379bb8b1a4a74a2c5c381f8bf245c 2212 python-pipewire_0.2.3-2+devjam2.debian.tar.xz
+Checksums-Sha256:
+ 28a1fd0625103558af2e1a78703d6ef81f7d6eacb606d9dbd180d041241f5da7 1095 python-pipewire_0.2.3-2+devjam2.dsc
+ 4add001b9aecfb40e4629b769d1a86b3fffa576406cab84214c9a04ec77ac955 1339198 python-pipewire_0.2.3.orig.tar.gz
+ 59b129f67d2a343e7948f9297cbdeead0c9361d3c0b3705f3f28c2c341757f47 2212 python-pipewire_0.2.3-2+devjam2.debian.tar.xz
+Checksums-Sha512:
+ 726b82145adbcad3c111be50e86a85336e87261559a2d9400ff3e620c4cc0b36c50ee65e54e178d5ba6bc8140dbdc353ca855e568ad7a935546d6527c340327d 1095 python-pipewire_0.2.3-2+devjam2.dsc
+ 3160f4271d1375a225bcea19352e78146b21cad8426f73249af68f84f5c3e9fa62d87f360be0143f47198c19e0e064f1e03e6724529b3d93d29507654636292d 1339198 python-pipewire_0.2.3.orig.tar.gz
+ 057fbdf04afe1d0042363fd62c21fc88850995658667302b4092da26e908cf1fcb5c29e675740242676136b5e4b6e9622086472a27bd0d03b1cf5a9c3b66b625 2212 python-pipewire_0.2.3-2+devjam2.debian.tar.xz
+
 Package: python-sounddevice
 Format: 3.0 (quilt)
 Binary: python3-sounddevice, python-sounddevice-doc

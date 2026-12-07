@@ -102,7 +102,6 @@ usr/lib/python3/dist-packages/i2mc-2.2.8.dist-info/METADATA python/python3-i2mc
 usr/lib/python3/dist-packages/i2mc-2.2.8.dist-info/WHEEL    python/python3-i2mc
 usr/lib/python3/dist-packages/i2mc-2.2.8.dist-info/top_level.txt python/python3-i2mc
 usr/lib/python3/dist-packages/pipewire_python-0.2.3.dist-info/INSTALLER python/python3-pipewire
-usr/lib/python3/dist-packages/pipewire_python-0.2.3.dist-info/LICENSE python/python3-pipewire
 usr/lib/python3/dist-packages/pipewire_python-0.2.3.dist-info/METADATA python/python3-pipewire
 usr/lib/python3/dist-packages/pipewire_python-0.2.3.dist-info/WHEEL python/python3-pipewire
 usr/lib/python3/dist-packages/pipewire_python/__init__.py   python/python3-pipewire
@@ -378,6 +377,7 @@ usr/share/doc/python3-bioread/file_format.md.gz		    python/python3-bioread
 usr/share/doc/python3-i2mc/README.md.gz			    python/python3-i2mc
 usr/share/doc/python3-i2mc/changelog.Debian.gz		    python/python3-i2mc
 usr/share/doc/python3-i2mc/copyright			    python/python3-i2mc
+usr/share/doc/python3-pipewire/README.md.gz		    python/python3-pipewire
 usr/share/doc/python3-pipewire/changelog.Debian.gz	    python/python3-pipewire
 usr/share/doc/python3-pipewire/copyright		    python/python3-pipewire
 usr/share/doc/python3-rusocsci/changelog.Debian.gz	    python/python3-rusocsci

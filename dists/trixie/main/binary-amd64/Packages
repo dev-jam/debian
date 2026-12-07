@@ -1438,42 +1438,54 @@ Description: Compute the DR14 value of the given audio files
 
 Package: python3-freesimplegui
 Architecture: all
-Version: 5.3.0.post1-1+devjam1
+Version: 5.3.0.post1-1+devjam2
 Priority: optional
 Section: python
+Source: python-freesimplegui
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
-Installed-Size: 2107
-Depends: python3:any
-Filename: pool/main/python3-freesimplegui_5.3.0.post1-1+devjam1_all.deb
-Size: 608060
-MD5sum: bd3f15ae4efa40caa7a74350061fa856
-SHA1: 85c211ff84594ff87f3520d3c4852527801e6bae
-SHA256: 39214a94b9ed772a5dbaa0f6d30c14ae2ce8559d7fbadd6c2c04d615340f7d28
-SHA512: 29a1cb003608b73b99e60cbd7e59bbd37ce40929061ee9ab1b3dcffa5f9cfeee2a7a995be0a4f5b95d18e00123bdde5c0f415064dd59e64deeef753e751a7bbb
+Installed-Size: 2161
+Depends: python3-tk, python3:any
+Filename: pool/main/python3-freesimplegui_5.3.0.post1-1+devjam2_all.deb
+Size: 620248
+MD5sum: b8dcf7eadb25278d90f13ba2b04a2850
+SHA1: 9c718469fceea8c0be0257a4335a0a53ff494ebe
+SHA256: 33247d60267a81472ce53ed3c34c6454579ee6f8af4425903a8b5b75338f5cd9
+SHA512: d9a9bfe421a5a152907e9334f6377edd2c81ee706d370db4f80c3014229d5521d432043682000444434fbdeb689e17bd2bd8b81533a257c2703588a4f2074ae6
 Homepage: https://github.com/spyoungtech/FreeSimpleGui
-Description: Free-forever Python GUI framework
- Repackaged from the upstream wheel
- freesimplegui-5.3.0.post1-py3-none-any.whl (FreeSimpleGUI 5.3.0.post1)
- for Debian trixie.
+Description: simple Python GUI framework on top of tkinter
+ FreeSimpleGUI wraps tkinter in a simpler interface: a window is a list of
+ rows of elements (text, inputs, buttons, lists, graphs and more), read in
+ an event loop. It is a fork of the LGPL-3 licensed PySimpleGUI.
+ .
+ The package also contains the small programs of upstream: fsgmain,
+ fsgver, fsghelp, fsgsettings and fsgissue.
 
 Package: python3-rtcqs
 Architecture: all
-Version: 0.6.7-2+devjam1
+Version: 0.6.7-2+devjam2
 Priority: optional
 Section: python
+Source: python-rtcqs
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
-Installed-Size: 53
-Depends: python3 (>= 3.6~), python3:any, python3-freesimplegui
-Filename: pool/main/python3-rtcqs_0.6.7-2+devjam1_all.deb
-Size: 23608
-MD5sum: dff14b8394835310e870aef1e1ad1617
-SHA1: 618dd1cd1d69a325d00fb7c6ab454689da19fd9d
-SHA256: 8e51aa83fcc786f3ee81d81b12cbd02b0864746d6c3a57e66978aeea3f42eaf0
-SHA512: 033ccb338d1b1b3bd879c3dbe62a8bec815bb14ab1bab09310ab12b57e63fcf20e6a3b4fb62278e2f0576638d7ccac80750f9b5c132a25c3a5720846a7ca67c6
+Installed-Size: 84
+Depends: python3:any
+Filename: pool/main/python3-rtcqs_0.6.7-2+devjam2_all.deb
+Size: 24100
+MD5sum: cd3c822a21e90abadb219f1871516142
+SHA1: f290bfdf70912cb6aab151584661cf342d58b5be
+SHA256: ba05e54f782f36e560f134a0aec0f58ca80e98047bf3a03b722abf3b41144f5b
+SHA512: e96a3a3f00e8f46c65d7053c00890834f4fffd1ee819849effa8d26caa07aaf3c8d29ce35707f888be32b65d3a47e971d12a35a8500a7c00d872bd081dc82755
 Homepage: https://codeberg.org/rtcqs/rtcqs
 Description: Linux audio performance analyzer
- Repackaged from the upstream wheel rtcqs-0.6.7-py3-none-any.whl (rtcqs
- 0.6.7) for Debian trixie.
+ rtcqs checks a Linux system for settings that can hurt real-time audio
+ performance and says what to change. It checks, among others, the audio
+ group and rtprio limit, the CPU frequency governor, SMT, the kernel
+ configuration (high-resolution timers, tickless, PREEMPT_RT), the CPU
+ mitigations, swappiness, filesystems, IRQ threading and power management.
+ It is inspired by realtimeconfigquickscan.
+ .
+ rtcqs is the command line program; rtcqs_gui shows the same checks in a
+ FreeSimpleGUI window.
 
 Package: rtirq
 Architecture: all

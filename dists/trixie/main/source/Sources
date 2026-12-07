@@ -1273,6 +1273,68 @@ Checksums-Sha512:
  a6cb82f3b777a62aedeb4283be1e92c917d03376d6cf1f190d210464cdf40a91d9ad90525a0eaf7eb7bf6b8d1cfdeea07a1dc0eb0e93b4c91f183266bdaeeba6 947 live-build_20261118+devjam1.dsc
  ea2cf801ad3c031a0c97b8520be581a8dbc021ea8b102b9baba44217b1a5167e5e86a98adcf555de0d6d77e9101b91e341ff889edb047950da3ffa854fa0ace5 262372 live-build_20261118+devjam1.tar.xz
 
+Package: python-freesimplegui
+Format: 3.0 (quilt)
+Binary: python3-freesimplegui
+Architecture: all
+Version: 5.3.0.post1-1+devjam2
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Standards-Version: 4.7.2
+Build-Depends: debhelper-compat (= 13), dh-sequence-python3, pybuild-plugin-pyproject, python3-all, python3-setuptools, python3-tk <!nocheck>
+Testsuite: autopkgtest-pkg-python
+Homepage: https://github.com/spyoungtech/FreeSimpleGui
+Vcs-Browser: https://github.com/spyoungtech/FreeSimpleGui
+Directory: pool/main
+Package-List:
+ python3-freesimplegui deb python optional arch=all
+Files:
+ 9c21861550d5b95fcec29770d91aaaf0 1220 python-freesimplegui_5.3.0.post1-1+devjam2.dsc
+ debbf71d842a623454278c269f54c690 719482 python-freesimplegui_5.3.0.post1.orig.tar.gz
+ 331fbb0cc245f843894b7106a183d3c4 2364 python-freesimplegui_5.3.0.post1-1+devjam2.debian.tar.xz
+Checksums-Sha1:
+ 300571c81c8dabc800ad2fba1f52f1ab0a9d61e5 1220 python-freesimplegui_5.3.0.post1-1+devjam2.dsc
+ aafc288f661092d8226da904ba8c5b4247d29103 719482 python-freesimplegui_5.3.0.post1.orig.tar.gz
+ 0a00aaa698da26d14a4941f482ea2a4a7a668cc9 2364 python-freesimplegui_5.3.0.post1-1+devjam2.debian.tar.xz
+Checksums-Sha256:
+ 089f1ee8e2395b1791665864c3b691c0d1a3b9197b31af51c5678e5e0d40eb06 1220 python-freesimplegui_5.3.0.post1-1+devjam2.dsc
+ cfc5712c6803bdf6f03aaaa18b083a54a1a3f4254221af06bb08faa4a6aa9719 719482 python-freesimplegui_5.3.0.post1.orig.tar.gz
+ 7140dbe8560484a3cafd7739af7dd0ed17bef53f405b8b9b92f9bdf7c151ae38 2364 python-freesimplegui_5.3.0.post1-1+devjam2.debian.tar.xz
+Checksums-Sha512:
+ cda3a4357c5563b8aa473db32c499d7db152775ebb8d8b7b877b163a1b9b327f966ac26d2f0d2a9322951f68381a1ac4a44e2e99acb4e097e4bf12a70b8b8130 1220 python-freesimplegui_5.3.0.post1-1+devjam2.dsc
+ 7a87e40fdae0365cd19c2db688b5b054cb60ac1e29733ba183d2a0360056cfb4c3c44b4f1074b137fffec2f5e90db3d0f17d75ea5008aa8dd3bb194032ec9900 719482 python-freesimplegui_5.3.0.post1.orig.tar.gz
+ 21c7a42869a566ceb13602f7ac7e2a71f17a57105273c6bab3b7a474a683f7839fd6971493f257bac91451c495bcc4d84cd4affa56463a5be0ba1b74365c0131 2364 python-freesimplegui_5.3.0.post1-1+devjam2.debian.tar.xz
+
+Package: python-rtcqs
+Format: 3.0 (quilt)
+Binary: python3-rtcqs
+Architecture: all
+Version: 0.6.7-2+devjam2
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Standards-Version: 4.7.2
+Build-Depends: debhelper-compat (= 13), dh-sequence-python3, pybuild-plugin-pyproject, python3-all, python3-setuptools
+Testsuite: autopkgtest-pkg-python
+Homepage: https://codeberg.org/rtcqs/rtcqs
+Vcs-Browser: https://codeberg.org/rtcqs/rtcqs
+Directory: pool/main
+Package-List:
+ python3-rtcqs deb python optional arch=all
+Files:
+ ec36b2c8f238db57ede1b7ebe02f7de3 1056 python-rtcqs_0.6.7-2+devjam2.dsc
+ bfe7ee6d2bb7a1f353b5b7cbe09b3cd9 25210 python-rtcqs_0.6.7.orig.tar.gz
+ 6f5f4b1b96fda159c40982aef91b61da 2280 python-rtcqs_0.6.7-2+devjam2.debian.tar.xz
+Checksums-Sha1:
+ 3c3c4eb546b7a47c7da833ed1efc16eff6ac5335 1056 python-rtcqs_0.6.7-2+devjam2.dsc
+ fc0a1fa3ee8999a6e8411642a2bac4a29196584b 25210 python-rtcqs_0.6.7.orig.tar.gz
+ 4496642908d22af992b1e0bebce5046aff07cdc8 2280 python-rtcqs_0.6.7-2+devjam2.debian.tar.xz
+Checksums-Sha256:
+ 8e0b89fd2f3e13cf93ec2ac3301e8b71af1ac05e143deb9b6c726e985f7034b2 1056 python-rtcqs_0.6.7-2+devjam2.dsc
+ 8561b27a45491563fb47e0fcd26fbba2a5d3241fde125269202cad4c9a680bce 25210 python-rtcqs_0.6.7.orig.tar.gz
+ 3f07fbe1a39136f408874f072e23ce69bf27a53b762d6ef224495d1b7608ab01 2280 python-rtcqs_0.6.7-2+devjam2.debian.tar.xz
+Checksums-Sha512:
+ 8d77d4a7b00c6a7f7b6c0c2037b7031a7618fa2d066b2425bde9d67e12fe03db09332067444472fdf2a1efaa6830d5c4625471b19062a2c50360c364cdfbcc6a 1056 python-rtcqs_0.6.7-2+devjam2.dsc
+ d1cb5c9c3d3494a2a764ae255011bbc45601be814fb62d913feba42d91cc8a405f39b075403db42e0f9bab663e66c402c0e131ad48ec204f51975c6c3f9baa0c 25210 python-rtcqs_0.6.7.orig.tar.gz
+ 8c89804facdedefab331cbb78c0eae9287321db7031ada945b7f3af2a9af087a139c712f91f6cde05501260d56fb0b794ea8af1539acc2a88f389863e212eda0 2280 python-rtcqs_0.6.7-2+devjam2.debian.tar.xz
+
 Package: rtirq
 Format: 3.0 (quilt)
 Binary: rtirq

@@ -755,3 +755,34 @@ Checksums-Sha512:
  f6a0208412ff603f696789781e36b265addcf03882d6603d0599400e4343f50e22cf36991f35f9ddf21843a3f5038ac3d217af9d2b7a415cef419ed0f9c824a9 19712 qdatamatrix_0.1.35.orig.tar.gz
  b654b89acec8faf97725241944a6fe21aadc9e6fa48a013803e7e81bc1716d24359030d277ec01e3aedd1e89b9828c2ebf3ceb8bb1911c0e51704eba4daf2b73 1680 qdatamatrix_0.1.35-0+devjam1.debian.tar.xz
 
+Package: screeninfo
+Format: 3.0 (quilt)
+Binary: python3-screeninfo
+Architecture: all
+Version: 0.8.1-0+devjam2
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Standards-Version: 4.7.2
+Build-Depends: debhelper-compat (= 13), dh-sequence-python3, pybuild-plugin-pyproject, python3-all, python3-poetry-core
+Testsuite: autopkgtest-pkg-python
+Homepage: https://github.com/rr-/screeninfo
+Vcs-Browser: https://github.com/rr-/screeninfo
+Directory: pool/experimentation
+Package-List:
+ python3-screeninfo deb python optional arch=all
+Files:
+ d0d4e7bf53c5f2be135e0262c736b71c 1055 screeninfo_0.8.1-0+devjam2.dsc
+ d50a6278a42de0594c4abd078c146b74 10666 screeninfo_0.8.1.orig.tar.gz
+ e81c128215c7b74c7b670f6977b96249 2780 screeninfo_0.8.1-0+devjam2.debian.tar.xz
+Checksums-Sha1:
+ 9839d820b00f7ef6395b5654d43f02060a7d7d48 1055 screeninfo_0.8.1-0+devjam2.dsc
+ 8ec986992ac11147a82deaa955676fe938dea4a5 10666 screeninfo_0.8.1.orig.tar.gz
+ f9829613c8fbbadb9ec95fcddbde505816c2895c 2780 screeninfo_0.8.1-0+devjam2.debian.tar.xz
+Checksums-Sha256:
+ d5643d95665a4fc8d94c354644b045bb8f64d3063db3fd38e1e5ac13a166b37e 1055 screeninfo_0.8.1-0+devjam2.dsc
+ 9983076bcc7e34402a1a9e4d7dabf3729411fd2abb3f3b4be7eba73519cd2ed1 10666 screeninfo_0.8.1.orig.tar.gz
+ f9f0391059b5e2b784f9b80621aaefc16cfcef8f8851238c0e48077f47907f5f 2780 screeninfo_0.8.1-0+devjam2.debian.tar.xz
+Checksums-Sha512:
+ 97cb0707f101294a3440ec6f70fdb063c7fec934a71541f09e9fc7925e3ef88eece83f174ab17f0c97ad8dd6148f08b5ca86af23d855ab0f958208f0e3cb11a0 1055 screeninfo_0.8.1-0+devjam2.dsc
+ 0ff8eb42f7b95443e8a78050d4ec64ed32b3f838d09c394da8f4c1a2530493310609ead9b57b2a41504f9bc242056689f14845773cbe91194ac19be60e8945a3 10666 screeninfo_0.8.1.orig.tar.gz
+ 323d0e5500a34a7b9a969aae77d2845eab1860be3afbb3d14b44bc3f26a31a89cc7ee3f2e836d5277e0aac056c7db6fd24b00957373aa151dbbe7d301c854062 2780 screeninfo_0.8.1-0+devjam2.debian.tar.xz
+

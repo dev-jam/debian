@@ -611,23 +611,24 @@ Description: noise-robust fixation classification for eye-tracking data (I2MC)
 
 Package: python3-pipewire
 Architecture: all
-Version: 0.2.3-2+devjam1
+Version: 0.2.3-2+devjam2
 Priority: optional
 Section: python
+Source: python-pipewire
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
-Installed-Size: 60
-Depends: python3 (>= 3.7~), python3:any
-Filename: pool/science/python3-pipewire_0.2.3-2+devjam1_all.deb
-Size: 15500
-MD5sum: 8dffe6e2e0d0c420ffc0aee879bcdb3f
-SHA1: 9f62b6f88e2edcbf447c90bd0120918957b3537d
-SHA256: 41c25925c5843195f54cf04195fc2d499d99caa94de22a9ec084149bad094e2d
-SHA512: 6b4a971ca2bfd8ff9e194ae96e34ee640ea3eabfe2345e79064c308bb3c3239133f80778ccffe3cd8c88c1c9f1d3fb30c4c5e3e430218886084c837905740262
+Installed-Size: 82
+Depends: pipewire-bin, python3:any
+Filename: pool/science/python3-pipewire_0.2.3-2+devjam2_all.deb
+Size: 18052
+MD5sum: 5255313976b199477a95ab8dcf59052c
+SHA1: b013ad7c923a00f092333328a88bfc0f8a588dc7
+SHA256: 39cd2c5d36afdbae33baa55da5f11519cbf655f4fd4aee25c1d2f1e1e87a16a6
+SHA512: fdb168023c9aa48f46e93fee5e4730833bba884e2c34a941bea9d67c680a2362a77e6a49c202c51b0e3d5a6ea50894540d9ec6bcdd0f1c905ac097e232033cf7
 Homepage: https://github.com/pablodz/pipewire_python
-Description: Python controller, player and recorder via pipewire's commands
- Repackaged from the upstream wheel
- pipewire_python-0.2.3-py3-none-any.whl (pipewire_python 0.2.3) for
- Debian trixie.
+Description: control, play and record audio through PipeWire's commands
+ pipewire_python is a Python interface to PipeWire's command line tools:
+ it lists the nodes, devices and ports (pw-cli), plays and records audio
+ files with pw-cat, and links and unlinks ports with pw-link.
 
 Package: python3-rusocsci
 Architecture: all

@@ -780,23 +780,26 @@ Description: in-app notifications for PyQt
 
 Package: python3-screeninfo
 Architecture: all
-Version: 0.8.1-0+devjam1
+Version: 0.8.1-0+devjam2
 Priority: optional
 Section: python
+Source: screeninfo
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
-Installed-Size: 84
+Installed-Size: 55
 Depends: python3:any
-Filename: pool/experimentation/python3-screeninfo_0.8.1-0+devjam1_all.deb
-Size: 9480
-MD5sum: 1e4f412c93f3589e1dcc9fb1192ff711
-SHA1: 527d826f03618605d852649f63e8560fedcdd4b4
-SHA256: 19bf4722ef674851a1c3c38b9577869301ab971e25c943fe1c1340b1ef9c39a6
-SHA512: f1134feecfb7b8e4a864fd13873c90cc493c30586acb40f117b416e936bd9a2f17f2fe4d2af67dc3e9fec30a6c19d742f6ed2cb4f628c5d57ef40859db7247cb
+Recommends: libdrm2, libx11-6, libxinerama1, libxrandr2
+Filename: pool/experimentation/python3-screeninfo_0.8.1-0+devjam2_all.deb
+Size: 10536
+MD5sum: e38dddf5c9898d8c0404608e0dfc8f33
+SHA1: 39217a39804bf9dabf27b550199b61ac71c1c9a7
+SHA256: 11bb8a181f5e31d9251f988dfcf1a8267e3f1cadaf2bbae59329ac8fb7dfd885
+SHA512: 704d9c84fc2d1a92815f59fdd44d1283ff32e7735691034b06c1573693878276fc9f8aaf15fccdda9af0f1422b75bc65c38c4621adbc769b5af4d6044f11d35d
 Homepage: https://github.com/rr-/screeninfo
-Description: Fetch location and size of physical screens
- Local repackaging of the upstream PyPI wheel of screeninfo
- 0.8.1 for Debian trixie. Shared libraries that the wheel
- bundles are shipped unchanged.
+Description: fetch location and size of physical screens
+ Python library to fetch the location and size of the physical screens,
+ also in a multi-monitor setup. On Linux it asks XRandR or Xinerama
+ (through libX11) or the kernel's DRM interface (through libdrm); the
+ libraries are loaded at run time, and one of them is enough.
 
 Package: python3-tree-sitter-html
 Architecture: amd64

@@ -1367,13 +1367,11 @@ usr/lib/python3/dist-packages/freesimplegui-5.3.0.post1.dist-info/INSTALLER pyth
 usr/lib/python3/dist-packages/freesimplegui-5.3.0.post1.dist-info/METADATA python/python3-freesimplegui
 usr/lib/python3/dist-packages/freesimplegui-5.3.0.post1.dist-info/WHEEL python/python3-freesimplegui
 usr/lib/python3/dist-packages/freesimplegui-5.3.0.post1.dist-info/entry_points.txt python/python3-freesimplegui
-usr/lib/python3/dist-packages/freesimplegui-5.3.0.post1.dist-info/licenses/NOTICE python/python3-freesimplegui
 usr/lib/python3/dist-packages/freesimplegui-5.3.0.post1.dist-info/top_level.txt python/python3-freesimplegui
 usr/lib/python3/dist-packages/rtcqs-0.6.7.dist-info/INSTALLER python/python3-rtcqs
 usr/lib/python3/dist-packages/rtcqs-0.6.7.dist-info/METADATA python/python3-rtcqs
 usr/lib/python3/dist-packages/rtcqs-0.6.7.dist-info/WHEEL   python/python3-rtcqs
 usr/lib/python3/dist-packages/rtcqs-0.6.7.dist-info/entry_points.txt python/python3-rtcqs
-usr/lib/python3/dist-packages/rtcqs-0.6.7.dist-info/licenses/LICENSE python/python3-rtcqs
 usr/lib/python3/dist-packages/rtcqs-0.6.7.dist-info/top_level.txt python/python3-rtcqs
 usr/lib/python3/dist-packages/rtcqs/__init__.py		    python/python3-rtcqs
 usr/lib/python3/dist-packages/rtcqs/resources.py	    python/python3-rtcqs
@@ -1838,8 +1836,10 @@ usr/share/doc/phoronix-test-suite/stubs/readme-basics.txt   Utilities/phoronix-t
 usr/share/doc/phoronix-test-suite/test-profile-creation.md  Utilities/phoronix-test-suite
 usr/share/doc/python3-dr14-tmeter/changelog.Debian.gz	    python/python3-dr14-tmeter
 usr/share/doc/python3-dr14-tmeter/copyright		    python/python3-dr14-tmeter
+usr/share/doc/python3-freesimplegui/README.md.gz	    python/python3-freesimplegui
 usr/share/doc/python3-freesimplegui/changelog.Debian.gz	    python/python3-freesimplegui
 usr/share/doc/python3-freesimplegui/copyright		    python/python3-freesimplegui
+usr/share/doc/python3-rtcqs/README.rst			    python/python3-rtcqs
 usr/share/doc/python3-rtcqs/changelog.Debian.gz		    python/python3-rtcqs
 usr/share/doc/python3-rtcqs/copyright			    python/python3-rtcqs
 usr/share/doc/rtirq/LICENSE.gz				    misc/rtirq

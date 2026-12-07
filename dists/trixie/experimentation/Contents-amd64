@@ -9238,7 +9238,6 @@ usr/lib/python3/dist-packages/ruff-0.17.6.dist-info/WHEEL   python/ruff
 usr/lib/python3/dist-packages/ruff-0.17.6.dist-info/licenses/LICENSE python/ruff
 usr/lib/python3/dist-packages/ruff-0.17.6.dist-info/sboms/ruff.cyclonedx.json python/ruff
 usr/lib/python3/dist-packages/screeninfo-0.8.1.dist-info/INSTALLER python/python3-screeninfo
-usr/lib/python3/dist-packages/screeninfo-0.8.1.dist-info/LICENSE.md python/python3-screeninfo
 usr/lib/python3/dist-packages/screeninfo-0.8.1.dist-info/METADATA python/python3-screeninfo
 usr/lib/python3/dist-packages/screeninfo-0.8.1.dist-info/WHEEL python/python3-screeninfo
 usr/lib/python3/dist-packages/screeninfo/__init__.py	    python/python3-screeninfo
@@ -9470,6 +9469,7 @@ usr/share/doc/python3-qnotifications/changelog.Debian.gz    python/python3-qnoti
 usr/share/doc/python3-qnotifications/copyright		    python/python3-qnotifications
 usr/share/doc/python3-qnotifications/examples/example.py    python/python3-qnotifications
 usr/share/doc/python3-qnotifications/readme.rst.gz	    python/python3-qnotifications
+usr/share/doc/python3-screeninfo/README.md		    python/python3-screeninfo
 usr/share/doc/python3-screeninfo/changelog.Debian.gz	    python/python3-screeninfo
 usr/share/doc/python3-screeninfo/copyright		    python/python3-screeninfo
 usr/share/doc/python3-tree-sitter-html/changelog.Debian.gz  python/python3-tree-sitter-html
