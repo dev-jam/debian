@@ -578,26 +578,32 @@ Description: Utilities to read BIOPAC AcqKnowledge files
 
 Package: python3-i2mc
 Architecture: all
-Version: 2.2.8-1+devjam1
+Version: 2.2.8-1+devjam2
 Priority: optional
 Section: python
+Source: python-i2mc
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
-Installed-Size: 76
-Depends: python3 (>= 3.6~), python3:any, python3-numpy, python3-matplotlib, python3-scipy, python3-pandas
-Filename: pool/science/python3-i2mc_2.2.8-1+devjam1_all.deb
-Size: 21464
-MD5sum: 47bbe19bef7e225abfe71041c112e597
-SHA1: 14aecebb256572b3c8f9cfdb7aad476fd2743d52
-SHA256: 543cb3d33ab07dd253fb0cac5eb0887cb991fd759f5c09a441041dfc87badd0e
-SHA512: 0f7a57afa7289d88b24b1b188db201b0253d2e5ecabdd840e4e4d76cb1d59dac6572ef93594649ff06f55d0701e439f7b26032f1d1cd6989ac30e600dea8ec4c
+Installed-Size: 100
+Depends: python3-matplotlib, python3-numpy, python3-pandas, python3-scipy, python3:any
+Filename: pool/science/python3-i2mc_2.2.8-1+devjam2_all.deb
+Size: 24016
+MD5sum: d373d8d525de094d08138c909a71d204
+SHA1: 1a3931f3a1e4004c51a435c3b2c31aea67f550ad
+SHA256: 9ed434f6d2ec06a4c52272dd160737c583ad0539091f41bae2c38f2c43c8cd7c
+SHA512: 5946dcb8170508417f9a72fcbfaf0c78823cbb0c88af4623dc2d01736c69da8ba92ac9e236624672dd78d94eb13e1704416ea2a5f4e26cafba02685ab5f8e041
 Homepage: https://github.com/dcnieho/I2MC_Python
-Description: Noise-robust fixation classification (I2MC)
- The I2MC algorithm was designed to accomplish fixation classification in
- data across a wide range of noise levels and when periods of data loss
- may occur.
+Description: noise-robust fixation classification for eye-tracking data (I2MC)
+ I2MC (identification by 2-means clustering) classifies fixations in
+ eye-tracking data. It was designed for data across a wide range of noise
+ levels and with periods of data loss: it interpolates short gaps, runs a
+ moving-window 2-means clustering on the gaze position of one or both eyes
+ (also on downsampled data) and takes the fixations from the clustering
+ weights, then merges and trims them.
  .
- Repackaged from the upstream wheel i2mc-2.2.8-py3-none-any.whl (I2MC
- 2.2.8) for Debian trixie.
+ This is the Python version by Jonathan van Leeuwen and Diederick
+ Niehorster of the algorithm of Hessels, Niehorster, Kemner and Hooge
+ (2017), Behavior Research Methods 49(5):1802-1823. The module also has a
+ plot function for gaze data with the fixations found.
 
 Package: python3-pipewire
 Architecture: all

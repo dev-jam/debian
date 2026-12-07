@@ -267,6 +267,37 @@ Checksums-Sha512:
  38c69077beda280734479607828748f2b9a2dfaf8f5954670450ada5d55162b81e59f97e7b0d80ae4204163ea4cbfd604780f1894d5fbddc5740e09b9eb04f49 311152 pyalsaaudio_0.11.0.orig.tar.gz
  2177e46172011a3701c2f243d5ee274901337e86f9c182ebbf2bf55547a6e026dc16a0864adc3a226af37ac458f6e0a19041ef37064376a70540a3aef5559dfe 6620 pyalsaaudio_0.11.0-2+devjam1.debian.tar.xz
 
+Package: python-i2mc
+Format: 3.0 (quilt)
+Binary: python3-i2mc
+Architecture: all
+Version: 2.2.8-1+devjam2
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Standards-Version: 4.7.2
+Build-Depends: debhelper-compat (= 13), dh-sequence-python3, pybuild-plugin-pyproject, python3-all, python3-matplotlib <!nocheck>, python3-numpy <!nocheck>, python3-pandas <!nocheck>, python3-scipy <!nocheck>, python3-setuptools
+Testsuite: autopkgtest
+Homepage: https://github.com/dcnieho/I2MC_Python
+Vcs-Browser: https://github.com/dcnieho/I2MC_Python
+Directory: pool/science
+Package-List:
+ python3-i2mc deb python optional arch=all
+Files:
+ 7938cc459b5097cc525e7c7f25e46d5b 1164 python-i2mc_2.2.8-1+devjam2.dsc
+ 585c3881d70bf4724854b47f96f2d23b 1330816 python-i2mc_2.2.8.orig.tar.gz
+ 7386c7ed1ea1ab7f97e170df71342f5f 3500 python-i2mc_2.2.8-1+devjam2.debian.tar.xz
+Checksums-Sha1:
+ adaa8478373bd38388aadce464a8ceed3a92af5c 1164 python-i2mc_2.2.8-1+devjam2.dsc
+ 4f3be35057c601f2f1123439cbda5a9e819e6bb8 1330816 python-i2mc_2.2.8.orig.tar.gz
+ 9eae0b9a8c987d76f7ed1e7dc313f56fdff7edf9 3500 python-i2mc_2.2.8-1+devjam2.debian.tar.xz
+Checksums-Sha256:
+ 767fee48b810a61805bad5ba2904540f3c9a4782c2ad80d6b99b452a2ddd4c33 1164 python-i2mc_2.2.8-1+devjam2.dsc
+ 7a813a9e028cf0b1f3b708f14c6a7bd016441524ef63d719b0e4e7241e903ac9 1330816 python-i2mc_2.2.8.orig.tar.gz
+ a9c2d14a1acc236c64a91236c29ec7673c3a63a0e974ff9ef5d324edd89ed797 3500 python-i2mc_2.2.8-1+devjam2.debian.tar.xz
+Checksums-Sha512:
+ 08ebc050905d8f66b53ede0cc601c1ebee34c568f7af6f2440e978a639d4933bfd5f557a26a7b5fe4029eeb611307a7690622840ff49508b5e21c579164235db 1164 python-i2mc_2.2.8-1+devjam2.dsc
+ e593d7c23873ba873a456ebf34b369260e8c334f29f70e4701a4fc592198533f3107a948dac856eee7b9dbb98e097ad3b0c63602a5c1de5d2970b1f1d2606e98 1330816 python-i2mc_2.2.8.orig.tar.gz
+ 101439c409dadad3352530ba4ebe994941e05c514b4f94232778147b126b2291ae14ad6d49593d7b90d2f1a1174f4810803c7de37991be115012129a9a814ce8 3500 python-i2mc_2.2.8-1+devjam2.debian.tar.xz
+
 Package: python-sounddevice
 Format: 3.0 (quilt)
 Binary: python3-sounddevice, python-sounddevice-doc
