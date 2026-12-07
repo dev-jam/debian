@@ -76,7 +76,6 @@ usr/lib/python3/dist-packages/bioread-2025.5.2.dist-info/INSTALLER python/python
 usr/lib/python3/dist-packages/bioread-2025.5.2.dist-info/METADATA python/python3-bioread
 usr/lib/python3/dist-packages/bioread-2025.5.2.dist-info/WHEEL python/python3-bioread
 usr/lib/python3/dist-packages/bioread-2025.5.2.dist-info/entry_points.txt python/python3-bioread
-usr/lib/python3/dist-packages/bioread-2025.5.2.dist-info/licenses/LICENSE python/python3-bioread
 usr/lib/python3/dist-packages/bioread/__init__.py	    python/python3-bioread
 usr/lib/python3/dist-packages/bioread/_metadata.py	    python/python3-bioread
 usr/lib/python3/dist-packages/bioread/biopac.py		    python/python3-bioread
@@ -370,8 +369,12 @@ usr/share/doc/python3-alsaaudio/html/pyalsaaudio.html	    python/python3-alsaaud
 usr/share/doc/python3-alsaaudio/html/search.html	    python/python3-alsaaudio
 usr/share/doc/python3-alsaaudio/html/searchindex.js	    python/python3-alsaaudio
 usr/share/doc/python3-alsaaudio/html/terminology.html	    python/python3-alsaaudio
+usr/share/doc/python3-bioread/README.md.gz		    python/python3-bioread
 usr/share/doc/python3-bioread/changelog.Debian.gz	    python/python3-bioread
+usr/share/doc/python3-bioread/channels.txt		    python/python3-bioread
 usr/share/doc/python3-bioread/copyright			    python/python3-bioread
+usr/share/doc/python3-bioread/examples/api_demo.py	    python/python3-bioread
+usr/share/doc/python3-bioread/file_format.md.gz		    python/python3-bioread
 usr/share/doc/python3-i2mc/README.md.gz			    python/python3-i2mc
 usr/share/doc/python3-i2mc/changelog.Debian.gz		    python/python3-i2mc
 usr/share/doc/python3-i2mc/copyright			    python/python3-i2mc

@@ -267,6 +267,38 @@ Checksums-Sha512:
  38c69077beda280734479607828748f2b9a2dfaf8f5954670450ada5d55162b81e59f97e7b0d80ae4204163ea4cbfd604780f1894d5fbddc5740e09b9eb04f49 311152 pyalsaaudio_0.11.0.orig.tar.gz
  2177e46172011a3701c2f243d5ee274901337e86f9c182ebbf2bf55547a6e026dc16a0864adc3a226af37ac458f6e0a19041ef37064376a70540a3aef5559dfe 6620 pyalsaaudio_0.11.0-2+devjam1.debian.tar.xz
 
+Package: python-bioread
+Format: 3.0 (quilt)
+Binary: python3-bioread
+Architecture: all
+Version: 2025.5.2-2+devjam2
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Standards-Version: 4.7.2
+Build-Depends: debhelper-compat (= 13), dh-sequence-python3, pybuild-plugin-pyproject, python3-all, python3-docopt <!nocheck>, python3-h5py <!nocheck>, python3-hatchling, python3-numpy <!nocheck>, python3-pytest <!nocheck>, python3-scipy <!nocheck>
+Testsuite: autopkgtest
+Testsuite-Triggers: python3-h5py, python3-pytest, python3-scipy
+Homepage: https://github.com/uwmadison-chm/bioread
+Vcs-Browser: https://github.com/uwmadison-chm/bioread
+Directory: pool/science
+Package-List:
+ python3-bioread deb python optional arch=all
+Files:
+ 85600ff0e6ef57cadaf5e6807c54ab51 1303 python-bioread_2025.5.2-2+devjam2.dsc
+ 4c3cc5fec32ac1dd8ce09683232185ca 12001773 python-bioread_2025.5.2.orig.tar.gz
+ fa986aba3c43d8f6b45c53bf5824f3e8 3676 python-bioread_2025.5.2-2+devjam2.debian.tar.xz
+Checksums-Sha1:
+ 911cac9c1fd051e933d570b1f6e0ecab8a58c628 1303 python-bioread_2025.5.2-2+devjam2.dsc
+ 293911afbdbc994663f06c140421ef36ea461ef0 12001773 python-bioread_2025.5.2.orig.tar.gz
+ a18976e485bfc46a6c5999d86f4106804d92c1a7 3676 python-bioread_2025.5.2-2+devjam2.debian.tar.xz
+Checksums-Sha256:
+ 9defcb250ca4d7f3a3a7a1a4d200d230e2494f1f87b02e6a21e5bfb8358dcf55 1303 python-bioread_2025.5.2-2+devjam2.dsc
+ d3c015cdd9a38a52d2ca6d113eaf400ba8638150a544ebd61d5e9bf5077fec30 12001773 python-bioread_2025.5.2.orig.tar.gz
+ 89e8cbad4e8f39a60041f09960af3a25654d2bfaa5187743111b129c225df535 3676 python-bioread_2025.5.2-2+devjam2.debian.tar.xz
+Checksums-Sha512:
+ 0a0e71335a08a60ebb1c978f7009f53c5ce06506c47f7e55683e86446366b8fe8dafc4dfe4c14039e36177841132c4a2e172ab880a7669ac8e630377d815c696 1303 python-bioread_2025.5.2-2+devjam2.dsc
+ b1b9a394e3753cc150fa05279798d5dc72ef6beb0cc65d58fe02a7481fbe494fde4b9ba73b383174b64d7292a043787a3659fadbcdeeabe5986ca87c7c8c7908 12001773 python-bioread_2025.5.2.orig.tar.gz
+ 22592314b088e0dfc39a81af5c646450b6d9356d4fac91713031ffcbf2d49d4a94cbcca79b4bf1f54d329a2f609941eaedc54664edded5e5277cd012744e22ca 3676 python-bioread_2025.5.2-2+devjam2.debian.tar.xz
+
 Package: python-i2mc
 Format: 3.0 (quilt)
 Binary: python3-i2mc
