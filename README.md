@@ -86,7 +86,14 @@ sudo apt-get install devjam-tools
 
 ### Source packages
 
-Every package built from [dev-jam/debian-packages](https://github.com/dev-jam/debian-packages) (all of `main` and `science` that starts with `devjam-`, plus `apt-cleaner`, `brave-flags-wrapper`, `fclones-gui-launcher` and `devjam-science-opensesame-rt` in `experimentation`) and `rtirq` is also published as a source package. The other packages (backports, rebuilt and precompiled packages, XLibre and the rest of `experimentation`) are binary only for now.
+Most packages are also published as a source package:
+
+* every package built from [dev-jam/debian-packages](https://github.com/dev-jam/debian-packages) (all `devjam-*` packages, plus `apt-cleaner`, `brave-flags-wrapper` and `fclones-gui-launcher`), and `rtirq` and `live-build`;
+* the backports and rebuilt Debian packages in `tools`;
+* OpenSesame, PsychoPy, their plugins and most of their Python libraries in `experimentation` and `science`;
+* XLibre in `xlibre`, `xlibre-rc` and `xlibre-beta`. Apart from `xlibre-server`, the packages in `xlibre` are built by [xlibre-debian](https://github.com/xlibre-debian); their source packages are made from its git repositories at the state that was built.
+
+Binary only are precompiled programs and packages from third parties as they are (for example `fclones`, `ventoy-bin`, `phoronix-test-suite`, the MX packages and third-party archive keyrings), and Python packages repackaged from upstream wheels (for example `ruff` and `python3-tree-sitter`).
 
 To use `apt source`, change `Types: deb` to `Types: deb deb-src` in `/etc/apt/sources.list.d/dev-jam.sources` and run `sudo apt-get update`. `apt source` needs `dpkg-dev`:
 
@@ -117,7 +124,7 @@ Packages installed from this repository stay installed. Remove them separately w
 ```text
 dists/trixie/<component>/binary-amd64/   package indexes
 dists/trixie/<component>/source/         source package indexes
-pool/<component>/                        the .deb files and source packages (.dsc, .tar.xz)
+pool/<component>/                        the .deb files and source packages (.dsc with its tarballs)
 dev-jam.asc                                              public signing key
 dev-jam.sources                                          ready-made APT source file
 scripts/                                                 scripts that update the repository
