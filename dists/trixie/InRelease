@@ -4,7 +4,7 @@ Hash: SHA512
 Architectures: amd64
 Codename: trixie
 Components: main tools science xlibre xlibre-rc xlibre-beta experimentation
-Date: Mon, 07 Dec 2026 17:58:48 +0000
+Date: Mon, 07 Dec 2026 18:14:24 +0000
 Label: dev-jam
 Origin: dev-jam
 Suite: trixie
@@ -182,18 +182,18 @@ SHA512:
  b1bfb02106494366b032e1ae7eb498b8ec1c358b464571e9a02d4f964485e604d65cad5d86f2e2566776e43585e6d9f05b0745868bed1715fed9622a90fa4f22            16560 xlibre/source/Sources.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQJIBAEBCgAyFiEEexp+HAVxGI9+atgPi19wb+ePuyQFAmsW89gUHGRlYmlhbkBi
-b2Jyb3NiYWcubmwACgkQi19wb+ePuySSbA//St2eISsmD2QInDe9w1mSgcN+82+j
-Cmta4/SmWzcdY/7/3ubGWtEBz1ybAsAzuOHG11Lmv2o8TN2lbM9gOsHY3hztrutJ
-7cxuZdDMmztpsxlSnIw8DdOeT5K+RH1Nud8U7ShUEeCKmw1cCtw3t2UcvP8HatAq
-/L+gWfzTVwI5LRAfeaThyVp3XqBWMIbdEg4ocf09lJr6b98hCqxIs2hJmznWiOwY
-21clxqGirymz3dKepSlxfPQ/YfIBSOfVqfh97rhwPiwJUFzAbaVLD8kAG6gnRWKN
-I2z6qtibrRrbCeHTJv+6UZUC/KxXousMTjEzOFtC4vQTAeZc7ZUACTDJYkT65ySb
-N/muu7dTgzMKoELy0jNt8yZ46IgY7u8OUKM4n+Or5iInsNzaj1SRoQb5YS7TtYn2
-wUjpYTfRoy9HvWxnQKvfCsRLe0iw9Q2vh8ik+IB4mU7h3vAQH20wvn6nJ7/GCV1W
-xzDrqQY40KlSC+VNjhSQi+ms2DRbfCQt35QKu7zMrQYJSejJ9cxRxq8fLC1vNwB4
-tzH9XPGej0V9abr/BKzPQvVNzdj68W4hVLokEn5wigcksvI8R1sE0ETkPByWhV+L
-GXSWVGQ0kaTvq6SIdBlZFAL3MnOyvZdQQUZrOkoTukDvCJUpWCROtAySzv+/e9/S
-b4oI3QZZTIdoSl8=
-=dJIm
+iQJIBAEBCgAyFiEEexp+HAVxGI9+atgPi19wb+ePuyQFAmsW94EUHGRlYmlhbkBi
+b2Jyb3NiYWcubmwACgkQi19wb+ePuyQtQg//R7SaMh+u+oOHhOmR9b7g6tT6tNeT
+Yll+6bxJIYmOL5Usg8sGcurdKz+wLaDnBZcgmSgGLhJ+w5KwSd0zr7rNE5dXSYvP
+CxYHLy3FPGdzyrYlIrvAInYTOQ98ZylWYxeLCDNlyoDuVEgiamL3TK2Xk4qNh0m+
+9FZFkWRgKBEMajPZb2EZkqObF7KHsovslmXDVe2JAxWOjfV/QSMvdQK2keDNwWE8
+ORvLde1PPF5f2BJQKi9PZ6eQBjTriz8xvegqDb0g8FfkG/a3A+/xGqHcNtZRLHCw
+6sx1D3eosboSw4X08QwDFiUrbr7vSds8VIoIq90cMBwTK/y0gM8awe64a1oxkeNv
+f/bpDSOPnu+n7PMIgl/FxPiGSZzLRfipzOxz33fiVcjxPQ4u/hg9E/Q3v/Bh1Hbg
+Ow03lD8a2252FLm8RQOpQMUbj7QeOpicwVM8D3/zR1bJKAsFNeHiYgcsApSRSyPO
+gbAU4fo9Gz33kC/A2R18+VBny+/nAjfE4PFJTm3ORZU1lmkjLqnQxX8hlc64QG8W
+U2fQPvg/6nzLd5hlfIH/VYQNjjXVRHi5RadtdyIVn0GPwZeX+/Lqm8OMKskHwwTf
+rpFGCad33EN04r/PotqRnAYhTfKaZxKLZ7adWG3l+AaUwLhm5z+QE9mLJNH7DF0f
+UjQM712CnXsma2w=
+=DX5m
 -----END PGP SIGNATURE-----
