@@ -658,6 +658,37 @@ Checksums-Sha512:
  9d7a547b6888f65982dc2265b8a58cc17c67206ac3840b9163c2f4df510349d5a4a915deb6d3f4d6b41cdc656894775cdd0745bc039716207d02ea274bf2c9b4 797 devjam-gpu-x11-xlibre-vrr_1.0.3.dsc
  e13b790d0ff065634ced0e6c326884ed71693cf171cc1f9d737fa6ccf3a348b40803e4f9c5b3d2fc79adeb14268e4fc49779462a465a743564d159994d20b4ac 1680 devjam-gpu-x11-xlibre-vrr_1.0.3.tar.xz
 
+Package: devjam-grub-boot-isos
+Format: 3.0 (quilt)
+Binary: devjam-grub-boot-isos
+Architecture: all
+Version: 1.0-1
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Standards-Version: 4.7.4
+Build-Depends: debhelper-compat (= 13), grub-common <!nocheck>
+Homepage: https://github.com/dev-jam/grub-boot-isos
+Vcs-Browser: https://github.com/dev-jam/debian-packages/tree/main/devjam-grub-boot-isos
+Vcs-Git: https://github.com/dev-jam/debian-packages.git -b main [devjam-grub-boot-isos]
+Directory: pool/main
+Package-List:
+ devjam-grub-boot-isos deb admin optional arch=all
+Files:
+ 249148509d23ce7dfdd9764666f34ac1 1137 devjam-grub-boot-isos_1.0-1.dsc
+ 84c30494f9cb321417d5f10a61ee8e22 15476 devjam-grub-boot-isos_1.0.orig.tar.gz
+ 17f4225e6db002466bf2b14ff35347fe 1752 devjam-grub-boot-isos_1.0-1.debian.tar.xz
+Checksums-Sha1:
+ d30fc9e3afcd8dd8001563347fdea74d46700e06 1137 devjam-grub-boot-isos_1.0-1.dsc
+ 616ce53501fcbf68f0c9935a5d929c2fdb223e8a 15476 devjam-grub-boot-isos_1.0.orig.tar.gz
+ cb4e520d15314fae8aea3ea8dad9b06a2a3802f9 1752 devjam-grub-boot-isos_1.0-1.debian.tar.xz
+Checksums-Sha256:
+ 91d3e8162bc5abf61e596831b0fe32abb5ba849e1b35a8a976bb81d303c33cd9 1137 devjam-grub-boot-isos_1.0-1.dsc
+ 29435c51d7c579cfa7c38b7602b3c7d2abc84129ba50982217a854f8407bbc1a 15476 devjam-grub-boot-isos_1.0.orig.tar.gz
+ 8d226757a5c4203fbb5ee7e188de9ccf203720fdfa78ade41ad9304b8478e1a5 1752 devjam-grub-boot-isos_1.0-1.debian.tar.xz
+Checksums-Sha512:
+ 486a5ecf39b02b974711e35b625c6c8300981551387c6c993f9aa6401f21fcf940af19ae588ce9ebcb120643c96a594ba6f2c9afd38c6a2530a44b615d19848e 1137 devjam-grub-boot-isos_1.0-1.dsc
+ 471029575271b067aac9ee65eb82caa2da4099843c5c1f30eef7d0f3d42f9c69b07fe0cbe14929c799995f4c2476bb45019fd716329f69f722a3eddc810e4b61 15476 devjam-grub-boot-isos_1.0.orig.tar.gz
+ 0472b817e871fd7bc9cdcfc01b9d3d31a9a3fb216365d8814f9f1fe60f569dda203dee83cbeafca22ab8c21944c1fc7b39cd90532079f4bae36eafbccf943adf 1752 devjam-grub-boot-isos_1.0-1.debian.tar.xz
+
 Package: devjam-grub-theme
 Format: 3.0 (native)
 Binary: devjam-grub-theme
@@ -688,7 +719,7 @@ Package: devjam-grub-tools
 Format: 3.0 (native)
 Binary: devjam-grub-tools
 Architecture: all
-Version: 1.30.3
+Version: 1.31.0
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
 Standards-Version: 4.7.4
 Build-Depends: debhelper-compat (= 13)
@@ -698,17 +729,17 @@ Directory: pool/main
 Package-List:
  devjam-grub-tools deb admin optional arch=all
 Files:
- b08ca37da55226da739cf5e9a073e6b1 748 devjam-grub-tools_1.30.3.dsc
- 76353696d9836ee7d4cd14bd23de824f 5482780 devjam-grub-tools_1.30.3.tar.xz
+ c5e25fcd71011e8989ad00b8fe041649 748 devjam-grub-tools_1.31.0.dsc
+ acf7139372079ded5708116146fa1181 5481136 devjam-grub-tools_1.31.0.tar.xz
 Checksums-Sha1:
- 04389b99c13e23c0f308ba604309ae7de85bb735 748 devjam-grub-tools_1.30.3.dsc
- f55bc9b87c99a910ea51a7cee80e592ad082fde0 5482780 devjam-grub-tools_1.30.3.tar.xz
+ d3fcd9a42362082fedbb3b4e184febf70368abf7 748 devjam-grub-tools_1.31.0.dsc
+ e1c0330dc60078d28ffc7257f8be9ff991c999b0 5481136 devjam-grub-tools_1.31.0.tar.xz
 Checksums-Sha256:
- e3bb68f6ffef7606a41e0c682091f66fc0aa219c9a651cab656d8aaa306f6301 748 devjam-grub-tools_1.30.3.dsc
- 11f80a9b55a1bfe8c10703cdf9b4fa3e4826abab397efc30c81b0e2caeee68a8 5482780 devjam-grub-tools_1.30.3.tar.xz
+ 958c02e4031dfafaf275c224ad3fd5d4d92ac18e44a1a40011c91406eb9cbbf3 748 devjam-grub-tools_1.31.0.dsc
+ aaab4bb64152662da6437be430fdaab3344ec41f699d868bf7cd432c07945ff3 5481136 devjam-grub-tools_1.31.0.tar.xz
 Checksums-Sha512:
- a5a47bf1493491efb2dcf32beaf9907857915bb5996d47ca7128148735782d1199decb2a459446fd61f8e6624fb58259cb6d6d17f60f407e6c771eeeb359c7fe 748 devjam-grub-tools_1.30.3.dsc
- b4e321cd13d5c296d71111ad2b8c6579c15c2a242febec7999c9fe5e0a5b1dc39772494dc5f3c84b4492b63a8dab8fc477bdc0c549def232f24dc616900d309d 5482780 devjam-grub-tools_1.30.3.tar.xz
+ 68de9ad316ed8fa1a366ed5a44466a744e43986eccf7cc431f2fdb74584a75fdd44da83b60626c6b76405234d925d221f031487f65f7872c2fb9f6a0d21d3a8b 748 devjam-grub-tools_1.31.0.dsc
+ e74fc47042f79cfd3fcba93babc2d20a682dbca81661551064aebc79ebf3607bbff10a25f3fc37fb043f8c161e0864932c40e6693e54ae01e1328e43ff89072d 5481136 devjam-grub-tools_1.31.0.tar.xz
 
 Package: devjam-kde-servicemenus
 Format: 3.0 (quilt)

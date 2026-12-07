@@ -572,6 +572,29 @@ Description: Variable refresh rate for the modesetting and amdgpu drivers
  extension on a VRR-capable display. Not recommended for experiments
  that need a fixed refresh rate.
 
+Package: devjam-grub-boot-isos
+Architecture: all
+Version: 1.0-1
+Priority: optional
+Section: admin
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Installed-Size: 23
+Breaks: devjam-grub-tools (<< 1.31.0~)
+Replaces: devjam-grub-tools (<< 1.31.0~)
+Filename: pool/main/devjam-grub-boot-isos_1.0-1_all.deb
+Size: 4404
+MD5sum: 35dbb6f9b2c8c0e94e515e3562ef7571
+SHA1: 7ff7c82ffacfa0d9ddb35fc304345d7a70c6647c
+SHA256: e5d076d98ae4322eb1b0a71ef08a49dc1e098d817ad7eb859e682d8ebfb6688e
+SHA512: a4ba5543ff5930da9a8d88f0e88842e18e8f0a60f897ae28e3d529bc972b17b2cc37ffd64fe3035b8ac5e2b623d98fff3ce8a21f2acd8b60cb686d345e630134
+Homepage: https://github.com/dev-jam/grub-boot-isos
+Description: GRUB menus to boot ISO images from disk
+ GRUB scripts that add menus to boot ISO images through GRUB's loopback
+ device, from a boot-isos directory on the filesystem GRUB starts from,
+ on any filesystem, or on one filesystem chosen by UUID in
+ /etc/default/grub.d/bootisos.cfg. An image boots this way when it has
+ a /boot/grub/loopback.cfg.
+
 Package: devjam-grub-theme
 Architecture: all
 Version: 1.2.0
@@ -591,22 +614,23 @@ Description: Grub boot theme by devjam
 
 Package: devjam-grub-tools
 Architecture: all
-Version: 1.30.3
+Version: 1.31.0
 Priority: optional
 Section: admin
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
-Installed-Size: 37425
-Filename: pool/main/devjam-grub-tools_1.30.3_all.deb
-Size: 5481076
-MD5sum: 9eef32434d44320b5fe06c05fc1841ea
-SHA1: 335ef3f5acfd0cd0ad462526a35a8e8faf987310
-SHA256: f2d972edb92123b544827f02e117b6d43634dacb49df77a722e86171fc98cc67
-SHA512: 6ec76f8f9b3781cbaaa780e0cffd19ff19ecb93629a47f49930e41a19477d4a08db232c071beb47b1d16283ef9015623b34bdf352f88492d26457dbd416bdec4
+Installed-Size: 37421
+Depends: devjam-grub-boot-isos
+Filename: pool/main/devjam-grub-tools_1.31.0_all.deb
+Size: 5479564
+MD5sum: 0d4d044c9766134d560871727f035173
+SHA1: 91a7088dd3034052665e10d088183bf7cc14771c
+SHA256: f7384554a7f892250c388a9dc1b7b8f65fd4ea1ed277a19b97cbcc450573c7b5
+SHA512: 5ec53edc1fd34f20e297cce6eff6724851ab8f0b36c4cfc74a7aa673e8edde3ae9a954d569e4a951f50958e6413841cbf1e89c50221d4ea602ab55860447f0ec
 Description: Grub boot items by devjam
- Extra GRUB menu entries: Rescuezilla, Clonezilla, Super GRUB2 Disk,
- a hardware info screen, booting ISO images from a boot-isos directory
- on the local filesystem, on any filesystem or on one filesystem chosen
- by UUID in /etc/default/grub.d/bootisos.cfg, and shutdown/reboot.
+ Extra GRUB menu entries: Rescuezilla and Clonezilla (ISO images in
+ /boot/iso), Super GRUB2 Disk, a hardware info screen, and
+ shutdown/reboot. The menus that boot any ISO image from a boot-isos
+ directory are in devjam-grub-boot-isos.
 
 Package: devjam-kde-servicemenus
 Architecture: all
