@@ -141,22 +141,29 @@ Commands: esprima
 
 Package: python3-expyriment
 Architecture: all
-Version: 0.10.0+opensesame2-0+devjam1
+Version: 0.10.0+opensesame2-0+devjam2
 Priority: optional
 Section: python
+Source: python-expyriment
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
-Installed-Size: 11572
-Depends: python3:any, python3-pygame, python3-opengl, python3-numpy
-Filename: pool/experimentation/python3-expyriment_0.10.0+opensesame2-0+devjam1_all.deb
-Size: 4275800
-MD5sum: dea0aab66675f8a41cd48d8c4866a801
-SHA1: 79d1ae1d83dd28126d0e727bffdb36e1af594a49
-SHA256: e881b3fc6deaa184db1e816d84c7f3e4a41557d0c3c21283f85a91d385efd338
-SHA512: 60e8918e05772c6bf0b7f5cc81f0bb2e4276e95128c74a3121936adae5ee51095456847f22763cd463147ac0cadc7ba732c9c0f08786a5eb3c78eece7571e1da
-Homepage: http://www.expyriment.org
+Installed-Size: 11399
+Depends: python3-numpy, python3-opengl, python3-pygame, python3:any
+Filename: pool/experimentation/python3-expyriment_0.10.0+opensesame2-0+devjam2_all.deb
+Size: 4281332
+MD5sum: 03f5191adc9b7b6effafc9e05845ddfe
+SHA1: 207daa56269e4c2d1f46f6c0b6a5cb77d4cac19e
+SHA256: 0e881c3ab344d3cf049f4829d2ac7c1e2dc97ad7f3dfa1d7c4db7fd9c51499c3
+SHA512: 8946601778a81b6fde6648b10df65f471156f8e7bb5fb39657a1bc7dd8d18ebed2a9cb507f1149f92e9eca337ff8ec9297107fe83698033b043dfb206384f97a
+Homepage: https://www.expyriment.org
 Description: Python library for cognitive and neuroscientific experiments
- Local repackaging of the upstream wheel of expyriment
- 0.10.0+opensesame2 for Debian trixie.
+ Expyriment is a platform-independent library for designing and running
+ behavioural and neuroimaging experiments, with stimuli, input/output
+ devices, experiment design and data handling.
+ .
+ This is the snapshot 0.10.0+opensesame2 (Expyriment git 1cb7567 with two
+ compatibility fixes by Sebastiaan Mathôt) that OpenSesame's own
+ installers ship; OpenSesame's xpyriment backend does not work with
+ Expyriment 1.x.
 
 Package: python3-fastnumbers
 Architecture: amd64

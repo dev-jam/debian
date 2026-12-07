@@ -93,7 +93,6 @@ usr/lib/python3/dist-packages/esprima/tokenizer.py	    python/python3-esprima
 usr/lib/python3/dist-packages/esprima/utils.py		    python/python3-esprima
 usr/lib/python3/dist-packages/esprima/visitor.py	    python/python3-esprima
 usr/lib/python3/dist-packages/esprima/xhtml_entities.py	    python/python3-esprima
-usr/lib/python3/dist-packages/expyriment-0.10.0+opensesame2.dist-info/COPYING.txt python/python3-expyriment
 usr/lib/python3/dist-packages/expyriment-0.10.0+opensesame2.dist-info/INSTALLER python/python3-expyriment
 usr/lib/python3/dist-packages/expyriment-0.10.0+opensesame2.dist-info/METADATA python/python3-expyriment
 usr/lib/python3/dist-packages/expyriment-0.10.0+opensesame2.dist-info/WHEEL python/python3-expyriment
@@ -9365,7 +9364,9 @@ usr/share/doc/python3-esprima/changelog.Debian.gz	    python/python3-esprima
 usr/share/doc/python3-esprima/changelog.gz		    python/python3-esprima
 usr/share/doc/python3-esprima/copyright			    python/python3-esprima
 usr/share/doc/python3-esprima/examples/visitor.py	    python/python3-esprima
+usr/share/doc/python3-expyriment/README.md		    python/python3-expyriment
 usr/share/doc/python3-expyriment/changelog.Debian.gz	    python/python3-expyriment
+usr/share/doc/python3-expyriment/changelog.gz		    python/python3-expyriment
 usr/share/doc/python3-expyriment/copyright		    python/python3-expyriment
 usr/share/doc/python3-fastnumbers/changelog.Debian.gz	    python/python3-fastnumbers
 usr/share/doc/python3-fastnumbers/copyright		    python/python3-fastnumbers
