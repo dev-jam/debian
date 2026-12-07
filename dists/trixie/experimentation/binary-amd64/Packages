@@ -810,143 +810,167 @@ Description: fetch location and size of physical screens
 
 Package: python3-tree-sitter-html
 Architecture: amd64
-Version: 0.23.2-0+devjam1
+Version: 0.23.2-0+devjam2
 Priority: optional
 Section: python
+Source: python-tree-sitter-html
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
-Installed-Size: 84
-Depends: python3 (>= 3.13~), libc6 (>= 2.28)
-Filename: pool/experimentation/python3-tree-sitter-html_0.23.2-0+devjam1_amd64.deb
-Size: 12428
-MD5sum: 544e54c7d0ce37cdb0b35895089f3e8f
-SHA1: 14ef1842ea70dedbe604069612c6b1a7d6ef68ee
-SHA256: 19886f8844291265f652c1fb28ce94324465e4f69a54c1cb892dce69d813987c
-SHA512: dc35f11cd2c28fc30d887b95a487f419ddd2a9ce477f286c38a55734d9a5f6065392d7dca0e58a81a0972cb1cb3c3e0680c2523008f5e2b8e1cdc431d9418315
+Installed-Size: 64
+Depends: python3 (>= 3~), python3:any, libc6 (>= 2.2.5)
+Filename: pool/experimentation/python3-tree-sitter-html_0.23.2-0+devjam2_amd64.deb
+Size: 13564
+MD5sum: 85baf43688e4727b425f892f0cfb8e49
+SHA1: c553f6010de8afcb2c9f6a6a70388cc4e8ec708e
+SHA256: 7df7ae45f57f8947fe61c0e97db984571c8ad982e5d4922b258fa8262eb01151
+SHA512: c9403db98f93b9ab2a6c6689a2f026d303f547e6bf986c62063d0e2cd68580b3dff52e173449354f1282d1972e6e80c35dccad02d2b9ef40e85ffd38ccc34eec
 Homepage: https://github.com/tree-sitter/tree-sitter-html
 Description: HTML grammar for tree-sitter
- Local repackaging of the upstream PyPI wheel of tree-sitter-html
- 0.23.2 for Debian trixie. Shared libraries that the wheel
- bundles are shipped unchanged.
+ Tree-sitter is a parser generator and incremental parsing library. This
+ module contains the compiled HTML grammar and its query files; load it
+ with the Python bindings (python3-tree-sitter):
+ .
+   Parser(Language(tree_sitter_html.language()))
 
 Package: python3-tree-sitter-javascript
 Architecture: amd64
-Version: 0.25.0-0+devjam1
+Version: 0.25.0-0+devjam2
 Priority: optional
 Section: python
+Source: python-tree-sitter-javascript
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
-Installed-Size: 492
-Depends: python3 (>= 3.13~), libc6 (>= 2.28)
-Filename: pool/experimentation/python3-tree-sitter-javascript_0.25.0-0+devjam1_amd64.deb
-Size: 44792
-MD5sum: 1c76bfe074abfe6bd63316cc706f6a13
-SHA1: 70d2c086676068256a887414144be2a744492977
-SHA256: 7a036d3f3030478db7c12140288c39ac83a895403a8cad8eb6a00757ab76fee2
-SHA512: 150f56d6a1517040a8967f61d6949822428b78cdabdacb7184a8080432777548126b04c79eaa9a454dd215af6a5deef310eb831d9140d1c73158a5e1225e4fa3
+Installed-Size: 462
+Depends: python3 (>= 3~), python3:any, libc6 (>= 2.4)
+Filename: pool/experimentation/python3-tree-sitter-javascript_0.25.0-0+devjam2_amd64.deb
+Size: 45584
+MD5sum: 12ce13dde79d79ce0de5d222cae958fd
+SHA1: d9ddadbbf4df556e09f42f49bc3835a29bf65039
+SHA256: eb3aa76aef721c8632f3a485782fcec203fcbdd25854f45f5f2c41fd678fa745
+SHA512: 81606a7325b3fb5fdab219017629f442676de8decb7984626050596ce171f497090a3d120be956183adcd528e9533e1947a6ae53b8a5517c6213cb7eeee958ff
 Homepage: https://github.com/tree-sitter/tree-sitter-javascript
 Description: JavaScript grammar for tree-sitter
- Local repackaging of the upstream PyPI wheel of tree-sitter-javascript
- 0.25.0 for Debian trixie. Shared libraries that the wheel
- bundles are shipped unchanged.
+ Tree-sitter is a parser generator and incremental parsing library. This
+ module contains the compiled JavaScript grammar and its query files; load it
+ with the Python bindings (python3-tree-sitter):
+ .
+   Parser(Language(tree_sitter_javascript.language()))
 
 Package: python3-tree-sitter-json
 Architecture: amd64
-Version: 0.24.8-0+devjam1
+Version: 0.24.8-0+devjam2
 Priority: optional
 Section: python
+Source: python-tree-sitter-json
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
-Installed-Size: 68
-Depends: python3 (>= 3.13~), libc6 (>= 2.28)
-Filename: pool/experimentation/python3-tree-sitter-json_0.24.8-0+devjam1_amd64.deb
-Size: 7660
-MD5sum: 6a11cc2862ec77a91e941ed39cabe988
-SHA1: b9929ca90d903ea4bd10d93a871d17ce897661e4
-SHA256: 29bf5b5ccdce695220f68ebeb2cfcff0f59c87f7db5861e6b56f55c9ac0b48e4
-SHA512: 6c5a47f6a85accf1d5f832e983c15131ba8e789959a7189cf6347a86f8e17bd6dade64a568c209d5799e4bffce61778ff2c3f03aa4122ee91d5bf018d224d49d
+Installed-Size: 48
+Depends: python3 (>= 3~), python3:any
+Filename: pool/experimentation/python3-tree-sitter-json_0.24.8-0+devjam2_amd64.deb
+Size: 8468
+MD5sum: ec7c3f3a1d59c1f9a10040d41fd61099
+SHA1: f2eb4f950fa45a1967dd553d1bdb65f8bac70c80
+SHA256: d43f22e3acfb79b0cac0c88d6787969269548caa1b5ced9b9f2cab6657bfc161
+SHA512: 944dbbca87b000239a8a7a485cf803127719254f8596e537ff0b10a68753269234d41595693902ad447a5f12fe6e80b7c43b2b15fda44386261fb29f105692e9
 Homepage: https://github.com/tree-sitter/tree-sitter-json
 Description: JSON grammar for tree-sitter
- Local repackaging of the upstream PyPI wheel of tree-sitter-json
- 0.24.8 for Debian trixie. Shared libraries that the wheel
- bundles are shipped unchanged.
+ Tree-sitter is a parser generator and incremental parsing library. This
+ module contains the compiled JSON grammar and its query files; load it
+ with the Python bindings (python3-tree-sitter):
+ .
+   Parser(Language(tree_sitter_json.language()))
 
 Package: python3-tree-sitter-python
 Architecture: amd64
-Version: 0.25.0-0+devjam1
+Version: 0.25.0-0+devjam2
 Priority: optional
 Section: python
+Source: python-tree-sitter-python
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
-Installed-Size: 528
-Depends: python3 (>= 3.13~), libc6 (>= 2.28)
-Filename: pool/experimentation/python3-tree-sitter-python_0.25.0-0+devjam1_amd64.deb
-Size: 54628
-MD5sum: 30c80bd7e5a4f52f88aa2b48bede1266
-SHA1: b53cb85898a310bdbf32ea82bb4eb4b9c262bec2
-SHA256: b4e0157fd973061c42e4ee203900d2ba7a375383a817fed418a309581f99554d
-SHA512: 9443c3964eff15fcafead5f53ffe53e9e653eb58b55f1a9e8d141391b979de50c4c041d8ad60006ad0df5b813f7e70cec31ea6224ba5496e3f031ee943bc7d99
+Installed-Size: 505
+Depends: python3 (>= 3~), python3:any, libc6 (>= 2.2.5)
+Filename: pool/experimentation/python3-tree-sitter-python_0.25.0-0+devjam2_amd64.deb
+Size: 55016
+MD5sum: b3571f318a8ca785cf2b146c0dbc00f1
+SHA1: 8eeb9a403342b69b1e78d3fc20c5ff7260035aa2
+SHA256: a3f7243e8f9af62c1acbc0732d6857a9bfc4c6627fa4b91a3b2852c2dfaa7afa
+SHA512: ca8324ab3e98f7c1fc0d0c433c033b670dee1a569a011e7c5aaae1c04703780c1eff535a225f98bdda6917a7050a46f61ac2db44290a23ef4884fe9f0dd005ba
 Homepage: https://github.com/tree-sitter/tree-sitter-python
 Description: Python grammar for tree-sitter
- Local repackaging of the upstream PyPI wheel of tree-sitter-python
- 0.25.0 for Debian trixie. Shared libraries that the wheel
- bundles are shipped unchanged.
+ Tree-sitter is a parser generator and incremental parsing library. This
+ module contains the compiled Python grammar and its query files; load it
+ with the Python bindings (python3-tree-sitter):
+ .
+   Parser(Language(tree_sitter_python.language()))
 
 Package: python3-tree-sitter-toml
 Architecture: amd64
-Version: 0.7.0-0+devjam1
+Version: 0.7.0-0+devjam2
 Priority: optional
 Section: python
+Source: python-tree-sitter-toml
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
-Installed-Size: 84
-Depends: python3 (>= 3.13~), libc6 (>= 2.28)
-Filename: pool/experimentation/python3-tree-sitter-toml_0.7.0-0+devjam1_amd64.deb
-Size: 12512
-MD5sum: ebe6077b7290316fae799f20b02c6bf2
-SHA1: 5d8fe0c49cca7138e038cbaf744f31affbcc03d5
-SHA256: 600799019fb025da98bcd5bad03068e8ea3a13a2d07b6595592455543727854a
-SHA512: 06fb5c797402371b537aa9791999d6b2115bed2268fc2a6b27dc0adf70d2afcd4674c39bac32eecc9c33c7ce946553b839c48334eed505b6bf7362c5aa697e03
+Installed-Size: 69
+Depends: python3 (>= 3~), python3:any
+Filename: pool/experimentation/python3-tree-sitter-toml_0.7.0-0+devjam2_amd64.deb
+Size: 13464
+MD5sum: 6e29c35d746b1cb99d44d4b0246d282c
+SHA1: 0c3e483fb2b0ad9cf3b81a767bd82287e655575d
+SHA256: 4af47837188891080070ea5ff8720e04da24b841e2dd14c2abb1fef23b218444
+SHA512: 7617b4017de820702035148ec7f61dc98754b53cf957779fd5d021ef5eccb9df63460afedd8340f5db91e5bfc62f2d82ccc03c9ed738325fffff42d3b06d87b5
 Homepage: https://github.com/tree-sitter-grammars/tree-sitter-toml
 Description: TOML grammar for tree-sitter
- Local repackaging of the upstream PyPI wheel of tree-sitter-toml
- 0.7.0 for Debian trixie. Shared libraries that the wheel
- bundles are shipped unchanged.
+ Tree-sitter is a parser generator and incremental parsing library. This
+ module contains the compiled TOML grammar and its query files; load it
+ with the Python bindings (python3-tree-sitter):
+ .
+   Parser(Language(tree_sitter_toml.language()))
 
 Package: python3-tree-sitter-yaml
 Architecture: amd64
-Version: 0.7.2-0+devjam1
+Version: 0.7.2-0+devjam2
 Priority: optional
 Section: python
+Source: python-tree-sitter-yaml
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
-Installed-Size: 252
-Depends: python3 (>= 3.13~), libc6 (>= 2.28)
-Filename: pool/experimentation/python3-tree-sitter-yaml_0.7.2-0+devjam1_amd64.deb
-Size: 34300
-MD5sum: caebb87ec87912213f7b91408c2e9991
-SHA1: ee16b835d3481409e2412d98879931579f19aa1b
-SHA256: 229dbe0ae89582b8772d2a489098630e1c260058d409a0ed6295cc248216db68
-SHA512: be58e768fec2f3b8437a4f63086737efc96accc793b5214eabf298a5797e3b4adecfc72ddabb9d0dbc91725b1c54069290fca13c453f7d071a22091049de4b98
+Installed-Size: 235
+Depends: python3 (>= 3~), python3:any, libc6 (>= 2.2.5)
+Filename: pool/experimentation/python3-tree-sitter-yaml_0.7.2-0+devjam2_amd64.deb
+Size: 34908
+MD5sum: e751cb0f1120d0facc523cd3526050be
+SHA1: fe89d578f151e0f457099ef1b3779db39269735f
+SHA256: a8bfcc5f5746c5ed16d6f4f8e199dec0cbadf1ac9702b8209c3b7870d4c2dc81
+SHA512: 38a6f0ebfd213b1bc2ea3d0019c5bf243ca1f15e537b6f99636763cadf5ce2a22024017b35555587e180379eb7d7298cb4c7213abef93bd2442d2bbf7e6b463b
 Homepage: https://github.com/tree-sitter-grammars/tree-sitter-yaml
 Description: YAML grammar for tree-sitter
- Local repackaging of the upstream PyPI wheel of tree-sitter-yaml
- 0.7.2 for Debian trixie. Shared libraries that the wheel
- bundles are shipped unchanged.
+ Tree-sitter is a parser generator and incremental parsing library. This
+ module contains the compiled YAML grammar and its query files; load it
+ with the Python bindings (python3-tree-sitter):
+ .
+   Parser(Language(tree_sitter_yaml.language()))
 
 Package: python3-tree-sitter
 Architecture: amd64
-Version: 0.26.1-0+devjam1
+Version: 0.27.0-0+devjam1
 Priority: optional
 Section: python
+Source: python-tree-sitter
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
-Installed-Size: 376
-Depends: python3 (>= 3.13~), python3 (<< 3.14), libc6 (>= 2.28)
-Filename: pool/experimentation/python3-tree-sitter_0.26.1-0+devjam1_amd64.deb
-Size: 135628
-MD5sum: 1d2416b823b2cee704042f425e93f9dc
-SHA1: 9b0acb69b4c92f6d762f03eb0438cd117fe8ac53
-SHA256: 79b9319b679788a05aef6772b888345c5de0284a0502e1c785c75eb6be856e7f
-SHA512: c281af49d249f453252d8444eedb6df5a7b3447f1a45aa055506289423ba43d7ad646db03ef3106de32b837d3524d75c8dcc40b7aab0c2c8771eb4bb3da3687a
-Homepage: https://tree-sitter.github.io/tree-sitter/
+Installed-Size: 369
+Depends: python3 (<< 3.14), python3 (>= 3.13~), python3:any, libc6 (>= 2.14)
+Filename: pool/experimentation/python3-tree-sitter_0.27.0-0+devjam1_amd64.deb
+Size: 137776
+MD5sum: 43235e120af7c83149b103d84c898598
+SHA1: 4c3cc202f251831faf7219cde5858d8415b56427
+SHA256: f0b65f7dab7c13009ba84bf0c48acf48850b89e0c3491987871a2cd7d82451a2
+SHA512: 76a2bc5c0200c1d9aee2912f21683c0ca2de447c95a3a8f778cc154972f76a0482220affb75a2fd592405133b23a05b1d428f7260ddc96a70f899994ed5e392a
+Homepage: https://github.com/tree-sitter/py-tree-sitter
 Description: Python bindings to the Tree-sitter parsing library
- Local repackaging of the upstream PyPI wheel of tree-sitter
- 0.26.1 for Debian trixie. Shared libraries that the wheel
- bundles are shipped unchanged.
+ Tree-sitter is a parser generator and incremental parsing library: it
+ builds a syntax tree for a source file and updates it efficiently while
+ the file is edited. This module provides the Python bindings; the
+ grammars for each language come in separate modules, such as
+ python3-tree-sitter-python.
+ .
+ The Tree-sitter C library is built into the module, as in the upstream
+ release.
 
 Package: ruff
 Architecture: amd64

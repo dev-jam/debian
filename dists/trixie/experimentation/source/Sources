@@ -756,6 +756,216 @@ Checksums-Sha512:
  f5f5596e53ab90cab24295612e8a11eb7287bb7e8229b68afe62cb8b1ec18ab6856542125af0cf391b57ecd8404e385ca9f9e06f191bffe179b1230db1a0e4cd 11119173 python-qnotifications_2.0.6.orig.tar.gz
  de790918df7f89758248e4bae9054c58060b8b0a332cbf5c1e115c8f15491a3317cd8321d0c5134f5dc6f7b7d1ca7ed11d2a8c5e1657b71c8ba15f15f36fe503 2120 python-qnotifications_2.0.6-0+devjam1.debian.tar.xz
 
+Package: python-tree-sitter-html
+Format: 3.0 (quilt)
+Binary: python3-tree-sitter-html
+Architecture: any
+Version: 0.23.2-0+devjam2
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Standards-Version: 4.7.2
+Build-Depends: debhelper-compat (= 13), dh-sequence-python3, pybuild-plugin-pyproject, python3-all-dev, python3-setuptools, python3-wheel
+Homepage: https://github.com/tree-sitter/tree-sitter-html
+Vcs-Browser: https://github.com/tree-sitter/tree-sitter-html
+Directory: pool/experimentation
+Package-List:
+ python3-tree-sitter-html deb python optional arch=any
+Files:
+ 330cb6bdb8fd76e16f9219082794e40d 1177 python-tree-sitter-html_0.23.2-0+devjam2.dsc
+ e81b99ed3bc605e2f85ffcb9df610cab 49879 python-tree-sitter-html_0.23.2.orig.tar.gz
+ edd5e7396fc1a456915fee6ef3c953ca 2836 python-tree-sitter-html_0.23.2-0+devjam2.debian.tar.xz
+Checksums-Sha1:
+ 52f24012990f529c61e74dbd5822b6fc224ab1be 1177 python-tree-sitter-html_0.23.2-0+devjam2.dsc
+ e19f6727bce7f04df504c881aaa3ea76828a3bec 49879 python-tree-sitter-html_0.23.2.orig.tar.gz
+ c7fe456c2eab514246736ca7e96c5d898ab9fcd5 2836 python-tree-sitter-html_0.23.2-0+devjam2.debian.tar.xz
+Checksums-Sha256:
+ a0bc6b2e32a48baa6f574a7344b9bbcde5158c36acc58f53875c0fca7caa215b 1177 python-tree-sitter-html_0.23.2-0+devjam2.dsc
+ 21fa4f2d4dcb890ef12d09f4979a0007814f67f1c7294a9b17b0108a09e45ef7 49879 python-tree-sitter-html_0.23.2.orig.tar.gz
+ c2480416f0067ac59368550844e95d8f2c992e216a2490383be9e20609010875 2836 python-tree-sitter-html_0.23.2-0+devjam2.debian.tar.xz
+Checksums-Sha512:
+ 9d0fe04e47f6d6ea040057c950c2218ce09e6bc39167431d7a19eced5d4dd2ec05fd1efa87b8ba0078eebe07c4f07a9d1fb2a39393b029aacb455bc09f40bfe1 1177 python-tree-sitter-html_0.23.2-0+devjam2.dsc
+ 71b8eb2907d372c55a3a28f1d4323fe86b7fcdc028e89ba471bbe49b3b3ca77cb84c9ef41543db44d24dc824625ec2da9767894267104c4386071334023b0f72 49879 python-tree-sitter-html_0.23.2.orig.tar.gz
+ f0aca4c38810e1afe721aaf6f10f0f5ffb30cccaa273aa33176ece426353c7edfa83a9d10f2ac4add8cee248445a3a37e648e65e6095f1ae3017e097b2e525b1 2836 python-tree-sitter-html_0.23.2-0+devjam2.debian.tar.xz
+
+Package: python-tree-sitter-javascript
+Format: 3.0 (quilt)
+Binary: python3-tree-sitter-javascript
+Architecture: any
+Version: 0.25.0-0+devjam2
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Standards-Version: 4.7.2
+Build-Depends: debhelper-compat (= 13), dh-sequence-python3, pybuild-plugin-pyproject, python3-all-dev, python3-setuptools, python3-wheel
+Homepage: https://github.com/tree-sitter/tree-sitter-javascript
+Vcs-Browser: https://github.com/tree-sitter/tree-sitter-javascript
+Directory: pool/experimentation
+Package-List:
+ python3-tree-sitter-javascript deb python optional arch=any
+Files:
+ 746abd47c2b5321cda4fadb302852819 1246 python-tree-sitter-javascript_0.25.0-0+devjam2.dsc
+ 0479bd4f384ae013110a0d2689175032 309805 python-tree-sitter-javascript_0.25.0.orig.tar.gz
+ 059fc8c1608061c513d59d829ecf7f8c 2916 python-tree-sitter-javascript_0.25.0-0+devjam2.debian.tar.xz
+Checksums-Sha1:
+ 5c1d42e387f319acff3cae766f51b2b0853b5533 1246 python-tree-sitter-javascript_0.25.0-0+devjam2.dsc
+ d803b7d4d73ebc71ecdf126cea04de5484571536 309805 python-tree-sitter-javascript_0.25.0.orig.tar.gz
+ 8daa87650ea4627fb97e2d7dc1040de40befe944 2916 python-tree-sitter-javascript_0.25.0-0+devjam2.debian.tar.xz
+Checksums-Sha256:
+ e76b4743c69686cb67e23bcf8dfefb6bcedcb0dab126723d6efed3dca791053a 1246 python-tree-sitter-javascript_0.25.0-0+devjam2.dsc
+ 9712fc283d3dc01d996d20b6392143445d05867a7aad76fdd723824468428b86 309805 python-tree-sitter-javascript_0.25.0.orig.tar.gz
+ 52cf8f55b25920536828c77d0b8ad0528358d620ec31c08bbc2d2c009a32f84b 2916 python-tree-sitter-javascript_0.25.0-0+devjam2.debian.tar.xz
+Checksums-Sha512:
+ 1ea3414d79939268ff748e55bc5ba13eb840104b5fd24433f4df78f649fcf39cbfba8b438854ac0084b20b4eed463e1684232e994d580427beb133057e27e79c 1246 python-tree-sitter-javascript_0.25.0-0+devjam2.dsc
+ 79ecde111ddd397c4717500dca58e30f14848433d7c546443ae40164b057fd1cfc43d89f98d12a63ecd464d2a5e6cdb49b0e6cb161eb37fadbf622822fb19a29 309805 python-tree-sitter-javascript_0.25.0.orig.tar.gz
+ 5a61748724ba853796a1f322e84b3d09e15d5bcfd155895292f173754d779e9e1cedcfece05b51e2ecf2e00561a5c914c04b214e39eeac59e7ec7093da123977 2916 python-tree-sitter-javascript_0.25.0-0+devjam2.debian.tar.xz
+
+Package: python-tree-sitter-json
+Format: 3.0 (quilt)
+Binary: python3-tree-sitter-json
+Architecture: any
+Version: 0.24.8-0+devjam2
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Standards-Version: 4.7.2
+Build-Depends: debhelper-compat (= 13), dh-sequence-python3, pybuild-plugin-pyproject, python3-all-dev, python3-setuptools, python3-wheel
+Homepage: https://github.com/tree-sitter/tree-sitter-json
+Vcs-Browser: https://github.com/tree-sitter/tree-sitter-json
+Directory: pool/experimentation
+Package-List:
+ python3-tree-sitter-json deb python optional arch=any
+Files:
+ fe2556a01ec5f224ca3a9fbd7edb2342 1177 python-tree-sitter-json_0.24.8-0+devjam2.dsc
+ d8747a143111780e53e34280d27d862b 39832 python-tree-sitter-json_0.24.8.orig.tar.gz
+ ef038150bba4cf244b80efc53fbbf47f 2996 python-tree-sitter-json_0.24.8-0+devjam2.debian.tar.xz
+Checksums-Sha1:
+ 574f4df0677afc5b32c757e78c6b8da42df0076f 1177 python-tree-sitter-json_0.24.8-0+devjam2.dsc
+ b02461b5578cf0ed3d13dd8a4a84a7003b331d49 39832 python-tree-sitter-json_0.24.8.orig.tar.gz
+ aed044eb244149645bced3f923797f9fae880404 2996 python-tree-sitter-json_0.24.8-0+devjam2.debian.tar.xz
+Checksums-Sha256:
+ ad188e3bf8ec56ef250e7b728b21b1a70182ccb1c0630cbf3f201dc0bc1f4bd0 1177 python-tree-sitter-json_0.24.8-0+devjam2.dsc
+ acf6e8362457e819ed8b613f2ad9a0e1b621a77556c296f3abea58f7880a9213 39832 python-tree-sitter-json_0.24.8.orig.tar.gz
+ 955b7f99f664c7226bf7928ed2874530d39f9a586e13c4f49bd064fc858e270d 2996 python-tree-sitter-json_0.24.8-0+devjam2.debian.tar.xz
+Checksums-Sha512:
+ 99833d47efbf248a5883d98480d12ac69ddb7afe77cefd8d16ff8738e441783802ce16932077303722415bbbfab58d0de8874a654642f6824f675316ea8756f4 1177 python-tree-sitter-json_0.24.8-0+devjam2.dsc
+ 0027c5d85498575bb10cfe739023b27b19e730be1921c52ef141948ad0d003e5318c8fa3a3440af86c53affa236834fa200cbf09790f0b85e5cdc264ad3e2f3e 39832 python-tree-sitter-json_0.24.8.orig.tar.gz
+ 0b79411a27dc4f6aa87b9ce41d3fdb9073dbd8ae8651590b697f502ba236f56e871e820fc5c45f24ca50a4d03ccb3bf8759b7675ba6c7f976d3c771e18db85b9 2996 python-tree-sitter-json_0.24.8-0+devjam2.debian.tar.xz
+
+Package: python-tree-sitter-python
+Format: 3.0 (quilt)
+Binary: python3-tree-sitter-python
+Architecture: any
+Version: 0.25.0-0+devjam2
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Standards-Version: 4.7.2
+Build-Depends: debhelper-compat (= 13), dh-sequence-python3, pybuild-plugin-pyproject, python3-all-dev, python3-setuptools, python3-wheel
+Homepage: https://github.com/tree-sitter/tree-sitter-python
+Vcs-Browser: https://github.com/tree-sitter/tree-sitter-python
+Directory: pool/experimentation
+Package-List:
+ python3-tree-sitter-python deb python optional arch=any
+Files:
+ 2ae736cca55f97868e4a82f41c31141a 1202 python-tree-sitter-python_0.25.0-0+devjam2.dsc
+ 44975ddd425f4581ec6f634de793267b 266095 python-tree-sitter-python_0.25.0.orig.tar.gz
+ 71ed870eb197e9b333d3a2ad6fcdfa35 2840 python-tree-sitter-python_0.25.0-0+devjam2.debian.tar.xz
+Checksums-Sha1:
+ 726a2ab23e09e5e7409944a0348da93d3f1a7c2b 1202 python-tree-sitter-python_0.25.0-0+devjam2.dsc
+ 3514b7a11e170eb53599e79fcb715427a7c0dadb 266095 python-tree-sitter-python_0.25.0.orig.tar.gz
+ 9a53d426fb464748e5e0a206912de72caea75ba2 2840 python-tree-sitter-python_0.25.0-0+devjam2.debian.tar.xz
+Checksums-Sha256:
+ 367fde4701c633e35463d60e58af34928ce424bf80d57a6e2694b59dff28ada1 1202 python-tree-sitter-python_0.25.0-0+devjam2.dsc
+ 4609a3665a620e117acf795ff01b9e965880f81745f287a16336f4ca86cf270c 266095 python-tree-sitter-python_0.25.0.orig.tar.gz
+ f6ab912d1e46831a2b59cf253691ea615d3cf0f8faf069ac8dcdd389f115dca4 2840 python-tree-sitter-python_0.25.0-0+devjam2.debian.tar.xz
+Checksums-Sha512:
+ 7e1fe315c2877417cdaf1c68b3a8a8a269edc085e39176e555927fabba1b7c7a7a612b5d951e615de919cd38a6c4c6ead0596eb78fdc8e196329ef8ee307c1ed 1202 python-tree-sitter-python_0.25.0-0+devjam2.dsc
+ 9491de1eb1cb3962aa4894fad5b6bcc05dc3ddeef902a1982d0ac6d7f3baa78fc52c2a21d1e953b1859ed7a104c8182dbd8bd91ced41e63cc2a647f779d86456 266095 python-tree-sitter-python_0.25.0.orig.tar.gz
+ ac01842581941e698655ae6365a8ee605b72e961723d9f3616cd3d790b6bc26e9638107db3b90c0861824c07f0db409e57d62c467da15a1312435f004a226a63 2840 python-tree-sitter-python_0.25.0-0+devjam2.debian.tar.xz
+
+Package: python-tree-sitter-toml
+Format: 3.0 (quilt)
+Binary: python3-tree-sitter-toml
+Architecture: any
+Version: 0.7.0-0+devjam2
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Standards-Version: 4.7.2
+Build-Depends: debhelper-compat (= 13), dh-sequence-python3, pybuild-plugin-pyproject, python3-all-dev, python3-setuptools, python3-wheel
+Homepage: https://github.com/tree-sitter-grammars/tree-sitter-toml
+Vcs-Browser: https://github.com/tree-sitter-grammars/tree-sitter-toml
+Directory: pool/experimentation
+Package-List:
+ python3-tree-sitter-toml deb python optional arch=any
+Files:
+ 7b27def1cde39c3d4e180820905b37f0 1188 python-tree-sitter-toml_0.7.0-0+devjam2.dsc
+ 09bf8e9798e4b07b37e5885c95407b69 49903 python-tree-sitter-toml_0.7.0.orig.tar.gz
+ c5820039cbfd7a160455fd62d83127d0 3016 python-tree-sitter-toml_0.7.0-0+devjam2.debian.tar.xz
+Checksums-Sha1:
+ ec073e908c454123837a7fc091e873a06baff2f2 1188 python-tree-sitter-toml_0.7.0-0+devjam2.dsc
+ e7402ae33738159f1f5216e6594fb6af08c7c0cf 49903 python-tree-sitter-toml_0.7.0.orig.tar.gz
+ 4ba82b13357f7632da572e293c7c164b02d28855 3016 python-tree-sitter-toml_0.7.0-0+devjam2.debian.tar.xz
+Checksums-Sha256:
+ 7b42b740347acea62da39ec76995307552f9fe581f3b1b12ece1062d820d2aee 1188 python-tree-sitter-toml_0.7.0-0+devjam2.dsc
+ 7d52a7d4884f307aabc872867c69084d94456d8afcdc63b0a73031a8b29036dc 49903 python-tree-sitter-toml_0.7.0.orig.tar.gz
+ d53e2cf1ba006ae7723406552bf2f692acb217be73c2c0ff80d6f9070b37f028 3016 python-tree-sitter-toml_0.7.0-0+devjam2.debian.tar.xz
+Checksums-Sha512:
+ b7aa76f92069f5999e482c86e199b5caf406b1a7633f09670bc80a4850bc2ddf8327c523b5fc3f9daca5ad92df24738b284c0f7e7d1a8e6674dd98a54b4db0b6 1188 python-tree-sitter-toml_0.7.0-0+devjam2.dsc
+ 95807c9b0a8a1055b59fa031278ad425e73c9349e1dad9d810e706ee1c9fee13781359fae6c42c6974b62a6ba6ad3b943c1f6e00cdfd1df3ddc7b3aa1dc8ce18 49903 python-tree-sitter-toml_0.7.0.orig.tar.gz
+ 647246939d89bc3602c70149fbc3a6ecc4c2ff8cdbea1e0edbb616587330d7aae3067eedcd6f98dc0403434d4a575e90cafc6ea6e50c8a33ac432d5797f3155a 3016 python-tree-sitter-toml_0.7.0-0+devjam2.debian.tar.xz
+
+Package: python-tree-sitter-yaml
+Format: 3.0 (quilt)
+Binary: python3-tree-sitter-yaml
+Architecture: any
+Version: 0.7.2-0+devjam2
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Standards-Version: 4.7.2
+Build-Depends: debhelper-compat (= 13), dh-sequence-python3, pybuild-plugin-pyproject, python3-all-dev, python3-setuptools, python3-wheel
+Homepage: https://github.com/tree-sitter-grammars/tree-sitter-yaml
+Vcs-Browser: https://github.com/tree-sitter-grammars/tree-sitter-yaml
+Directory: pool/experimentation
+Package-List:
+ python3-tree-sitter-yaml deb python optional arch=any
+Files:
+ d73d4c3f2350189424c4d1ce209366d1 1191 python-tree-sitter-yaml_0.7.2-0+devjam2.dsc
+ cea8f3d2a13516ccf6986ed5a0bedc7b 174516 python-tree-sitter-yaml_0.7.2.orig.tar.gz
+ f37e32d1abe358a0664a28970b815eb1 2880 python-tree-sitter-yaml_0.7.2-0+devjam2.debian.tar.xz
+Checksums-Sha1:
+ 866411ec2fe4d645a39fa4b5e89d659f0f4b5a1c 1191 python-tree-sitter-yaml_0.7.2-0+devjam2.dsc
+ fcf41f219775b7b8ccdf476fcab395d89638d9c9 174516 python-tree-sitter-yaml_0.7.2.orig.tar.gz
+ ab3820e8e8bdb584ee1dea9b4994b70276a3ba9f 2880 python-tree-sitter-yaml_0.7.2-0+devjam2.debian.tar.xz
+Checksums-Sha256:
+ 3b23ea51ab264e14bbce7e138e904dca20350cfb7b24c2933d769158b8467ac9 1191 python-tree-sitter-yaml_0.7.2-0+devjam2.dsc
+ aeaff5731bb8b66c7054c8aed33cd5edea5f4cd2ac71654f3f6c2ba2073d8fac 174516 python-tree-sitter-yaml_0.7.2.orig.tar.gz
+ de73cd3ccd5b763533fa2ffc9ed1da48779f9cf4fcad4c3afd17ef169cb1a802 2880 python-tree-sitter-yaml_0.7.2-0+devjam2.debian.tar.xz
+Checksums-Sha512:
+ 5cbb0830ef361779d5369abbc56edf02c33d00221fb886a396eb202ce403508f5cb79b2d3faee5429c7cfd3a608e8f829b1dbc7fa58a6179385d4fbd7a0ef34a 1191 python-tree-sitter-yaml_0.7.2-0+devjam2.dsc
+ ad91f349db724af9feecb909a8f7b3eb0421b45432636f399d94ec48c9e0d7ece709d416c20949d2439c9de7aadf3d53762e2a74a97cb9115a94de81ce0914bf 174516 python-tree-sitter-yaml_0.7.2.orig.tar.gz
+ 12e33607a0844835e4318eabf1c73959bded08d497a9b9cdb92d1e5cef0d057f1f3f15891f84150d4af7f35f8b6528f3cceef45cbe052667e4829311d38f46f1 2880 python-tree-sitter-yaml_0.7.2-0+devjam2.debian.tar.xz
+
+Package: python-tree-sitter
+Format: 3.0 (quilt)
+Binary: python3-tree-sitter
+Architecture: any
+Version: 0.27.0-0+devjam1
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Standards-Version: 4.7.2
+Build-Depends: debhelper-compat (= 13), dh-sequence-python3, pybuild-plugin-pyproject, python3-all-dev, python3-setuptools
+Homepage: https://github.com/tree-sitter/py-tree-sitter
+Vcs-Browser: https://github.com/tree-sitter/py-tree-sitter
+Directory: pool/experimentation
+Package-List:
+ python3-tree-sitter deb python optional arch=any
+Files:
+ 9be414a6fc306c5f24acc78a3732c671 1116 python-tree-sitter_0.27.0-0+devjam1.dsc
+ 23640fefa0110be4ebec8e6e2b447d36 234895 python-tree-sitter_0.27.0.orig.tar.gz
+ 8fe1495bf7fb6a3551503b7ae60c6a63 3548 python-tree-sitter_0.27.0-0+devjam1.debian.tar.xz
+Checksums-Sha1:
+ 2e0a444b47f3e3730708e285e765bda0ae256f7e 1116 python-tree-sitter_0.27.0-0+devjam1.dsc
+ 8bb962a64cf6a8e5a8a9f191658c0a15c325c61e 234895 python-tree-sitter_0.27.0.orig.tar.gz
+ fd746eaa91b0511ff8ac1157d00da5654e59a93c 3548 python-tree-sitter_0.27.0-0+devjam1.debian.tar.xz
+Checksums-Sha256:
+ a160c4e0cf8a8a52549d31e989bd8b4b81ced40909756b8ed59fa2a1444d0d1c 1116 python-tree-sitter_0.27.0-0+devjam1.dsc
+ 5ac47f29033af9c01b034f79f0234cde40d73a36976bce05256b3dbf05a2db4b 234895 python-tree-sitter_0.27.0.orig.tar.gz
+ 3e07812729c3cd3cb853a9bf0d77807e232630fa58a97e2b2173f86b100afbee 3548 python-tree-sitter_0.27.0-0+devjam1.debian.tar.xz
+Checksums-Sha512:
+ ba20f162583f8edcff2d8b71b03da5d3dd196e74f15104f8074b42155cb32a7afcda497c63575b35ecd43f180320f388fadef7d762afa72b818fa484878e7a1b 1116 python-tree-sitter_0.27.0-0+devjam1.dsc
+ fe015f38e61b1b0ff5bde119c16c911fecec6093b0771348c8a6a1c3ec332b86c76788796081f344aeb431ee27e5534cae08c6daf1d9649042fcb7e752102877 234895 python-tree-sitter_0.27.0.orig.tar.gz
+ 26fd47e1f19853d528cc6cfb07f3f5e4050af516368f14a73e499f0f9b4088d2e3d7ca6ddf5665a317dd6a77533034361d56ea3c0d1aab7dfda82b95b904d723 3548 python-tree-sitter_0.27.0-0+devjam1.debian.tar.xz
+
 Package: qdatamatrix
 Format: 3.0 (quilt)
 Binary: python3-qdatamatrix
