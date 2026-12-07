@@ -361,6 +361,37 @@ Checksums-Sha512:
  3160f4271d1375a225bcea19352e78146b21cad8426f73249af68f84f5c3e9fa62d87f360be0143f47198c19e0e064f1e03e6724529b3d93d29507654636292d 1339198 python-pipewire_0.2.3.orig.tar.gz
  057fbdf04afe1d0042363fd62c21fc88850995658667302b4092da26e908cf1fcb5c29e675740242676136b5e4b6e9622086472a27bd0d03b1cf5a9c3b66b625 2212 python-pipewire_0.2.3-2+devjam2.debian.tar.xz
 
+Package: python-rusocsci
+Format: 3.0 (quilt)
+Binary: python3-rusocsci
+Architecture: all
+Version: 0.9.2-2+devjam2
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Standards-Version: 4.7.2
+Build-Depends: debhelper-compat (= 13), dh-sequence-python3, pybuild-plugin-pyproject, python3-all, python3-serial <!nocheck>, python3-setuptools
+Testsuite: autopkgtest-pkg-python
+Homepage: https://www.socsci.ru.nl/wilberth/python/rusocsci.html
+Vcs-Browser: https://github.com/wilberth/RuSocSci
+Directory: pool/science
+Package-List:
+ python3-rusocsci deb python optional arch=all
+Files:
+ eed0b6e59ee2db2965f3b3169240debf 1136 python-rusocsci_0.9.2-2+devjam2.dsc
+ 03c7ec4ac6cdc2ff7ef5a52cf269d7bb 21296 python-rusocsci_0.9.2.orig.tar.gz
+ f4f456d0b788d2fd2a589a0b4a09429c 2744 python-rusocsci_0.9.2-2+devjam2.debian.tar.xz
+Checksums-Sha1:
+ 1fceba400fe1294d8bcf10f710fc0359c25be9e2 1136 python-rusocsci_0.9.2-2+devjam2.dsc
+ 26b0f34f101a0d92d481852ede19522bdfdd8513 21296 python-rusocsci_0.9.2.orig.tar.gz
+ 2ef206cc4633509cd266c8c63151a545e81401e2 2744 python-rusocsci_0.9.2-2+devjam2.debian.tar.xz
+Checksums-Sha256:
+ a1471458df3da4be860ec41f45cf13b63139e018089b3959540dbee8fc999bf6 1136 python-rusocsci_0.9.2-2+devjam2.dsc
+ 03aefce211fe568f2cd9f30fef63d7e8ee7761e57e783e430ebf89da87948b1e 21296 python-rusocsci_0.9.2.orig.tar.gz
+ 86ada60e63d5578f23b36dd61d5946e9c6af8f8cfb5f8cabcf8c8c0507bf1c0d 2744 python-rusocsci_0.9.2-2+devjam2.debian.tar.xz
+Checksums-Sha512:
+ 254e971a62c968e4f2663b155a543d26c21cde7bf023e18710e47e6f20b10e376bd7172a9cf99486fe570c9ad45cd27538606aca8ded594e6cd593e3bdb8d7e7 1136 python-rusocsci_0.9.2-2+devjam2.dsc
+ 9d6612604dcae90b8571b4ef84613261d887de8b53d04c44a202ff8443a3a027f289757748dcc4165dc62d35f96ddffceb2e7f1276a8dde4498f62345a59a2c9 21296 python-rusocsci_0.9.2.orig.tar.gz
+ 34020956f7bb592806175a59af53e9242f1f561e2dfa5ba22998bd44f979340288b02758111d386295bd6ac00cdaf79009923a4fe41749ffcf318dc6e096bf8a 2744 python-rusocsci_0.9.2-2+devjam2.debian.tar.xz
+
 Package: python-sounddevice
 Format: 3.0 (quilt)
 Binary: python3-sounddevice, python-sounddevice-doc

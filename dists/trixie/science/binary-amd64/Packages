@@ -632,26 +632,24 @@ Description: control, play and record audio through PipeWire's commands
 
 Package: python3-rusocsci
 Architecture: all
-Version: 0.9.2-2+devjam1
+Version: 0.9.2-2+devjam2
 Priority: optional
 Section: python
+Source: python-rusocsci
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
-Installed-Size: 61
-Depends: python3:any, python3-serial
-Filename: pool/science/python3-rusocsci_0.9.2-2+devjam1_all.deb
-Size: 20220
-MD5sum: d3f19b1d7fd11cf3e73a8319a85cbbab
-SHA1: 0fff4202491ce1dfd225a9116180661bc0451146
-SHA256: de44439c6974744e9602e69440e398b9a2d96e5dd42671b4b56c8300758229fb
-SHA512: 2c2ebd94286d746f425b948b0118aee9f1c378465dd81df676ede8343876058a148909ec6555ab50122719f5fc02fc5c6352d3ec7f37fa3b610d0fd6d2d2e8c7
+Installed-Size: 50
+Depends: python3-serial, python3:any
+Filename: pool/science/python3-rusocsci_0.9.2-2+devjam2_all.deb
+Size: 10940
+MD5sum: 04cafc194f6c0c3d356cadc9f1c10458
+SHA1: 01253f408a0a32d215f38a986db5a7e2b6880cfd
+SHA256: 7b268bd87f29571ba745e0ee4e9c2e9e3da2cb53a3f0b98ef7e7d490d9c0305f
+SHA512: b69df7b56438548764fef7d02ec28d2ec7385b5d0af98119a3917e07eddb7e9a66dbbb3623f70077820614ea5456b398431a86d5fe45458d49df31c7e025e288
 Homepage: https://www.socsci.ru.nl/wilberth/python/rusocsci.html
 Description: Radboud Social Sciences buttonbox and joystick support, PsychoPy-like API
  RuSocSci is a package for connecting to the Radboud University Nijmegen,
  Faculty of Social Sciences USB Buttonbox and Red Joystick in a
  PsychoPy-like way.
- .
- Repackaged from the upstream wheel RuSocSci-0.9.2-py2.py3-none-any.whl
- (RuSocSci 0.9.2) for Debian trixie.
 
 Package: python3-sounddevice
 Architecture: all
