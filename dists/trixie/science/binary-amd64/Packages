@@ -710,29 +710,27 @@ Description: Python module for interfacing SR Research EyeLink eye trackers
 
 Package: python3-titta
 Architecture: all
-Version: 2.2.2-1+devjam1
+Version: 2.2.2-1+devjam2
 Priority: optional
 Section: python
+Source: python-titta
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
-Installed-Size: 213
-Depends: python3 (>= 3.8~), python3:any, python3-numpy, python3-pandas, python3-h5py, python3-tittapy (>= 2), python3-websocket
-Filename: pool/science/python3-titta_2.2.2-1+devjam1_all.deb
-Size: 39872
-MD5sum: a3e71ca1f363bb97d268db9e535788d7
-SHA1: b8ca51f5d19f817e669cdb5ff1edb6ab8d99e485
-SHA256: d64a2b6f70a8a37f74d92d29f90f5d1afce53ce52e5cd0eb106fa2dbdda1adc9
-SHA512: d610f4f3d94c2725708a56ded6877f904f1b8eb7ad5016e6c7b41898c3fcf3ef6478c97cab66e04ccd9ef063ccf301e5d74f2b0bcdd244cf7d278b2588c33d40
+Installed-Size: 214
+Depends: python3-h5py, python3-numpy, python3-pandas, python3-tittapy (>= 2), python3-websocket, python3:any
+Filename: pool/science/python3-titta_2.2.2-1+devjam2_all.deb
+Size: 43408
+MD5sum: 840a510e088b417422f9f0051744dd28
+SHA1: 3a291dc9bef24dadf22ee105cb0620f4eccd5a78
+SHA256: 681bfa6c91025571e1dc90ffaf0fba2c9fb1dcc12f9e1e45f175c8d94f47df14
+SHA512: 303fdd921fd6906047e9668df628932cf731548dba36c575ffd653dce7b550cd1d01db4d01c0c4014b6bf04684ac77147ff78b8c2b4f85f8642ba36f5e8b58b2
 Homepage: https://github.com/marcus-nystrom/Titta
-Description: Toolbox for Tobii eye trackers in Python, with PsychoPy integration
+Description: toolbox for Tobii eye trackers in Python, with PsychoPy integration
  Titta is an alternative to using the eye tracking functionality already
  available in PsychoPy (through ioHub). Instead of the general interface
  ioHub provides to many eye trackers, Titta is specifically designed to
  offer full access to the functionality of Tobii eye trackers, has an
  intuitive participant setup and calibration interface, and includes
  scripts for analysis of eye-tracking data.
- .
- Repackaged from the upstream wheel titta-2.2.2-py3-none-any.whl (titta
- 2.2.2) for Debian trixie.
 
 Package: python3-tittalslpy
 Architecture: amd64

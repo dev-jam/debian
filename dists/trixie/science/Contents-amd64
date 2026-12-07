@@ -137,7 +137,6 @@ usr/lib/python3/dist-packages/sr_research_pylink-2.2.596.0.dist-info/METADATA py
 usr/lib/python3/dist-packages/sr_research_pylink-2.2.596.0.dist-info/WHEEL python/python3-sr-research-pylink
 usr/lib/python3/dist-packages/sr_research_pylink-2.2.596.0.dist-info/top_level.txt python/python3-sr-research-pylink
 usr/lib/python3/dist-packages/titta-2.2.2.dist-info/INSTALLER python/python3-titta
-usr/lib/python3/dist-packages/titta-2.2.2.dist-info/LICENSE.md python/python3-titta
 usr/lib/python3/dist-packages/titta-2.2.2.dist-info/METADATA python/python3-titta
 usr/lib/python3/dist-packages/titta-2.2.2.dist-info/WHEEL   python/python3-titta
 usr/lib/python3/dist-packages/titta-2.2.2.dist-info/top_level.txt python/python3-titta
@@ -387,6 +386,7 @@ usr/share/doc/python3-sounddevice/changelog.Debian.gz	    python/python3-soundde
 usr/share/doc/python3-sounddevice/copyright		    python/python3-sounddevice
 usr/share/doc/python3-sr-research-pylink/changelog.Debian.gz python/python3-sr-research-pylink
 usr/share/doc/python3-sr-research-pylink/copyright	    python/python3-sr-research-pylink
+usr/share/doc/python3-titta/README.md.gz		    python/python3-titta
 usr/share/doc/python3-titta/changelog.Debian.gz		    python/python3-titta
 usr/share/doc/python3-titta/copyright			    python/python3-titta
 usr/share/doc/python3-tittalslpy/changelog.Debian.gz	    python/python3-tittalslpy

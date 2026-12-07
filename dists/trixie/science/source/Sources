@@ -396,3 +396,34 @@ Checksums-Sha512:
  b03947084f73d27d0a1a655e61bb6c6f329937c2cb84f4cd988490b10ae95411a484e650fff0d1d7daf0db15d2a9952e0a12dacd4f08c34119a852e4c535febf 144854 python-sounddevice_0.5.6.orig.tar.gz
  1c49a4c48c2f42fb8a1adf0c5577eb6fb69246f02aac11c658c41f46da8aac2168115b325bf39cf5c20c399ee0e60d17fad4b996683e8efd99da2d47c1513ccb 4080 python-sounddevice_0.5.6-1~bpo13+2.debian.tar.xz
 
+Package: python-titta
+Format: 3.0 (quilt)
+Binary: python3-titta
+Architecture: all
+Version: 2.2.2-1+devjam2
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Standards-Version: 4.7.2
+Build-Depends: debhelper-compat (= 13), dh-sequence-python3, pybuild-plugin-pyproject, python3-all, python3-numpy <!nocheck>, python3-setuptools, python3-websocket <!nocheck>
+Testsuite: autopkgtest-pkg-python
+Homepage: https://github.com/marcus-nystrom/Titta
+Vcs-Browser: https://github.com/marcus-nystrom/Titta
+Directory: pool/science
+Package-List:
+ python3-titta deb python optional arch=all
+Files:
+ d98035294e56f2f0659934a29cf83ad8 1126 python-titta_2.2.2-1+devjam2.dsc
+ 4cdf6fe60047411c905c801ee6ec1a5b 50445 python-titta_2.2.2.orig.tar.gz
+ b21ae13c290e9a388dd84bad1a90ccf0 7300 python-titta_2.2.2-1+devjam2.debian.tar.xz
+Checksums-Sha1:
+ 7bece978f1017d76555dcec7b2d7b4a5fea9c00b 1126 python-titta_2.2.2-1+devjam2.dsc
+ d7a8c22595b2d1934de5d412e44e9531e4c76c42 50445 python-titta_2.2.2.orig.tar.gz
+ 5c89bec48fe63ca7fc71fd14fafc5244e1ef63c0 7300 python-titta_2.2.2-1+devjam2.debian.tar.xz
+Checksums-Sha256:
+ cc5b626af62a496c99982fe5ce7ff8cc442de73987621b7941be0787e09b6b8c 1126 python-titta_2.2.2-1+devjam2.dsc
+ 87ed09bfa7c9ab88d034e8f21955a144ab2356de54f72477a5c547e8c7579d7b 50445 python-titta_2.2.2.orig.tar.gz
+ 10b0ddb725f47f39c16bc04167d6c1d11ab45058ff447e59d6d3366ec67365a7 7300 python-titta_2.2.2-1+devjam2.debian.tar.xz
+Checksums-Sha512:
+ 900451f8b988b90982b327758a2cac2de4bb05f3a1ae3309850f9da5ab341f6e56279b1bd07ed91ddb9a954da597632d753c861138908b9495eabff21f7fc7f1 1126 python-titta_2.2.2-1+devjam2.dsc
+ 1289a15636e04c41c9aa30e19474f098e9a171af2d0d5ff2f2e697dcfb2a58e6f56c401a1edd085e8eb4b53ff551b0fb1365f9c9cc3bb569d5924b3d58cb0f6a 50445 python-titta_2.2.2.orig.tar.gz
+ 08ffe98bc7a8a468cdac0ba1923f78e0493cde578c4157510e049053becdeda080738fd4e96b61cdd4be7cb492d2da15a2ce19a95a50ee2a7df02ebe228e0a64 7300 python-titta_2.2.2-1+devjam2.debian.tar.xz
+
