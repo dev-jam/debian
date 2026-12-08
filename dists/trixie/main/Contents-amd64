@@ -1143,6 +1143,7 @@ usr/bin/compare-diffoscope				    utils/devjam-tools
 usr/bin/convert-folder-to-video-iso			    utils/devjam-tools
 usr/bin/copy-quoted-paths				    utils/devjam-tools
 usr/bin/csv2tsv						    utils/devjam-tools
+usr/bin/devjam-check-updates				    devel/devjam-debian-tools
 usr/bin/devjam-run-once					    devel/devjam-debian-tools
 usr/bin/dl-build					    devel/devjam-debian-tools
 usr/bin/dl-rebuild					    devel/devjam-debian-tools
