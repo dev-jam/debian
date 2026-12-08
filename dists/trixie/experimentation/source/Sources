@@ -1062,6 +1062,40 @@ Checksums-Sha512:
  f6a0208412ff603f696789781e36b265addcf03882d6603d0599400e4343f50e22cf36991f35f9ddf21843a3f5038ac3d217af9d2b7a415cef419ed0f9c824a9 19712 qdatamatrix_0.1.35.orig.tar.gz
  b654b89acec8faf97725241944a6fe21aadc9e6fa48a013803e7e81bc1716d24359030d277ec01e3aedd1e89b9828c2ebf3ceb8bb1911c0e51704eba4daf2b73 1680 qdatamatrix_0.1.35-0+devjam1.debian.tar.xz
 
+Package: ruff
+Format: 3.0 (quilt)
+Binary: ruff
+Architecture: any
+Version: 0.17.6-0+devjam2
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Standards-Version: 4.7.2
+Build-Depends: cargo (>= 1.98), debhelper-compat (= 13), libstd-rust-dev (>= 1.98), rustc (>= 1.98)
+Homepage: https://docs.astral.sh/ruff/
+Vcs-Browser: https://github.com/astral-sh/ruff
+Directory: pool/experimentation
+Package-List:
+ ruff deb devel optional arch=any
+Files:
+ 503f801bc15c9731f458f2f74aed334a 1203 ruff_0.17.6-0+devjam2.dsc
+ e614858380378655f74c9e4b0fc85df5 25097776 ruff_0.17.6.orig-vendor.tar.xz
+ 97e901ada6fbc2fa7c104a402b4546d2 5374388 ruff_0.17.6.orig.tar.gz
+ 4e46136042880b99b10e1eb7384ade34 26452 ruff_0.17.6-0+devjam2.debian.tar.xz
+Checksums-Sha1:
+ af57630a659d96784f6ec4996af06ea8ea413bb1 1203 ruff_0.17.6-0+devjam2.dsc
+ d04abbac77559513d51511ca4ae54498b480b657 25097776 ruff_0.17.6.orig-vendor.tar.xz
+ db4716b1f7d6b42fe5c522a51cfa4f53fcc88991 5374388 ruff_0.17.6.orig.tar.gz
+ 9607252259867c3e18bbf2f774571ed184f4a811 26452 ruff_0.17.6-0+devjam2.debian.tar.xz
+Checksums-Sha256:
+ 4cf56e1fe8117563b527fbef15f70c0843a8cfb724a697bcc442ea39ff1d9e49 1203 ruff_0.17.6-0+devjam2.dsc
+ 090a74f1a03b076c5d9084afa390cf516b5e699dca676f46330f212e71c0b891 25097776 ruff_0.17.6.orig-vendor.tar.xz
+ 2b04276561331300325040bdca21460770029ec574d4c479099e39e8ad1ed43c 5374388 ruff_0.17.6.orig.tar.gz
+ 537b5952eef40e09fee55a9af61b820da0b0f2979a378e45c6d3e2450078e0de 26452 ruff_0.17.6-0+devjam2.debian.tar.xz
+Checksums-Sha512:
+ 2410258942571b7367032337f737955e4dc24974414162314f3f40bf5ee34d6ae608bacd5bbd6b6ed763399ff882489549efd71be0ee18e65fbe1969d418c79b 1203 ruff_0.17.6-0+devjam2.dsc
+ dd37db49c891cd82fa2999e1eca55f355ec8889982273f8dcd0ec9ba3ef1a885fd904891302bdbd53aa4fe881c18d84a65b1a078aa8cc1ce375797595065e330 25097776 ruff_0.17.6.orig-vendor.tar.xz
+ b6de1aa84392fada265f8519080d84be34494272518a9dea6b9b45a367d24ffc467494e39a150dde28e72846e34bbb4eea19d280a1b4a666d2f8880d50feb423 5374388 ruff_0.17.6.orig.tar.gz
+ ab6d1ee2da51e4bdc24c65cb39d52dca9d8f69fb6e2aec498416664f0a1202a015c787824df0ba0b430d180221a4e62fc34a77af233137cda52b24f8880ddd04 26452 ruff_0.17.6-0+devjam2.debian.tar.xz
+
 Package: screeninfo
 Format: 3.0 (quilt)
 Binary: python3-screeninfo
