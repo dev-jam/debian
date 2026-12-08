@@ -582,31 +582,31 @@ Package: pyqt-code-editor
 Format: 3.0 (quilt)
 Binary: python3-pyqt-code-editor
 Architecture: all
-Version: 1.2.0-0+devjam1
+Version: 1.2.0-0+devjam2
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
 Standards-Version: 4.7.2
-Build-Depends: debhelper-compat (= 13), dh-sequence-python3, flit, pybuild-plugin-pyproject, python3-all
+Build-Depends: debhelper-compat (= 13), dh-sequence-python3, flit, pybuild-plugin-pyproject, python3-all, python3-pygments <!nocheck>, python3-pyqt6 <!nocheck>, python3-pytest <!nocheck>, python3-qtpy <!nocheck>
 Homepage: https://github.com/open-cogsci/sigmund-analyst
 Vcs-Browser: https://github.com/open-cogsci/sigmund-analyst
 Directory: pool/experimentation
 Package-List:
  python3-pyqt-code-editor deb python optional arch=all
 Files:
- cea2d9ff7967b67613eb26511ccb9668 1089 pyqt-code-editor_1.2.0-0+devjam1.dsc
- b1f8a8b613d5ae06bba8baf529b22637 331940 pyqt-code-editor_1.2.0.orig.tar.gz
- a1e8eb54ba087cf5b264071ef1ca12f7 3656 pyqt-code-editor_1.2.0-0+devjam1.debian.tar.xz
+ 8d4e711875aa714cdd941a803744f385 1196 pyqt-code-editor_1.2.0-0+devjam2.dsc
+ 61f73c8df90938a063dbf5e7cc3ee8ac 678183 pyqt-code-editor_1.2.0.orig.tar.gz
+ d916a73ee27f0253fafbfd671a40650f 4052 pyqt-code-editor_1.2.0-0+devjam2.debian.tar.xz
 Checksums-Sha1:
- e20845cea4f2a03a80a3b25c1b5a6bc32af6d93a 1089 pyqt-code-editor_1.2.0-0+devjam1.dsc
- bbdd704771a6abc2e0aaa9171fc7f75cd9f7565b 331940 pyqt-code-editor_1.2.0.orig.tar.gz
- bf7196f3094e0e00905da00de64b2b8d46aeab1b 3656 pyqt-code-editor_1.2.0-0+devjam1.debian.tar.xz
+ 036a89e4cbe9c2f0c2d12f2fdbc381bd3331ac87 1196 pyqt-code-editor_1.2.0-0+devjam2.dsc
+ 5deea9d4cdf00b6f529093f0112485674b47c822 678183 pyqt-code-editor_1.2.0.orig.tar.gz
+ 81f982361a3245e6f934128674485928e9aac031 4052 pyqt-code-editor_1.2.0-0+devjam2.debian.tar.xz
 Checksums-Sha256:
- 2f14a55088f93d980f8c70d05567f6cfc01ce0268e32e4c645c39ec365b16bfe 1089 pyqt-code-editor_1.2.0-0+devjam1.dsc
- 6ef1be365c22bb76eabd1c3acc29143c9728d6712c09bd394e547b7301a858c1 331940 pyqt-code-editor_1.2.0.orig.tar.gz
- 3919cb96110edf7933e19b125e9cb4c506c494bf2689f70545eb622e1bfc0ecc 3656 pyqt-code-editor_1.2.0-0+devjam1.debian.tar.xz
+ 55b22d8070ab3388cba7fd1a440b2d38deb57a02f20996f0a7f1bb7dd9e66f66 1196 pyqt-code-editor_1.2.0-0+devjam2.dsc
+ ca1d238df536173b7b3122d93ed5ed18605157204bbf8084dec54f7c20c7cacc 678183 pyqt-code-editor_1.2.0.orig.tar.gz
+ a1898cc66c8ec5df742757e9e4179b04807fb871ef38acb692d5bc928b274998 4052 pyqt-code-editor_1.2.0-0+devjam2.debian.tar.xz
 Checksums-Sha512:
- bda2c4b3695fc792de39a5cc298cb6e1e28704a3bf1e2871d7868e4e4a65c5ae665c61b7131fb86dcb2306401b11c0fa253fae0385168301f641553e00c65dcf 1089 pyqt-code-editor_1.2.0-0+devjam1.dsc
+ 99c611d79a80a1a9444856a7533c0205f3bb4898d81b841d61bc3f1364071efdec194d08b91af531d0db6db7b93861678452f0da5504525360f321754b2c7f2d 1196 pyqt-code-editor_1.2.0-0+devjam2.dsc
  2db586262c82d78f13a60b2ab3d1a1018041d8c2a117166fa36fcddad3aa11b27d37b4fdc255fefe4a3d15e72a0d0d3e74554b48ea672624c61780a8e925c7e1 331940 pyqt-code-editor_1.2.0.orig.tar.gz
- 7034d2f74ec85e767a571df706450d692ec49092e0481cd22930169ee0c4e6322114cc82fe9a54e1156935d97d625961a67fee6ae07bbdb64250a0b926433ed6 3656 pyqt-code-editor_1.2.0-0+devjam1.debian.tar.xz
+ 5cb7dfe8c0d81101b46c4d2bcf8e8a22f388797b20e12b71a097eb61646154e6266ba268536e1ef232d444b5c6274b41199cccb1a2aa1bdc3f2df063805bf321 4052 pyqt-code-editor_1.2.0-0+devjam2.debian.tar.xz
 
 Package: python-esprima
 Format: 3.0 (quilt)
@@ -1130,10 +1130,10 @@ Package: screeninfo
 Format: 3.0 (quilt)
 Binary: python3-screeninfo
 Architecture: all
-Version: 0.8.1-0+devjam2
+Version: 0.8.1-0+devjam3
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
 Standards-Version: 4.7.2
-Build-Depends: debhelper-compat (= 13), dh-sequence-python3, pybuild-plugin-pyproject, python3-all, python3-poetry-core
+Build-Depends: debhelper-compat (= 13), dh-sequence-python3, pybuild-plugin-pyproject, python3-all, python3-poetry-core, python3-pytest <!nocheck>
 Testsuite: autopkgtest-pkg-python
 Homepage: https://github.com/rr-/screeninfo
 Vcs-Browser: https://github.com/rr-/screeninfo
@@ -1141,19 +1141,19 @@ Directory: pool/experimentation
 Package-List:
  python3-screeninfo deb python optional arch=all
 Files:
- d0d4e7bf53c5f2be135e0262c736b71c 1055 screeninfo_0.8.1-0+devjam2.dsc
- d50a6278a42de0594c4abd078c146b74 10666 screeninfo_0.8.1.orig.tar.gz
- e81c128215c7b74c7b670f6977b96249 2780 screeninfo_0.8.1-0+devjam2.debian.tar.xz
+ 7a89b50e3b456e3eb415166cdd2894bb 1082 screeninfo_0.8.1-0+devjam3.dsc
+ b31041a00da531a53646b1ed02d6b58f 26498 screeninfo_0.8.1.orig.tar.gz
+ 60ced1c9718451c2c23295008542591f 2992 screeninfo_0.8.1-0+devjam3.debian.tar.xz
 Checksums-Sha1:
- 9839d820b00f7ef6395b5654d43f02060a7d7d48 1055 screeninfo_0.8.1-0+devjam2.dsc
- 8ec986992ac11147a82deaa955676fe938dea4a5 10666 screeninfo_0.8.1.orig.tar.gz
- f9829613c8fbbadb9ec95fcddbde505816c2895c 2780 screeninfo_0.8.1-0+devjam2.debian.tar.xz
+ e6e6a9aabe2ccaec36059ff38d619b4d0e35dd7b 1082 screeninfo_0.8.1-0+devjam3.dsc
+ 51cf0750a973b56ee38988b99f25bad46a86ed64 26498 screeninfo_0.8.1.orig.tar.gz
+ c558240b555a32b17ecd07adeaf8bf9d1dddd89a 2992 screeninfo_0.8.1-0+devjam3.debian.tar.xz
 Checksums-Sha256:
- d5643d95665a4fc8d94c354644b045bb8f64d3063db3fd38e1e5ac13a166b37e 1055 screeninfo_0.8.1-0+devjam2.dsc
- 9983076bcc7e34402a1a9e4d7dabf3729411fd2abb3f3b4be7eba73519cd2ed1 10666 screeninfo_0.8.1.orig.tar.gz
- f9f0391059b5e2b784f9b80621aaefc16cfcef8f8851238c0e48077f47907f5f 2780 screeninfo_0.8.1-0+devjam2.debian.tar.xz
+ f74acd5334c9980c82267c44deaa30e1a9e41e3f2aaba1fcbbbf685584be78a3 1082 screeninfo_0.8.1-0+devjam3.dsc
+ f6b3eeb22196a253611df1d3ee8fff549f2654730823ef4d2533018c27f13b09 26498 screeninfo_0.8.1.orig.tar.gz
+ 7c804e73488c817f199b0c90cd171143a08b5d62af08b9c2be1f826d6c7add9c 2992 screeninfo_0.8.1-0+devjam3.debian.tar.xz
 Checksums-Sha512:
- 97cb0707f101294a3440ec6f70fdb063c7fec934a71541f09e9fc7925e3ef88eece83f174ab17f0c97ad8dd6148f08b5ca86af23d855ab0f958208f0e3cb11a0 1055 screeninfo_0.8.1-0+devjam2.dsc
+ 0083bac757411f0e2d54b5724a5355eb7729fbdff907341e9ee21b13cd934dd971c67e2159cf7c3f91cc23d32bbabe5ed4e3b3ead30aa69061468282208efbf6 1082 screeninfo_0.8.1-0+devjam3.dsc
  0ff8eb42f7b95443e8a78050d4ec64ed32b3f838d09c394da8f4c1a2530493310609ead9b57b2a41504f9bc242056689f14845773cbe91194ac19be60e8945a3 10666 screeninfo_0.8.1.orig.tar.gz
- 323d0e5500a34a7b9a969aae77d2845eab1860be3afbb3d14b44bc3f26a31a89cc7ee3f2e836d5277e0aac056c7db6fd24b00957373aa151dbbe7d301c854062 2780 screeninfo_0.8.1-0+devjam2.debian.tar.xz
+ b1f42aca1442aa48086be82a9cc8794dd241a2c6a8daccdeb973251d8cb60f922f735fdc0a4524a14c8a887ec13d7fdb2e331b73cb803b4e9be9b6b5db646d73 2992 screeninfo_0.8.1-0+devjam3.debian.tar.xz
 

@@ -740,7 +740,7 @@ Description: Python toolbox for eye tracking experiments
 
 Package: python3-pyqt-code-editor
 Architecture: all
-Version: 1.2.0-0+devjam1
+Version: 1.2.0-0+devjam2
 Priority: optional
 Section: python
 Source: pyqt-code-editor
@@ -748,12 +748,12 @@ Maintainer: Bob Rosbag <debian@bobrosbag.nl>
 Installed-Size: 723
 Depends: python3-chardet, python3-detect-indent, python3-jedi, python3-opensesame-extension-sigmund, python3-pathspec, python3-psutil, python3-pygments, python3-pyqt6, python3-qtawesome, python3-qtconsole, python3-qtpy, python3-tree-sitter, python3:any, python3-pyqt6.qtsvg
 Recommends: ruff, python3-tree-sitter-html, python3-tree-sitter-javascript, python3-tree-sitter-json, python3-tree-sitter-python, python3-tree-sitter-toml, python3-tree-sitter-yaml
-Filename: pool/experimentation/python3-pyqt-code-editor_1.2.0-0+devjam1_all.deb
-Size: 303376
-MD5sum: c7f786182a62012cb3288e1e8efc10ce
-SHA1: 47acbd6a779cd077ea02e31b8568e475db2511d5
-SHA256: 2b116681703bf5477267cb3d89a3963abb7049d0219aa984932ef16879cefa48
-SHA512: 1e92a8341b1e5094ef599c111443010fcf271f93aa385a50c2f62320a61219145a4b8a23fa9d76e8495dab264b46feeeb64aa099e219b2cda5bebf48ab96866b
+Filename: pool/experimentation/python3-pyqt-code-editor_1.2.0-0+devjam2_all.deb
+Size: 303528
+MD5sum: 9ba8c2e27627e99092df149854c05c31
+SHA1: bdc22d50aefbaf1d811a71cb368c701d6b025812
+SHA256: b57f64b0d93d034f8e7d01d77b69359baffa03c48619b319c7f1aeadc29d7753
+SHA512: 6cb76d4a0eee3428f3f92c5a10a8aa912a5ed3c240f8f7cc65143170a2bc8d2ffef72c8ceb4ade75be34d08a5a8d67f81d2156594b62e6088fff7c4c7f17e394
 Homepage: https://github.com/open-cogsci/sigmund-analyst
 Description: code editor widgets for PyQt and the Sigmund Analyst IDE
  PyQt Code Editor is a set of Qt widgets for editing code, with syntax
@@ -814,20 +814,20 @@ Description: in-app notifications for PyQt
 
 Package: python3-screeninfo
 Architecture: all
-Version: 0.8.1-0+devjam2
+Version: 0.8.1-0+devjam3
 Priority: optional
 Section: python
 Source: screeninfo
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
-Installed-Size: 55
+Installed-Size: 56
 Depends: python3:any
 Recommends: libdrm2, libx11-6, libxinerama1, libxrandr2
-Filename: pool/experimentation/python3-screeninfo_0.8.1-0+devjam2_all.deb
-Size: 10536
-MD5sum: e38dddf5c9898d8c0404608e0dfc8f33
-SHA1: 39217a39804bf9dabf27b550199b61ac71c1c9a7
-SHA256: 11bb8a181f5e31d9251f988dfcf1a8267e3f1cadaf2bbae59329ac8fb7dfd885
-SHA512: 704d9c84fc2d1a92815f59fdd44d1283ff32e7735691034b06c1573693878276fc9f8aaf15fccdda9af0f1422b75bc65c38c4621adbc769b5af4d6044f11d35d
+Filename: pool/experimentation/python3-screeninfo_0.8.1-0+devjam3_all.deb
+Size: 10940
+MD5sum: 83ad42358746889f96c1b0a6bb8c37d2
+SHA1: 4ab4a3345b62b273ab01949150bb3435c2cfbed8
+SHA256: 3640cee6ecce85eee814e607b62c6c86dbc26e051193549bb475b4cf2a182ed2
+SHA512: 57dc844649865fbc187e610b054e690f86e13ab4cdb30d91e4a39fbb0ec46a48fbdb35869c2c285a5a533ba89e703992bbcca66cc0f25e7617c92fca46324c88
 Homepage: https://github.com/rr-/screeninfo
 Description: fetch location and size of physical screens
  Python library to fetch the location and size of the physical screens,

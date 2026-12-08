@@ -1575,6 +1575,7 @@ usr/share/applications/phoronix-test-suite.desktop	    Utilities/phoronix-test-s
 usr/share/applications/pipewire-restart.desktop		    sound/devjam-pipewire-scripts
 usr/share/applications/plasma-restart.desktop		    kde/devjam-plasma-defaults
 usr/share/applications/rt-launcher.desktop		    utils/devjam-rt-launcher
+usr/share/applications/rtcqs.desktop			    python/python3-rtcqs
 usr/share/applications/switch2alsa-persistent.desktop	    sound/devjam-pipewire-scripts
 usr/share/applications/switch2alsa.desktop		    sound/devjam-pipewire-scripts
 usr/share/applications/switch2pipewire-persistent.desktop   sound/devjam-pipewire-scripts
@@ -1888,6 +1889,7 @@ usr/share/icons/hicolor/96x96/apps/audacity4-appimage.png   sound/audacity4-appi
 usr/share/icons/hicolor/96x96/apps/deadbeef.png		    sound/deadbeef-static
 usr/share/icons/hicolor/scalable/apps/deadbeef.svg	    sound/deadbeef-static
 usr/share/icons/hicolor/scalable/apps/io.github.lgse.Strata.svg utils/strata
+usr/share/icons/hicolor/scalable/apps/rtcqs.svg		    python/python3-rtcqs
 usr/share/icons/hicolor/scalable/apps/ventoy.svg	    utils/ventoy-bin
 usr/share/keyrings/apt.bcachefs.org.asc			    misc/devjam-external-keyring
 usr/share/keyrings/aptui-archive-keyring.gpg		    misc/devjam-external-keyring

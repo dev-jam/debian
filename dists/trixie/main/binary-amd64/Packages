@@ -1470,19 +1470,19 @@ Description: simple Python GUI framework on top of tkinter
 
 Package: python3-rtcqs
 Architecture: all
-Version: 0.6.7-2+devjam2
+Version: 0.6.7-2+devjam3
 Priority: optional
 Section: python
 Source: python-rtcqs
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
-Installed-Size: 84
-Depends: python3:any
-Filename: pool/main/python3-rtcqs_0.6.7-2+devjam2_all.deb
-Size: 24100
-MD5sum: cd3c822a21e90abadb219f1871516142
-SHA1: f290bfdf70912cb6aab151584661cf342d58b5be
-SHA256: ba05e54f782f36e560f134a0aec0f58ca80e98047bf3a03b722abf3b41144f5b
-SHA512: e96a3a3f00e8f46c65d7053c00890834f4fffd1ee819849effa8d26caa07aaf3c8d29ce35707f888be32b65d3a47e971d12a35a8500a7c00d872bd081dc82755
+Installed-Size: 95
+Depends: python3-freesimplegui, python3:any
+Filename: pool/main/python3-rtcqs_0.6.7-2+devjam3_all.deb
+Size: 26060
+MD5sum: 0412674d2eab3f12fb74c45a0ecab177
+SHA1: 1939ca601358d5715990494b48abb5a36e7acc97
+SHA256: cf8c2cb731cd806c463ab2f8325100a2514bdb48c58efa686c7345dd99d011fb
+SHA512: b31218c9bda3b5f6a55f14746f5b366370732ee6927c2a878b4aedb77138017bed2ffe5315dbd4b03a69e6c3e2f55ec6061076ccc34709c6ac4e3c3d1cc825a5
 Homepage: https://codeberg.org/rtcqs/rtcqs
 Description: Linux audio performance analyzer
  rtcqs checks a Linux system for settings that can hurt real-time audio
@@ -1492,8 +1492,8 @@ Description: Linux audio performance analyzer
  mitigations, swappiness, filesystems, IRQ threading and power management.
  It is inspired by realtimeconfigquickscan.
  .
- rtcqs is the command line program; rtcqs_gui shows the same checks in a
- FreeSimpleGUI window.
+ rtcqs is the command line program; rtcqs_gui, also in the desktop menu,
+ shows the same checks in a FreeSimpleGUI window.
 
 Package: rtirq
 Architecture: all
