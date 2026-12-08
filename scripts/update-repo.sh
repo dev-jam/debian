@@ -90,7 +90,11 @@ echo "Generating Packages indices..."
 # The checksum cache keys on mtime; upstream debs can be replaced
 # with identical mtimes, so always start with an empty cache
 rm -f .cache/packages-*.db
-apt-ftparchive generate .cache/generate.conf
+# -qq: without override files apt-ftparchive prints two lines per source
+# package ("X has no source override entry", "... no binary override entry
+# either"); Section and Priority then come from the .dsc, which is what we
+# want. Errors (E:) and warnings (W:) are still shown.
+apt-ftparchive -qq generate .cache/generate.conf
 echo
 
 # Generate and sign the Release files
