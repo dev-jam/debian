@@ -1,55 +1,3 @@
-Package: apt-cleaner
-Format: 3.0 (native)
-Binary: apt-cleaner
-Architecture: all
-Version: 1.1.2
-Maintainer: Bob Rosbag <debian@bobrosbag.nl>
-Standards-Version: 4.7.4
-Build-Depends: debhelper-compat (= 13)
-Vcs-Browser: https://github.com/dev-jam/debian-packages/tree/main/apt-cleaner
-Vcs-Git: https://github.com/dev-jam/debian-packages.git -b main [apt-cleaner]
-Directory: pool/main
-Package-List:
- apt-cleaner deb admin optional arch=all
-Files:
- 3efbf3e2bf64dcb02994197116caafda 687 apt-cleaner_1.1.2.dsc
- b8666ca8b14b2d746acc3622fc50b814 2036 apt-cleaner_1.1.2.tar.xz
-Checksums-Sha1:
- 32ed07b9707663123c5ae8dd644adfc7d65aacea 687 apt-cleaner_1.1.2.dsc
- 1992bb81758bb86f6b839ab25f00b54bd28d69da 2036 apt-cleaner_1.1.2.tar.xz
-Checksums-Sha256:
- b9efa98c8a0e1c3dddc09e74ee3547ae87e244ea1733854b4a01ed487defdcac 687 apt-cleaner_1.1.2.dsc
- e7d01f05c55640ef28b350510940d42d2ad1ed2f121492b1db4c068dc3684fb9 2036 apt-cleaner_1.1.2.tar.xz
-Checksums-Sha512:
- ae4d7f641cd1c80146bfa3c7b850141ae7994182e35c717648d437abf0fc08065aa91fa97138e64f8418bfa4376e8a5d0fdb0f70887e53588c49ee6a6b7a78bc 687 apt-cleaner_1.1.2.dsc
- 8455f3a261495234e84fb10a6f4c85bf224869045144e584e2179b434b21abf2ec7660e1ace71d1c0862b495f4ca4c46378a0dc8559b96b64b97b98b00b1f0ba 2036 apt-cleaner_1.1.2.tar.xz
-
-Package: brave-flags-wrapper
-Format: 3.0 (native)
-Binary: brave-flags-wrapper
-Architecture: all
-Version: 2.2.2
-Maintainer: Bob Rosbag <debian@bobrosbag.nl>
-Standards-Version: 4.7.4
-Build-Depends: debhelper-compat (= 13)
-Vcs-Browser: https://github.com/dev-jam/debian-packages/tree/main/brave-flags-wrapper
-Vcs-Git: https://github.com/dev-jam/debian-packages.git -b main [brave-flags-wrapper]
-Directory: pool/main
-Package-List:
- brave-flags-wrapper deb web optional arch=all
-Files:
- 34d3badcd31138b551e61c307022d372 749 brave-flags-wrapper_2.2.2.dsc
- c0ee508ee887be3b0608c70335eb800d 3384 brave-flags-wrapper_2.2.2.tar.xz
-Checksums-Sha1:
- fcac6ab89942b9ed4a58d4a7ff0d1ad94e6829f3 749 brave-flags-wrapper_2.2.2.dsc
- 1561334af7c1a2fe654c13bc6bd514cf205ccb40 3384 brave-flags-wrapper_2.2.2.tar.xz
-Checksums-Sha256:
- c8d5d61d48d7ecfa6c11ae20ab0d93c30d029555881ffd62934db1479798c2d5 749 brave-flags-wrapper_2.2.2.dsc
- 7286a983480b28866806bc5f1c996539b337b2660568d56c93fe66beea49fc9e 3384 brave-flags-wrapper_2.2.2.tar.xz
-Checksums-Sha512:
- 1f474d2ce225d2bced48c9d6146b6d98542248be5421775ba724d9e2e9d17baf1247ec0c997a135b342b9b6b8c78802b39b1803c561d55b97377da612045948a 749 brave-flags-wrapper_2.2.2.dsc
- adbc3ce059c74287a89dc6e750b1c0f9f18993f906c949a84bfdc45fc4cf09a4119870cc8e256533593343b052bf7338803c27eef105fc3f56051b350c11ad73 3384 brave-flags-wrapper_2.2.2.tar.xz
-
 Package: devjam-alsa-capabilities
 Format: 3.0 (quilt)
 Binary: devjam-alsa-capabilities
@@ -80,6 +28,32 @@ Checksums-Sha512:
  eaa8c1a58a477ba7243d9a9e569052a35f480f4350d4ef3eaa4a8be2c8a398097f4cd55cd4c47b31e5ee9597ba0527224410bb12b39eafc3df7666629b184483 1162 devjam-alsa-capabilities_2.2.2-1.dsc
  2f9445538d79a870c067cb3a1498e5b3defae61b662cec1a22f2f87e7a5b1b7d7fb30ffde8f4c8ad5421d494017f9febb5af948b7b5051dad9ea951c79b8d427 42538 devjam-alsa-capabilities_2.2.2.orig.tar.gz
  93e0ffd3f97cc65a79d98cb4247c6aabb99227b261a28e42c900dfb12b0d4a529823927e9c3c8164926a15c3d5c87b3d01b046c3e144f419e0b379b3699978ed 1908 devjam-alsa-capabilities_2.2.2-1.debian.tar.xz
+
+Package: devjam-apt-cleaner
+Format: 3.0 (native)
+Binary: devjam-apt-cleaner
+Architecture: all
+Version: 1.1.3
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Standards-Version: 4.7.4
+Build-Depends: debhelper-compat (= 13)
+Vcs-Browser: https://github.com/dev-jam/debian-packages/tree/main/devjam-apt-cleaner
+Vcs-Git: https://github.com/dev-jam/debian-packages.git -b main [devjam-apt-cleaner]
+Directory: pool/main
+Package-List:
+ devjam-apt-cleaner deb admin optional arch=all
+Files:
+ 02a81556043da2e88c3f01b3185f3b5d 743 devjam-apt-cleaner_1.1.3.dsc
+ e7dc1f98c9b35d0655f2ddb45ad18ad1 2096 devjam-apt-cleaner_1.1.3.tar.xz
+Checksums-Sha1:
+ 649ee788a49a5690e7cb0a50e6dfaf7eb142c760 743 devjam-apt-cleaner_1.1.3.dsc
+ 840f6dc34b0f1d3cd0d7c90b4992574c4653b7c3 2096 devjam-apt-cleaner_1.1.3.tar.xz
+Checksums-Sha256:
+ e44b3b48c176c7c024c3eb02bc2cf35f9cbb27dd2dfdca89e0b9fa976e06703c 743 devjam-apt-cleaner_1.1.3.dsc
+ d1c39228265d959da58a097d2c73f457516f90b6072a6150d13934b3ac2342b7 2096 devjam-apt-cleaner_1.1.3.tar.xz
+Checksums-Sha512:
+ b8bc3ad36977946ad975e1ea4e75233f66b2959e762bad47fcfca1072371e4d8f6a84fc5871e6c8ff5cd9e589d53ce72266d1edfc2ec06c63d9cce71b20d2f9d 743 devjam-apt-cleaner_1.1.3.dsc
+ 7d03ddf00f8c53dd8de0f0df2f68263864f2b23e2ac2086c8c73a5cbede8892b177da39a928ded77ab63c40d49cb94ad6564decc6930164320c68d7de7672c42 2096 devjam-apt-cleaner_1.1.3.tar.xz
 
 Package: devjam-archive-keyring-legacy
 Format: 3.0 (native)
@@ -132,6 +106,32 @@ Checksums-Sha256:
 Checksums-Sha512:
  52213b07189a347fc742789b2ccc3b1f2e946fd28cc01936daaa18792774a1b36f49b160ad09121ad451c46caece4aceb50b58162ea345b31074396d82331687 778 devjam-archive-keyring_1.43.2.dsc
  f55e2b2ca40c820c7f90a3e29e4b59f96e533a278dc822c731b2020bc64327ae0c1d11b3034e451b0d6ccfa4516d033c287f0c6b3425fa18c4bda930ba70150b 6536 devjam-archive-keyring_1.43.2.tar.xz
+
+Package: devjam-brave-flags-wrapper
+Format: 3.0 (native)
+Binary: devjam-brave-flags-wrapper
+Architecture: all
+Version: 2.3.0
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Standards-Version: 4.7.4
+Build-Depends: debhelper-compat (= 13)
+Vcs-Browser: https://github.com/dev-jam/debian-packages/tree/main/devjam-brave-flags-wrapper
+Vcs-Git: https://github.com/dev-jam/debian-packages.git -b main [devjam-brave-flags-wrapper]
+Directory: pool/main
+Package-List:
+ devjam-brave-flags-wrapper deb web optional arch=all
+Files:
+ 02e86d1e4067efb9c027a4e36a5e7ce8 805 devjam-brave-flags-wrapper_2.3.0.dsc
+ 2a0bc58f2451c39f3568bd9f3ddc2b2b 3812 devjam-brave-flags-wrapper_2.3.0.tar.xz
+Checksums-Sha1:
+ 52f4a617f60b576893cd31e8d23a0d085fab737a 805 devjam-brave-flags-wrapper_2.3.0.dsc
+ ba4df27a8424e3617a8ff60be2d0d262f2118fcd 3812 devjam-brave-flags-wrapper_2.3.0.tar.xz
+Checksums-Sha256:
+ 0b6d8ad9e3403042a433b133b9eba5c3e1164efd0bb36494536e98a78fa7b270 805 devjam-brave-flags-wrapper_2.3.0.dsc
+ 825d7d939719f9a2078351542b6be50a051152894f364473dfe5da230dea634a 3812 devjam-brave-flags-wrapper_2.3.0.tar.xz
+Checksums-Sha512:
+ 8c4bec5c4c24eaf39b2824c26bf583fc5b8c527d7989fb8b9f924bb1b4565d92fca62223b867cad55473c928ed6846fc8e34004c5fd8b88bed936821a424dbfd 805 devjam-brave-flags-wrapper_2.3.0.dsc
+ b0a9902cc51061fc517438e97122b83da549586c2c320faef41f92681e9f1032153f92b439634022b1fbf230a3fb98eaecae0af5b2070421cb9616c0d10878da 3812 devjam-brave-flags-wrapper_2.3.0.tar.xz
 
 Package: devjam-conky-system-monitor
 Format: 3.0 (quilt)
@@ -294,11 +294,37 @@ Checksums-Sha512:
  2b376ed4dcda5d82b36a70f9480521a681878ccc376939730050ddb0682529d4c75b6b9f3f6c6015aceb71bc827033bc684690186f03fb23fd9cd2afeecd16e8 785 devjam-external-keyring_1.6.2.dsc
  2486319bc79694dcdbfeaf13f29e55209aa285dd6b648e654b71a07bd969e00b5f4e9e02d74408da237bc4666502b0c8794bee4e2b7a08c104c6794d40fda206 47288 devjam-external-keyring_1.6.2.tar.xz
 
+Package: devjam-fclones-gui-launcher
+Format: 3.0 (native)
+Binary: devjam-fclones-gui-launcher
+Architecture: all
+Version: 1.2.3
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Standards-Version: 4.7.4
+Build-Depends: debhelper-compat (= 13)
+Vcs-Browser: https://github.com/dev-jam/debian-packages/tree/main/devjam-fclones-gui-launcher
+Vcs-Git: https://github.com/dev-jam/debian-packages.git -b main [devjam-fclones-gui-launcher]
+Directory: pool/main
+Package-List:
+ devjam-fclones-gui-launcher deb utils optional arch=all
+Files:
+ 34529c9e335337f7964970ab0c2a709a 818 devjam-fclones-gui-launcher_1.2.3.dsc
+ 5cb2a09e34291592e7c436459bd56d4f 24484 devjam-fclones-gui-launcher_1.2.3.tar.xz
+Checksums-Sha1:
+ a057be8709c67947c95c9be1e923dc7873359e7e 818 devjam-fclones-gui-launcher_1.2.3.dsc
+ b326e2506a7c655ab4de5756e70edd3e3fb46476 24484 devjam-fclones-gui-launcher_1.2.3.tar.xz
+Checksums-Sha256:
+ b9b3c737bbe7daea4710efb11525e0cc90cbeadd429cc602c8ab90f0f6df2cbf 818 devjam-fclones-gui-launcher_1.2.3.dsc
+ e551bdf628d549c619c642fc9b39a8fa793ceebfd22fa66f43fbc7ee0ed9ef98 24484 devjam-fclones-gui-launcher_1.2.3.tar.xz
+Checksums-Sha512:
+ 076de8a0d3456ca63b17707c77b3c3e8de2ea9fe30877ae1858b0a78e7b3f3c98f9f38c565d2f62b349f39f7f8851704193c5a7d18b665ebeb990a19d030ee52 818 devjam-fclones-gui-launcher_1.2.3.dsc
+ e87001f4d7a86a6544a09bc025c194b5aacfb5e44a320e84d749067eb15ce90c7f2243f5c63f366d3262c8e6e58d2018c779b3439b8d64653c69451b891b32d8 24484 devjam-fclones-gui-launcher_1.2.3.tar.xz
+
 Package: devjam-gpu-brave-config
 Format: 3.0 (native)
 Binary: devjam-gpu-brave-config
 Architecture: all
-Version: 1.5.8
+Version: 1.5.9
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
 Standards-Version: 4.7.4
 Build-Depends: debhelper-compat (= 13)
@@ -308,17 +334,17 @@ Directory: pool/main
 Package-List:
  devjam-gpu-brave-config deb web optional arch=all
 Files:
- a6dbe15cf8beecb40426ba38a2c80273 781 devjam-gpu-brave-config_1.5.8.dsc
- 4577680b7bfb54efa4de2d8c6063cf16 2104 devjam-gpu-brave-config_1.5.8.tar.xz
+ 4267c3c9657e3368c28641e121a85829 781 devjam-gpu-brave-config_1.5.9.dsc
+ 42582f037213921010cdcabbe819e051 2140 devjam-gpu-brave-config_1.5.9.tar.xz
 Checksums-Sha1:
- 6ac30a88cafb2a88c2db54d0252a1501d627fae4 781 devjam-gpu-brave-config_1.5.8.dsc
- 7752991fd47882c3ffd2ff03687c2ebee79d8dda 2104 devjam-gpu-brave-config_1.5.8.tar.xz
+ a09cd0ded32b887eb09235ce0b91dfbed7a6616d 781 devjam-gpu-brave-config_1.5.9.dsc
+ 5d126e98a494ee0052f52b3478e7bfee4197c1af 2140 devjam-gpu-brave-config_1.5.9.tar.xz
 Checksums-Sha256:
- 1fae0031c233af15a66aaa68a7f8b4a61d513b8deb9f90122fcdb0965979ffc8 781 devjam-gpu-brave-config_1.5.8.dsc
- f5e1bfc623700fb13e2b509697152ae22e274cf80e50ef2f9a579f91306a9c36 2104 devjam-gpu-brave-config_1.5.8.tar.xz
+ 017c7a63aaa990347750db76058c1273792bddf89ddc4fe6a8b7cc12db6f64ec 781 devjam-gpu-brave-config_1.5.9.dsc
+ bdfc81d1aa5b4767154bac5d5649dad60ce602bf32b2bed8a1df1c4335b54c4b 2140 devjam-gpu-brave-config_1.5.9.tar.xz
 Checksums-Sha512:
- c686e7f938439b0a5ae0ae82bd98e26be729e04088ba6caa9d421543ffb00562830b05713c43d363563c0163c7be8f15d908f8b37fadec82086d5f25aae01779 781 devjam-gpu-brave-config_1.5.8.dsc
- d3b84ee88243b53ae88a6c019d15bdb1580776a8db23e0a00f9d0af2f4c9dfa1cbcc65b002ef0f2d5f5f766e526349c1e5f2c26bd77086d5b1f88c0f06af9159 2104 devjam-gpu-brave-config_1.5.8.tar.xz
+ d8d38b25207f3a9d6f23cbcfe5e34c446ff0e1e85884bf3fdb08f4156a9bd2774ae04382549c5d05abd92766871872a327a093820fca07af73add58994e42746 781 devjam-gpu-brave-config_1.5.9.dsc
+ 5e8b94599f91d8dee848c2768ddd79bef10175d29d48555caf548a0ec2329ee2e7ed32d7be8ae1fb0d839a25828365718e9fa140c72c889738f2f93ea5a415a7 2140 devjam-gpu-brave-config_1.5.9.tar.xz
 
 Package: devjam-gpu-chromium-config
 Format: 3.0 (native)
@@ -1217,32 +1243,6 @@ Checksums-Sha256:
 Checksums-Sha512:
  c92a0a4724bfc4662577d37df345d05067d1710492a8ec2bb77570c726a37ca4adf50d51fdf8b41b0bcd4cec44e71e60801dd7663b5f550f0afef782b085d9cf 797 devjam-x11-monitor-config_1.2.2.dsc
  0fc4c5b62d93f715ec6cecd73ba8199dbfd3e7d9aedd34e8abb76e094a077df61868f6dffe28f8d4ece63282b272511fcdc37b8716acd7644d9deb543ecec82b 3096 devjam-x11-monitor-config_1.2.2.tar.xz
-
-Package: fclones-gui-launcher
-Format: 3.0 (native)
-Binary: fclones-gui-launcher
-Architecture: all
-Version: 1.2.2
-Maintainer: Bob Rosbag <debian@bobrosbag.nl>
-Standards-Version: 4.7.4
-Build-Depends: debhelper-compat (= 13)
-Vcs-Browser: https://github.com/dev-jam/debian-packages/tree/main/fclones-gui-launcher
-Vcs-Git: https://github.com/dev-jam/debian-packages.git -b main [fclones-gui-launcher]
-Directory: pool/main
-Package-List:
- fclones-gui-launcher deb utils optional arch=all
-Files:
- c4c58a4ab04cb75dcdaf528d08980485 762 fclones-gui-launcher_1.2.2.dsc
- 76cf85f27304557df5da67c67060059b 24412 fclones-gui-launcher_1.2.2.tar.xz
-Checksums-Sha1:
- 6da02bf04d8ff88fbabaea9a7120d557bacbcf2e 762 fclones-gui-launcher_1.2.2.dsc
- 50ad5df343c358600c317c75cfaeabb7ef9b4143 24412 fclones-gui-launcher_1.2.2.tar.xz
-Checksums-Sha256:
- 5b20662bbf5184a098f7cebb6533d66f27264356aea1eacfb3a4f85ebea434e1 762 fclones-gui-launcher_1.2.2.dsc
- 7905beb0d6fb85a51c99941cf40460bc429eeab1ba4643a0d6b203e43d722541 24412 fclones-gui-launcher_1.2.2.tar.xz
-Checksums-Sha512:
- af8338cdb9f2c6f34de17ecdc34c8b11f431d28cf6cb3d653c1fd98ad8de53f6c5f337a7401b4fb0f0ea1d3715812f9b9c32d0bb7ef5b96720aa9a7674a9cff5 762 fclones-gui-launcher_1.2.2.dsc
- 052fbe15d388a47d82034b6ea480c4c0382f0e8be3532559471576090850b0d95ab4222e2da1b78a5336540e7b7c9ef88164a93c54bf0d724030f946c9b23d40 24412 fclones-gui-launcher_1.2.2.tar.xz
 
 Package: live-build
 Format: 3.0 (native)

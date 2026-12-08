@@ -1,22 +1,3 @@
-Package: apt-cleaner
-Architecture: all
-Version: 1.1.2
-Priority: optional
-Section: admin
-Maintainer: Bob Rosbag <debian@bobrosbag.nl>
-Installed-Size: 15
-Depends: apt, sudo
-Filename: pool/main/apt-cleaner_1.1.2_all.deb
-Size: 2700
-MD5sum: 386e3253bdd9eae636e7f6aab8f2073d
-SHA1: 7bbf08ba62a2c00d1fd81a80e8f41af0c23bfc56
-SHA256: 3cd70d2a34983fe0a33772f7d12c7645b5d73eb0d1d094db8e43cb28028efa9a
-SHA512: 5e338267da42ad8b32fd9dd54ff0121f58c4e28f4d3e3f4670c1178c009129688bfd79c5a57c895c31192935fe24decc8f952953fb65b34cd44bd5ffb0fd927e
-Description: APT package cleanup tool for KDE Plasma
- Opens a terminal window to run apt-get autoremove --purge and apt-get
- clean, displays a completion status message, and waits for user
- interaction before exiting.
-
 Package: audacity4-appimage
 Architecture: amd64
 Version: 4.0.2-2
@@ -38,26 +19,6 @@ Description: Audacity 4 - Sound Editor (repackaged AppImage)
  Repackaged from audacity-linux-4.0.2-x86_64.AppImage.
  Extracted to /opt/audacity4, so no FUSE is needed.
  Start it with "audacity4".
-
-Package: brave-flags-wrapper
-Architecture: all
-Version: 2.2.2
-Priority: optional
-Section: web
-Maintainer: Bob Rosbag <debian@bobrosbag.nl>
-Installed-Size: 23
-Filename: pool/main/brave-flags-wrapper_2.2.2_all.deb
-Size: 4128
-MD5sum: c8fae4eb12b387bc08d04f62922d256b
-SHA1: 403957716d07886606b188f0eea26e6a8f26f3b8
-SHA256: 04abc55367fce0c998dd35502deeac13448dace981c5e0788d147b60a119238a
-SHA512: 4671f2e22778fd01c03d672d069e7e1f857fa85d3a5e1ef5c8ecedb9716c6706ca8ce26ed47fce28696e60e6980086ffc1cdf8d3b17fd629f6d710b6c1d8bb99
-Description: Wrapper that applies persistent command-line flags to Brave and Brave Origin
- Diverts the launchers /usr/bin/brave-browser-stable and
- /usr/bin/brave-origin-stable and wraps them so flags from
- ~/.config/brave-flags.conf are applied, or, if that file does not exist,
- from /etc/brave/brave-flags.conf. The flag files themselves are not part
- of this package. Works whether or not the browsers are installed.
 
 Package: deadbeef-static
 Architecture: amd64
@@ -128,6 +89,27 @@ Description: Show the audio formats each ALSA output supports
  The script is by Ronald van Engelen
  (https://gitlab.com/sonida/alsa-capabilities).
 
+Package: devjam-apt-cleaner
+Architecture: all
+Version: 1.1.3
+Priority: optional
+Section: admin
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Installed-Size: 15
+Depends: apt, sudo
+Conflicts: apt-cleaner
+Replaces: apt-cleaner
+Filename: pool/main/devjam-apt-cleaner_1.1.3_all.deb
+Size: 2824
+MD5sum: 0eebc582a1c052ba8dbaf40b5dc12ec3
+SHA1: 9b9c5403488f2e9196bfa2774b7649cffc583ae3
+SHA256: cb8d5244b5ac84055d485afebb57c1d4f53492a0b87e39ec73ed5546bfec4bde
+SHA512: 1dc6f8c7ad23802a5bb08b994d03ce7dcbb71ecc27f3cebafca5e5fa2d1a74e70a8c9caf003fdb1e1fcf3e9ecff663dd8fd3a9c9f50936120369b6c282e5d66c
+Description: APT package cleanup tool for KDE Plasma
+ Opens a terminal window to run apt-get autoremove --purge and apt-get
+ clean, displays a completion status message, and waits for user
+ interaction before exiting.
+
 Package: devjam-archive-keyring-legacy
 Architecture: all
 Version: 1.43.3
@@ -167,6 +149,28 @@ Description: Signing keys for the dev-jam apt repositories
  external repository (https://dev-jam.github.io/debian-external/,
  dev-jam-external.asc), installed in /usr/share/keyrings for use with
  Signed-By in deb822 .sources files.
+
+Package: devjam-brave-flags-wrapper
+Architecture: all
+Version: 2.3.0
+Priority: optional
+Section: web
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Installed-Size: 23
+Conflicts: brave-flags-wrapper
+Replaces: brave-flags-wrapper
+Filename: pool/main/devjam-brave-flags-wrapper_2.3.0_all.deb
+Size: 4692
+MD5sum: dca26e92e0f5eab4d8422b512d8a9d4c
+SHA1: 1d426980c6672bfaaa1801d37e503a4a4824b1e5
+SHA256: 11a4a908f87dfa3ccbb1fda92f44e16f98ec0bf39e9f1d435be98e5e9097d25c
+SHA512: 60f6ba92f264541cb08c7e52e9e68ff2de18f10066e9c46c33a2e0d0e2149fcd2df4758f1c420fb225993c1cd7e83230319a7106317c46e4b4ded7fcdb9e1167
+Description: Wrapper that applies persistent command-line flags to Brave and Brave Origin
+ Diverts the launchers /usr/bin/brave-browser-stable and
+ /usr/bin/brave-origin-stable and wraps them so flags from
+ ~/.config/brave-flags.conf are applied, or, if that file does not exist,
+ from /etc/brave/brave-flags.conf. The flag files themselves are not part
+ of this package. Works whether or not the browsers are installed.
 
 Package: devjam-conky-system-monitor
 Architecture: all
@@ -296,24 +300,43 @@ Description: OpenPGP keys for external apt repositories
  the OpenSesame (cogscinl) PPA, installed in /usr/share/keyrings for use
  with Signed-By in deb822 .sources files.
 
+Package: devjam-fclones-gui-launcher
+Architecture: all
+Version: 1.2.3
+Priority: optional
+Section: utils
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Installed-Size: 41
+Conflicts: fclones-gui-launcher
+Replaces: fclones-gui-launcher
+Filename: pool/main/devjam-fclones-gui-launcher_1.2.3_all.deb
+Size: 25468
+MD5sum: 59bdf488bd8e0a7f76c4d17b8d0d44d4
+SHA1: d17e946843b393dc4dd12f21ec8b143086c81f01
+SHA256: 8dcd7c70bc32fc18200d5a580c0bf96d8cb8c0dda60827b90881248ef466b34c
+SHA512: e30ecdf8e837b9f55ead0fa74fa999ee45b89d056a79ef220a4d52fece27cf2c7b79a4f4d13ebd32f8b662711afaaf6e9ce4e1d2291a42f719483118e5bbdc6a
+Description: Desktop launcher for fclones-gui
+ Desktop entry and icon for fclones-gui, the graphical front end of the
+ fclones duplicate file finder.
+
 Package: devjam-gpu-brave-config
 Architecture: all
-Version: 1.5.8
+Version: 1.5.9
 Priority: optional
 Section: web
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
 Installed-Size: 13
-Depends: brave-flags-wrapper
+Depends: devjam-brave-flags-wrapper
 Suggests: brave-origin | brave-browser
-Filename: pool/main/devjam-gpu-brave-config_1.5.8_all.deb
-Size: 2692
-MD5sum: 4dec572cf158dc432e3a033af14a2fc5
-SHA1: d5f626fe3e27266bf3a5c028adc2f3015892c04c
-SHA256: a042f8b410ad96f4973de10c515a3c732b9038344a1119f8f80ca5a29d43588c
-SHA512: 8216b0626c7d6c843a4cbe30ae3ee496a636e7f26d5a29145fd690bccb0c5dd382571c7b0349c4db50a1ebca983352a5056c27f57789e164d643892d3cb35b83
+Filename: pool/main/devjam-gpu-brave-config_1.5.9_all.deb
+Size: 2756
+MD5sum: 90f72a1179eea6febc7c8fd19cdeae45
+SHA1: 26af47604b0cc02a2939e15bde5b9bfe24f9e3fe
+SHA256: 1261c48085d0d4789412362174164cf7f86c7f10c4a4aec049bca6fc973f05bc
+SHA512: 30cd5505a64dd21f38d1eb8833e8ac507415dacb638ef0531e3624bd32df55539961d9ead20d77c938509deec25ac0dc31498c15e7cf6d101e7b558bda53592c
 Description: GPU acceleration flags for Brave
  Default command line flags for brave-browser, read through
- brave-flags-wrapper, that enable VA-API video decoding and encoding,
+ devjam-brave-flags-wrapper, that enable VA-API video decoding and encoding,
  GPU compositing and rasterization, and the Vulkan/ANGLE backend.
 
 Package: devjam-gpu-chromium-config
@@ -1053,23 +1076,6 @@ Description: X11 display size confs for the CLS lab monitors
  X11 monitor profiles with the physical display size of the monitors in
  the CLS lab, for correct DPI, and the switch-x11-monitor command that
  installs the chosen profile in /etc/X11/xorg.conf.d.
-
-Package: fclones-gui-launcher
-Architecture: all
-Version: 1.2.2
-Priority: optional
-Section: utils
-Maintainer: Bob Rosbag <debian@bobrosbag.nl>
-Installed-Size: 41
-Filename: pool/main/fclones-gui-launcher_1.2.2_all.deb
-Size: 25324
-MD5sum: d0c2f010ed5835b6950cb431b3c5501b
-SHA1: a905c998d273d880d2a95daec9dc282cbbaf29f7
-SHA256: 66810ea7e47fedbed49ee423e03ea99deed74fda98f23c7c597177c3c7ffb899
-SHA512: 265614ef5b75297a7af844901bb58e68f5b6d3395a9fbbdecd5c5a5aa0c76493a04b5f83e69d6f58c5bae64b0da27d1c8730f36fb804216cfadee477ceaf5053
-Description: Desktop launcher for fclones-gui
- Desktop entry and icon for fclones-gui, the graphical front end of the
- fclones duplicate file finder.
 
 Package: fclones-gui
 Architecture: amd64
