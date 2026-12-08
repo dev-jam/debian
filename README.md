@@ -2,7 +2,7 @@
 
 Personal APT repository of `dev-jam`, served via GitHub Pages.
 
-* Own packages are built from [`dev-jam/debian-packages`](https://github.com/dev-jam/debian-packages).
+* Own packages are built from [`dev-jam/debian-devjam-sources`](https://github.com/dev-jam/debian-devjam-sources).
 * Some packages are unmodified upstream `.deb` files. Copyright and licenses of those belong to the respective upstream projects.
 
 Suite: `trixie`. Architectures: `amd64` and `all`.
@@ -88,9 +88,9 @@ sudo apt-get install devjam-tools
 
 Most packages are also published as a source package:
 
-* every package built from [dev-jam/debian-packages](https://github.com/dev-jam/debian-packages) (all `devjam-*` packages, plus `apt-cleaner`, `brave-flags-wrapper` and `fclones-gui-launcher`), and `rtirq` and `live-build`;
+* every package built from [dev-jam/debian-devjam-sources](https://github.com/dev-jam/debian-devjam-sources) (all `devjam-*` packages), and `rtirq` and `live-build`;
 * the backports and rebuilt Debian packages in `tools`;
-* OpenSesame, PsychoPy, their plugins and most of their Python libraries in `experimentation` and `science`;
+* OpenSesame, PsychoPy, their plugins and most of their Python libraries in `experimentation` and `science` (the libraries and the programs themselves from [`dev-jam/debian-science-sources`](https://github.com/dev-jam/debian-science-sources), the plugins from their own repositories);
 * XLibre in `xlibre`, `xlibre-rc` and `xlibre-beta`. Apart from `xlibre-server`, the packages in `xlibre` are built by [xlibre-debian](https://github.com/xlibre-debian); their source packages are made from its git repositories at the state that was built.
 
 Binary only are precompiled programs and packages from third parties as they are (for example `fclones`, `ventoy-bin`, `phoronix-test-suite`, the MX packages and third-party archive keyrings), and Python packages repackaged from upstream wheels (for example `ruff` and `python3-tree-sitter`).
@@ -133,5 +133,5 @@ scripts/                                                 scripts that update the
 ## License
 
 * The scripts in `scripts/` are Copyright (C) 2026 Bob Rosbag. They are licensed under the GNU General Public License version 3 or (at your option) any later version (GPL-3.0-or-later). The full license text is in [`scripts/LICENSE`](scripts/LICENSE).
-* Own packages: see [`dev-jam/debian-packages`](https://github.com/dev-jam/debian-packages) and the `copyright` file of each package (`/usr/share/doc/<package>/copyright`).
+* Own packages: see [`dev-jam/debian-devjam-sources`](https://github.com/dev-jam/debian-devjam-sources) and the `copyright` file of each package (`/usr/share/doc/<package>/copyright`).
 * Unmodified upstream `.deb` files keep the copyright and license of their upstream project.
