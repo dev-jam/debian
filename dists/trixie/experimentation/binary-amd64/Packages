@@ -193,23 +193,31 @@ Description: fast and clean conversions of strings to numbers
 
 Package: python3-ffpyplayer
 Architecture: amd64
-Version: 4.5.4-0+devjam2
+Version: 4.5.4-0+devjam3
 Priority: optional
 Section: python
+Source: ffpyplayer
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
-Installed-Size: 48920
-Depends: python3 (>= 3.13~), python3 (<< 3.14), libc6 (>= 2.28)
-Filename: pool/experimentation/python3-ffpyplayer_4.5.4-0+devjam2_amd64.deb
-Size: 15026868
-MD5sum: 45e7f62484a0f494fb953853235e7a69
-SHA1: d885976e3ed9cdcfd9d22fe6971dd321ee20f1c7
-SHA256: 07d9f79e66db428c28ac5305e63cc0f345038b446d1a3a9b10bd73fd39191941
-SHA512: e300854dbfd9f880cc2eeb4dc4c427b0c4a0d00064364275204c604229b5c7fc5f4436c5eb29a518568c3c379a7821de89a9423ff9ecea60ea0eb075b2e87911
+Installed-Size: 2109
+Depends: python3 (<< 3.14), python3 (>= 3.13~), python3:any, libavcodec61 (>= 7:7.1.6), libavdevice61 (>= 7:7.1.6), libavfilter10 (>= 7:7.1.6), libavformat61 (>= 7:7.1.6), libavutil59 (>= 7:7.1.6), libc6 (>= 2.38), libpostproc58 (>= 7:7.1.6), libsdl2-2.0-0 (>= 2.0.12), libswresample5 (>= 7:7.1.6), libswscale8 (>= 7:7.1.6)
+Filename: pool/experimentation/python3-ffpyplayer_4.5.4-0+devjam3_amd64.deb
+Size: 477840
+MD5sum: cecc942e45a4dea08b70b079ec8e791b
+SHA1: 0f07082792174ff55471bebbe1a18c0a292832ce
+SHA256: 7b51db2a1cbeeadcaf6e601bee674aa9b235779f40fd961c7b3e7429943fb590
+SHA512: 3873c78121fe762c15308b25dbb933bb970921f8ddb10faa4a897e8c68c5f7c28867155f635ea7cd3a03711c75293dd51f617cc1fdf24cf79c48d8e75bcf540d
 Homepage: https://matham.github.io/ffpyplayer/
-Description: cython implementation of an ffmpeg based player
- Local repackaging of the upstream PyPI wheel of ffpyplayer
- 4.5.4 for Debian trixie. Shared libraries that the wheel
- bundles are shipped unchanged.
+Description: FFmpeg based media player and writer for Python
+ ffpyplayer is a Cython binding to the FFmpeg libraries for playing and
+ writing media files. Its MediaPlayer is a port of FFmpeg's ffplay: it
+ hands the decoded video frames to the program, which displays them
+ itself, and plays the audio through SDL2. MediaWriter writes video
+ files, and the pic module converts images between pixel formats with
+ swscale.
+ .
+ This build uses Debian's FFmpeg libraries. Upstream 4.5.4 does not
+ build against FFmpeg 7, which removed the old channel layout and FIFO
+ APIs; this package carries a port to the current APIs.
 
 Package: python3-fileinspector
 Architecture: all

@@ -84,6 +84,36 @@ Checksums-Sha512:
  1e16701e88760376760196a39aedf7f9dfb596e7c648513e3b6e02088e0a1da2b6cc997a6c0320c7b662ef8780f4af80ab1e31b69681adad6e2bf5627b989007 825 devjam-science-opensesame-rt_1.0.2.dsc
  45ec9fad010ac81577d86bef441521ad2e7f7503c318cb12b4a0e00f5570c9e15a89781808bad8dbb797b6e1cb0a973d76f450b08cdd552b4afdb5eb49bda29f 4980 devjam-science-opensesame-rt_1.0.2.tar.xz
 
+Package: ffpyplayer
+Format: 3.0 (quilt)
+Binary: python3-ffpyplayer
+Architecture: any
+Version: 4.5.4-0+devjam3
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Standards-Version: 4.7.2
+Build-Depends: cython3, debhelper-compat (= 13), dh-sequence-python3, libavcodec-dev, libavdevice-dev, libavfilter-dev, libavformat-dev, libavutil-dev, libpostproc-dev, libsdl2-dev, libswresample-dev, libswscale-dev, pkgconf, pybuild-plugin-pyproject, python3-all-dev, python3-pytest <!nocheck>, python3-setuptools
+Homepage: https://matham.github.io/ffpyplayer/
+Vcs-Browser: https://github.com/matham/ffpyplayer
+Directory: pool/experimentation
+Package-List:
+ python3-ffpyplayer deb python optional arch=any
+Files:
+ ba6c32ea86beda372ff79a3132687766 1225 ffpyplayer_4.5.4-0+devjam3.dsc
+ 3f7cfd28f7491320dd5542d791f64e41 89305 ffpyplayer_4.5.4.orig.tar.gz
+ 6dc469d2df4db72126df1919eaa77ba1 10380 ffpyplayer_4.5.4-0+devjam3.debian.tar.xz
+Checksums-Sha1:
+ 85f943a0faeab1e280123dd6f3fbf7e1565d1592 1225 ffpyplayer_4.5.4-0+devjam3.dsc
+ 4fdd1bdff972d28ccc4513c508f01f19d7914281 89305 ffpyplayer_4.5.4.orig.tar.gz
+ 7b390729c57fbe2c2f47af6abf5ee123523b10fa 10380 ffpyplayer_4.5.4-0+devjam3.debian.tar.xz
+Checksums-Sha256:
+ fb5c22ceb892929553194f4117918bd3255bfa8d581b0c609bd9bad027e020fd 1225 ffpyplayer_4.5.4-0+devjam3.dsc
+ 84488ac10e874e9ff0058b3104a9334b9446b407c42aa0d6b848d996b004e139 89305 ffpyplayer_4.5.4.orig.tar.gz
+ 879eb68a8b51933643b03d26d260d577056a5124a311e7154275afced315cd35 10380 ffpyplayer_4.5.4-0+devjam3.debian.tar.xz
+Checksums-Sha512:
+ 7d8556e296428877c84c0df8a6bc00a66c4f55d18eb0591606e99f16f11362881e9e954dc7c75afaa6ecdb84b8e9f3b3cf32ada42bdd0108355b0a2cd6a847f9 1225 ffpyplayer_4.5.4-0+devjam3.dsc
+ 1eeb8814c389995699105e3dbb03538a58b15d388ebe916c713e019aa5059b1e436a918dd19183083ce271b0aa2e08328295071b8acbc32b3b9fcdccad20d32e 89305 ffpyplayer_4.5.4.orig.tar.gz
+ 49feec83bafc56a2e88cb3efca2ed4c18855cbb2422771b51979e2fb43bf2f207feae8c811bccac7c33e415e81a6b58c9a5c2f7e35557662bd65a36156e6de8a 10380 ffpyplayer_4.5.4-0+devjam3.debian.tar.xz
+
 Package: opensesame-core
 Format: 3.0 (quilt)
 Binary: python3-opensesame
