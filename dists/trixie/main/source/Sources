@@ -1308,7 +1308,7 @@ Package: python-rtcqs
 Format: 3.0 (quilt)
 Binary: python3-rtcqs
 Architecture: all
-Version: 0.6.7-2+devjam3
+Version: 0.6.7-2+devjam4
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
 Standards-Version: 4.7.2
 Build-Depends: debhelper-compat (= 13), dh-sequence-python3, pybuild-plugin-pyproject, desktop-file-utils, python3-all, python3-setuptools
@@ -1319,21 +1319,21 @@ Directory: pool/main
 Package-List:
  python3-rtcqs deb python optional arch=all
 Files:
- c921001a6e0399633c0a2e314db51bc3 1076 python-rtcqs_0.6.7-2+devjam3.dsc
+ e8dce90169702c2bb8649e5aa9a0d699 1076 python-rtcqs_0.6.7-2+devjam4.dsc
  1478fcaca4d8fbb0d9ea1f163b422b28 24975 python-rtcqs_0.6.7.orig.tar.gz
- c08214983ed0ff6348984a61499350ea 2800 python-rtcqs_0.6.7-2+devjam3.debian.tar.xz
+ 5f70f5f6bbd1294a50c7ded366b06914 3212 python-rtcqs_0.6.7-2+devjam4.debian.tar.xz
 Checksums-Sha1:
- 71f1bf4df2fea47cd0f8a6613ef382896f574000 1076 python-rtcqs_0.6.7-2+devjam3.dsc
+ b5c9de454b2f8d9b271f22473da589c7125ed203 1076 python-rtcqs_0.6.7-2+devjam4.dsc
  2e6141c8eb66941a9034d909e1e582f0b49ad2d6 24975 python-rtcqs_0.6.7.orig.tar.gz
- c9c9aecb23e72bf542188505ad2f96f36cc816e4 2800 python-rtcqs_0.6.7-2+devjam3.debian.tar.xz
+ b89585c6b71c891ec52db223853037321457565c 3212 python-rtcqs_0.6.7-2+devjam4.debian.tar.xz
 Checksums-Sha256:
- 0cf9e114fb448448322396491a8184d8748cbbc9d5113ef4c5d21cb188ce814d 1076 python-rtcqs_0.6.7-2+devjam3.dsc
+ d387900211c6632c6cdea638f138b90762705436a16f40c7c13c5ed6aa7077d1 1076 python-rtcqs_0.6.7-2+devjam4.dsc
  22bd9798c24e99351c259069e136b8683c211abc551775595cbacc3c8a19eae7 24975 python-rtcqs_0.6.7.orig.tar.gz
- b50244e262ddbf817436de43179671c1227b8d06a93efdeb32c1ba0b8ba540c1 2800 python-rtcqs_0.6.7-2+devjam3.debian.tar.xz
+ cebe568d10fa4bee9e2b74950e505349e29953a720a51878efd15bed760481e9 3212 python-rtcqs_0.6.7-2+devjam4.debian.tar.xz
 Checksums-Sha512:
- 527ad9e0526094e31f47fd363d7417bb84337a76b27381dbf5b9f3f2dd1e701172f4066187484122404e94eec25e2770fa37969112f8e1c8c3e64e43ef151845 1076 python-rtcqs_0.6.7-2+devjam3.dsc
+ 47353e1b8ddcafbb184c4349de105f831d2d7100e8b2c47cced45b522dfe9efcdd55dc71399437bc54cedbe2f268fa11cfcc3689ce023a2514a28aff971c9d56 1076 python-rtcqs_0.6.7-2+devjam4.dsc
  d1cb5c9c3d3494a2a764ae255011bbc45601be814fb62d913feba42d91cc8a405f39b075403db42e0f9bab663e66c402c0e131ad48ec204f51975c6c3f9baa0c 25210 python-rtcqs_0.6.7.orig.tar.gz
- ddb6c095364ab59a03c50b4d111756c83eac267e768996650c96acbb70ab476dcf09391f97aa5bd9fcfb3fd1204fb945b47855b78298d2b39bbccef3bef7de40 2800 python-rtcqs_0.6.7-2+devjam3.debian.tar.xz
+ 44fb355fae7320aad0c3211df491abf029f066b78540d60513b97fe28440f32c8e7dbf2dbb12d80d978c6d95ce840a0ef397d5e75980b8b8e9b9173d78d6f56d 3212 python-rtcqs_0.6.7-2+devjam4.debian.tar.xz
 
 Package: rtirq
 Format: 3.0 (quilt)
