@@ -644,23 +644,36 @@ Description: PsychoPy plugin for Tobii eye trackers through Titta
 
 Package: python3-psychtoolbox
 Architecture: amd64
-Version: 3.0.22.2-0+devjam2
+Version: 3.0.22.3+dfsg-4~bpo13+1
 Priority: optional
 Section: python
-Maintainer: Bob Rosbag <debian@bobrosbag.nl>
-Installed-Size: 1576
-Depends: python3 (>= 3.13~), libc6 (>= 2.28), python3-numpy
-Filename: pool/experimentation/python3-psychtoolbox_3.0.22.2-0+devjam2_amd64.deb
-Size: 322792
-MD5sum: d1fecd27b16e6e79fc4fa913cb32dd04
-SHA1: a6efe4e0089ba94c1a536c64e431ff18b5db9841
-SHA256: 7530b3e62b406d8f9766fdf8e28c7e09ece2606b45f65cb6fbc3c214b3fcb9e4
-SHA512: e9f931eaeef2d9b67b2cb1b3e19c7ddffbdf9dc03c86dbf557759b550d14496d357ef7651bbcddacbc377fa6ac586dcbdb788faacdc15e4dfb51f7c45f7d7721
+Source: psychtoolbox-3
+Maintainer: Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>
+Installed-Size: 1021
+Depends: python3 (>= 3~), python3-numpy, python3-numpy2-abi0 | python3-numpy-abi9, python3:any, libasound2t64 (>= 1.0.16), libc6 (>= 2.38), libportaudio2 (>= 19+svn20101113), libusb-1.0-0 (>= 2:1.0.22), libx11-6 (>= 2:1.2.99.901), libxi6 (>= 2:1.2.99.4)
+Filename: pool/experimentation/python3-psychtoolbox_3.0.22.3+dfsg-4~bpo13+1_amd64.deb
+Size: 251760
+MD5sum: 8062e909ebdfefa23aef70fe64703485
+SHA1: 21e06ace716cf5cfd493a3aab484009a0be083ef
+SHA256: b73bdc71b092d69ea54cb4a326fd2c6f2c76b9bdc290a8746682110864490728
+SHA512: 4c3ec2a99c2579c6d10bf28477ea955cf7695fc7c07f9dff40ff523b9949972ba66b2c51f17bbf326b75941b1ef2218638e8bd1a9d0d9cddfd7942b66a5028cd
 Homepage: http://psychtoolbox.org
-Description: Pieces of Psychtoolbox-3 ported to CPython
- Local repackaging of the upstream PyPI wheel of psychtoolbox
- 3.0.22.2 for Debian trixie. Shared libraries that the wheel
- bundles are shipped unchanged.
+Description: toolbox for vision research -- Python bindings
+ Psychophysics Toolbox Version 3 (PTB-3) is a free set of Matlab and
+ GNU/Octave functions for vision research. It makes it easy to
+ synthesize and show accurately controlled visual and auditory stimuli
+ and interact with the observer.
+ .
+ The Psychophysics Toolbox interfaces between Matlab or Octave and the
+ computer hardware. The Psychtoolbox's core routines provide access to
+ the display frame buffer and color lookup table, allow
+ synchronization with the vertical retrace, support millisecond
+ timing, allow access to OpenGL commands, and facilitate the
+ collection of observer responses. Ancillary routines support common
+ needs like color space transformations and the QUEST threshold
+ seeking algorithm.
+ .
+ This package contains extra Python bindings.
 
 Package: python3-pygame-eyelink-coregraphics
 Architecture: all

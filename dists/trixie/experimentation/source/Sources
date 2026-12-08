@@ -512,6 +512,42 @@ Checksums-Sha512:
  a3e76a91569848cb20eb637edfeac117d6bcc0d477e84c40c5080dae13f84b5828e56077547af5355ef3cfbc24c8c0d31f398aee2e474cb2ba1f07f40e47ab94 36467708 psychopy_2027.1.0~git20261126.958ba8f.orig.tar.xz
  bb26d6d1bd6a5f5feb5902a3d84eefec6c68caec093b3a30f6c8af84290858044fd60d9a9e26b8197244b643be4e49e0177624c0a4b9a14ce351bdf0f93d637b 4764 psychopy_2027.1.0~git20261126.958ba8f-0+devjam2.debian.tar.xz
 
+Package: psychtoolbox-3
+Format: 3.0 (quilt)
+Binary: psychtoolbox-3-common, psychtoolbox-3-lib, octave-psychtoolbox-3, python3-psychtoolbox
+Architecture: any all
+Version: 3.0.22.3+dfsg-4~bpo13+1
+Maintainer: Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>
+Uploaders: Yaroslav Halchenko <debian@onerussian.com>, Michael Hanke <michael.hanke@gmail.com>, Étienne Mollier <emollier@debian.org>
+Standards-Version: 4.7.4
+Build-Depends: debhelper-compat (= 13), dh-octave, dh-sequence-python3, pybuild-plugin-pyproject, python3-setuptools, libpython3-dev, python3-dev:native, python3-numpy-dev, gfortran, gnuplot-nox | gnuplot, gstreamer1.0-plugins-base, gstreamer1.0-plugins-good, gstreamer1.0-libav, libapriltag-dev, libasound2-dev, libdc1394-dev, libfontconfig-dev, libfreenect-dev, libfreetype-dev, libglew-dev | libglew1.9-dev, libglib2.0-dev, libglu1-mesa-dev, libglut-dev | freeglut3-dev, libgstreamer-plugins-base1.0-dev, libopenal-dev, libopenhmd-dev, libopenxr-dev, libpciaccess-dev, libusb-1.0-0-dev, libvulkan-dev, libxcb1-dev, libx11-xcb-dev, libxcb-dri3-dev, libxcb-present-dev, libxcomposite-dev, libxext-dev, libxfixes-dev, libxi-dev, libxml2-dev, libxrandr-dev, libxxf86vm-dev, matlab-support-dev, portaudio19-dev, pulseaudio-utils, octave-image, quilt, rsync, xvfb, xauth, libgl1-mesa-dri, xdotool, python3-numpy
+Build-Conflicts: libglew-dev (= 1.9.0.is.1.8.0-0ubuntu1), libglew-dev (= 1.9.0.is.1.8.0-0ubuntu2)
+Homepage: http://psychtoolbox.org
+Vcs-Browser: https://salsa.debian.org/med-team/psychtoolbox-3
+Vcs-Git: https://salsa.debian.org/med-team/psychtoolbox-3.git
+Directory: pool/experimentation
+Package-List:
+ octave-psychtoolbox-3 deb science optional arch=any
+ psychtoolbox-3-common deb science optional arch=all
+ psychtoolbox-3-lib deb science optional arch=any
+ python3-psychtoolbox deb python optional arch=any
+Files:
+ f348dd2b0160690fe9c1d4e3157d1019 2476 psychtoolbox-3_3.0.22.3+dfsg-4~bpo13+1.dsc
+ 8fe67f8eebfd36f36c2a8d3b77df1a52 25685260 psychtoolbox-3_3.0.22.3+dfsg.orig.tar.xz
+ 4e8ea45ea38ba45cd0dc71626a042143 58692 psychtoolbox-3_3.0.22.3+dfsg-4~bpo13+1.debian.tar.xz
+Checksums-Sha1:
+ 10c4b6443bcc701771271eff07c9e1e6a79e08ff 2476 psychtoolbox-3_3.0.22.3+dfsg-4~bpo13+1.dsc
+ 71e9277ca66e6886d9f6bb85ae75cd0fc383a6cc 25685260 psychtoolbox-3_3.0.22.3+dfsg.orig.tar.xz
+ b92d4353f4d346c8f32678d760b3fff537f135ce 58692 psychtoolbox-3_3.0.22.3+dfsg-4~bpo13+1.debian.tar.xz
+Checksums-Sha256:
+ 3ccb3b6cb396a712bf7cf569021a39bbe1175abb39b21555bbe69087787fe708 2476 psychtoolbox-3_3.0.22.3+dfsg-4~bpo13+1.dsc
+ 7bffcb3f529d43a08dab8caca714bd0cde2653a1406c2b7d176c24a4dd31aa06 25685260 psychtoolbox-3_3.0.22.3+dfsg.orig.tar.xz
+ 071dfcc132cc38bff5d2d31541d4835a376ff9fc5f6c0ef45dcc8728eff0b60d 58692 psychtoolbox-3_3.0.22.3+dfsg-4~bpo13+1.debian.tar.xz
+Checksums-Sha512:
+ 3678626f6d1da7cab7a9a0b9f31b0261b9d00adf034282c525bd37c4ad8162ad11ebd6aeff15a039177593a15fc48c2e6b8beb396ae46913106d4ed55bb56b81 2476 psychtoolbox-3_3.0.22.3+dfsg-4~bpo13+1.dsc
+ a46196877b10b8d2b8c7de4a0980c261d53e935f576aa21129cbb9804d036e0940b231074ed73b1c5812f7d33d689d57ec18ba56ea8c70a94fffeb4378dca350 25685260 psychtoolbox-3_3.0.22.3+dfsg.orig.tar.xz
+ 9443e81aa609ad88f93a58aecc2440765d657da5228841dbe66f05b3f562ab8853a67645c9cdad9a5e7bdc7f2a883dc976840a9355d31addde54cf31d800cb6c 58692 psychtoolbox-3_3.0.22.3+dfsg-4~bpo13+1.debian.tar.xz
+
 Package: pyqt-code-editor
 Format: 3.0 (quilt)
 Binary: python3-pyqt-code-editor

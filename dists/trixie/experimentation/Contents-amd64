@@ -9003,14 +9003,9 @@ usr/lib/python3/dist-packages/psychopy_titta_eyetracking/components/stop_recordi
 usr/lib/python3/dist-packages/psychopy_titta_eyetracking/components/stop_recording/light/titta_stop_recording@2x.png python/python3-psychopy-titta-eyetracking
 usr/lib/python3/dist-packages/psychopy_titta_eyetracking/pyglet_text_fix.py python/python3-psychopy-titta-eyetracking
 usr/lib/python3/dist-packages/psychopy_titta_eyetracking/session.py python/python3-psychopy-titta-eyetracking
-usr/lib/python3/dist-packages/psychtoolbox-3.0.22.2.dist-info/INSTALLER python/python3-psychtoolbox
-usr/lib/python3/dist-packages/psychtoolbox-3.0.22.2.dist-info/METADATA python/python3-psychtoolbox
-usr/lib/python3/dist-packages/psychtoolbox-3.0.22.2.dist-info/WHEEL python/python3-psychtoolbox
-usr/lib/python3/dist-packages/psychtoolbox-3.0.22.2.dist-info/sboms/auditwheel.cdx.json python/python3-psychtoolbox
-usr/lib/python3/dist-packages/psychtoolbox-3.0.22.2.dist-info/top_level.txt python/python3-psychtoolbox
-usr/lib/python3/dist-packages/psychtoolbox.libs/libXi-9178a6bd.so.6.1.0 python/python3-psychtoolbox
-usr/lib/python3/dist-packages/psychtoolbox.libs/libportaudio-0fb3136c.so.2.0.0 python/python3-psychtoolbox
-usr/lib/python3/dist-packages/psychtoolbox.libs/libusb-1-1b307d35.0.so.0.2.0 python/python3-psychtoolbox
+usr/lib/python3/dist-packages/psychtoolbox-3.0.22.3.dist-info/INSTALLER python/python3-psychtoolbox
+usr/lib/python3/dist-packages/psychtoolbox-3.0.22.3.dist-info/METADATA python/python3-psychtoolbox
+usr/lib/python3/dist-packages/psychtoolbox-3.0.22.3.dist-info/WHEEL python/python3-psychtoolbox
 usr/lib/python3/dist-packages/psychtoolbox/GetSecs.abi3.so  python/python3-psychtoolbox
 usr/lib/python3/dist-packages/psychtoolbox/IOPort.abi3.so   python/python3-psychtoolbox
 usr/lib/python3/dist-packages/psychtoolbox/PsychHID.abi3.so python/python3-psychtoolbox
@@ -9020,11 +9015,6 @@ usr/lib/python3/dist-packages/psychtoolbox/__init__.py	    python/python3-psycht
 usr/lib/python3/dist-packages/psychtoolbox/_abi3_wheel.py   python/python3-psychtoolbox
 usr/lib/python3/dist-packages/psychtoolbox/_version.py	    python/python3-psychtoolbox
 usr/lib/python3/dist-packages/psychtoolbox/audio.py	    python/python3-psychtoolbox
-usr/lib/python3/dist-packages/psychtoolbox/demos/__init__.py python/python3-psychtoolbox
-usr/lib/python3/dist-packages/psychtoolbox/demos/hidtest_oldschool.py python/python3-psychtoolbox
-usr/lib/python3/dist-packages/psychtoolbox/demos/hidtest_pythonic.py python/python3-psychtoolbox
-usr/lib/python3/dist-packages/psychtoolbox/demos/ppatest_oldschool.py python/python3-psychtoolbox
-usr/lib/python3/dist-packages/psychtoolbox/demos/ppatest_pythonic.py python/python3-psychtoolbox
 usr/lib/python3/dist-packages/psychtoolbox/hid.py	    python/python3-psychtoolbox
 usr/lib/python3/dist-packages/pygame_eyelink_coregraphics-2.2.596.0.dist-info/INSTALLER python/python3-pygame-eyelink-coregraphics
 usr/lib/python3/dist-packages/pygame_eyelink_coregraphics-2.2.596.0.dist-info/METADATA python/python3-pygame-eyelink-coregraphics
@@ -9446,6 +9436,7 @@ usr/share/doc/python3-psychopy-titta-eyetracking/examples/stim1_1920x1080.jpg py
 usr/share/doc/python3-psychopy-titta-eyetracking/examples/stim2_1920x1080.jpg python/python3-psychopy-titta-eyetracking
 usr/share/doc/python3-psychopy-titta-eyetracking/examples/titta_demo.psyexp python/python3-psychopy-titta-eyetracking
 usr/share/doc/python3-psychtoolbox/changelog.Debian.gz	    python/python3-psychtoolbox
+usr/share/doc/python3-psychtoolbox/changelog.gz		    python/python3-psychtoolbox
 usr/share/doc/python3-psychtoolbox/copyright		    python/python3-psychtoolbox
 usr/share/doc/python3-pygame-eyelink-coregraphics/changelog.Debian.gz python/python3-pygame-eyelink-coregraphics
 usr/share/doc/python3-pygame-eyelink-coregraphics/copyright python/python3-pygame-eyelink-coregraphics
@@ -9495,7 +9486,6 @@ usr/share/lintian/overrides/python3-ffpyplayer		    python/python3-ffpyplayer
 usr/share/lintian/overrides/python3-opensesame		    science/python3-opensesame
 usr/share/lintian/overrides/python3-opensesame-eyelink-coregraphics python/python3-opensesame-eyelink-coregraphics
 usr/share/lintian/overrides/python3-opensesame-plugin-eyelink python/python3-opensesame-plugin-eyelink
-usr/share/lintian/overrides/python3-psychtoolbox	    python/python3-psychtoolbox
 usr/share/lintian/overrides/python3-pygame-eyelink-coregraphics python/python3-pygame-eyelink-coregraphics
 usr/share/lintian/overrides/python3-pyqt-code-editor	    python/python3-pyqt-code-editor
 usr/share/lintian/overrides/python3-tree-sitter-json	    python/python3-tree-sitter-json
