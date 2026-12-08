@@ -215,7 +215,7 @@ Description: Read access to Intel RAPL energy counters
 
 Package: devjam-debian-tools
 Architecture: all
-Version: 1.5.0
+Version: 1.6.0
 Priority: optional
 Section: devel
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
@@ -224,12 +224,12 @@ Depends: curl, jq, ca-certificates, python3:any, mawk | gawk
 Recommends: sudo, gh, git, debian-keyring, devscripts, lintian, equivs, live-build, perl, dkms, debsecan
 Breaks: devjam-tools (<< 3.0-1~)
 Replaces: devjam-tools (<< 3.0-1~)
-Filename: pool/main/devjam-debian-tools_1.5.0_all.deb
-Size: 38124
-MD5sum: a0d56a7b17a4d4cddd55e82f402333f8
-SHA1: 865f4a076d6e4f3abf556bf4eb0272ad3ad48420
-SHA256: 07bef8e9806f0c6208ac6b506008fef2dca385c7968bf94c1674d61b4e1fd661
-SHA512: f1e35e12527049c10337a7429defa20f9226c6b9e6aa4d065eacc8c0a80979639e7ef3855bfc693a70b291af0c385023c4a51e258c20e11f28dcbdc5e15e22f5
+Filename: pool/main/devjam-debian-tools_1.6.0_all.deb
+Size: 38260
+MD5sum: fe79884f50669fd7efa99bd68219789c
+SHA1: ecf5fe90c8bd69c1f5405e60155bc2c08bfdd1e7
+SHA256: 50dbf97976767d727900be4113d92d71c6d511b481bec71c5e2b779867838005
+SHA512: c999fff22d45dfcd81f5f347e134e46827887a398111728a3f01991fcf0686d6766c2eb8fec9b7ede8cfd0860197cd64a862847711cb2514840eb054e4ebbb98
 Description: Scripts for Debian package builds, apt repositories and live images
  Debian-specific command line tools by devjam, split off from devjam-tools:
   - package builds: build-deb-package, check-versions, bpo-build,
