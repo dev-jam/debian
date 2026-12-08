@@ -192,9 +192,6 @@ usr/lib/python3/dist-packages/expyriment/stimuli/extras/__init__.py python/pytho
 usr/lib/python3/dist-packages/fastnumbers-5.2.0.dist-info/INSTALLER python/python3-fastnumbers
 usr/lib/python3/dist-packages/fastnumbers-5.2.0.dist-info/METADATA python/python3-fastnumbers
 usr/lib/python3/dist-packages/fastnumbers-5.2.0.dist-info/WHEEL python/python3-fastnumbers
-usr/lib/python3/dist-packages/fastnumbers-5.2.0.dist-info/licenses/LICENSE python/python3-fastnumbers
-usr/lib/python3/dist-packages/fastnumbers-5.2.0.dist-info/scm_file_list.json python/python3-fastnumbers
-usr/lib/python3/dist-packages/fastnumbers-5.2.0.dist-info/scm_version.json python/python3-fastnumbers
 usr/lib/python3/dist-packages/fastnumbers-5.2.0.dist-info/top_level.txt python/python3-fastnumbers
 usr/lib/python3/dist-packages/fastnumbers/__init__.py	    python/python3-fastnumbers
 usr/lib/python3/dist-packages/fastnumbers/_version.py	    python/python3-fastnumbers
@@ -9361,7 +9358,9 @@ usr/share/doc/python3-expyriment/README.md		    python/python3-expyriment
 usr/share/doc/python3-expyriment/changelog.Debian.gz	    python/python3-expyriment
 usr/share/doc/python3-expyriment/changelog.gz		    python/python3-expyriment
 usr/share/doc/python3-expyriment/copyright		    python/python3-expyriment
+usr/share/doc/python3-fastnumbers/README.rst.gz		    python/python3-fastnumbers
 usr/share/doc/python3-fastnumbers/changelog.Debian.gz	    python/python3-fastnumbers
+usr/share/doc/python3-fastnumbers/changelog.gz		    python/python3-fastnumbers
 usr/share/doc/python3-fastnumbers/copyright		    python/python3-fastnumbers
 usr/share/doc/python3-ffpyplayer/changelog.Debian.gz	    python/python3-ffpyplayer
 usr/share/doc/python3-ffpyplayer/copyright		    python/python3-ffpyplayer
@@ -9492,7 +9491,6 @@ usr/share/doc/ruff/copyright				    python/ruff
 usr/share/lintian/overrides/devjam-science-opensesame-rt    science/devjam-science-opensesame-rt
 usr/share/lintian/overrides/psychopy			    science/psychopy
 usr/share/lintian/overrides/python3-expyriment		    python/python3-expyriment
-usr/share/lintian/overrides/python3-fastnumbers		    python/python3-fastnumbers
 usr/share/lintian/overrides/python3-ffpyplayer		    python/python3-ffpyplayer
 usr/share/lintian/overrides/python3-opensesame		    science/python3-opensesame
 usr/share/lintian/overrides/python3-opensesame-eyelink-coregraphics python/python3-opensesame-eyelink-coregraphics

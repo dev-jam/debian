@@ -167,23 +167,29 @@ Description: Python library for cognitive and neuroscientific experiments
 
 Package: python3-fastnumbers
 Architecture: amd64
-Version: 5.2.0-0+devjam1
+Version: 5.2.0+ds-0+devjam1
 Priority: optional
 Section: python
+Source: python-fastnumbers
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
-Installed-Size: 520
-Depends: python3 (>= 3.13~), python3 (<< 3.14), libc6 (>= 2.28), libstdc++6 (>= 5), libgcc-s1
-Filename: pool/experimentation/python3-fastnumbers_5.2.0-0+devjam1_amd64.deb
-Size: 125548
-MD5sum: 07d384a292c82ee99731edf7dec0d029
-SHA1: e2a4299da613dfd465113d98623163cdb2103676
-SHA256: ab568bd97db70560b52686d74b630b7fc2a0bd7c0a39316a694bdacbd472d208
-SHA512: 1382ef74694e7b67835bda8782325fbf29ef519d53dc3d824810e73eb438f6616495809c34d5d23b51269c6d97a1125d187ed19d979a6ab38db54158484e5388
+Installed-Size: 477
+Depends: python3 (<< 3.14), python3 (>= 3.13~), python3:any, libc6 (>= 2.14), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Filename: pool/experimentation/python3-fastnumbers_5.2.0+ds-0+devjam1_amd64.deb
+Size: 127508
+MD5sum: 716215d2273977c9b3ae80fe69125e28
+SHA1: f18e531d0cc4693dd87a07b06488c8f36354f673
+SHA256: 520920108d524105b7f4baceb798b6100c5cb1594e55748d908cf7e16869833a
+SHA512: 1502fde0ad59994ba6ad2a6eed67d5a50d94fb033777f05f6b2dcb9f6df059a5c8f83b3a86d97e47c4faa830e561f9a1d6c56c5bbcf35ad8e92f396e879f53d5
 Homepage: https://github.com/SethMMorton/fastnumbers
-Description: Super-fast and clean conversions to numbers
- Local repackaging of the upstream PyPI wheel of fastnumbers
- 5.2.0 for Debian trixie. Shared libraries that the wheel
- bundles are shipped unchanged.
+Description: fast and clean conversions of strings to numbers
+ fastnumbers converts strings to int or float much faster than the
+ Python built-ins, with control over what happens with invalid input:
+ return it, return a default or call a function, raise an error. It
+ also has drop-in replacements for int() and float(), checks such as
+ check_real() and check_intlike(), and conversion of whole iterables
+ or arrays (try_array).
+ .
+ The functions are written in C++.
 
 Package: python3-ffpyplayer
 Architecture: amd64

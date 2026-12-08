@@ -606,6 +606,36 @@ Checksums-Sha512:
  33b3daa8b0b6530ec598b710a325ea8f49e05674869c5e2dc3d67c3af2d714d9d27721241e0681cdc6dc9f1ea9d21ff6dc4308e6e950d622e6ee0aff818ea4e5 6590834 python-expyriment_0.10.0+opensesame2.orig.tar.gz
  8a78cef15510b7e435fcca000165e2ad443111792657c5045d68983c3fecec619ef10641378729fb57252049fe9d441cd92f94fbf116b81750849a9b8a08c40e 5236 python-expyriment_0.10.0+opensesame2-0+devjam2.debian.tar.xz
 
+Package: python-fastnumbers
+Format: 3.0 (quilt)
+Binary: python3-fastnumbers
+Architecture: any
+Version: 5.2.0+ds-0+devjam1
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Standards-Version: 4.7.2
+Build-Depends: debhelper-compat (= 13), dh-sequence-python3, pybuild-plugin-pyproject, python3-all-dev, python3-hypothesis <!nocheck>, python3-numpy <!nocheck>, python3-pytest <!nocheck>, python3-setuptools, python3-setuptools-scm, python3-typing-extensions <!nocheck>
+Homepage: https://github.com/SethMMorton/fastnumbers
+Vcs-Browser: https://github.com/SethMMorton/fastnumbers
+Directory: pool/experimentation
+Package-List:
+ python3-fastnumbers deb python optional arch=any
+Files:
+ 415da132a7a6f3c2e6527590baff6efa 1270 python-fastnumbers_5.2.0+ds-0+devjam1.dsc
+ 1ca3296362e5c8d3a32f47fcb930d1d5 146620 python-fastnumbers_5.2.0+ds.orig.tar.xz
+ b0695ab1a08cc5c28d00c301a89fcc8c 5160 python-fastnumbers_5.2.0+ds-0+devjam1.debian.tar.xz
+Checksums-Sha1:
+ c3c96ae3a49b0e0fd754b00bd57ab819eb7246ee 1270 python-fastnumbers_5.2.0+ds-0+devjam1.dsc
+ c72e786f9382821753d31a21a76f3988348d0965 146620 python-fastnumbers_5.2.0+ds.orig.tar.xz
+ f13c9e4cd76e00112ad614f0478fe9dd8093f9ed 5160 python-fastnumbers_5.2.0+ds-0+devjam1.debian.tar.xz
+Checksums-Sha256:
+ 5d4030a4c44fdbc8643112f1b9101db5aaf847a27c6362b1a39a5b30f9199194 1270 python-fastnumbers_5.2.0+ds-0+devjam1.dsc
+ 5775389de612cf2676def7e7433782a062f74c98f70a22bcdeaef716bcd3364e 146620 python-fastnumbers_5.2.0+ds.orig.tar.xz
+ ee77ecec843879cc8716fb8729abbdcea5c6de0776aa629a3b78ebc8bc8b2096 5160 python-fastnumbers_5.2.0+ds-0+devjam1.debian.tar.xz
+Checksums-Sha512:
+ 274af8a64db03379faed469bf62057d2961c0cafe66ea8995125f323c77c38d6ec3a2ca38de7e447a27340b96b7657a2cf28aef5f45d4369a6cb55e1b1f04b40 1270 python-fastnumbers_5.2.0+ds-0+devjam1.dsc
+ aa92806db4d7a4bb812596b1c67071a2887fff0fe51d79ba10ff18c1593111fc1615543cd1ff9460ee12e4420caf015611e8da2a10e1baaee58ecdef18bc945e 146620 python-fastnumbers_5.2.0+ds.orig.tar.xz
+ 6243816f84b8b5aac3269f8cbf182d2da3e6d9fbae6052f473c70947a696bc0bcd567f66f09ee35a6883de522002a6333fc4f338f2fc246c3feaff9a1a50c310 5160 python-fastnumbers_5.2.0+ds-0+devjam1.debian.tar.xz
+
 Package: python-fileinspector
 Format: 3.0 (quilt)
 Binary: python3-fileinspector
