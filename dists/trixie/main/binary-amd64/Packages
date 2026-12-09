@@ -639,19 +639,19 @@ Description: Grub boot theme by devjam
 
 Package: devjam-grub-tools
 Architecture: all
-Version: 1.32.0
+Version: 1.33.0
 Priority: optional
 Section: admin
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
-Installed-Size: 49
+Installed-Size: 51
 Depends: curl, devjam-grub-boot-isos, jq
 Recommends: sudo
-Filename: pool/main/devjam-grub-tools_1.32.0_all.deb
-Size: 12228
-MD5sum: 97e11b1908a0c9377525313ea2bd0e10
-SHA1: 0d7c4a735c63a30ab23fe1d7d0754e452b205202
-SHA256: 2d0ad07a3ea3c295c508c6a8fe4ea7763d66d3e56757d13a0df1e6bdfc0f1627
-SHA512: 330583db0f96f48017748cff9a2e92370c392fd48deb7968f6d87dad5503da0f44e82085b5d299a1811a158727290c946f0b8083150dd370f8c05cb7f55c52b9
+Filename: pool/main/devjam-grub-tools_1.33.0_all.deb
+Size: 12980
+MD5sum: 38e8bd03ff851200f871dc08d682a389
+SHA1: c869eb73f3f018ffab1a96165cc51ed4e52e8518
+SHA256: db2063b214b223b05894b12f2a91bea12acfb810d9ed050d8b55abe5cc8286c7
+SHA512: 1770b3ce1b6e05990070160b6abbd0e7cc6db870fc1291c0cef84640d221a758e9adbe8fd1dbe25e2526f6c8c27e9daee08af9a3702e71e8222dc6bd70ee7b19
 Description: Grub boot items by devjam
  Extra GRUB menu entries: Rescuezilla and Clonezilla (ISO images in
  /boot/iso), Super GRUB2 Disk (images in /boot/tools), a hardware info
