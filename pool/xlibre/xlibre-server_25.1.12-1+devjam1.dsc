@@ -2,7 +2,7 @@ Format: 3.0 (quilt)
 Source: xlibre-server
 Binary: xserver-xlibre-core, xserver-xlibre-core-udeb, xserver-xlibre-dev, xserver-xlibre-xnest, xserver-xlibre-xvfb, xserver-xlibre-xephyr, xserver-xlibre-common, xlibre-server-source, xserver-xlibre-legacy, xserver-xlibre-xfbdev
 Architecture: any all
-Version: 2:25.1.12~rc2-1+devjam1
+Version: 2:25.1.12-1+devjam1
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
 Homepage: https://github.com/X11Libre
 Standards-Version: 3.9.8
@@ -24,11 +24,11 @@ Package-List:
  xserver-xlibre-xnest deb x11 optional arch=any
  xserver-xlibre-xvfb deb x11 optional arch=any
 Checksums-Sha1:
- 057efdcbf21f71924e7181a37b855d14e5a3a5fa 5536233 xlibre-server_25.1.12~rc2.orig.tar.gz
- 084eca8a57e916b5ac14fe5a3c8737ff05f6776a 93896 xlibre-server_25.1.12~rc2-1+devjam1.debian.tar.xz
+ 25096be417d1173d9ec1a08a666b73e9a1d31746 5536212 xlibre-server_25.1.12.orig.tar.gz
+ 71aaab041d591a3ff36ddc76657f190ca8311614 93892 xlibre-server_25.1.12-1+devjam1.debian.tar.xz
 Checksums-Sha256:
- c13b3744e982cf34c6ed7acc0d2be928a09ff16142c10ae64c1e057b9170c93a 5536233 xlibre-server_25.1.12~rc2.orig.tar.gz
- c8b77cd0428a5a38a0c4d2ed0951dd2a0496bacaa4a2f715ae61f2ce6c19dc59 93896 xlibre-server_25.1.12~rc2-1+devjam1.debian.tar.xz
+ c4552109287cf827dad4eb048f2aaeee054d4a14b9e65be9a98ee679206b68d3 5536212 xlibre-server_25.1.12.orig.tar.gz
+ 147d3d007c63eac32a570a35610911be2bedcd90380474aedbc9130efa92c8bb 93892 xlibre-server_25.1.12-1+devjam1.debian.tar.xz
 Files:
- c96465f16a0629faee4dd9fbc1e9cf38 5536233 xlibre-server_25.1.12~rc2.orig.tar.gz
- 9208f28f5e50f0c9ba5a6febe3705eb0 93896 xlibre-server_25.1.12~rc2-1+devjam1.debian.tar.xz
+ 1a228b2bce154a4b5ce678e8b1234ea2 5536212 xlibre-server_25.1.12.orig.tar.gz
+ e1447deeacea2b725e2af343f96da278 93892 xlibre-server_25.1.12-1+devjam1.debian.tar.xz
