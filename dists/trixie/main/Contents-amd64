@@ -105,8 +105,6 @@ boot/grub/themes/debian/terminus-18.pf2			    admin/devjam-grub-theme
 boot/grub/themes/debian/theme.txt			    admin/devjam-grub-theme
 boot/grub/themes/debian/ubuntu_regular_17.pf2		    admin/devjam-grub-theme
 boot/grub/themes/debian/ubuntu_regular_20.pf2		    admin/devjam-grub-theme
-boot/tools/bios/supergrub2-classic-2.06s4-multiarch-CD.iso  admin/devjam-grub-tools
-boot/tools/efi/supergrub2-classic-2.06s4-x86_64_efi-STANDALONE.EFI admin/devjam-grub-tools
 etc/alsa/conf.d/99z-devjam-alsa-only.conf		    sound/devjam-pipewire-scripts
 etc/apt/sources.list.d/nordvpn.list			    misc/nordvpn-release
 etc/apt/trusted.gpg.d/NexusSfan.pgp			    misc/devjam-external-keyring-legacy
@@ -1514,6 +1512,7 @@ usr/sbin/suspend-enable					    utils/devjam-tools
 usr/sbin/switch-io					    admin/devjam-system-config
 usr/sbin/switch-x11-monitor				    x11/devjam-x11-monitor-config
 usr/sbin/testing-debsecan				    devel/devjam-debian-tools
+usr/sbin/update-rescue-images				    admin/devjam-grub-tools
 usr/sbin/virtualbox-install-extpack			    devel/devjam-debian-tools
 usr/share/Thunar-custom-actions/start.xml		    xfce/devjam-thunar-actions
 usr/share/Thunar-custom-actions/stop.xml		    xfce/devjam-thunar-actions
@@ -1567,6 +1566,7 @@ usr/share/applications/Thunar-su.desktop		    xfce/devjam-thunar-actions
 usr/share/applications/audacity4-appimage.desktop	    sound/audacity4-appimage
 usr/share/applications/deadbeef.desktop			    sound/deadbeef-static
 usr/share/applications/deadbeef_enqueue.desktop		    sound/deadbeef-static
+usr/share/applications/devjam-update-rescue-images.desktop  admin/devjam-grub-tools
 usr/share/applications/fclones-gui.desktop		    utils/devjam-fclones-gui-launcher
 usr/share/applications/inxi-gui.desktop			    system/inxi-gui
 usr/share/applications/io.github.lgse.Strata.desktop	    utils/strata
@@ -1969,6 +1969,7 @@ usr/share/lintian/overrides/devjam-debian-tools		    devel/devjam-debian-tools
 usr/share/lintian/overrides/devjam-external-keyring-legacy  misc/devjam-external-keyring-legacy
 usr/share/lintian/overrides/devjam-fclones-gui-launcher	    utils/devjam-fclones-gui-launcher
 usr/share/lintian/overrides/devjam-grub-theme		    admin/devjam-grub-theme
+usr/share/lintian/overrides/devjam-grub-tools		    admin/devjam-grub-tools
 usr/share/lintian/overrides/devjam-mpv-config		    video/devjam-mpv-config
 usr/share/lintian/overrides/devjam-pipewire-scripts	    sound/devjam-pipewire-scripts
 usr/share/lintian/overrides/devjam-plasma-defaults	    kde/devjam-plasma-defaults
