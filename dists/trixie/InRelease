@@ -4,7 +4,7 @@ Hash: SHA512
 Architectures: amd64
 Codename: trixie
 Components: main tools science xlibre xlibre-rc xlibre-beta experimentation
-Date: Fri, 11 Dec 2026 15:35:01 +0000
+Date: Fri, 11 Dec 2026 15:59:32 +0000
 Label: dev-jam
 Origin: dev-jam
 Suite: trixie
@@ -182,18 +182,18 @@ SHA512:
  76c8ac4646de440f6c1a04e6adb8c7f9728b1bb604ee263279dc8b67786c30592a62a0f28945bef95d8e56f1a69a01d28368b1b3cd2f2571a8da5687888b123d            16594 xlibre/source/Sources.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQJIBAEBCgAyFiEEexp+HAVxGI9+atgPi19wb+ePuyQFAmscGCYUHGRlYmlhbkBi
-b2Jyb3NiYWcubmwACgkQi19wb+ePuyToOA/+Ja/1czXMtbBx10zeCl2QWhZWh5CB
-YeY4QYc5LRH4jL1T+P/MbkNL6ez+iPzfm3cLuJtIQPcmcF0eNllTVjqiXx/zgrNN
-lcPosCGXQb20gMlVf2bS0HqzIay3NFzasACnZG+c149c61aGRuC1i/zD1oNNAPOW
-ui22XGIFyewnXy6mTKXbcOB9vn+LVf/I7NVyGiXRyW8NWvnmYYAFR1ADLXJfz5KQ
-Svsf8QryJEXDjbgx4pDwdQHJw/NZjwmAjcYjhsHm8Bxr39UgfjvuRAkW30Ayo1Jf
-9MroG7SuTB3kf08J9WfHKX+/12QSgW+FAhwcOETBIVHPGfBtC82eX72TjilbTaEz
-igcyyIChFb3kkYyx3vejYrgw65Grey/8yWnxusBP7vTXrxng88x1zBDoRBebh7Ob
-VfYfMMZ7XMmJarN7jKOfnsQAAt+i7EFjxnNTiEcWUJMYKv4vgNXgg/C6VzDCQD2/
-Gdw1KjzZ1WDiZcXR/ufCbMmSsqPP0dTla3x0arNqI35rmtqm/qNq4w7Pdbf7JKUZ
-p/ODWZbvAibgZTfnPC8gaD4hVO/Ciy1TPHYF0LWcCaszGmih0jKed/qMQL7L60ib
-UIsQQaeYh9IWgLYU3l4SBdRYW/wezoy51Z8/1hkYjRf/bvZsnXf8zXj82GKxoTQg
-X8MkCQGFH1n1FX0=
-=vtCn
+iQJIBAEBCgAyFiEEexp+HAVxGI9+atgPi19wb+ePuyQFAmscHeUUHGRlYmlhbkBi
+b2Jyb3NiYWcubmwACgkQi19wb+ePuySLjw//QjOgW95lBowjLKecIBBJKQAJjT0T
+hct77Jm5VhaXpD5lr3Vr1WUpYzvfyE80jHp+aViO7G9cpthlGK70P/WKEji2dGqm
+c2Lz1OKM8P9OPJIjT69eAiutq0ll1cKtuE6tBdiIe1QoZFBCtdGyqatIVAuYM/PG
+GWqLx0aJ9xKBF3DEmfqdJwuGGLbna6cjecKcP4+Jg8wlPMSntnukb4QbJDpyWqqT
+x/7SdR4WCg/FgjizZiFGoC/lUaHAOUOFe/9rNaNoi3PU87oHf97jhgCS1kWWjnNP
+YUL36njzu8Eyp6al72B81pwTqfvRawixUv8FzYG3G3Tpvn7gsFrMJy1K8N+LF8b2
+umhx70iE+cvztgwt3R0sG3Fx+KRq4LyETFIb8FNtf+2M/2wIS5MDtRAQJ693UUHG
+Eax1rceLQ6p0Rs/6PyXDwdTc9ASaVOY4pE4MnPxJy0QNqPUKe+ydClixR1SGS7ZD
+Ltjlj6s2XfnsQCnDvKh7dgp/ktdTZbrG1WXFyfqbK1HyfonqT36M3nnKidCLWWEG
+qveZl5zDEMhaeyjtXqXr93NDcnrBXpJ95IhwJCk9a5xuXw/DU3jI4BoglNK+7Q76
+6FxGgYwy5qTpSuVwLIW2iKdVoLsxZq4V+S1zYVwudDYc2aEZ9lq5xvDtN/pybp83
+xXN8ypI6ZgFzet0=
+=0y0L
 -----END PGP SIGNATURE-----
