@@ -4,7 +4,7 @@ Hash: SHA512
 Architectures: amd64
 Codename: trixie
 Components: main tools science xlibre xlibre-rc xlibre-beta experimentation
-Date: Fri, 11 Dec 2026 15:59:32 +0000
+Date: Fri, 11 Dec 2026 16:18:35 +0000
 Label: dev-jam
 Origin: dev-jam
 Suite: trixie
@@ -182,18 +182,18 @@ SHA512:
  76c8ac4646de440f6c1a04e6adb8c7f9728b1bb604ee263279dc8b67786c30592a62a0f28945bef95d8e56f1a69a01d28368b1b3cd2f2571a8da5687888b123d            16594 xlibre/source/Sources.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQJIBAEBCgAyFiEEexp+HAVxGI9+atgPi19wb+ePuyQFAmscHeUUHGRlYmlhbkBi
-b2Jyb3NiYWcubmwACgkQi19wb+ePuySLjw//QjOgW95lBowjLKecIBBJKQAJjT0T
-hct77Jm5VhaXpD5lr3Vr1WUpYzvfyE80jHp+aViO7G9cpthlGK70P/WKEji2dGqm
-c2Lz1OKM8P9OPJIjT69eAiutq0ll1cKtuE6tBdiIe1QoZFBCtdGyqatIVAuYM/PG
-GWqLx0aJ9xKBF3DEmfqdJwuGGLbna6cjecKcP4+Jg8wlPMSntnukb4QbJDpyWqqT
-x/7SdR4WCg/FgjizZiFGoC/lUaHAOUOFe/9rNaNoi3PU87oHf97jhgCS1kWWjnNP
-YUL36njzu8Eyp6al72B81pwTqfvRawixUv8FzYG3G3Tpvn7gsFrMJy1K8N+LF8b2
-umhx70iE+cvztgwt3R0sG3Fx+KRq4LyETFIb8FNtf+2M/2wIS5MDtRAQJ693UUHG
-Eax1rceLQ6p0Rs/6PyXDwdTc9ASaVOY4pE4MnPxJy0QNqPUKe+ydClixR1SGS7ZD
-Ltjlj6s2XfnsQCnDvKh7dgp/ktdTZbrG1WXFyfqbK1HyfonqT36M3nnKidCLWWEG
-qveZl5zDEMhaeyjtXqXr93NDcnrBXpJ95IhwJCk9a5xuXw/DU3jI4BoglNK+7Q76
-6FxGgYwy5qTpSuVwLIW2iKdVoLsxZq4V+S1zYVwudDYc2aEZ9lq5xvDtN/pybp83
-xXN8ypI6ZgFzet0=
-=0y0L
+iQJIBAEBCgAyFiEEexp+HAVxGI9+atgPi19wb+ePuyQFAmscIlwUHGRlYmlhbkBi
+b2Jyb3NiYWcubmwACgkQi19wb+ePuyTm2Q/+Kz/CIr671sEQadsz8YCW6ZcUd3sS
+XwXYXHAj55wvS4nwsw16WBSZGT0iSsBbSBVhLplQcUDhuH9azlU0Zg/haKuwZ+qY
+VkXP/QONfd3liPwbQl8Owu2Co5Z628wwIsyteyYE8PNvOPUAtVtB4q0Y7Bfr46pE
+UfhGz8aeinJa1QcIgiswhyW2nWsqHzl9EOfCe1jE1lUnBZou48i6zwuXdr2Pfd0w
+2n97MmU7Y85LM/ziPOrRdTEpbLyeIXLnT/1xCZcvYq/sl+OL80P2FnBiJoMfogA9
+Uti7tw5WDxORjoxrWjCovxPzgZ8oy4drAXoEkv92ZkpFvfkOIw8yNWHzAa5aPP67
+ys/F2cB1jQgeR9E7R8eyvTofGwYHLqrT9Cw4a3GAnNumENzYeOwgmGXqcSF9q172
+HG2wZ1TlwpprjDZ+nr2u7lVZaMi3jc0lcaNlJoqZnflp74fo99F/TukRpIWN3ajv
+KpVByUNXCDyUfbTSon0FMbQibkIILxshOWVRcV2jHzi9ol+mlt/VgWvnTw3ldq7P
+3QKEWvYcU9n4b8gyWTiOd8m6FovZKmn0UkW6kKzG8hz3nuYgtjkG7512Bz8HRAUq
+lAAN4f3i/r6Tde70iPvlm5xSckogA76TOIUx6WBMgzDQie5ca5IAaxoG8avjR6E5
+KypShYLbyvgxJ5A=
+=YD/U
 -----END PGP SIGNATURE-----
