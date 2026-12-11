@@ -4,7 +4,7 @@ Hash: SHA512
 Architectures: amd64
 Codename: trixie
 Components: main tools science xlibre xlibre-rc xlibre-beta experimentation
-Date: Fri, 11 Dec 2026 15:22:37 +0000
+Date: Fri, 11 Dec 2026 15:35:01 +0000
 Label: dev-jam
 Origin: dev-jam
 Suite: trixie
@@ -182,18 +182,18 @@ SHA512:
  76c8ac4646de440f6c1a04e6adb8c7f9728b1bb604ee263279dc8b67786c30592a62a0f28945bef95d8e56f1a69a01d28368b1b3cd2f2571a8da5687888b123d            16594 xlibre/source/Sources.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQJIBAEBCgAyFiEEexp+HAVxGI9+atgPi19wb+ePuyQFAmscFT4UHGRlYmlhbkBi
-b2Jyb3NiYWcubmwACgkQi19wb+ePuyQQKg/+J5OexiqrC/Re7mnVuLpaefhpYm2V
-bwfhxIHvAAA8OXBPhqv33L/A//LtDgdOJ2fm5H1mlB40/TgRXQItDixgIup73uN0
-CI8Z/Yj/oEptSf8MtGNJcBDImbH76OyjoygHppcI/cZc+O55yXCRKT86asRYrp2m
-V+uGBAk4b8UAYwxVC5o/SuWXWVta3KOqpgATNqpF5U70CTzKjfwSzP+2aqnJgcP8
-3qxNbdAmARQ5+nKKVqigMQYqkZ2sA20ozVrTyU29LX/r+L497k8Ux6cSrmtACCe3
-gCTubwTCu5IH9L6fRTFno0VI+KFHkjQ98ptL2RQqNUmQW9w6xvdaJoVEb1OPLls7
-hOfqmAu7Hu2sGQGBZAhFJX4MUbZIThh576gRfQg+29F2BrEx1pQpzvJbU4Wmdias
-FPaVDztgYr4DK64j1ZIZokQgShGDE2b7kl1z+ZPpCewQvmpMkcX1zHDrCYaHws+S
-Ef8QaVkCWR14U7NY41QgkrHEmf1zOMJzP43r1I5SYmokaeZhNmjJENHG0tMEjpbw
-Bs6xo5szI+tvLGJDPqJhHyMpaIMe8Bu1Hr8UgMbCObA+9bkk7pFciiW4RKwG25C7
-GBSWq0EwcJBnOocwloeT4xXxG0f9/Q+InmGg7n/8XSnXzApFCZKG5Tvvz6tMsAys
-OiB8YtcLOTWNY0U=
-=JyRn
+iQJIBAEBCgAyFiEEexp+HAVxGI9+atgPi19wb+ePuyQFAmscGCYUHGRlYmlhbkBi
+b2Jyb3NiYWcubmwACgkQi19wb+ePuyToOA/+Ja/1czXMtbBx10zeCl2QWhZWh5CB
+YeY4QYc5LRH4jL1T+P/MbkNL6ez+iPzfm3cLuJtIQPcmcF0eNllTVjqiXx/zgrNN
+lcPosCGXQb20gMlVf2bS0HqzIay3NFzasACnZG+c149c61aGRuC1i/zD1oNNAPOW
+ui22XGIFyewnXy6mTKXbcOB9vn+LVf/I7NVyGiXRyW8NWvnmYYAFR1ADLXJfz5KQ
+Svsf8QryJEXDjbgx4pDwdQHJw/NZjwmAjcYjhsHm8Bxr39UgfjvuRAkW30Ayo1Jf
+9MroG7SuTB3kf08J9WfHKX+/12QSgW+FAhwcOETBIVHPGfBtC82eX72TjilbTaEz
+igcyyIChFb3kkYyx3vejYrgw65Grey/8yWnxusBP7vTXrxng88x1zBDoRBebh7Ob
+VfYfMMZ7XMmJarN7jKOfnsQAAt+i7EFjxnNTiEcWUJMYKv4vgNXgg/C6VzDCQD2/
+Gdw1KjzZ1WDiZcXR/ufCbMmSsqPP0dTla3x0arNqI35rmtqm/qNq4w7Pdbf7JKUZ
+p/ODWZbvAibgZTfnPC8gaD4hVO/Ciy1TPHYF0LWcCaszGmih0jKed/qMQL7L60ib
+UIsQQaeYh9IWgLYU3l4SBdRYW/wezoy51Z8/1hkYjRf/bvZsnXf8zXj82GKxoTQg
+X8MkCQGFH1n1FX0=
+=vtCn
 -----END PGP SIGNATURE-----

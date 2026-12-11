@@ -1,7 +1,7 @@
 Architectures: amd64
 Codename: trixie
 Components: main tools science xlibre xlibre-rc xlibre-beta experimentation
-Date: Fri, 11 Dec 2026 15:22:37 +0000
+Date: Fri, 11 Dec 2026 15:35:01 +0000
 Label: dev-jam
 Origin: dev-jam
 Suite: trixie
