@@ -2,7 +2,7 @@ Package: devjam-science-experiment-mode
 Format: 3.0 (native)
 Binary: devjam-science-experiment-mode
 Architecture: all
-Version: 1.9.0
+Version: 1.10.0
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
 Standards-Version: 4.7.4
 Build-Depends: debhelper-compat (= 13)
@@ -12,17 +12,17 @@ Directory: pool/science
 Package-List:
  devjam-science-experiment-mode deb science optional arch=all
 Files:
- b2a4b5a0c7ccd2d8439e9db4f64b3d0e 844 devjam-science-experiment-mode_1.9.0.dsc
- 8d3ad94c916ce7d06148b68dc343aa17 24448 devjam-science-experiment-mode_1.9.0.tar.xz
+ 99c14ce384a95af8d7cc70f7f18a5132 848 devjam-science-experiment-mode_1.10.0.dsc
+ 3dc9587ea44fbda859928309b218e579 24664 devjam-science-experiment-mode_1.10.0.tar.xz
 Checksums-Sha1:
- 618f3e2dfe25b57144abc295c43f143e387b6510 844 devjam-science-experiment-mode_1.9.0.dsc
- 92f592303ee118bb8ce0fd2de0bbe707fc8149db 24448 devjam-science-experiment-mode_1.9.0.tar.xz
+ 30d9ad6b56cca4c3ad98d1eec7bf0ae85671cfbb 848 devjam-science-experiment-mode_1.10.0.dsc
+ 43932ee14b145fe264eaac32b2054ea886132504 24664 devjam-science-experiment-mode_1.10.0.tar.xz
 Checksums-Sha256:
- 05624498070c0b7df3b5be170dc8145015aeddd16a75aed1736fbbfacd8cd285 844 devjam-science-experiment-mode_1.9.0.dsc
- b1426a5fb3e62e202457fb2ec9319fd03158b6134181d9823343fd44da887f52 24448 devjam-science-experiment-mode_1.9.0.tar.xz
+ 8c379474fe31a9e09d117f7e1fdc260e11d21fb5fdadefe110be8a1ed1decd1e 848 devjam-science-experiment-mode_1.10.0.dsc
+ 1145ecc0e0b9b594dbde7c0e3bd0f76854df725b3cea2dabbb9be983e7e0fcf9 24664 devjam-science-experiment-mode_1.10.0.tar.xz
 Checksums-Sha512:
- 1518700f347b693f00f55fe3c1ae33fb67b050a0d8adc101735eb94b7be3673cd8352cfa42c15e2e5b60804116948dd1b66141044d4d8fd9001cfa792f28ffba 844 devjam-science-experiment-mode_1.9.0.dsc
- 489fce9762afd3b000b5528490f99d70e34d3768907440347798f0fec230c9b305c6d9ddf7db728c668c2ad54a1527d7bb6ba7ba18448c8340184410f8655df4 24448 devjam-science-experiment-mode_1.9.0.tar.xz
+ 87c110bd6a40566d73782b8a84934e3e6b66a629104e2c69e23b48448973d96def1a4f8de7ba637b99288740c32a7e5277fbdfe2ccde8bf775e9852580e1322d 848 devjam-science-experiment-mode_1.10.0.dsc
+ 05fd188a3faa36d022ef6d16956b2e7009cb1040107701cac60fdb633d4fd88e96405ad549b92d53a5357c9c1fb5fe2bbef900fc97d0495931e24eea60779592 24664 devjam-science-experiment-mode_1.10.0.tar.xz
 
 Package: devjam-science-kde-servicemenus
 Format: 3.0 (native)
