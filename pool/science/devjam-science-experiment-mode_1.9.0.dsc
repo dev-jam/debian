@@ -2,7 +2,7 @@ Format: 3.0 (native)
 Source: devjam-science-experiment-mode
 Binary: devjam-science-experiment-mode
 Architecture: all
-Version: 1.8.2
+Version: 1.9.0
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
 Standards-Version: 4.7.4
 Vcs-Browser: https://github.com/dev-jam/debian-packages/tree/main/devjam-science-experiment-mode
@@ -11,8 +11,8 @@ Build-Depends: debhelper-compat (= 13)
 Package-List:
  devjam-science-experiment-mode deb science optional arch=all
 Checksums-Sha1:
- 4e33d659572c1fbee9fee3e8a3098461754bb763 22040 devjam-science-experiment-mode_1.8.2.tar.xz
+ 92f592303ee118bb8ce0fd2de0bbe707fc8149db 24448 devjam-science-experiment-mode_1.9.0.tar.xz
 Checksums-Sha256:
- e0c6e6da9c2b887a366379b7688a37f1fbe08c976c0ce244c2d262d90065f744 22040 devjam-science-experiment-mode_1.8.2.tar.xz
+ b1426a5fb3e62e202457fb2ec9319fd03158b6134181d9823343fd44da887f52 24448 devjam-science-experiment-mode_1.9.0.tar.xz
 Files:
- 2c220ece53864394f875a1f88e066a24 22040 devjam-science-experiment-mode_1.8.2.tar.xz
+ 8d3ad94c916ce7d06148b68dc343aa17 24448 devjam-science-experiment-mode_1.9.0.tar.xz

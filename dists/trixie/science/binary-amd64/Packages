@@ -1,19 +1,19 @@
 Package: devjam-science-experiment-mode
 Architecture: all
-Version: 1.8.2
+Version: 1.9.0
 Priority: optional
 Section: science
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
-Installed-Size: 112
+Installed-Size: 121
 Depends: devjam-system-config-rtirq
 Breaks: devjam-science-experiment-mode-rtirq (<< 1.47-1~)
 Replaces: devjam-science-experiment-mode-rtirq (<< 1.47-1~)
-Filename: pool/science/devjam-science-experiment-mode_1.8.2_all.deb
-Size: 24128
-MD5sum: 9eaa39787a6dd6d6d4b3a08c6852ad27
-SHA1: e031948d6f7c338b7bd6f4a73da1edb00df7891a
-SHA256: 55ccbdd6b18a274d717c9fd890be6cb883ebffd65ef8d7ce1fbdaa4f15c16f29
-SHA512: 2a3adcd81a1a5a608f981187852e5762f07df216ff5cdc047ce7f7b99a16c115adc4ea67b6a9c15fe630ef617a71a8ad9ad3e5b3274dbbca93a5217285e428b8
+Filename: pool/science/devjam-science-experiment-mode_1.9.0_all.deb
+Size: 26684
+MD5sum: 84f01f7fd951430b27b2f7f075b93673
+SHA1: fe5817e4ce67528c1ff9445bdd662407957ca201
+SHA256: ab4f138cda20ab74d413c31a2930f6c3097cb5848302e6726d9001d865a4a10e
+SHA512: 511dbd840bd3266c06b817f4f6a9c5003907f2546bbae51e6cbe375396502a968502769c2c38dc210ab22de5a80016bfd725cf6010fcdf7c72652e65e692ac2a
 Description: Experiment mode with isolated CPU cores for lab timing
  Experiment mode for lab computers with deterministic timing for EEG,
  button boxes and audio-visual stimuli. It adds GRUB entries with the
