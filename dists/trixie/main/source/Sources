@@ -911,7 +911,7 @@ Package: devjam-plasma-defaults
 Format: 3.0 (native)
 Binary: devjam-plasma-defaults
 Architecture: all
-Version: 1.3.0
+Version: 1.4.0
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
 Standards-Version: 4.7.4
 Build-Depends: debhelper-compat (= 13)
@@ -921,17 +921,17 @@ Directory: pool/main
 Package-List:
  devjam-plasma-defaults deb kde optional arch=all
 Files:
- 8ac6cb14935aad26fa483f82f27be91c 773 devjam-plasma-defaults_1.3.0.dsc
- db29226503115633e8a9b3f150194eff 3504 devjam-plasma-defaults_1.3.0.tar.xz
+ 0e5730cb57ef19120cfcac728c1b914a 773 devjam-plasma-defaults_1.4.0.dsc
+ a946bc087eea4cf44a96dfef71403f7d 5512 devjam-plasma-defaults_1.4.0.tar.xz
 Checksums-Sha1:
- 63fdf7c11dd6ac000afe615fddef1ecac281c4bc 773 devjam-plasma-defaults_1.3.0.dsc
- 284da206daea5b3f5dbd4551fc3cfea374c9f0bf 3504 devjam-plasma-defaults_1.3.0.tar.xz
+ 098457faeffa23b2412529aadc8baeddec66b106 773 devjam-plasma-defaults_1.4.0.dsc
+ cff5e8f78c370539140c52134b82fa7693884e13 5512 devjam-plasma-defaults_1.4.0.tar.xz
 Checksums-Sha256:
- 0de7502d740a6379058a6ea84c683ac9b4e0899827fa06e03285e56222a317c0 773 devjam-plasma-defaults_1.3.0.dsc
- 4095252f445f67fff9f87983a07a2510ad62188fb511c8b23c3b1090440e95ff 3504 devjam-plasma-defaults_1.3.0.tar.xz
+ ea20238ece43ea3268dfe789bd6839682c69a5e9e20e364f2527e15bf3bb0d5f 773 devjam-plasma-defaults_1.4.0.dsc
+ a9057ff0a935468dc9a00c2df7e8b2b637fdc2bf086dd05270fd7917aca68fd7 5512 devjam-plasma-defaults_1.4.0.tar.xz
 Checksums-Sha512:
- b601c54dec437fe87b87b31b7469cea2aafc4ae6bf8064e37973b2f3d8353db41a6cca63c9187583df17fcab34e62c1e69101463e1dac80943b63c9e0529181e 773 devjam-plasma-defaults_1.3.0.dsc
- aa58edd73628b94f986a44cc4d3f059e3b92ca0c4f91a0dd7149c719aa35900279b86925c83e51f36d67244daff1d1a9a53fbd68346722616ecd4ae21d5c6fad 3504 devjam-plasma-defaults_1.3.0.tar.xz
+ 8a390857965940ef096111fec48bbc2e47fce36ac9bf3f8666bb1eca329740617a9c217338fdc7be1a360183362807c9d01c51ed5c6602b5f50818b29e87658a 773 devjam-plasma-defaults_1.4.0.dsc
+ b0a0126bd2b97835c9d0f8c50b0bcbe0972b048f5891b098d880dde707cf8e13e5b04f8553d4ddc12599783e7aa8f8707de3176fef8b5c278cd89b5277c56bad 5512 devjam-plasma-defaults_1.4.0.tar.xz
 
 Package: devjam-rt-launcher
 Format: 3.0 (quilt)
@@ -1191,6 +1191,32 @@ Checksums-Sha512:
  d1ddf71505da4320e6134e1f37798702444fe6a87c42230b712456a3502a9e1b5e3eea31b81974f65a17aa4144e7a944754aca0109afcdac10e9e43c23ae1394 1012 devjam-tools_3.1-2.dsc
  b2c58dbca6ff20e30e3b94fc369ae3973ae0a6f20ebc38b925bc9ef79d4dbb342e06a8023c4c2cac0bd0580cb54f5f3afdfa938b814a2cb8901fee8aa857cf52 30051 devjam-tools_3.1.orig.tar.gz
  ea0792b6146aac84bb56518b102720b4201375025a4e8def9d78b0929f064a3e1d3dc018bd2b01a5aedabbd58dc5aa8343c17650b1a0ebd7ccbf247c07e0ee0c 2840 devjam-tools_3.1-2.debian.tar.xz
+
+Package: devjam-user-defaults
+Format: 3.0 (native)
+Binary: devjam-user-defaults
+Architecture: all
+Version: 1.0.0
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Standards-Version: 4.7.4
+Build-Depends: debhelper-compat (= 13)
+Vcs-Browser: https://github.com/dev-jam/debian-devjam-sources/tree/main/devjam-user-defaults
+Vcs-Git: https://github.com/dev-jam/debian-devjam-sources.git -b main [devjam-user-defaults]
+Directory: pool/main
+Package-List:
+ devjam-user-defaults deb utils optional arch=all
+Files:
+ 47403c2b188fdcbd58445ad921779da3 771 devjam-user-defaults_1.0.0.dsc
+ be15290aee6cc62514e24ac5eea840bc 4772 devjam-user-defaults_1.0.0.tar.xz
+Checksums-Sha1:
+ ded3a832088be3aeb82e06307b7fa1246189cf24 771 devjam-user-defaults_1.0.0.dsc
+ 7cfa23a688cfbeddb059d37191017b3530f960bb 4772 devjam-user-defaults_1.0.0.tar.xz
+Checksums-Sha256:
+ 43b041c718fc646772eb186191156880d08adbf3bc23af5d5e793592d4a2bebb 771 devjam-user-defaults_1.0.0.dsc
+ 961945cf1ab5acba2588a333880c4bf56faa35854fa6038da86ca170126dc2aa 4772 devjam-user-defaults_1.0.0.tar.xz
+Checksums-Sha512:
+ 6868902f0ea3c0cb3eceba56f2115ee2dd7d6056ee7ae226e52c2dbfe82cbc8c30790ed8ebaef60867c3611e1dbd9e883edc15b4709ccf6009af2eac16a71ee0 771 devjam-user-defaults_1.0.0.dsc
+ 02fd7897dda43b7641f3cb27d6eb74273d9b2cb392f5b2572166270729a75dd304b2d4e6aa613a542f57c4985be0cea700c26fa9d8cf56039f4459132a940df6 4772 devjam-user-defaults_1.0.0.tar.xz
 
 Package: devjam-wallpapers
 Format: 3.0 (native)

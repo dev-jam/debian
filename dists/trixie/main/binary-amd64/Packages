@@ -784,22 +784,22 @@ Description: Scripts to switch between PipeWire and ALSA-only mode
 
 Package: devjam-plasma-defaults
 Architecture: all
-Version: 1.3.0
+Version: 1.4.0
 Priority: optional
 Section: kde
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
-Installed-Size: 29
-Depends: devjam-wallpapers
+Installed-Size: 50
+Depends: devjam-user-defaults, devjam-wallpapers
 Recommends: sddm-theme-breeze
 Breaks: devjam-tools (<< 3.0-1~)
 Replaces: devjam-tools (<< 3.0-1~)
 Enhances: plasma-desktop
-Filename: pool/main/devjam-plasma-defaults_1.3.0_all.deb
-Size: 4456
-MD5sum: 6daec8aa5d206953ed4547848ac228cd
-SHA1: b3a88269cdc899fb9995f025d06e1e002512f9c7
-SHA256: b0c5982cec402e970699486755072aa771c9c16e1ef329779354fb0b516ca127
-SHA512: 40d53ebe9ca4b80a666247b568b6b768c484f93827a237258c39a98ae7095a8b47256f876e76f1a6d4fba02334f6cae3a3b8259ac86d4f402c1db1510a41dedc
+Filename: pool/main/devjam-plasma-defaults_1.4.0_all.deb
+Size: 6672
+MD5sum: 88c8ab6ab4439bcfb7c98ff1dcbb9db3
+SHA1: 82db7bd1bdbf97b79c08531b744e1fed26437356
+SHA256: a07c6bd0b6e194a7b4b5b291c229757a31f2b84082a3b68aafcd326fc351dd44
+SHA512: c51acc9f28d3d137a721c9b48b9023d7b0f55eeab8e883efd39668b2f98bb062b71588196e923991ca085a87e9fb02a6b7932247bbdd64776a99624125c157d9
 Description: KDE Plasma defaults by devjam
  System-wide defaults in /etc/xdg for KDE Plasma and its applications.
  KConfig reads these before ~/.config, so every user starts with them and
@@ -808,14 +808,22 @@ Description: KDE Plasma defaults by devjam
   - Dolphin: filter bar, full-width status bar, zoom slider, no menu bar,
     preview plugins
   - single click to open, no Delete command next to Move to Trash
-  - Konsole uses the profile Default.profile when a user has it (the
-    Debian Live image puts it in /etc/skel), KIO confirmations, an
-    empty session at login, region and formats (English with Dutch
-    formats)
+  - Konsole uses the profile Default.profile when a user has it, KIO
+    confirmations, an empty session at login, region and formats
+    (English with Dutch formats)
   - lock screen with the CLS wallpaper (devjam-wallpapers)
   - SDDM theme Breeze (/etc/sddm.conf.d/10-devjam-theme.conf)
   - SDDM starts the X server with -keeptty, which systemd-logind
     integration needs (/etc/sddm.conf.d/20-devjam-x11.conf)
+ .
+ Settings that cannot be system-wide are the set "plasma" of
+ devjam-user-defaults (/usr/share/devjam/user-defaults/plasma), copied
+ into the home directory by its reset command or once at login:
+ .
+  - Konsole profile Default.profile (green on black, Noto Mono 12); a
+    profile in /usr/share/konsole could not be edited by the user
+  - Dolphin view properties of all folders (no previews, details view)
+  - Dolphin main toolbar and shortcuts (dolphinui.rc)
  .
  Two commands: plasma-restart (also in the menu as "Restart Plasma")
  restarts plasmashell, and apply-plasma-theme sets the CLS wallpaper on
@@ -1048,6 +1056,43 @@ Description: Scripts for audio and video, files and system upkeep
  Many of these are also used by devjam-kde-servicemenus and
  devjam-thunar-actions. The Debian packaging tools that were part of this
  package up to version 2.17-1 are now in devjam-debian-tools.
+
+Package: devjam-user-defaults
+Architecture: all
+Version: 1.0.0
+Priority: optional
+Section: utils
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Installed-Size: 34
+Recommends: kdialog | zenity
+Suggests: devjam-conky-system-monitor, smplayer, smplayer-themes
+Filename: pool/main/devjam-user-defaults_1.0.0_all.deb
+Size: 5812
+MD5sum: 95911135c5e30418902593b5ec07d6cf
+SHA1: 3628ed4be97e09e6c025d90bc0340095953b18d2
+SHA256: a9461bc4c73804835944e2890344484bdacad381c949370f9fe9d74fe9103327
+SHA512: b0cfdf8ee8aeae457e5c64c8f93af85c2427889854e1bf58134d363310846793ec2926b3984d518de083aaa24bcc2d89bccd9c70f8d8a6e1403e7ef16fd949f4
+Description: Per-user default settings by devjam, with a reset command
+ Default settings for applications that have no system-wide
+ configuration, or keep it where a user cannot edit it. They are copied
+ into the home directory by devjam-user-defaults:
+ .
+  - with --reset (also in the menu as "Reset to devjam defaults"), files
+    that differ from the defaults are replaced; the old files are moved
+    to ~/.local/state/devjam/user-defaults/backup/ first
+  - with --missing, only files that do not exist yet are copied (for a
+    login autostart entry, run once per user with devjam-run-once)
+ .
+ Sets in /usr/share/devjam/user-defaults:
+ .
+  - smplayer: icon set Monochrome (smplayer-themes), style Breeze, and a
+    separator, Set A marker, Set B marker, Clear A-B markers and Repeat
+    at the end of the main toolbar
+  - conky: the configuration of devjam-conky-system-monitor and an
+    autostart entry; skipped when that package is not installed
+ .
+ Other packages add their own sets, such as devjam-plasma-defaults
+ (Konsole and Dolphin).
 
 Package: devjam-wallpapers
 Architecture: all

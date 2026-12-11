@@ -1143,6 +1143,7 @@ usr/bin/copy-quoted-paths				    utils/devjam-tools
 usr/bin/csv2tsv						    utils/devjam-tools
 usr/bin/devjam-check-updates				    devel/devjam-debian-tools
 usr/bin/devjam-run-once					    devel/devjam-debian-tools
+usr/bin/devjam-user-defaults				    utils/devjam-user-defaults
 usr/bin/dl-build					    devel/devjam-debian-tools
 usr/bin/dl-rebuild					    devel/devjam-debian-tools
 usr/bin/dr14_tmeter					    python/python3-dr14-tmeter
@@ -1214,6 +1215,7 @@ usr/bin/ventoyweb					    utils/ventoy-bin
 usr/bin/verify-rtirq					    admin/devjam-system-config-rtirq
 usr/bin/vid-convert-codec				    utils/devjam-tools
 usr/bin/vid-convert-container				    utils/devjam-tools
+usr/lib/devjam-user-defaults/start-conky		    utils/devjam-user-defaults
 usr/lib/live/build.sh					    misc/live-build
 usr/lib/live/build/binary				    misc/live-build
 usr/lib/live/build/binary_bootloader_splash		    misc/live-build
@@ -1567,6 +1569,7 @@ usr/share/applications/audacity4-appimage.desktop	    sound/audacity4-appimage
 usr/share/applications/deadbeef.desktop			    sound/deadbeef-static
 usr/share/applications/deadbeef_enqueue.desktop		    sound/deadbeef-static
 usr/share/applications/devjam-update-rescue-images.desktop  admin/devjam-grub-tools
+usr/share/applications/devjam-user-defaults.desktop	    utils/devjam-user-defaults
 usr/share/applications/fclones-gui.desktop		    utils/devjam-fclones-gui-launcher
 usr/share/applications/inxi-gui.desktop			    system/inxi-gui
 usr/share/applications/io.github.lgse.Strata.desktop	    utils/strata
@@ -1655,6 +1658,12 @@ usr/share/devjam/s-benchmark/video_streaming/vlc_auto.sh    utils/devjam-s-bench
 usr/share/devjam/s-benchmark/video_streaming/vlc_test.sh    utils/devjam-s-benchmark
 usr/share/devjam/udev/rules.d/60-ioschedulers.rules.kyber   admin/devjam-system-config
 usr/share/devjam/udev/rules.d/60-ioschedulers.rules.none    admin/devjam-system-config
+usr/share/devjam/user-defaults/conky/.config/autostart/conky.desktop utils/devjam-user-defaults
+usr/share/devjam/user-defaults/conky/.config/conky	    utils/devjam-user-defaults
+usr/share/devjam/user-defaults/plasma/.local/share/dolphin/view_properties/global/.directory kde/devjam-plasma-defaults
+usr/share/devjam/user-defaults/plasma/.local/share/konsole/Default.profile kde/devjam-plasma-defaults
+usr/share/devjam/user-defaults/plasma/.local/share/kxmlgui5/dolphin/dolphinui.rc kde/devjam-plasma-defaults
+usr/share/devjam/user-defaults/smplayer/.config/smplayer/smplayer.ini utils/devjam-user-defaults
 usr/share/doc/devjam-alsa-capabilities/README.md.gz	    sound/devjam-alsa-capabilities
 usr/share/doc/devjam-alsa-capabilities/changelog.Debian.gz  sound/devjam-alsa-capabilities
 usr/share/doc/devjam-alsa-capabilities/changelog.gz	    sound/devjam-alsa-capabilities
@@ -1748,6 +1757,8 @@ usr/share/doc/devjam-thunar-actions/changelog.Debian.gz	    xfce/devjam-thunar-a
 usr/share/doc/devjam-thunar-actions/copyright		    xfce/devjam-thunar-actions
 usr/share/doc/devjam-tools/changelog.Debian.gz		    utils/devjam-tools
 usr/share/doc/devjam-tools/copyright			    utils/devjam-tools
+usr/share/doc/devjam-user-defaults/changelog.gz		    utils/devjam-user-defaults
+usr/share/doc/devjam-user-defaults/copyright		    utils/devjam-user-defaults
 usr/share/doc/devjam-wallpapers/changelog.gz		    graphics/devjam-wallpapers
 usr/share/doc/devjam-wallpapers/copyright		    graphics/devjam-wallpapers
 usr/share/doc/devjam-x11-monitor-config/changelog.gz	    x11/devjam-x11-monitor-config
@@ -1980,6 +1991,7 @@ usr/share/lintian/overrides/devjam-system-config	    admin/devjam-system-config
 usr/share/lintian/overrides/devjam-system-config-rtirq	    admin/devjam-system-config-rtirq
 usr/share/lintian/overrides/devjam-thunar-actions	    xfce/devjam-thunar-actions
 usr/share/lintian/overrides/devjam-tools		    utils/devjam-tools
+usr/share/lintian/overrides/devjam-user-defaults	    utils/devjam-user-defaults
 usr/share/lintian/overrides/devjam-x11-monitor-config	    x11/devjam-x11-monitor-config
 usr/share/lintian/overrides/live-build			    misc/live-build
 usr/share/lintian/overrides/python3-freesimplegui	    python/python3-freesimplegui
