@@ -1215,6 +1215,7 @@ usr/bin/ventoyweb					    utils/ventoy-bin
 usr/bin/verify-rtirq					    admin/devjam-system-config-rtirq
 usr/bin/vid-convert-codec				    utils/devjam-tools
 usr/bin/vid-convert-container				    utils/devjam-tools
+usr/lib/devjam-user-defaults/reset.d/plasma		    kde/devjam-plasma-defaults
 usr/lib/devjam-user-defaults/start-conky		    utils/devjam-user-defaults
 usr/lib/live/build.sh					    misc/live-build
 usr/lib/live/build/binary				    misc/live-build
@@ -9824,6 +9825,9 @@ usr/share/pipewire/pipewire-pulse.conf.d/20-resample-quality.conf admin/devjam-s
 usr/share/pipewire/pipewire-pulse.conf.d/pipewire-pulse-rt.conf admin/devjam-system-config-lowlatency
 usr/share/pipewire/pipewire.conf.d/20-resample-quality.conf admin/devjam-system-config
 usr/share/pipewire/pipewire.conf.d/pipewire-rt.conf	    admin/devjam-system-config-lowlatency
+usr/share/plasma/look-and-feel/nl.bobrosbag.devjam.desktop/contents/defaults kde/devjam-plasma-defaults
+usr/share/plasma/look-and-feel/nl.bobrosbag.devjam.desktop/contents/layouts/org.kde.plasma.desktop-layout.js kde/devjam-plasma-defaults
+usr/share/plasma/look-and-feel/nl.bobrosbag.devjam.desktop/metadata.json kde/devjam-plasma-defaults
 usr/share/sedutil/BIOS32-1.16.0.img.gz			    admin/sedutil
 usr/share/sedutil/UEFI64-1.16.0.img.gz			    admin/sedutil
 usr/share/wallpapers/cls/cls_1920.jpg			    graphics/devjam-wallpapers

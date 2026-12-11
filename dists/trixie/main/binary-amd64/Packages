@@ -784,22 +784,22 @@ Description: Scripts to switch between PipeWire and ALSA-only mode
 
 Package: devjam-plasma-defaults
 Architecture: all
-Version: 1.4.0
+Version: 1.5.0
 Priority: optional
 Section: kde
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
-Installed-Size: 50
-Depends: devjam-user-defaults, devjam-wallpapers
+Installed-Size: 65
+Depends: devjam-user-defaults (>= 1.1.0), devjam-wallpapers
 Recommends: sddm-theme-breeze
 Breaks: devjam-tools (<< 3.0-1~)
 Replaces: devjam-tools (<< 3.0-1~)
 Enhances: plasma-desktop
-Filename: pool/main/devjam-plasma-defaults_1.4.0_all.deb
-Size: 6672
-MD5sum: 88c8ab6ab4439bcfb7c98ff1dcbb9db3
-SHA1: 82db7bd1bdbf97b79c08531b744e1fed26437356
-SHA256: a07c6bd0b6e194a7b4b5b291c229757a31f2b84082a3b68aafcd326fc351dd44
-SHA512: c51acc9f28d3d137a721c9b48b9023d7b0f55eeab8e883efd39668b2f98bb062b71588196e923991ca085a87e9fb02a6b7932247bbdd64776a99624125c157d9
+Filename: pool/main/devjam-plasma-defaults_1.5.0_all.deb
+Size: 9312
+MD5sum: 1a4f2eea8903a0a47b8179c7c0b66dc7
+SHA1: 9d70a85eedc94409362a7175b579c4e033400369
+SHA256: 9f1074a4d3c99b65be35135eee697c1be3846e842210f27715a387b11fd14e05
+SHA512: 900a3b1f91c39e552c940c70953a72e662ea4659cb7d583f1269f1e71c5cffd01eb5c93d63879947e7f18964fc30f5feb9b24be59cd8ebeb87b96f786b7efdb3
 Description: KDE Plasma defaults by devjam
  System-wide defaults in /etc/xdg for KDE Plasma and its applications.
  KConfig reads these before ~/.config, so every user starts with them and
@@ -812,6 +812,12 @@ Description: KDE Plasma defaults by devjam
     confirmations, an empty session at login, region and formats
     (English with Dutch formats)
   - lock screen with the CLS wallpaper (devjam-wallpapers)
+  - global theme devjam Breeze (nl.bobrosbag.devjam.desktop, set as
+    LookAndFeelPackage in /etc/xdg/kdeglobals, which comes before
+    Debian's choice of org.debian.desktop in desktop-base): the
+    appearance of Debian Breeze, and as the layout of a new user Plasma's
+    default panel with the devjam task manager launchers and the CLS
+    wallpaper. Debian Breeze stays available unchanged.
   - SDDM theme Breeze (/etc/sddm.conf.d/10-devjam-theme.conf)
   - SDDM starts the X server with -keeptty, which systemd-logind
     integration needs (/etc/sddm.conf.d/20-devjam-x11.conf)
@@ -824,6 +830,9 @@ Description: KDE Plasma defaults by devjam
     profile in /usr/share/konsole could not be edited by the user
   - Dolphin view properties of all folders (no previews, details view)
   - Dolphin main toolbar and shortcuts (dolphinui.rc)
+ .
+ Its reset step also resets the Plasma panel and desktop layout to the
+ one of devjam Breeze, keeping a copy of the old one.
  .
  Two commands: plasma-restart (also in the menu as "Restart Plasma")
  restarts plasmashell, and apply-plasma-theme sets the CLS wallpaper on
@@ -1059,19 +1068,19 @@ Description: Scripts for audio and video, files and system upkeep
 
 Package: devjam-user-defaults
 Architecture: all
-Version: 1.0.0
+Version: 1.1.0
 Priority: optional
 Section: utils
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
-Installed-Size: 34
+Installed-Size: 35
 Recommends: kdialog | zenity
 Suggests: devjam-conky-system-monitor, smplayer, smplayer-themes
-Filename: pool/main/devjam-user-defaults_1.0.0_all.deb
-Size: 5812
-MD5sum: 95911135c5e30418902593b5ec07d6cf
-SHA1: 3628ed4be97e09e6c025d90bc0340095953b18d2
-SHA256: a9461bc4c73804835944e2890344484bdacad381c949370f9fe9d74fe9103327
-SHA512: b0cfdf8ee8aeae457e5c64c8f93af85c2427889854e1bf58134d363310846793ec2926b3984d518de083aaa24bcc2d89bccd9c70f8d8a6e1403e7ef16fd949f4
+Filename: pool/main/devjam-user-defaults_1.1.0_all.deb
+Size: 6424
+MD5sum: 20be486e0c4bcb79ff57d86aa3580b3e
+SHA1: fdc295c5511b508cbe16bc4b2e4ba0f471ce7a87
+SHA256: b380970f336e56204c5f2d795f6e229e82cad1760206c82749c9011d0ea366ff
+SHA512: f468a2a9b79756bd0c940835802351df55d0327c908230c7271de27280023be08c708c3e2d9ece5fce5b807d4c9ce44f076d007e143e1f393d1a835272c8fa98
 Description: Per-user default settings by devjam, with a reset command
  Default settings for applications that have no system-wide
  configuration, or keep it where a user cannot edit it. They are copied
@@ -1092,7 +1101,9 @@ Description: Per-user default settings by devjam, with a reset command
     autostart entry; skipped when that package is not installed
  .
  Other packages add their own sets, such as devjam-plasma-defaults
- (Konsole and Dolphin).
+ (Konsole and Dolphin). A set can have a reset step,
+ /usr/lib/devjam-user-defaults/reset.d/<set>, for settings that are not
+ plain files (devjam-plasma-defaults: the Plasma panel layout).
 
 Package: devjam-wallpapers
 Architecture: all
