@@ -1215,6 +1215,7 @@ usr/bin/ventoyweb					    utils/ventoy-bin
 usr/bin/verify-rtirq					    admin/devjam-system-config-rtirq
 usr/bin/vid-convert-codec				    utils/devjam-tools
 usr/bin/vid-convert-container				    utils/devjam-tools
+usr/lib/devjam-user-defaults/merge-ini			    utils/devjam-user-defaults
 usr/lib/devjam-user-defaults/reset.d/plasma		    kde/devjam-plasma-defaults
 usr/lib/devjam-user-defaults/start-conky		    utils/devjam-user-defaults
 usr/lib/live/build.sh					    misc/live-build
@@ -1664,6 +1665,7 @@ usr/share/devjam/user-defaults/conky/.config/conky	    utils/devjam-user-default
 usr/share/devjam/user-defaults/plasma/.local/share/dolphin/view_properties/global/.directory kde/devjam-plasma-defaults
 usr/share/devjam/user-defaults/plasma/.local/share/konsole/Default.profile kde/devjam-plasma-defaults
 usr/share/devjam/user-defaults/plasma/.local/share/kxmlgui5/dolphin/dolphinui.rc kde/devjam-plasma-defaults
+usr/share/devjam/user-defaults/smplayer.merge		    utils/devjam-user-defaults
 usr/share/devjam/user-defaults/smplayer/.config/smplayer/smplayer.ini utils/devjam-user-defaults
 usr/share/doc/devjam-alsa-capabilities/README.md.gz	    sound/devjam-alsa-capabilities
 usr/share/doc/devjam-alsa-capabilities/changelog.Debian.gz  sound/devjam-alsa-capabilities

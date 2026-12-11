@@ -784,22 +784,22 @@ Description: Scripts to switch between PipeWire and ALSA-only mode
 
 Package: devjam-plasma-defaults
 Architecture: all
-Version: 1.5.0
+Version: 1.6.0
 Priority: optional
 Section: kde
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
 Installed-Size: 65
-Depends: devjam-user-defaults (>= 1.1.0), devjam-wallpapers
+Depends: devjam-user-defaults (>= 1.2.0), devjam-wallpapers
 Recommends: sddm-theme-breeze
 Breaks: devjam-tools (<< 3.0-1~)
 Replaces: devjam-tools (<< 3.0-1~)
 Enhances: plasma-desktop
-Filename: pool/main/devjam-plasma-defaults_1.5.0_all.deb
-Size: 9312
-MD5sum: 1a4f2eea8903a0a47b8179c7c0b66dc7
-SHA1: 9d70a85eedc94409362a7175b579c4e033400369
-SHA256: 9f1074a4d3c99b65be35135eee697c1be3846e842210f27715a387b11fd14e05
-SHA512: 900a3b1f91c39e552c940c70953a72e662ea4659cb7d583f1269f1e71c5cffd01eb5c93d63879947e7f18964fc30f5feb9b24be59cd8ebeb87b96f786b7efdb3
+Filename: pool/main/devjam-plasma-defaults_1.6.0_all.deb
+Size: 9528
+MD5sum: 93f7fbfb80d7189d8ab5f0542ab55ff4
+SHA1: 249bffc13f969c9852f485becce2a1e1f34cb948
+SHA256: e9889bc116bc6fb368e9b87bb29edffda8919b8ba82a34cc58341dccede133f3
+SHA512: 53282185ba53634d38502daab28d2e08f98838ce732e42e477b633486269981aad65977371e72d07f368fa1091f07758b609018353604b1daa6378a4fff9f16e
 Description: KDE Plasma defaults by devjam
  System-wide defaults in /etc/xdg for KDE Plasma and its applications.
  KConfig reads these before ~/.config, so every user starts with them and
@@ -831,8 +831,9 @@ Description: KDE Plasma defaults by devjam
   - Dolphin view properties of all folders (no previews, details view)
   - Dolphin main toolbar and shortcuts (dolphinui.rc)
  .
- Its reset step also resets the Plasma panel and desktop layout to the
- one of devjam Breeze, keeping a copy of the old one.
+ Its reset step can also reset the Plasma panel and desktop layout to the
+ one of devjam Breeze, keeping a copy of the old one; devjam-user-defaults
+ asks first.
  .
  Two commands: plasma-restart (also in the menu as "Restart Plasma")
  restarts plasmashell, and apply-plasma-theme sets the CLS wallpaper on
@@ -1068,19 +1069,20 @@ Description: Scripts for audio and video, files and system upkeep
 
 Package: devjam-user-defaults
 Architecture: all
-Version: 1.1.0
+Version: 1.2.0
 Priority: optional
 Section: utils
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
-Installed-Size: 35
+Installed-Size: 45
+Depends: python3
 Recommends: kdialog | zenity
 Suggests: devjam-conky-system-monitor, smplayer, smplayer-themes
-Filename: pool/main/devjam-user-defaults_1.1.0_all.deb
-Size: 6424
-MD5sum: 20be486e0c4bcb79ff57d86aa3580b3e
-SHA1: fdc295c5511b508cbe16bc4b2e4ba0f471ce7a87
-SHA256: b380970f336e56204c5f2d795f6e229e82cad1760206c82749c9011d0ea366ff
-SHA512: f468a2a9b79756bd0c940835802351df55d0327c908230c7271de27280023be08c708c3e2d9ece5fce5b807d4c9ce44f076d007e143e1f393d1a835272c8fa98
+Filename: pool/main/devjam-user-defaults_1.2.0_all.deb
+Size: 9264
+MD5sum: 90bdfb5fbfc1ac17e8b48c3fc745adb8
+SHA1: c7366bc671cc5973d24c104710d113aa0145c5e6
+SHA256: 709e4c50336c036d0c0a8acb39476dfe778845ca9907757bd0f8d6d985870d6a
+SHA512: eefd0c6906b990706aa849296f0ee117d791182362d7824a2d30d74744576fd63819517febd4b1268f34af8d653800626cfbc8f2d69b2700a5b6b6f9d74c45ea
 Description: Per-user default settings by devjam, with a reset command
  Default settings for applications that have no system-wide
  configuration, or keep it where a user cannot edit it. They are copied
@@ -1088,7 +1090,10 @@ Description: Per-user default settings by devjam, with a reset command
  .
   - with --reset (also in the menu as "Reset to devjam defaults"), files
     that differ from the defaults are replaced; the old files are moved
-    to ~/.local/state/devjam/user-defaults/backup/ first
+    to ~/.local/state/devjam/user-defaults/backup/<date-time>/ first.
+    Files that the application writes back with all its settings
+    (SMPlayer's smplayer.ini) are not replaced: only the keys of the
+    defaults are set in them, the other settings stay
   - with --missing, only files that do not exist yet are copied (for a
     login autostart entry, run once per user with devjam-run-once)
  .
@@ -1103,7 +1108,8 @@ Description: Per-user default settings by devjam, with a reset command
  Other packages add their own sets, such as devjam-plasma-defaults
  (Konsole and Dolphin). A set can have a reset step,
  /usr/lib/devjam-user-defaults/reset.d/<set>, for settings that are not
- plain files (devjam-plasma-defaults: the Plasma panel layout).
+ plain files (devjam-plasma-defaults: the Plasma panel layout). A reset
+ step only runs when the user says yes to it, or with --steps.
 
 Package: devjam-wallpapers
 Architecture: all
