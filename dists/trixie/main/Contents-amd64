@@ -1293,6 +1293,7 @@ usr/lib/live/build/source_iso				    misc/live-build
 usr/lib/live/build/source_live				    misc/live-build
 usr/lib/live/build/source_tar				    misc/live-build
 usr/lib/live/config/2010-devjam-no-wallet		    admin/devjam-live-config
+usr/lib/live/config/2090-devjam-no-apt-periodic		    admin/devjam-live-config
 usr/lib/modprobe.d/i915.conf				    graphics/devjam-gpu-intel-config
 usr/lib/python3/dist-packages/FreeSimpleGUI/__init__.py	    python/python3-freesimplegui
 usr/lib/python3/dist-packages/FreeSimpleGUI/_utils.py	    python/python3-freesimplegui

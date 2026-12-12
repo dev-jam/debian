@@ -50,6 +50,32 @@ Checksums-Sha512:
  02ab543ed78273c2221ccdff05742539d9a0783294ca80e2dee34d0036edc72c63916afca23c4e7061ecce9ac0f54b41bee9fcd336082594adb4b0935a412bfb 845 devjam-science-kde-servicemenus_1.2.0.dsc
  51dc8936b6c87235617c76e8342f773da4fe1b1dd2c734bcd114ead9f7fe50c9395fef3c5d5b128c5cca83b6acc4e4a521cf70528b6e9be9675d6d4d04af36ce 1880 devjam-science-kde-servicemenus_1.2.0.tar.xz
 
+Package: devjam-science-opensesame-kiosk
+Format: 3.0 (native)
+Binary: devjam-science-opensesame-kiosk
+Architecture: all
+Version: 1.1.0
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Standards-Version: 4.7.4
+Build-Depends: debhelper-compat (= 13)
+Vcs-Browser: https://github.com/dev-jam/debian-packages/tree/main/devjam-science-opensesame-kiosk
+Vcs-Git: https://github.com/dev-jam/debian-packages.git -b main [devjam-science-opensesame-kiosk]
+Directory: pool/science
+Package-List:
+ devjam-science-opensesame-kiosk deb science optional arch=all
+Files:
+ 2a36263aee3e8e44f223527a00d67654 849 devjam-science-opensesame-kiosk_1.1.0.dsc
+ b22b80e470fda3d78590bfc48db726b2 7948 devjam-science-opensesame-kiosk_1.1.0.tar.xz
+Checksums-Sha1:
+ 78f4d854865d4104819753e448629b51beecf72e 849 devjam-science-opensesame-kiosk_1.1.0.dsc
+ 9c1fc4480df0dcad8d9bd902c8a938387ef57b80 7948 devjam-science-opensesame-kiosk_1.1.0.tar.xz
+Checksums-Sha256:
+ 6dca3c8ad0f04bf1566685525191f374a783066f062b9f4a9221124f5b021922 849 devjam-science-opensesame-kiosk_1.1.0.dsc
+ 0505c210d0a98f50028bc2af7ee1287b3265dd1dd33c0ea3d94c40df65f56608 7948 devjam-science-opensesame-kiosk_1.1.0.tar.xz
+Checksums-Sha512:
+ 3d5c87852c99b403445c24c5d7193691dbf41fafdb83e5dd936710371ba333d7a47ad2844d8d8b8af6a1902e6d94dfe69b74216b11a2d969a6c51ea3c9353b5a 849 devjam-science-opensesame-kiosk_1.1.0.dsc
+ 6b4af3370426a38090fad7df24351ed9050662e07478c7cef808b541b6121126adc8aceb105040ef28ad67a8b8586b2f9d62f5ada1a02c834f50021a920f9a0b 7948 devjam-science-opensesame-kiosk_1.1.0.tar.xz
+
 Package: devjam-science-opensesame-psychopy-dev
 Format: 3.0 (native)
 Binary: devjam-science-opensesame-psychopy-dev

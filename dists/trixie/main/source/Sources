@@ -828,7 +828,7 @@ Package: devjam-live-config
 Format: 3.0 (native)
 Binary: devjam-live-config
 Architecture: all
-Version: 1.1.2
+Version: 1.2.0
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
 Standards-Version: 4.7.4
 Build-Depends: debhelper-compat (= 13)
@@ -838,17 +838,17 @@ Directory: pool/main
 Package-List:
  devjam-live-config deb admin optional arch=all
 Files:
- 70cc561ca5ab25cd879c958c05dfadd9 743 devjam-live-config_1.1.2.dsc
- 34d8748ef61eb7ebef55b33a3e676700 2796 devjam-live-config_1.1.2.tar.xz
+ a0141860cd0716691cd5898e9e568a2b 743 devjam-live-config_1.2.0.dsc
+ fd16e5e7aaf2b3b639ee2dc48219fbb0 3268 devjam-live-config_1.2.0.tar.xz
 Checksums-Sha1:
- 61af43d2c0270f079aa7962fe686fda5da0aceba 743 devjam-live-config_1.1.2.dsc
- d65902bb50e071bfa40dc01848b8c4bb3c6b7ab9 2796 devjam-live-config_1.1.2.tar.xz
+ 43cef250a5974a1f5f4636b38d1954286c814545 743 devjam-live-config_1.2.0.dsc
+ 903595e9bade1836ebdec52034fdc5d763e1bb5a 3268 devjam-live-config_1.2.0.tar.xz
 Checksums-Sha256:
- bbace380e33ed4442198996c79bab0be24fdf2b7d31e0cf9a25076c8680455fd 743 devjam-live-config_1.1.2.dsc
- 03f0f9d3162072ac529a5386e266cf971fd7c80ea6d57a5ec1f20be76cec2e3e 2796 devjam-live-config_1.1.2.tar.xz
+ 5ca1b127bd1815cbc61ebf837c818e880ae22951fcb7a1280a7ef07b9c3d6e33 743 devjam-live-config_1.2.0.dsc
+ 4cbeb167efa06cfb942c85083ac47ba127f11ba169221d58e05ad3bbb830ea3e 3268 devjam-live-config_1.2.0.tar.xz
 Checksums-Sha512:
- e3c48c77db27b842995c4eebe254988cf90eced0e64899d4d5751fc04e1489cff663a6f30166edadf973b0ffe0e169585cc81ee96ec81e6014d56942d8b411fc 743 devjam-live-config_1.1.2.dsc
- 119efff2512036ddbb84414c34e9211a6d6779f21102f218435f89fc6108d5dcc88c163a33794c8bff2788eab4cb7ba32822c92becacfbbcdcbd4cd74afe96aa 2796 devjam-live-config_1.1.2.tar.xz
+ 72665206e05f34fbc6fd3e86a13eb3a550e0d20adac2d80ddbb4cdaf61c151424594638fe5875053c0c3c7ace54b33a3c5369b51d851bcc83c7a1a1e2f411098 743 devjam-live-config_1.2.0.dsc
+ 710602505e7a7f5d8a8b19971a208111dea260266744d38974b8603664e31d8580cb195b99b912cd8f1a93f88a0b5058bb21180d81c00c800e5be4c234cee222 3268 devjam-live-config_1.2.0.tar.xz
 
 Package: devjam-mpv-config
 Format: 3.0 (native)

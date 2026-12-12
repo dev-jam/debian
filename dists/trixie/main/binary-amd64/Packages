@@ -710,18 +710,18 @@ Description: Boot hooks for dev-jam Debian Live images
 
 Package: devjam-live-config
 Architecture: all
-Version: 1.1.2
+Version: 1.2.0
 Priority: optional
 Section: admin
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
-Installed-Size: 19
+Installed-Size: 21
 Depends: live-config
-Filename: pool/main/devjam-live-config_1.1.2_all.deb
-Size: 3620
-MD5sum: 61551db066b43f02d0e65f0026453e8d
-SHA1: 1e5d756deed8e18a65482f4d99f95af72ec1ceda
-SHA256: e2b2ff805ca820263fc934e4f8f3b38b4f0b6d0a30dbd6963940623a4e634c46
-SHA512: 1492d7506eba0418aad7c26e2c8fc6cf454d73827e2627b8aea8f5b4b9f5a89be47d095ae65aef3397e1731509ffcfa23e50e1218b273720d730700aa8b66aaf
+Filename: pool/main/devjam-live-config_1.2.0_all.deb
+Size: 4224
+MD5sum: 08ee0312163ba32cfd9f651f95d5e5b7
+SHA1: e189a1e84815a6fd678d34f62e16696376533ecd
+SHA256: b9dafd741c2e3285fbce2a35b7aa0619ee21e45b97f1ac1b4f738cf948d0bff4
+SHA512: 80264f9316d57de9e225b85a44de5832dce1e385635e4f388d375513e34ed191669999ae4d64847a87e4e73d4c0c0bec9565ab6d42efd80c66d41429db8056e8
 Description: Debian Live session settings by devjam
  Settings that only apply to a Debian Live session, through live-config:
  .
@@ -731,6 +731,10 @@ Description: Debian Live session settings by devjam
     D-Bus activation nor by the GNOME/MATE autostart files. Everything is
     written to the live root, so an installed system keeps KWallet with
     its first-use wizard.
+  - live-config component devjam-no-apt-periodic: no periodic apt runs
+    (apt-daily, apt-daily-upgrade) in the live session, so no package
+    list download into RAM at a random moment, also not during an
+    experiment. An installed system keeps its APT::Periodic settings.
   - the groups of the live user (LIVE_USER_DEFAULT_GROUPS), including
     psychopy, psychtoolbox, dialout and lp for lab hardware.
 

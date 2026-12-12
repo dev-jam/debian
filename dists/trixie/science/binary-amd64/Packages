@@ -52,6 +52,43 @@ Description: KDE Service Menu items for science by devjam
  OpenSesame experiment (.osexp), and convert EyeLink EDF files to ASC
  (edf2asc from SR Research's eyelink-edf2asc).
 
+Package: devjam-science-opensesame-kiosk
+Architecture: all
+Version: 1.1.0
+Priority: optional
+Section: science
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Installed-Size: 46
+Depends: xinit, x11-xserver-utils, x11-utils
+Recommends: xfonts-base
+Suggests: python3-opensesame-plugin-experiment-manager, devjam-science-opensesame-psychopy, devjam-system-config-lowlatency
+Filename: pool/science/devjam-science-opensesame-kiosk_1.1.0_all.deb
+Size: 9164
+MD5sum: b8acf251eff29168c7619d010531197a
+SHA1: 59c4e9043d41e815ae29f867a89683c7a5386777
+SHA256: 9c6f5502aa1de7580bbdf8c971df2776a4b21f368f990601e6b89be3aa6eb25f
+SHA512: 9a4846b52bf82c975cb141e0fcdbe3a8b57c178a467f19fd6e54fa51de2ace6d32867d701812d84541a4d973d1aec1348f4fa00177852a1cad5c51ecc956efeb
+Description: OpenSesame kiosk: one experiment fullscreen, no desktop
+ An X session that runs one OpenSesame experiment fullscreen, participant
+ after participant, without a desktop or window manager. Meant for a
+ Debian Live image without a display manager, where live-config logs the
+ live user in on tty1 and runs startx; the session is registered as an
+ x-session-manager alternative (priority 20, so an installed desktop
+ session keeps precedence unless the alternative is set by hand).
+ .
+  - Experiment: the kernel parameter devjam.experiment=, EXPERIMENT in
+    /etc/devjam/opensesame-kiosk.conf, or the only .osexp file in
+    /usr/share/devjam/experiments or ~/Desktop.
+  - Runtime: python3-opensesame-plugin-experiment-manager (native) or
+    opensesamerun-psychopy (devjam-science-opensesame-psychopy, venv);
+    one of them must be installed.
+  - Logs: on the partition labelled EXPDATA, which a udev rule mounts on
+    /media/expdata when it appears (writable for the group users);
+    without it they stay in the home directory and the session warns
+    that they are lost at power off in a live session.
+  - Real-time priority (SCHED_RR) and the isolated CPUs of experiment
+    mode, as opensesame-rt.service.
+
 Package: devjam-science-opensesame-psychopy-dev
 Architecture: all
 Version: 1.0.3

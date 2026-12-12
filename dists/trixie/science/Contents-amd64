@@ -1,5 +1,6 @@
 etc/apt/trusted.gpg.d/neurodebian-archive-keyring.asc	    science/neurodebian-archive-keyring
 etc/default/grub.d/experiment_mode_defaults.cfg		    science/devjam-science-experiment-mode
+etc/devjam/opensesame-kiosk.conf			    science/devjam-science-opensesame-kiosk
 etc/grub.d/11_experiment_mode				    science/devjam-science-experiment-mode
 etc/popularity-contest.d/neurodebian.conf		    science/neurodebian-popularity-contest
 etc/ptb3/matlab.sh					    non-free/science/matlab-psychtoolbox-3
@@ -11,6 +12,7 @@ usr/bin/acq_layout					    python/python3-bioread
 usr/bin/acq_markers					    python/python3-bioread
 usr/bin/auto-pin-audio-irq				    science/devjam-science-experiment-mode
 usr/bin/check-isolation					    science/devjam-science-experiment-mode
+usr/bin/devjam-opensesame-kiosk-session			    science/devjam-science-opensesame-kiosk
 usr/bin/install-psychopy-opensesame			    science/devjam-science-tools
 usr/bin/make-osexp					    science/devjam-science-tools
 usr/bin/manage-opensesame-affinity			    science/devjam-science-opensesame-psychopy
@@ -183,16 +185,19 @@ usr/lib/python3/dist-packages/tittapy.libs/libtobii_research-37413a8c.so.2 pytho
 usr/lib/python3/dist-packages/tittapy.libs/libtobii_research-a85796b1.so.1 python/python3-tittapy
 usr/lib/python3/dist-packages/tittapy.libs/libzstd-82d8f7e0.so.1.5.5 python/python3-tittapy
 usr/lib/systemd/system/auto-pin-audio.service		    science/devjam-science-experiment-mode
+usr/lib/systemd/system/devjam-expdata-mount@.service	    science/devjam-science-opensesame-kiosk
 usr/lib/systemd/system/experiment-mode-cpus.service	    science/devjam-science-experiment-mode
 usr/lib/systemd/system/irqbalance.service.d/disable-experiment.conf science/devjam-science-experiment-mode
 usr/lib/systemd/user/opensesame-psychopy-dev-rt.service	    science/devjam-science-opensesame-psychopy-dev
 usr/lib/systemd/user/opensesame-psychopy-rt.service	    science/devjam-science-opensesame-psychopy
 usr/lib/udev/rules.d/00-teensy.rules			    science/devjam-science-tools
+usr/lib/udev/rules.d/90-devjam-expdata.rules		    science/devjam-science-opensesame-kiosk
 usr/lib/udev/rules.d/99-auto-pin-audio.rules		    science/devjam-science-experiment-mode
 usr/lib/x86_64-linux-gnu/libjpeg.a			    libdevel/libjpeg8-dev
 usr/lib/x86_64-linux-gnu/libjpeg.so			    libdevel/libjpeg8-dev
 usr/lib/x86_64-linux-gnu/libjpeg.so.8			    libs/libjpeg8
 usr/lib/x86_64-linux-gnu/libjpeg.so.8.4.0		    libs/libjpeg8
+usr/libexec/devjam/expdata-mount			    science/devjam-science-opensesame-kiosk
 usr/sbin/ptb-update					    science/devjam-science-tools
 usr/sbin/switch-rtirq					    science/devjam-science-experiment-mode
 usr/share/Thunar-custom-actions/uca.d/0600_-_Run_Matlab_in_the_background.xml xfce/devjam-science-thunar-actions
@@ -221,6 +226,9 @@ usr/share/doc/devjam-science-experiment-mode/changelog.gz   science/devjam-scien
 usr/share/doc/devjam-science-experiment-mode/copyright	    science/devjam-science-experiment-mode
 usr/share/doc/devjam-science-kde-servicemenus/changelog.gz  kde/devjam-science-kde-servicemenus
 usr/share/doc/devjam-science-kde-servicemenus/copyright	    kde/devjam-science-kde-servicemenus
+usr/share/doc/devjam-science-opensesame-kiosk/README.md	    science/devjam-science-opensesame-kiosk
+usr/share/doc/devjam-science-opensesame-kiosk/changelog.gz  science/devjam-science-opensesame-kiosk
+usr/share/doc/devjam-science-opensesame-kiosk/copyright	    science/devjam-science-opensesame-kiosk
 usr/share/doc/devjam-science-opensesame-psychopy-dev/changelog.gz science/devjam-science-opensesame-psychopy-dev
 usr/share/doc/devjam-science-opensesame-psychopy-dev/copyright science/devjam-science-opensesame-psychopy-dev
 usr/share/doc/devjam-science-opensesame-psychopy/changelog.gz science/devjam-science-opensesame-psychopy
@@ -405,6 +413,7 @@ usr/share/kio/servicemenus/make-osexp.desktop		    kde/devjam-science-kde-servic
 usr/share/kio/servicemenus/matlab-background.desktop	    science/devjam-science-tools-matlab
 usr/share/kio/servicemenus/matlab-experiment-terminal.desktop science/devjam-science-tools-matlab
 usr/share/lintian/overrides/devjam-science-experiment-mode  science/devjam-science-experiment-mode
+usr/share/lintian/overrides/devjam-science-opensesame-kiosk science/devjam-science-opensesame-kiosk
 usr/share/lintian/overrides/devjam-science-opensesame-psychopy science/devjam-science-opensesame-psychopy
 usr/share/lintian/overrides/devjam-science-opensesame-psychopy-dev science/devjam-science-opensesame-psychopy-dev
 usr/share/lintian/overrides/devjam-science-titta-demo	    science/devjam-science-titta-demo
@@ -487,3 +496,4 @@ usr/share/wallpapers/cls/cls_experiment_1920.jpg	    graphics/devjam-science-wal
 usr/share/wallpapers/cls/cls_experiment_3840.jpg	    graphics/devjam-science-wallpapers
 usr/share/wallpapers/cls/cls_normal_1920.jpg		    graphics/devjam-science-wallpapers
 usr/share/wallpapers/cls/cls_normal_3840.jpg		    graphics/devjam-science-wallpapers
+usr/share/xsessions/devjam-opensesame-kiosk.desktop	    science/devjam-science-opensesame-kiosk
