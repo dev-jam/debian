@@ -374,19 +374,19 @@ Description: OpenSesame plugin for playing and recording audio with low latency
 
 Package: python3-opensesame-plugin-experiment-manager
 Architecture: all
-Version: 4.0.6-1
+Version: 4.1.0-1
 Priority: optional
 Section: python
 Source: opensesame-plugin-experiment-manager
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
-Installed-Size: 54
+Installed-Size: 57
 Depends: python3:any
-Filename: pool/experimentation/python3-opensesame-plugin-experiment-manager_4.0.6-1_all.deb
-Size: 13116
-MD5sum: 8f3aee467643083dc029cfb03cdee1df
-SHA1: 7047c0d9aa91c876439695ce2c3d4600baf03268
-SHA256: d0954c029ed1c362d96b888ba87c94ee6efd9b689110734f74a5395c45db32e6
-SHA512: b28ac44499a460ee1940514371f93172c77f5a138779d5bb1d27d857c352b7a93805c8502ae2be4d0dd24412ab4d6aec47e70fbe1b5a14654dbb8e6ce6b7b08f
+Filename: pool/experimentation/python3-opensesame-plugin-experiment-manager_4.1.0-1_all.deb
+Size: 13792
+MD5sum: 9d32a240464f2ab64cc3adc8fee2bc5c
+SHA1: fd6b2c89caead461e149f2ad302f01737dbe162a
+SHA256: 0bd4486f4012c923be0dd22ab1a544354adfde4615b442e63421a3badb2224d1
+SHA512: ea53ac4c8ce610c8291202ad3d048179a5d249262579e62e4e011e9351ffa496caa09af71a53644932bacfcd1c63bf9b068e3ba972e6efcb7d68cac6ea71c005
 Homepage: https://github.com/dev-jam/opensesame-plugin-experiment_manager
 Description: OpenSesame plugin for running other experiments in an experiment
  This plugin for the OpenSesame experiment builder runs another

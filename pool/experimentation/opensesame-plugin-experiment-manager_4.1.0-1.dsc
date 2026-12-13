@@ -2,7 +2,7 @@ Format: 3.0 (quilt)
 Source: opensesame-plugin-experiment-manager
 Binary: python3-opensesame-plugin-experiment-manager
 Architecture: all
-Version: 4.0.6-1
+Version: 4.1.0-1
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
 Homepage: https://github.com/dev-jam/opensesame-plugin-experiment_manager
 Standards-Version: 4.7.2
@@ -12,11 +12,11 @@ Build-Depends: debhelper-compat (= 13), dh-sequence-python3, pybuild-plugin-pypr
 Package-List:
  python3-opensesame-plugin-experiment-manager deb python optional arch=all
 Checksums-Sha1:
- 769edcb99d285f409bac627adce41da1a18420d6 22100 opensesame-plugin-experiment-manager_4.0.6.orig.tar.xz
- 70ed9ca1062082cd2b1b452d43284ab2ff387420 2460 opensesame-plugin-experiment-manager_4.0.6-1.debian.tar.xz
+ a33eb003b1ea94dc6c8a363f7d4701f648fb3968 22688 opensesame-plugin-experiment-manager_4.1.0.orig.tar.xz
+ a35f3bd0b3d97265f24c857b419c40b99d9bf863 2472 opensesame-plugin-experiment-manager_4.1.0-1.debian.tar.xz
 Checksums-Sha256:
- bd964774a94a930f988f072510131712417a309640cc511f32e147decc99b3a0 22100 opensesame-plugin-experiment-manager_4.0.6.orig.tar.xz
- 2e8402391c90213636fe22536ceba057e10f09cfbfa2cffbc8f061e05baf3b47 2460 opensesame-plugin-experiment-manager_4.0.6-1.debian.tar.xz
+ 3318461d6c484e884e32a77fcbbe303a2a0eee5f5261e0cf9da52c734afd5a81 22688 opensesame-plugin-experiment-manager_4.1.0.orig.tar.xz
+ 0053397d0fe82e27174f19b454c1ef4dc88a3ba79312d73fd4457e6acf6fd33f 2472 opensesame-plugin-experiment-manager_4.1.0-1.debian.tar.xz
 Files:
- 3cbcd6be2204bf6518e5d8ab11d788c5 22100 opensesame-plugin-experiment-manager_4.0.6.orig.tar.xz
- 683c7e609bdc3045e78c1645436404c8 2460 opensesame-plugin-experiment-manager_4.0.6-1.debian.tar.xz
+ 1a7dd134c0984dfee78c2de9ad982ef1 22688 opensesame-plugin-experiment-manager_4.1.0.orig.tar.xz
+ 0e8e32089770e749d1b40a117a94aa79 2472 opensesame-plugin-experiment-manager_4.1.0-1.debian.tar.xz
