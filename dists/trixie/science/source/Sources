@@ -54,7 +54,7 @@ Package: devjam-science-opensesame-kiosk
 Format: 3.0 (native)
 Binary: devjam-science-opensesame-kiosk
 Architecture: all
-Version: 1.1.0
+Version: 1.2.0
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
 Standards-Version: 4.7.4
 Build-Depends: debhelper-compat (= 13)
@@ -64,17 +64,17 @@ Directory: pool/science
 Package-List:
  devjam-science-opensesame-kiosk deb science optional arch=all
 Files:
- 2a36263aee3e8e44f223527a00d67654 849 devjam-science-opensesame-kiosk_1.1.0.dsc
- b22b80e470fda3d78590bfc48db726b2 7948 devjam-science-opensesame-kiosk_1.1.0.tar.xz
+ 5e8d5dde47936221c3b6912609c7b43f 852 devjam-science-opensesame-kiosk_1.2.0.dsc
+ b1605eeecdab04843ed87b93daf56960 13572 devjam-science-opensesame-kiosk_1.2.0.tar.xz
 Checksums-Sha1:
- 78f4d854865d4104819753e448629b51beecf72e 849 devjam-science-opensesame-kiosk_1.1.0.dsc
- 9c1fc4480df0dcad8d9bd902c8a938387ef57b80 7948 devjam-science-opensesame-kiosk_1.1.0.tar.xz
+ e6b0e0025a8991ed52dc6f98834c2ec2442e9227 852 devjam-science-opensesame-kiosk_1.2.0.dsc
+ 5d7f410ae036856fdb3ada5264d3004a0b489b79 13572 devjam-science-opensesame-kiosk_1.2.0.tar.xz
 Checksums-Sha256:
- 6dca3c8ad0f04bf1566685525191f374a783066f062b9f4a9221124f5b021922 849 devjam-science-opensesame-kiosk_1.1.0.dsc
- 0505c210d0a98f50028bc2af7ee1287b3265dd1dd33c0ea3d94c40df65f56608 7948 devjam-science-opensesame-kiosk_1.1.0.tar.xz
+ 277208d6dc2c503bc38febbc754e11d085e6f452554937a5bc46fe4931e8eb97 852 devjam-science-opensesame-kiosk_1.2.0.dsc
+ 4ddf5099a9b506bbefbffc2f9a6ce9baf3c2818a4420904367b766a6d776b364 13572 devjam-science-opensesame-kiosk_1.2.0.tar.xz
 Checksums-Sha512:
- 3d5c87852c99b403445c24c5d7193691dbf41fafdb83e5dd936710371ba333d7a47ad2844d8d8b8af6a1902e6d94dfe69b74216b11a2d969a6c51ea3c9353b5a 849 devjam-science-opensesame-kiosk_1.1.0.dsc
- 6b4af3370426a38090fad7df24351ed9050662e07478c7cef808b541b6121126adc8aceb105040ef28ad67a8b8586b2f9d62f5ada1a02c834f50021a920f9a0b 7948 devjam-science-opensesame-kiosk_1.1.0.tar.xz
+ e4e9fbb81b9718cf46b45107e91754729b013edb48d817f191e8a2fa983ca3e048e955ee27770df16056711e3cd3b38d8d28975a0ca30f223f03f46fc7f9a186 852 devjam-science-opensesame-kiosk_1.2.0.dsc
+ e28bf5a0ab6c8741d0e226823793d59681a793580c5f40cc33f96b8059004d7629303361148cdab0d2508d6d0629ba42eafd33c5b88226c450cb150a65b17c91 13572 devjam-science-opensesame-kiosk_1.2.0.tar.xz
 
 Package: devjam-science-opensesame-psychopy-dev
 Format: 3.0 (native)

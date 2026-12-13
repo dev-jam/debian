@@ -54,20 +54,20 @@ Description: KDE Service Menu items for science by devjam
 
 Package: devjam-science-opensesame-kiosk
 Architecture: all
-Version: 1.1.0
+Version: 1.2.0
 Priority: optional
 Section: science
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
-Installed-Size: 46
+Installed-Size: 66
 Depends: xinit, x11-xserver-utils, x11-utils
-Recommends: xfonts-base
-Suggests: python3-opensesame-plugin-experiment-manager, devjam-science-opensesame-psychopy, devjam-system-config-lowlatency
-Filename: pool/science/devjam-science-opensesame-kiosk_1.1.0_all.deb
-Size: 9164
-MD5sum: b8acf251eff29168c7619d010531197a
-SHA1: 59c4e9043d41e815ae29f867a89683c7a5386777
-SHA256: 9c6f5502aa1de7580bbdf8c971df2776a4b21f368f990601e6b89be3aa6eb25f
-SHA512: 9a4846b52bf82c975cb141e0fcdbe3a8b57c178a467f19fd6e54fa51de2ace6d32867d701812d84541a4d973d1aec1348f4fa00177852a1cad5c51ecc956efeb
+Recommends: xfonts-base, dbus-daemon
+Suggests: pcmanfm-qt, python3-opensesame-plugin-experiment-manager, devjam-science-opensesame-psychopy, devjam-system-config-lowlatency
+Filename: pool/science/devjam-science-opensesame-kiosk_1.2.0_all.deb
+Size: 15168
+MD5sum: dfb96895f88a625abf72bf05dcf601e5
+SHA1: 9e11412b42ddf1fda398f4b64a144934fd6e3953
+SHA256: bb97b07aca388258418281add64cb0008cae8b4afa5db014cd2c6c1535113ebc
+SHA512: eb67dcbea39a3483ec04023277bfcd9caf9ad14cdf954a85c3a74c89cf9f6829b67e87f6ea1e4d01e1d5aa39d353e765522a96cdb6494a1f2f125d1237e7c8ae
 Description: OpenSesame kiosk: one experiment fullscreen, no desktop
  An X session that runs one OpenSesame experiment fullscreen, participant
  after participant, without a desktop or window manager. Meant for a
@@ -82,10 +82,15 @@ Description: OpenSesame kiosk: one experiment fullscreen, no desktop
   - Runtime: python3-opensesame-plugin-experiment-manager (native) or
     opensesamerun-psychopy (devjam-science-opensesame-psychopy, venv);
     one of them must be installed.
+  - Operator screen (PyQt6, from either runtime) before and after each
+    participant: subject number, where the logs go, Start, Files
+    (pcmanfm-qt, to copy logs to a USB stick) and Power off.
   - Logs: on the partition labelled EXPDATA, which a udev rule mounts on
     /media/expdata when it appears (writable for the group users);
-    without it they stay in the home directory and the session warns
-    that they are lost at power off in a live session.
+    without it they stay in the home directory and the operator screen
+    warns that they are lost at power off in a live session.
+  - USB sticks: mounted on /media/usb/<label> when plugged in, writable
+    for the group users, without udisks or polkit.
   - Real-time priority (SCHED_RR) and the isolated CPUs of experiment
     mode, as opensesame-rt.service.
 
