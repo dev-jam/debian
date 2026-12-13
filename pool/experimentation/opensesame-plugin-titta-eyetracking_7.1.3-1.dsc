@@ -2,7 +2,7 @@ Format: 3.0 (quilt)
 Source: opensesame-plugin-titta-eyetracking
 Binary: python3-opensesame-plugin-titta-eyetracking
 Architecture: all
-Version: 7.1.2-1
+Version: 7.1.3-1
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
 Homepage: https://github.com/dev-jam/opensesame-plugin-titta_eyetracking
 Standards-Version: 4.7.2
@@ -12,11 +12,11 @@ Build-Depends: debhelper-compat (= 13), dh-sequence-python3, pybuild-plugin-pypr
 Package-List:
  python3-opensesame-plugin-titta-eyetracking deb python optional arch=all
 Checksums-Sha1:
- d396a8dffb3ae1c90e185231fcab214e2d05cabd 4378572 opensesame-plugin-titta-eyetracking_7.1.2.orig.tar.xz
- 379fdbdc1fd3ec9b0a9c7c470d1e42682970a179 2604 opensesame-plugin-titta-eyetracking_7.1.2-1.debian.tar.xz
+ 95df12644c26fe0b183b99e984ebc1f73054dc8d 4376624 opensesame-plugin-titta-eyetracking_7.1.3.orig.tar.xz
+ 4e0ec8b4f96e0542ab4ffabe99f1fe3abf92f832 2608 opensesame-plugin-titta-eyetracking_7.1.3-1.debian.tar.xz
 Checksums-Sha256:
- 1d51a568098c5acfa0f9cd528be7a125e0b24020752a090c90bd80f850f997ba 4378572 opensesame-plugin-titta-eyetracking_7.1.2.orig.tar.xz
- 3e19d74f32b05aa48b89e5dfe75caac396279f395a30a1ade4e4f524c821dd8b 2604 opensesame-plugin-titta-eyetracking_7.1.2-1.debian.tar.xz
+ 13269f93118179ca60032424580236fc4a07519cc49eda52ef7eb23aa6b2e0ab 4376624 opensesame-plugin-titta-eyetracking_7.1.3.orig.tar.xz
+ 2a1a7c98b0bf22500ec71d390b8ce3d7c163dbdd07134dc2828bee8ae4abf497 2608 opensesame-plugin-titta-eyetracking_7.1.3-1.debian.tar.xz
 Files:
- 30ba2941d91c3043836c42f1b21524a2 4378572 opensesame-plugin-titta-eyetracking_7.1.2.orig.tar.xz
- 5131af5abded5c94d6a7e460e9295355 2604 opensesame-plugin-titta-eyetracking_7.1.2-1.debian.tar.xz
+ 6977019ef45dd38beeed806c022d8785 4376624 opensesame-plugin-titta-eyetracking_7.1.3.orig.tar.xz
+ 65318f0f353ad88feefedfd690ea551e 2608 opensesame-plugin-titta-eyetracking_7.1.3-1.debian.tar.xz
