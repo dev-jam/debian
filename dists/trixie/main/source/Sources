@@ -745,7 +745,7 @@ Package: devjam-grub-tools
 Format: 3.0 (native)
 Binary: devjam-grub-tools
 Architecture: all
-Version: 1.34.0
+Version: 1.35.0
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
 Standards-Version: 4.7.4
 Build-Depends: debhelper-compat (= 13)
@@ -755,17 +755,17 @@ Directory: pool/main
 Package-List:
  devjam-grub-tools deb admin optional arch=all
 Files:
- 14c4da32922bbdc61ccc1be5cc8e5f72 754 devjam-grub-tools_1.34.0.dsc
- 51a84a37a867f706fb17b246a9478b91 11788 devjam-grub-tools_1.34.0.tar.xz
+ b589eccc90dedb28f2e0c40c9f142753 754 devjam-grub-tools_1.35.0.dsc
+ 205c7cdd884fa32a11af85fc2656ab29 11972 devjam-grub-tools_1.35.0.tar.xz
 Checksums-Sha1:
- 703a4a497fa552bb6e6d1ef4ffd59e3f71f0fb10 754 devjam-grub-tools_1.34.0.dsc
- 015390769ddc78902d34fbcb7c311d73ed4f9fec 11788 devjam-grub-tools_1.34.0.tar.xz
+ d63a8a9dde9225efe9ca6d8bc68507cea79b8ec2 754 devjam-grub-tools_1.35.0.dsc
+ 87ccbfe245f2c9d0fa9ca6ac43a989c1115a26f9 11972 devjam-grub-tools_1.35.0.tar.xz
 Checksums-Sha256:
- 0bef4be93cbdc7c3d2d95e3942ce16026db6bc931381b4dca37d86eda5af9876 754 devjam-grub-tools_1.34.0.dsc
- c26cd059575e5ed988fbed48b90202953d7e80760cecb9d37441f014d20b1d41 11788 devjam-grub-tools_1.34.0.tar.xz
+ 2d8a8bdbc41110dfcd2758b04057016ca95549000dcf7950716631800b1cc9e4 754 devjam-grub-tools_1.35.0.dsc
+ 0dba66fc4fe923e4b3f480fb1d1b974ef09c2129e66c88354044d4b76456508b 11972 devjam-grub-tools_1.35.0.tar.xz
 Checksums-Sha512:
- 96ff3b9e27997e4638b008eaaffd1537acb5c489d6bfebf779c4ebe7dc5a5ab7aa4cf65075268ba22546c0b6d54dcd96e3612e054d1938d5356c7470b6e0603e 754 devjam-grub-tools_1.34.0.dsc
- 6f9bfdcbaa19992ad5cff3928ce442c945cd7052fbee0cad2010ddcb717d6a60e425761226501138f13d0a2d2b17368eb794e761439dfdfb872f5e2ab074b521 11788 devjam-grub-tools_1.34.0.tar.xz
+ b1cb01a6762902ad50520ad21f7dc522d073e23e7530532f197158a66feceab8858365b4a326f569c0d01db3742af101d6433f92d049471b9c42c95698255e06 754 devjam-grub-tools_1.35.0.dsc
+ 0b669bc2b9401acdbe5e66db6330651007d55b7b426beafac6b10e46e6bb07e08100f57d8e1cc8cdffec1231d8e7b75be9937c239c096b16a611e5342b1c95f9 11972 devjam-grub-tools_1.35.0.tar.xz
 
 Package: devjam-kde-servicemenus
 Format: 3.0 (quilt)
