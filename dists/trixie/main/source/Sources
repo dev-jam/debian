@@ -688,7 +688,7 @@ Package: devjam-grub-boot-isos
 Format: 3.0 (quilt)
 Binary: devjam-grub-boot-isos
 Architecture: all
-Version: 1.0-1
+Version: 1.0.1-1
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
 Standards-Version: 4.7.4
 Build-Depends: debhelper-compat (= 13), grub-common <!nocheck>
@@ -699,21 +699,21 @@ Directory: pool/main
 Package-List:
  devjam-grub-boot-isos deb admin optional arch=all
 Files:
- 249148509d23ce7dfdd9764666f34ac1 1137 devjam-grub-boot-isos_1.0-1.dsc
- 84c30494f9cb321417d5f10a61ee8e22 15476 devjam-grub-boot-isos_1.0.orig.tar.gz
- 17f4225e6db002466bf2b14ff35347fe 1752 devjam-grub-boot-isos_1.0-1.debian.tar.xz
+ 361c8255999f87498a95538540302dad 1151 devjam-grub-boot-isos_1.0.1-1.dsc
+ c14f0d870a28c9759a947e9781b21e22 15481 devjam-grub-boot-isos_1.0.1.orig.tar.gz
+ 36a7878249a65f0feee41b55d0355e9b 1884 devjam-grub-boot-isos_1.0.1-1.debian.tar.xz
 Checksums-Sha1:
- d30fc9e3afcd8dd8001563347fdea74d46700e06 1137 devjam-grub-boot-isos_1.0-1.dsc
- 616ce53501fcbf68f0c9935a5d929c2fdb223e8a 15476 devjam-grub-boot-isos_1.0.orig.tar.gz
- cb4e520d15314fae8aea3ea8dad9b06a2a3802f9 1752 devjam-grub-boot-isos_1.0-1.debian.tar.xz
+ b90bd34346e8d424c451330f1ff6bac1917271dd 1151 devjam-grub-boot-isos_1.0.1-1.dsc
+ 0f8fa1f8e348bf8c447d7a61b306739de3679630 15481 devjam-grub-boot-isos_1.0.1.orig.tar.gz
+ 6017ff8cbf3b0319f25839ad9f459405fed94dc9 1884 devjam-grub-boot-isos_1.0.1-1.debian.tar.xz
 Checksums-Sha256:
- 91d3e8162bc5abf61e596831b0fe32abb5ba849e1b35a8a976bb81d303c33cd9 1137 devjam-grub-boot-isos_1.0-1.dsc
- 29435c51d7c579cfa7c38b7602b3c7d2abc84129ba50982217a854f8407bbc1a 15476 devjam-grub-boot-isos_1.0.orig.tar.gz
- 8d226757a5c4203fbb5ee7e188de9ccf203720fdfa78ade41ad9304b8478e1a5 1752 devjam-grub-boot-isos_1.0-1.debian.tar.xz
+ 22126f9afc154758200face9564ce420e1e2923f5fe5b5d1f39bb4ad04f5ac3a 1151 devjam-grub-boot-isos_1.0.1-1.dsc
+ 58e17030a31cf18d815dc003fa64c8fa037391c5972d1e6badb01f35900eef42 15481 devjam-grub-boot-isos_1.0.1.orig.tar.gz
+ aae4e07c79833370928f0963998444eb8b0275a4d2ba7e0df3b96e0087953597 1884 devjam-grub-boot-isos_1.0.1-1.debian.tar.xz
 Checksums-Sha512:
- 486a5ecf39b02b974711e35b625c6c8300981551387c6c993f9aa6401f21fcf940af19ae588ce9ebcb120643c96a594ba6f2c9afd38c6a2530a44b615d19848e 1137 devjam-grub-boot-isos_1.0-1.dsc
- 471029575271b067aac9ee65eb82caa2da4099843c5c1f30eef7d0f3d42f9c69b07fe0cbe14929c799995f4c2476bb45019fd716329f69f722a3eddc810e4b61 15476 devjam-grub-boot-isos_1.0.orig.tar.gz
- 0472b817e871fd7bc9cdcfc01b9d3d31a9a3fb216365d8814f9f1fe60f569dda203dee83cbeafca22ab8c21944c1fc7b39cd90532079f4bae36eafbccf943adf 1752 devjam-grub-boot-isos_1.0-1.debian.tar.xz
+ c75e09961239caaf8cf8f072fda912b76af24ae28d57b095fc400f6ecedbef0b99beba9dfa274ee2a2cb904a25807ea4739d2d7783ddfb44338ff6fcdae8ef03 1151 devjam-grub-boot-isos_1.0.1-1.dsc
+ 3c60603594955d3f07d09553eb47ae47f81f38e82d2395b24b2a1312e339f4f00ab3bedd98e0ed5a1d2adb5d6720a58dfe425f4bef2e4e65d28e08aa0e2c0c4b 15481 devjam-grub-boot-isos_1.0.1.orig.tar.gz
+ 8b0eca653bb7b45d2983916d33542447d7fbc14eab384c11dc15a75c9d327622523679075c7070955922c27c53f577bd9a0ed0d892d13b5e1d525e6f5ec6923f 1884 devjam-grub-boot-isos_1.0.1-1.debian.tar.xz
 
 Package: devjam-grub-theme
 Format: 3.0 (native)
