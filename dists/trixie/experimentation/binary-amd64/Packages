@@ -531,19 +531,19 @@ Description: OpenSesame plugin for saving screenshots during an experiment
 
 Package: python3-opensesame-plugin-titta-eyetracking
 Architecture: all
-Version: 7.1.3-1
+Version: 7.1.4-1
 Priority: optional
 Section: python
 Source: opensesame-plugin-titta-eyetracking
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
-Installed-Size: 4379
+Installed-Size: 4386
 Depends: python3:any, python3-h5py, python3-pandas, python3-pil, python3-tables, python3-titta (>= 2.2.2)
-Filename: pool/experimentation/python3-opensesame-plugin-titta-eyetracking_7.1.3-1_all.deb
-Size: 4368552
-MD5sum: 2b10b0a7640ee2de28582e26f00f285c
-SHA1: 9b26dfac5ffc2cbd4a12431bd640c2198b1cf007
-SHA256: 82f5165eab57cc13432c93801855a405ece168f3e9df900c31cba2269de6471b
-SHA512: 162c35ddb4d0226b3f36a4f835820089753ad8418adb6d9dccdfaa1ef6cb116f3211c140da4a37ed3e3bcecce4fc91b5eae1632bcf8fa06620bf76a1b7eae392
+Filename: pool/experimentation/python3-opensesame-plugin-titta-eyetracking_7.1.4-1_all.deb
+Size: 4370476
+MD5sum: 5767bc6b8e084be9b8dc6435140e032f
+SHA1: ec95b4806a71df319be51b8b3ab9da00f4019ee3
+SHA256: 5fb831720b6fbaa2d28c3db5b4ae295f30cb382cc352c142b451c657d18d82cf
+SHA512: cf4da591b1ba1abd69933b7bead9e31c8fe290a152dbee3a35cf4e36a9050cca4c113ea30741f16fd52100976fdb86fac925860247ffdafae4a2f033f7fd5cff
 Homepage: https://github.com/dev-jam/opensesame-plugin-titta_eyetracking
 Description: OpenSesame plugin for Tobii eye trackers through Titta
  This plugin for the OpenSesame experiment builder calibrates
