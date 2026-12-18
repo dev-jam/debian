@@ -454,7 +454,7 @@ Package: devjam-gpu-x11-kwin-egl
 Format: 3.0 (native)
 Binary: devjam-gpu-x11-kwin-egl
 Architecture: all
-Version: 1.0.0
+Version: 1.1.0
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
 Standards-Version: 4.7.4
 Build-Depends: debhelper-compat (= 13)
@@ -464,17 +464,17 @@ Directory: pool/main
 Package-List:
  devjam-gpu-x11-kwin-egl deb x11 optional arch=all
 Files:
- 26dff4af4b6e4d46dc8a367f2e6d5f71 781 devjam-gpu-x11-kwin-egl_1.0.0.dsc
- 04e45307ac901a697d36a2174fa67712 1556 devjam-gpu-x11-kwin-egl_1.0.0.tar.xz
+ 05ead58177cb5924482d2a5b0ce4f9f3 781 devjam-gpu-x11-kwin-egl_1.1.0.dsc
+ a82fc414aedb5f34072b7fcd51faca58 1668 devjam-gpu-x11-kwin-egl_1.1.0.tar.xz
 Checksums-Sha1:
- ba3a9b14f84fb9fd3310472bbdc92c1560f34725 781 devjam-gpu-x11-kwin-egl_1.0.0.dsc
- 9e642f3e6fbd23b83e5cfe0b9e6ae34b2f8ee76c 1556 devjam-gpu-x11-kwin-egl_1.0.0.tar.xz
+ ffff7f9f4103a80fbcf7c4d20dd859928a9b6f71 781 devjam-gpu-x11-kwin-egl_1.1.0.dsc
+ 45e6b8ee1c3e2f38b61e6215cb06ffc9b49126c1 1668 devjam-gpu-x11-kwin-egl_1.1.0.tar.xz
 Checksums-Sha256:
- a97433da19f8035eca0285f92b41d2419c09a5f863781912fd4a71b51300a5ae 781 devjam-gpu-x11-kwin-egl_1.0.0.dsc
- 74008597b24138fe89b8ac353965f05022a0bfc5f24cd5601189218094fc36ff 1556 devjam-gpu-x11-kwin-egl_1.0.0.tar.xz
+ be1171825a2a5dc395f1cfe8d322fc2b19864d05e6a3119f5371a77bcc20d651 781 devjam-gpu-x11-kwin-egl_1.1.0.dsc
+ 3cd50c5d9787b85c602aebb6de3ff707faddd2c975991a989424d717ab723a89 1668 devjam-gpu-x11-kwin-egl_1.1.0.tar.xz
 Checksums-Sha512:
- d7379ad21289204f3300848641af6351736c9bd017bebc27772c6e0f3673be35372b1ba9bc7b1a26a673e8a675aacd58f08ea77cc1f965fd15bd9b5bc840a692 781 devjam-gpu-x11-kwin-egl_1.0.0.dsc
- 2a4ded39b569a8e8ba1419ec9bd61590e0ed11a49e3b0872a6ebc2d18fcf51f7b95b21c2227a55ef7257f60bdaea87fa63f7a570bc61a5ec6cd7a12491988a8a 1556 devjam-gpu-x11-kwin-egl_1.0.0.tar.xz
+ 61e0f7cd14b88d047d8d80396c3f7af9846db6846a625e8478bab024476a2c7b96aae2e4b5e5b2e444848ecd7979ed3ef44e2f2d9566847841ee8d71d3b4c6ee 781 devjam-gpu-x11-kwin-egl_1.1.0.dsc
+ fe251e64cf13ce75256f0b658af8a2d898864f71974cf8790bc6672354f91bef9bb4413dbe0aac54506236d7fd326dbe0d2f896a0a171f3ba0b7782c59347a38 1668 devjam-gpu-x11-kwin-egl_1.1.0.tar.xz
 
 Package: devjam-gpu-x11-qt-egl
 Format: 3.0 (native)
@@ -662,7 +662,7 @@ Package: devjam-gpu-x11-xlibre-tearfree-plasma
 Format: 3.0 (native)
 Binary: devjam-gpu-x11-xlibre-tearfree-plasma
 Architecture: all
-Version: 1.6.0
+Version: 1.7.0
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
 Standards-Version: 4.7.4
 Build-Depends: debhelper-compat (= 13)
@@ -672,17 +672,17 @@ Directory: pool/main
 Package-List:
  devjam-gpu-x11-xlibre-tearfree-plasma deb x11 optional arch=all
 Files:
- d9e104e3af98c8507893c4657da60a89 893 devjam-gpu-x11-xlibre-tearfree-plasma_1.6.0.dsc
- 47f2f94ba8da17b6eb7552fe75baa6d6 2488 devjam-gpu-x11-xlibre-tearfree-plasma_1.6.0.tar.xz
+ ebf3cf0ef2c5c8b946623b6c49169c9c 893 devjam-gpu-x11-xlibre-tearfree-plasma_1.7.0.dsc
+ a51202d569e3e7c6342766d306206c8a 3076 devjam-gpu-x11-xlibre-tearfree-plasma_1.7.0.tar.xz
 Checksums-Sha1:
- ef2c1bfa1bc10d296cb3ccf6b37c1a1ed211889c 893 devjam-gpu-x11-xlibre-tearfree-plasma_1.6.0.dsc
- e7cbbfb35a09657ea347c0dbb7452164338e56a6 2488 devjam-gpu-x11-xlibre-tearfree-plasma_1.6.0.tar.xz
+ 569500978fbd24d1ac6829e0cec843f12087bd3d 893 devjam-gpu-x11-xlibre-tearfree-plasma_1.7.0.dsc
+ 12a4434ed4f0295b77861734add412ceef63098d 3076 devjam-gpu-x11-xlibre-tearfree-plasma_1.7.0.tar.xz
 Checksums-Sha256:
- fe11e47c9595a061164173fa3d8804c22192dae944b1506656350b773546649b 893 devjam-gpu-x11-xlibre-tearfree-plasma_1.6.0.dsc
- 42176875293d645152a694acb1b474d6385a2ac7aa0fe2823c2662415a6b06a5 2488 devjam-gpu-x11-xlibre-tearfree-plasma_1.6.0.tar.xz
+ 2cbd3792e117d101f49bab1b03dffb800fca8dd775bc3224da1612ef5b588faf 893 devjam-gpu-x11-xlibre-tearfree-plasma_1.7.0.dsc
+ 61d74563a2d09ca6fe7c09ba77eef5d73badc851fd1c1fc4ba37830987ee1d41 3076 devjam-gpu-x11-xlibre-tearfree-plasma_1.7.0.tar.xz
 Checksums-Sha512:
- d08d8fd5321cb1853821ccbe77be1d7e7a979fe1ed3efd2962afd2eac1936b8cedc72347dd2c48d09f24ea43a2d122dd3050a5a81f783ce93866911f0b0163fe 893 devjam-gpu-x11-xlibre-tearfree-plasma_1.6.0.dsc
- 7a621db072448eb45fb41b011b7f713419b96a927196d0401348cb4013a6ba5658af9675c557ab7f01c46e4535f60f10ad6cf63a61df53f66f136fda5cce29dd 2488 devjam-gpu-x11-xlibre-tearfree-plasma_1.6.0.tar.xz
+ 0ba576e4794513d5e150833072c25714983124cc87d368105ca1670300084598d62ef22903fc1f362c77e01eedc3b4a6e93d5756222d559d4ea82b44d68d1018 893 devjam-gpu-x11-xlibre-tearfree-plasma_1.7.0.dsc
+ f3f9ea2b842a9fc43c75275a30e4a5d559c303bf405239485e7c86390db8ddad91bb2462c734fe79d0c0c005327af9bf35dc6dc1d4c3143c5016bdc5a38140f6 3076 devjam-gpu-x11-xlibre-tearfree-plasma_1.7.0.tar.xz
 
 Package: devjam-gpu-x11-xlibre-vrr
 Format: 3.0 (native)

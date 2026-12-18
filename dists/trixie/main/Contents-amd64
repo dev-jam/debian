@@ -152,6 +152,8 @@ etc/grub.d/61_boot-global-isos				    admin/devjam-grub-boot-isos
 etc/grub.d/90_shutdown-reboot				    admin/devjam-grub-tools
 etc/live/config.conf.d/devjam-user-setup.conf		    admin/devjam-live-config
 etc/profile.d/devjam-anv-video.sh			    graphics/devjam-gpu-intel-config
+etc/profile.d/devjam-kwin-egl.sh			    x11/devjam-gpu-x11-kwin-egl
+etc/profile.d/devjam-kwin-tearfree.sh			    x11/devjam-gpu-x11-xlibre-tearfree-plasma
 etc/profile.d/devjam-qt-egl.sh				    x11/devjam-gpu-x11-qt-egl
 etc/profile.d/gtk4-vulkan.sh				    x11/devjam-gpu-x11-gtk4-vulkan
 etc/profile.d/history-timestamp.sh			    admin/devjam-system-config
@@ -1397,8 +1399,6 @@ usr/lib/systemd/user/pipewire-pulse.service.d/cpuaffinity.conf admin/devjam-syst
 usr/lib/systemd/user/pipewire-pulse.service.d/rtprio.conf   admin/devjam-system-config-lowlatency
 usr/lib/systemd/user/pipewire.service.d/cpuaffinity.conf    admin/devjam-system-config-lowlatency
 usr/lib/systemd/user/pipewire.service.d/rtprio.conf	    admin/devjam-system-config-lowlatency
-usr/lib/systemd/user/plasma-kwin_x11.service.d/10-kwin_smoother.conf x11/devjam-gpu-x11-xlibre-tearfree-plasma
-usr/lib/systemd/user/plasma-kwin_x11.service.d/20-devjam-kwin-egl.conf x11/devjam-gpu-x11-kwin-egl
 usr/lib/tmpfiles.d/cpu-dma-latency.conf			    admin/devjam-system-config-lowlatency
 usr/lib/udev/rules.d/60-storage-tuning.rules		    admin/devjam-system-config
 usr/lib/udev/rules.d/65-luks-discard-policy.rules	    admin/devjam-system-config
@@ -1880,6 +1880,7 @@ usr/share/doc/strata/portal-file-chooser.md.gz		    utils/strata
 usr/share/doc/ventoy-bin/README				    utils/ventoy-bin
 usr/share/doc/ventoy-bin/changelog.gz			    utils/ventoy-bin
 usr/share/doc/ventoy-bin/copyright			    utils/ventoy-bin
+usr/share/drirc.d/50-devjam-kwin.conf			    x11/devjam-gpu-x11-xlibre-tearfree-plasma
 usr/share/geany/geany.conf				    admin/devjam-system-config
 usr/share/icons/fclones-gui.png				    utils/devjam-fclones-gui-launcher
 usr/share/icons/hicolor/128x128/apps/audacity4-appimage.png sound/audacity4-appimage

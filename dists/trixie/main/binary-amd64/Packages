@@ -416,24 +416,23 @@ Description: Use Vulkan as GTK4 renderer
 
 Package: devjam-gpu-x11-kwin-egl
 Architecture: all
-Version: 1.0.0
+Version: 1.1.0
 Priority: optional
 Section: x11
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
-Installed-Size: 13
-Filename: pool/main/devjam-gpu-x11-kwin-egl_1.0.0_all.deb
-Size: 2200
-MD5sum: 24e0989c1392a982f87e61fbd4232571
-SHA1: 5894cd743c53467cf878241890a96efa9f20c83a
-SHA256: 74eb109228b36d9844ef8f815b24d9011d16644a2ee802d2c3aadb30199ee71f
-SHA512: 554ba9987604ff175ff62efc70a46fd7270ccfc2bed82ce45e95ad94bbe3801c76167a117eb725b57f36513b20ae5fccdead221b25a891c14940dd480d2f4832
+Installed-Size: 12
+Filename: pool/main/devjam-gpu-x11-kwin-egl_1.1.0_all.deb
+Size: 2392
+MD5sum: 799e35afd02f59f80ff10d5f20c48359
+SHA1: 7e18a4a9c5bfe11ad3a5ec15a8fe280ab8d5a197
+SHA256: 2d9eb75e5c0d88bfeff990e316e4934269e91ea3b4eb58eb508b9a18e516edee
+SHA512: 52ff43d482dbf93a602c73b3a7cac67ecc00a4c1871c35c1184ca213c41c8f0c58e6a7a1167eb8d08ff5e0d3ffbd0df73e9965982cc74fabe1c6bbc475151bfe
 Description: KWin on X11 composites with EGL
- A drop-in for KWin's X11 service (plasma-kwin_x11.service) that makes
- KWin use EGL instead of GLX (its default on X11) for compositing. It
- has no effect while compositing is off. Only KWin gets the setting; to
- leave vsync to the X server as well, install
- devjam-gpu-x11-xlibre-tearfree-plasma. Needs Plasma's systemd startup
- (the default).
+ Sets KWIN_OPENGL_INTERFACE=egl in /etc/profile.d, so that KWin uses EGL
+ instead of GLX (its default on X11) for compositing, however it is
+ started (Plasma's classic or systemd startup). Only KWin reads the
+ variable, and only while it composites. To leave vsync to the X server
+ as well, install devjam-gpu-x11-xlibre-tearfree-plasma.
 
 Package: devjam-gpu-x11-qt-egl
 Architecture: all
@@ -592,26 +591,28 @@ Description: Use the modesetting driver of XLibre on Intel and AMD GPUs
 
 Package: devjam-gpu-x11-xlibre-tearfree-plasma
 Architecture: all
-Version: 1.6.0
+Version: 1.7.0
 Priority: optional
 Section: x11
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
-Installed-Size: 17
+Installed-Size: 19
 Recommends: xlibre
-Filename: pool/main/devjam-gpu-x11-xlibre-tearfree-plasma_1.6.0_all.deb
-Size: 3416
-MD5sum: 8adbdac9c0f84c42d0a6e4feeb9c254e
-SHA1: 1d5852586a0070378d0379b4025800458f11e846
-SHA256: 5b7b72554efe618b66510b81d18afffd21888398c258ccd44491a94b6db23f53
-SHA512: 82690250131d1a32d056d976e4264d498cfd9a58971804d8ef83b92c5beffae4ae515d07b38b7b76596161f81e43078cc449ef0d486ec319355fb5a2852e1f53
+Filename: pool/main/devjam-gpu-x11-xlibre-tearfree-plasma_1.7.0_all.deb
+Size: 4312
+MD5sum: 5dab1aaec873daa54e323b5d013011b7
+SHA1: 7ccf876b9ac3e51f7e6144420d4ab81f8f5af694
+SHA256: 8fa974f304fdcab2135c5107cd80019ea640c37bef6aa7335dd17cf29ca069d2
+SHA512: 34010a90b982e663a4089c187e9e3f342e44fafc1182aede9fea45f26dafcc709a4d2b76f9f3eab8ab578d370da1a7c282676eba1c4ec2f7e26c7a0cb6fe6ab9
 Description: Let the X server handle vsync while KWin composites
- A drop-in for KWin's X11 service (plasma-kwin_x11.service) that keeps
- KWin from syncing to vblank, so that the TearFree of the X server (the
- modesetting driver of XLibre, or the amdgpu DDX) prevents tearing.
- Works with both of KWin's backends, GLX and EGL (Mesa's vblank_mode=0
- in KWin's environment), and only while KWin composites: compositing
- can be switched on and off without removing the package. Needs
- Plasma's systemd startup (the default) and Mesa (Intel, AMD).
+ Settings that keep KWin on X11 from syncing to vblank, so that the
+ TearFree of the X server (the modesetting driver of XLibre, or the
+ amdgpu DDX) prevents tearing: KWin's own variables in /etc/profile.d,
+ which only KWin reads, and a Mesa driconf entry (/usr/share/drirc.d)
+ with vblank_mode=0 for the program kwin_x11 only. Works with both of
+ KWin's backends, GLX and EGL, however KWin is started (Plasma's classic
+ or systemd startup), and only while KWin composites: compositing can be
+ switched on and off without removing the package. Mesa only (Intel,
+ AMD).
 
 Package: devjam-gpu-x11-xlibre-vrr
 Architecture: all
