@@ -636,7 +636,7 @@ Package: devjam-gpu-x11-xlibre-modesetting
 Format: 3.0 (native)
 Binary: devjam-gpu-x11-xlibre-modesetting
 Architecture: all
-Version: 1.0.3
+Version: 1.1.0
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
 Standards-Version: 4.7.4
 Build-Depends: debhelper-compat (= 13)
@@ -646,17 +646,17 @@ Directory: pool/main
 Package-List:
  devjam-gpu-x11-xlibre-modesetting deb x11 optional arch=all
 Files:
- f072698827317355485c9300314fb823 861 devjam-gpu-x11-xlibre-modesetting_1.0.3.dsc
- 2b7f673954a7bd8ba933db55d51a6d88 1672 devjam-gpu-x11-xlibre-modesetting_1.0.3.tar.xz
+ ac3b345126a9defd97a3ac69f31162f9 861 devjam-gpu-x11-xlibre-modesetting_1.1.0.dsc
+ 9b0e1d89583ab253381ba5d6f5dd3442 2160 devjam-gpu-x11-xlibre-modesetting_1.1.0.tar.xz
 Checksums-Sha1:
- 7e8b41ccd2d28fa1976b564f4800950adbca654c 861 devjam-gpu-x11-xlibre-modesetting_1.0.3.dsc
- 49698deefbe9c58b8ca49df79f4c09e60aa2f270 1672 devjam-gpu-x11-xlibre-modesetting_1.0.3.tar.xz
+ 1696d3c372ed1c1dee5bfc083c7b10aa14273685 861 devjam-gpu-x11-xlibre-modesetting_1.1.0.dsc
+ c58c9cc45852d66ce7e69bbf0e088072021e094b 2160 devjam-gpu-x11-xlibre-modesetting_1.1.0.tar.xz
 Checksums-Sha256:
- c0cd57f0cf2b7ab5536ea4eb50e0f4d367ae79f8673d2812da556066ad844d76 861 devjam-gpu-x11-xlibre-modesetting_1.0.3.dsc
- e6e95de90e01bd8ac7e3b239021caad414b3ff2269d8d7a62545f9796a03153f 1672 devjam-gpu-x11-xlibre-modesetting_1.0.3.tar.xz
+ 3396bbae1684cbc730e3326cec5f234358559d57fba6cd9ce0552af8c41fc5c3 861 devjam-gpu-x11-xlibre-modesetting_1.1.0.dsc
+ 125be6de3b41e3c8d6a3f7f8eb4803d05e689d039af7153dcdb54fb815ce7677 2160 devjam-gpu-x11-xlibre-modesetting_1.1.0.tar.xz
 Checksums-Sha512:
- 581ba33e428f3f594c644bdf257a555f611067b36fd3d55a6c784ddd426f95b191517f621485fd3fad02c26cfedd7f9717a4b7c5156fe13b0d3a671ed9fb8227 861 devjam-gpu-x11-xlibre-modesetting_1.0.3.dsc
- de7d8c4a81315a38ca8a4945f21f5a5ed4cb30c81eff36205a8efb277b9b1b160218ddcbfc3fc0cf3578e4a34b498b46de7f6e63bd8f0330ae7a43ab870b51dd 1672 devjam-gpu-x11-xlibre-modesetting_1.0.3.tar.xz
+ 8610cf7dd4c0f6787ba76154c500e9a7b10f24ac2161fe4397bbee3fbb32aa79d1fbc4ac055bb6e433fe839e6fae4fddd296a8f9669dac3430e67555ae261d6e 861 devjam-gpu-x11-xlibre-modesetting_1.1.0.dsc
+ 3803c0aa7e5c7e73507bd2dc87ac6325e1a1139f4e6cf7b317ddc33f42715b69669e721cc61e1ac09188c1f444d4d9bdad9672126e3cce65346907da4fc67274 2160 devjam-gpu-x11-xlibre-modesetting_1.1.0.tar.xz
 
 Package: devjam-gpu-x11-xlibre-tearfree-plasma
 Format: 3.0 (native)
@@ -828,7 +828,7 @@ Package: devjam-live-boot-hooks
 Format: 3.0 (native)
 Binary: devjam-live-boot-hooks
 Architecture: all
-Version: 1.22.2
+Version: 1.23.0
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
 Standards-Version: 4.7.4
 Build-Depends: debhelper-compat (= 13)
@@ -838,17 +838,17 @@ Directory: pool/main
 Package-List:
  devjam-live-boot-hooks deb admin optional arch=all
 Files:
- 329fec831d188c3965c5a02eb245b8f1 779 devjam-live-boot-hooks_1.22.2.dsc
- b5328fdbf6b1a7f8688b53e2e94e2e72 2824 devjam-live-boot-hooks_1.22.2.tar.xz
+ 1b73b6e002a412d28065da3939cf6148 779 devjam-live-boot-hooks_1.23.0.dsc
+ fc33a7dd70642fcba2948a3b34d37a44 3228 devjam-live-boot-hooks_1.23.0.tar.xz
 Checksums-Sha1:
- 456a6c3a9c83cbea2da602cfe027b4e0f67c1f16 779 devjam-live-boot-hooks_1.22.2.dsc
- cdc5c441202cc2fbfeea24585b445db12c9978e5 2824 devjam-live-boot-hooks_1.22.2.tar.xz
+ 4813492f563d70f39426d0b06d2a9e7938563794 779 devjam-live-boot-hooks_1.23.0.dsc
+ 2850a9c76c7def5b1a37888efb5df660da57b179 3228 devjam-live-boot-hooks_1.23.0.tar.xz
 Checksums-Sha256:
- 5a9d24a5aa83766958f843c3c54104b65f3d90d901993fe0e26beb5191ad9766 779 devjam-live-boot-hooks_1.22.2.dsc
- e625d5d43fe48858e7d641df1dcc57a5f821a947af0b7e47cfc068b3d647b98e 2824 devjam-live-boot-hooks_1.22.2.tar.xz
+ 6cac6ed188b2cf2dcede952f0ad31b62c2381f471e3200fd728c81b6b79725a5 779 devjam-live-boot-hooks_1.23.0.dsc
+ 89a3e6664413d09371948275eef0f06eff40646cdb5536e8c9dfdd0a46829829 3228 devjam-live-boot-hooks_1.23.0.tar.xz
 Checksums-Sha512:
- 64192acd66dc76fbfc63248ce27726765f508b0d11709ad4fa0ae426360f1edec5ec01cdd41be86eeb7b8d600aeeba378867ef1fde2a02869c73d10b92588b42 779 devjam-live-boot-hooks_1.22.2.dsc
- 31cb5b93d70bd67ceebfed0b63b6ed99f1a4281be18be1dc1130f36001e3fdd529f0a3a04e4fa334246df276802d55dadc976ea916d1aabc8309f587c1043073 2824 devjam-live-boot-hooks_1.22.2.tar.xz
+ 8a704cab4a5d32fa1ed37a70c4a53ef4a0ece25760a56bb325f3eff3acb96e8587e082e1698160ba47c075b3bb7bb4227814358bf7b103622cbc86ac4be2e86c 779 devjam-live-boot-hooks_1.23.0.dsc
+ c30c2055ea97a7ea0370eb80d9ec57f1baf39b7b001579b74921dbf126a2944fc7328600d14d6a7529714ac244615c964a172d301f2dee66f7b0b95d9bb81835 3228 devjam-live-boot-hooks_1.23.0.tar.xz
 
 Package: devjam-live-config
 Format: 3.0 (native)

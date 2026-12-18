@@ -1558,9 +1558,9 @@ usr/share/Thunar-custom-actions/uca.d/0802_-_check_unique_isolate.xml xfce/devja
 usr/share/Thunar-custom-actions/uca.d/0803_-_check_duplicates_isolate.xml xfce/devjam-thunar-actions
 usr/share/Thunar-custom-actions/uca.d/0804_-_compare_files_or_folders_in_meld.xml xfce/devjam-thunar-actions
 usr/share/Thunar-custom-actions/uca.d/0805_-_compare_files_or_folders_in_kompare.xml xfce/devjam-thunar-actions
+usr/share/X11/xorg.conf.d/05-devjam-modesetting.conf	    x11/devjam-gpu-x11-xlibre-modesetting
 usr/share/X11/xorg.conf.d/15-devjam-dmabuf.conf		    x11/devjam-gpu-x11-xlibre-dmabuf
 usr/share/X11/xorg.conf.d/20-devjam-amdgpu.conf		    x11/devjam-gpu-x11-xlibre-amdgpu
-usr/share/X11/xorg.conf.d/20-devjam-modesetting.conf	    x11/devjam-gpu-x11-xlibre-modesetting
 usr/share/X11/xorg.conf.d/30-devjam-asyncflip.conf	    x11/devjam-gpu-x11-xlibre-asyncflip
 usr/share/X11/xorg.conf.d/30-devjam-modesetting-atomic.conf x11/devjam-gpu-x11-xlibre-modesetting-atomic
 usr/share/X11/xorg.conf.d/30-devjam-vrr.conf		    x11/devjam-gpu-x11-xlibre-vrr

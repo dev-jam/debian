@@ -571,18 +571,18 @@ Description: Atomic mode setting for the modesetting driver of XLibre
 
 Package: devjam-gpu-x11-xlibre-modesetting
 Architecture: all
-Version: 1.0.3
+Version: 1.1.0
 Priority: optional
 Section: x11
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
 Installed-Size: 11
 Recommends: xlibre, devjam-gpu-x11-xlibre-dmabuf
-Filename: pool/main/devjam-gpu-x11-xlibre-modesetting_1.0.3_all.deb
-Size: 2296
-MD5sum: 0ceb605072078898d914911d7f4d85ec
-SHA1: 014cc6e436746370d4f38b73754bf4a11651831a
-SHA256: 61ba3c15dc9a447f56d90bdbed4d4dca62c69954c70fe4494a654bdfb0a2d260
-SHA512: 24622df4d982f1716513fea3415e14f0ab847c4bf3883be14bbe84eaaf85749e9559b1cda30502583c5cd6e8d6230b5bd88ab9c6003bfd238611e005dd1b3795
+Filename: pool/main/devjam-gpu-x11-xlibre-modesetting_1.1.0_all.deb
+Size: 2904
+MD5sum: 2eaefed0c63bc492503fc15a3fe6076a
+SHA1: 86ebfbb65e92eda2c1ec676485b7250f4505c386
+SHA256: 12789bc7da5bbf3abac1e7a7f2967d055030a293d5c7267b9791a1cb828e5f30
+SHA512: 1828bd5068f836a7dc22903b57042b1ea1f438c0440ac4044054f3e649703611fe8c82c330fe1d4683c9431cdc66b1f5f25b60ce9574d7342b32cb377dee05e3
 Description: Use the modesetting driver of XLibre on Intel and AMD GPUs
  X11 OutputClass section that selects the built-in modesetting driver
  for GPUs on the i915, xe and amdgpu kernel drivers, instead of the
@@ -726,17 +726,17 @@ Description: Dolphin and Krusader service menus by devjam
 
 Package: devjam-live-boot-hooks
 Architecture: all
-Version: 1.22.2
+Version: 1.23.0
 Priority: optional
 Section: admin
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
 Installed-Size: 30
-Filename: pool/main/devjam-live-boot-hooks_1.22.2_all.deb
-Size: 3932
-MD5sum: 5ae53c2cb79ff9464ad50e8fed641b48
-SHA1: f7a72007be3dbc0d1e65a9c26bbe88b857bcf018
-SHA256: 0092a44b185f93e9772ed70f26b866b190fb6d88c88a205f78e6374d5865876f
-SHA512: 6634e2ac9a651a714fbceebad815d41797f7e0fcc2b8fee7810f76e3722265389b4ce8167ac7be392ac37900dbf90aa0801966dfa0f27ef3025f06add6fb8b6b
+Filename: pool/main/devjam-live-boot-hooks_1.23.0_all.deb
+Size: 4492
+MD5sum: b23088c8a6233834ba36de0a9004fe91
+SHA1: 6e780f0f38215220208b4f8d880835bcfb884b20
+SHA256: 1275d86cdb8e8bbc6cd87970f0ab648f929846e979bbf7d871301dd817205e41
+SHA512: 0e988394c7addeee8d9e1398fc51f8874a27cf68050302143045c33510594014dbfc70ac053d348998d07b07bb5e2c61dab647dbb260965db38c5c761a127ede
 Description: Boot hooks for dev-jam Debian Live images
  Shell hooks for Debian Live images that configure autologin and the
  default session for several desktops (KDE, GNOME, Xfce, Cinnamon, MATE,

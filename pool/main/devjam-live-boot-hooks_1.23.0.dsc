@@ -2,7 +2,7 @@ Format: 3.0 (native)
 Source: devjam-live-boot-hooks
 Binary: devjam-live-boot-hooks
 Architecture: all
-Version: 1.22.2
+Version: 1.23.0
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
 Standards-Version: 4.7.4
 Vcs-Browser: https://github.com/dev-jam/debian-packages/tree/main/devjam-live-boot-hooks
@@ -11,8 +11,8 @@ Build-Depends: debhelper-compat (= 13)
 Package-List:
  devjam-live-boot-hooks deb admin optional arch=all
 Checksums-Sha1:
- cdc5c441202cc2fbfeea24585b445db12c9978e5 2824 devjam-live-boot-hooks_1.22.2.tar.xz
+ 2850a9c76c7def5b1a37888efb5df660da57b179 3228 devjam-live-boot-hooks_1.23.0.tar.xz
 Checksums-Sha256:
- e625d5d43fe48858e7d641df1dcc57a5f821a947af0b7e47cfc068b3d647b98e 2824 devjam-live-boot-hooks_1.22.2.tar.xz
+ 89a3e6664413d09371948275eef0f06eff40646cdb5536e8c9dfdd0a46829829 3228 devjam-live-boot-hooks_1.23.0.tar.xz
 Files:
- b5328fdbf6b1a7f8688b53e2e94e2e72 2824 devjam-live-boot-hooks_1.22.2.tar.xz
+ fc33a7dd70642fcba2948a3b34d37a44 3228 devjam-live-boot-hooks_1.23.0.tar.xz
