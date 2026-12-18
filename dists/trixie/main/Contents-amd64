@@ -152,7 +152,7 @@ etc/grub.d/61_boot-global-isos				    admin/devjam-grub-boot-isos
 etc/grub.d/90_shutdown-reboot				    admin/devjam-grub-tools
 etc/live/config.conf.d/devjam-user-setup.conf		    admin/devjam-live-config
 etc/profile.d/devjam-anv-video.sh			    graphics/devjam-gpu-intel-config
-etc/profile.d/egl.sh					    x11/devjam-gpu-x11-xlibre-tearfree-plasma-egl
+etc/profile.d/devjam-qt-egl.sh				    x11/devjam-gpu-x11-qt-egl
 etc/profile.d/gtk4-vulkan.sh				    x11/devjam-gpu-x11-gtk4-vulkan
 etc/profile.d/history-timestamp.sh			    admin/devjam-system-config
 etc/profile.d/mesa.sh					    graphics/devjam-gpu-mesa-config
@@ -1707,6 +1707,8 @@ usr/share/doc/devjam-gpu-x11-gtk4-vulkan/changelog.gz	    x11/devjam-gpu-x11-gtk
 usr/share/doc/devjam-gpu-x11-gtk4-vulkan/copyright	    x11/devjam-gpu-x11-gtk4-vulkan
 usr/share/doc/devjam-gpu-x11-kwin-egl/changelog.gz	    x11/devjam-gpu-x11-kwin-egl
 usr/share/doc/devjam-gpu-x11-kwin-egl/copyright		    x11/devjam-gpu-x11-kwin-egl
+usr/share/doc/devjam-gpu-x11-qt-egl/changelog.gz	    x11/devjam-gpu-x11-qt-egl
+usr/share/doc/devjam-gpu-x11-qt-egl/copyright		    x11/devjam-gpu-x11-qt-egl
 usr/share/doc/devjam-gpu-x11-synaptics-config/changelog.gz  x11/devjam-gpu-x11-synaptics-config
 usr/share/doc/devjam-gpu-x11-synaptics-config/copyright	    x11/devjam-gpu-x11-synaptics-config
 usr/share/doc/devjam-gpu-x11-xlibre-amdgpu/changelog.gz	    x11/devjam-gpu-x11-xlibre-amdgpu
@@ -1719,8 +1721,6 @@ usr/share/doc/devjam-gpu-x11-xlibre-modesetting-atomic/changelog.gz x11/devjam-g
 usr/share/doc/devjam-gpu-x11-xlibre-modesetting-atomic/copyright x11/devjam-gpu-x11-xlibre-modesetting-atomic
 usr/share/doc/devjam-gpu-x11-xlibre-modesetting/changelog.gz x11/devjam-gpu-x11-xlibre-modesetting
 usr/share/doc/devjam-gpu-x11-xlibre-modesetting/copyright   x11/devjam-gpu-x11-xlibre-modesetting
-usr/share/doc/devjam-gpu-x11-xlibre-tearfree-plasma-egl/changelog.gz x11/devjam-gpu-x11-xlibre-tearfree-plasma-egl
-usr/share/doc/devjam-gpu-x11-xlibre-tearfree-plasma-egl/copyright x11/devjam-gpu-x11-xlibre-tearfree-plasma-egl
 usr/share/doc/devjam-gpu-x11-xlibre-tearfree-plasma/changelog.gz x11/devjam-gpu-x11-xlibre-tearfree-plasma
 usr/share/doc/devjam-gpu-x11-xlibre-tearfree-plasma/copyright x11/devjam-gpu-x11-xlibre-tearfree-plasma
 usr/share/doc/devjam-gpu-x11-xlibre-vrr/changelog.gz	    x11/devjam-gpu-x11-xlibre-vrr

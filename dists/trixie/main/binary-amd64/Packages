@@ -435,6 +435,31 @@ Description: KWin on X11 composites with EGL
  devjam-gpu-x11-xlibre-tearfree-plasma. Needs Plasma's systemd startup
  (the default).
 
+Package: devjam-gpu-x11-qt-egl
+Architecture: all
+Version: 1.0.0
+Priority: optional
+Section: x11
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Installed-Size: 12
+Conflicts: devjam-gpu-x11-xlibre-tearfree-plasma-egl
+Filename: pool/main/devjam-gpu-x11-qt-egl_1.0.0_all.deb
+Size: 2708
+MD5sum: 579fb393f9a401895869779afe5140bf
+SHA1: 54fc057188274e1c36a21eec29f3d64d4001515e
+SHA256: 55589fff3d1bd3ff63e31f951101f2b53758607c2417a731577ea36004aba159
+SHA512: 8e8d8b6622bd63d558639b48418176c418ab661585fec9364cd89af0cb612a231037ab3e0f5fd44feefcdf5162e67e9b324f3bf021d9735c4e188adf9bfe9f48
+Description: Qt and GStreamer on X11 use EGL instead of GLX
+ Session-wide environment settings (/etc/profile.d) that make Qt's XCB
+ platform plugin and GStreamer's GL elements use EGL instead of GLX on
+ X11, and run Qt WebEngine with ANGLE on EGL, which it needs then. They
+ apply to every program started in the session. For KWin, install
+ devjam-gpu-x11-kwin-egl.
+ .
+ Successor of devjam-gpu-x11-xlibre-tearfree-plasma-egl, which ran Qt
+ WebEngine with ANGLE on Vulkan. Purge that package: after a plain
+ removal its /etc/profile.d/egl.sh stays and would still be read.
+
 Package: devjam-gpu-x11-synaptics-config
 Architecture: all
 Version: 1.1.4
@@ -564,24 +589,6 @@ Description: Use the modesetting driver of XLibre on Intel and AMD GPUs
  for GPUs on the i915, xe and amdgpu kernel drivers, instead of the
  intel or amdgpu DDX. TearFree is enabled by default in the modesetting
  driver of XLibre.
-
-Package: devjam-gpu-x11-xlibre-tearfree-plasma-egl
-Architecture: all
-Version: 1.4.8
-Priority: optional
-Section: x11
-Maintainer: Bob Rosbag <debian@bobrosbag.nl>
-Installed-Size: 12
-Recommends: xlibre, devjam-gpu-x11-xlibre-tearfree-plasma
-Filename: pool/main/devjam-gpu-x11-xlibre-tearfree-plasma-egl_1.4.8_all.deb
-Size: 2296
-MD5sum: 2a8a02ce1000467c7b425ee97df09ce5
-SHA1: bb71fec315b5ef74bbb35ecf2956b798a0990540
-SHA256: 7c67513d120837e16a655b1a8c8b958060d8545880df54fd436e6a3adc7fe840
-SHA512: 246534a239c34948a012717ac46b4b8ab9201910737fda21537743f440da2abb4be5b554e08488dbc822c8112309624b883fe24109f268fd8dc8013989dfbc0f
-Description: Use EGL instead of GLX for KWin and Qt
- Environment settings that make KWin, Qt (XCB) and GStreamer use EGL
- instead of GLX on X11, and run QtWebEngine with ANGLE on Vulkan.
 
 Package: devjam-gpu-x11-xlibre-tearfree-plasma
 Architecture: all
