@@ -381,17 +381,17 @@ Description: Vulkan video on Intel GPUs (Mesa ANV)
 
 Package: devjam-gpu-mesa-config
 Architecture: all
-Version: 1.4.0
+Version: 1.5.0
 Priority: optional
 Section: graphics
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
-Installed-Size: 18
-Filename: pool/main/devjam-gpu-mesa-config_1.4.0_all.deb
-Size: 3188
-MD5sum: de3e6f9940ad89db59561a4320054771
-SHA1: 109e5d427cfcf2e3142d1233baf2f89d1132c174
-SHA256: aeee966a4e77aafd2c33ad6a7b3e2d91421a9448081063194c38a73476559692
-SHA512: 31f5065ba59a99ea0906ca645784fd5453c6ac6d3666ace6c011f5a576ea7c8e257f6a1f17fcb35ea207803a4f791fe753bd8e5ac906e268d2aa891ba946fa87
+Installed-Size: 17
+Filename: pool/main/devjam-gpu-mesa-config_1.5.0_all.deb
+Size: 3420
+MD5sum: 7bed5a57385c5893f7a292bfacee0e74
+SHA1: f34068916fb80192630012b007b68e13c5fe9a1d
+SHA256: b30bafd27425f84607a357301b307020980e124c589c458bf6b261384ce5b333
+SHA512: e519aafc4a18db2603ea33c6ecc07c3326929cde4cc3de6f53a819e3e3f5f92794fb1154c6806c0d876090482e46806b279c52438fc8fac448e244bcba795107
 Description: Mesa settings for VA-API video decoding
  Enables MPEG-4 Part 2 decoding in Mesa's VA-API driver (radeonsi,
  nouveau), which Mesa leaves off by default. Vulkan video on Intel is in

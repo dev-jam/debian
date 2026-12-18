@@ -158,7 +158,6 @@ etc/profile.d/devjam-qt-egl.sh				    x11/devjam-gpu-x11-qt-egl
 etc/profile.d/gtk4-vulkan.sh				    x11/devjam-gpu-x11-gtk4-vulkan
 etc/profile.d/history-timestamp.sh			    admin/devjam-system-config
 etc/profile.d/mesa.sh					    graphics/devjam-gpu-mesa-config
-etc/profile.d/vulkan-video-on.sh			    graphics/devjam-gpu-mesa-config
 etc/rtirq.conf						    admin/devjam-system-config-rtirq,misc/rtirq
 etc/rtirq.conf.devjam					    admin/devjam-system-config-rtirq
 etc/sddm.conf.d/10-devjam-theme.conf			    kde/devjam-plasma-defaults
