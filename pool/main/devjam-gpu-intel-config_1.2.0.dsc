@@ -2,7 +2,7 @@ Format: 3.0 (native)
 Source: devjam-gpu-intel-config
 Binary: devjam-gpu-intel-config
 Architecture: all
-Version: 1.1.2
+Version: 1.2.0
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
 Standards-Version: 4.7.4
 Vcs-Browser: https://github.com/dev-jam/debian-packages/tree/main/devjam-gpu-intel-config
@@ -11,8 +11,8 @@ Build-Depends: debhelper-compat (= 13)
 Package-List:
  devjam-gpu-intel-config deb graphics optional arch=all
 Checksums-Sha1:
- ba1edaf2b6212a079eb792f7fad8a0538ad49cfd 1584 devjam-gpu-intel-config_1.1.2.tar.xz
+ 4d7506ce02708a3b39e7d55dc925ba8f4e179870 1976 devjam-gpu-intel-config_1.2.0.tar.xz
 Checksums-Sha256:
- 0db55700af7dbc2c2cdb4b65968d8b9a32a8eb5b629a215d5e1907fc1b31b6f1 1584 devjam-gpu-intel-config_1.1.2.tar.xz
+ 01f4e514b690f0ec61250674c43815171d71dd2834c3b8f87198cdcc98827359 1976 devjam-gpu-intel-config_1.2.0.tar.xz
 Files:
- f23d4a823de0a645936dc32db3120249 1584 devjam-gpu-intel-config_1.1.2.tar.xz
+ ef117d96a232ff8a7e80fce67aae1081 1976 devjam-gpu-intel-config_1.2.0.tar.xz

@@ -343,18 +343,18 @@ Description: GPU acceleration flags for Brave
 
 Package: devjam-gpu-chromium-config
 Architecture: all
-Version: 1.3.8
+Version: 1.4.0
 Priority: optional
 Section: web
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
 Installed-Size: 13
 Recommends: chromium
-Filename: pool/main/devjam-gpu-chromium-config_1.3.8_all.deb
-Size: 2708
-MD5sum: 19a2e7eed5e18fdaafbb44f9f7d3c0d9
-SHA1: 74b6d5c7e815ea4b0884f3c7e601f5943bce3d1f
-SHA256: 0019eaf143949af4eda8249e45dcdf15874c414b70cd3adc4fc250a7e3ccd784
-SHA512: 7cdcd589c2c4be9f69de61b0e5bd10e5c7d951ca8c6860a5f440b5b9f99c05745317d6296b074a0d712f686538d68e6d512fa5a231fa26d445970e212cc29cbe
+Filename: pool/main/devjam-gpu-chromium-config_1.4.0_all.deb
+Size: 3008
+MD5sum: f0c4136116f7841af591c5e4fc20e57e
+SHA1: fd8324a0c9bd6890cd2133b268b9b02a2e7e8de8
+SHA256: 08974a398a12d769cf39f05bee6f358ed607295c883a56ee809ca645298211f1
+SHA512: 334b5315f02ffd7a702fbdb61074318e3586938cc6221b474aacf0f841985681484a7027f67fe80f46810b337189029973602905e9bf2456dd1ea41a79bae465
 Description: GPU acceleration flags for Chromium
  Default command line flags for Chromium in /etc/chromium.d that enable
  VA-API video decoding and encoding, GPU compositing and rasterization,
@@ -362,39 +362,40 @@ Description: GPU acceleration flags for Chromium
 
 Package: devjam-gpu-intel-config
 Architecture: all
-Version: 1.1.2
+Version: 1.2.0
 Priority: optional
 Section: graphics
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
-Installed-Size: 12
-Filename: pool/main/devjam-gpu-intel-config_1.1.2_all.deb
-Size: 2104
-MD5sum: cea900943a97882cf7d3852ef28e2221
-SHA1: fc82f231109b174306c71d2be5672e37583dd393
-SHA256: a764e0eba8abcefdd2e266c5bd30236f2443381b18ab1625244ce9e66c34d90d
-SHA512: 0fc52f7e62269b75c371da814e4081c68d527603ecb74b3fab18fd574de6abcdfc305916d32d6ac8f31b5362547e4f81801cb21aad7faaad0dd3aef3ed7d1e9e
-Description: Optimizations for the i915 Intel driver
- modprobe options for the i915 driver that enable GuC/HuC firmware
- loading, frame buffer compression, atomic (nuclear) page flips and
- DMC wakelock.
+Installed-Size: 13
+Filename: pool/main/devjam-gpu-intel-config_1.2.0_all.deb
+Size: 2684
+MD5sum: c54a6e10d44bbeeb5b34dc71dfd101b7
+SHA1: ee9f81f01b7d7827996e63b5c3401b8396bd72cf
+SHA256: 5d4d43c283467461032a3ff7f1e1e1a810f9e0f06f44a905a516ce43510cc5bd
+SHA512: e6991035349dc6f09b4323b81ff3ee226d4770c32876e3691a4b7c5d21667e8347adb1da2935102aae6042169d04d7af670d801fbe1ceed4e34977e497c5f211
+Description: Vulkan video on Intel GPUs (Mesa ANV)
+ Turns on Vulkan video decoding and encoding in Mesa's Intel Vulkan
+ driver (ANV), which only offers it with the debug flags
+ ANV_DEBUG=video-decode,video-encode. Set in /etc/profile.d for the whole
+ session.
 
 Package: devjam-gpu-mesa-config
 Architecture: all
-Version: 1.3.2
+Version: 1.4.0
 Priority: optional
 Section: graphics
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
-Installed-Size: 19
-Filename: pool/main/devjam-gpu-mesa-config_1.3.2_all.deb
-Size: 2800
-MD5sum: 1835859e124e19bd65b07eee340a4ff7
-SHA1: 8394210876032054f531322328f141931b7ac0dd
-SHA256: 747b4031c064db9d225d49d8dc5a7386080d5e5fc2dce3185bde4b424d07069a
-SHA512: 1d1c41f00dc18d281d054c2dc95686e6aba3ae5818df70a44391ec2c21d698aab9c1a51bcebe539e744259f7b8b456781feb1484ebc8274b467a21af841f2b95
-Description: Mesa optimizations for gl threads, DRI and video decoding/encoding
- Mesa settings through drirc and environment variables: threaded GL,
- no-error contexts, Intel compute class, MPEG-4 VA-API and Vulkan video
- decoding and encoding on the ANV driver.
+Installed-Size: 18
+Filename: pool/main/devjam-gpu-mesa-config_1.4.0_all.deb
+Size: 3188
+MD5sum: de3e6f9940ad89db59561a4320054771
+SHA1: 109e5d427cfcf2e3142d1233baf2f89d1132c174
+SHA256: aeee966a4e77aafd2c33ad6a7b3e2d91421a9448081063194c38a73476559692
+SHA512: 31f5065ba59a99ea0906ca645784fd5453c6ac6d3666ace6c011f5a576ea7c8e257f6a1f17fcb35ea207803a4f791fe753bd8e5ac906e268d2aa891ba946fa87
+Description: Mesa settings for VA-API video decoding
+ Enables MPEG-4 Part 2 decoding in Mesa's VA-API driver (radeonsi,
+ nouveau), which Mesa leaves off by default. Vulkan video on Intel is in
+ devjam-gpu-intel-config.
 
 Package: devjam-gpu-x11-gtk4-vulkan
 Architecture: all
@@ -413,20 +414,41 @@ Description: Use Vulkan as GTK4 renderer
  Sets GSK_RENDERER=vulkan in /etc/profile.d, so GTK4 applications render
  with Vulkan instead of OpenGL.
 
-Package: devjam-gpu-x11-synaptics-config
+Package: devjam-gpu-x11-kwin-egl
 Architecture: all
-Version: 1.1.3
+Version: 1.0.0
 Priority: optional
 Section: x11
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
-Installed-Size: 18
+Installed-Size: 13
+Filename: pool/main/devjam-gpu-x11-kwin-egl_1.0.0_all.deb
+Size: 2200
+MD5sum: 24e0989c1392a982f87e61fbd4232571
+SHA1: 5894cd743c53467cf878241890a96efa9f20c83a
+SHA256: 74eb109228b36d9844ef8f815b24d9011d16644a2ee802d2c3aadb30199ee71f
+SHA512: 554ba9987604ff175ff62efc70a46fd7270ccfc2bed82ce45e95ad94bbe3801c76167a117eb725b57f36513b20ae5fccdead221b25a891c14940dd480d2f4832
+Description: KWin on X11 composites with EGL
+ A drop-in for KWin's X11 service (plasma-kwin_x11.service) that makes
+ KWin use EGL instead of GLX (its default on X11) for compositing. It
+ has no effect while compositing is off. Only KWin gets the setting; to
+ leave vsync to the X server as well, install
+ devjam-gpu-x11-xlibre-tearfree-plasma. Needs Plasma's systemd startup
+ (the default).
+
+Package: devjam-gpu-x11-synaptics-config
+Architecture: all
+Version: 1.1.4
+Priority: optional
+Section: x11
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Installed-Size: 14
 Recommends: xserver-xlibre-input-synaptics | xserver-xorg-input-synaptics
-Filename: pool/main/devjam-gpu-x11-synaptics-config_1.1.3_all.deb
-Size: 3384
-MD5sum: 442276073bceb12702191d0bc414c632
-SHA1: f1494bf2f4ab465b4d57a4d80dc127d52d907532
-SHA256: ef35112d7075a1f9a965e93e03d7acb4e181dd454e80ebf874caef3ab82f209b
-SHA512: 971a577883300e04bf50db5c9062d1e7ad2cc50d2efb05f0972063b3bc75a84fc7e44de8ba3f4987b7ba3d9c738c325062e34129100539492389b1a695ef6489
+Filename: pool/main/devjam-gpu-x11-synaptics-config_1.1.4_all.deb
+Size: 3312
+MD5sum: 4382a62f3cc5c68e9817b48aebc592a7
+SHA1: 31730bd339068ed648b2b9b353d9e61d9545907a
+SHA256: c0559b5d792a8ae7534c13fb83c77d12357cb1bd60a135d829f5dae1e8c8114c
+SHA512: d8d72fcf22a40892e00120529f53e241cb1ed3242dca1d4847b001a0054914d5ca42713e424ccaf5dfdf9c2dc38c288b037c1ff9f48021672a3154c6fe43ae2f
 Description: Inertial scrolling (aka kinetic scrolling) for synaptics
  X11 configuration for the synaptics touchpad driver with inertial
  (kinetic) scrolling and tuned touchpad edges.
@@ -481,23 +503,27 @@ Description: Async flips on secondary outputs for modesetting and amdgpu
 
 Package: devjam-gpu-x11-xlibre-dmabuf
 Architecture: all
-Version: 1.1.3
+Version: 1.1.4
 Priority: optional
 Section: x11
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
-Installed-Size: 15
+Installed-Size: 11
 Recommends: xlibre
-Breaks: devjam-gpu-x11-xlibre-tearfree-amdgpu (<< 1.5-4), devjam-gpu-x11-xlibre-tearfree-modesetting (<< 1.6-4)
-Replaces: devjam-gpu-x11-xlibre-tearfree-amdgpu (<< 1.5-4), devjam-gpu-x11-xlibre-tearfree-modesetting (<< 1.6-4)
-Filename: pool/main/devjam-gpu-x11-xlibre-dmabuf_1.1.3_all.deb
-Size: 2392
-MD5sum: 359dc0e907755076ad4ab9a7ed85a005
-SHA1: 91cfcd55b3df19db5c21bf8e81698b74b8efd1d0
-SHA256: 70205f8a4d020cff9428ecd039cb191dd635376eafd6f0243c353d0de345640a
-SHA512: f1d86ee5447d7f6d31e7e6bc9e956fa2fa3a0707959e4116dc91fbad88627a6fe56dd874b079c2be230f9970012b777d32e7faa3e0ed2567cde0b431619d8b2a
-Description: DMA-BUF support for the XLibre server
- Enables DMA-BUF support in the XLibre server. Recommended by the
- modesetting configuration package devjam-gpu-x11-xlibre-modesetting.
+Filename: pool/main/devjam-gpu-x11-xlibre-dmabuf_1.1.4_all.deb
+Size: 2760
+MD5sum: 06ce383ee60b388acf7108725eea1cb0
+SHA1: 9762bfcdc8746472205e2e01a34b0b6ce9781569
+SHA256: 8bd3f30f580a903b1bc97163c083b50c041a466ebdaacee36ac25a97c71936db
+SHA512: f34a2e098b52d3b821b6bd48db2aecd662aaa5be8cd328dd0e688c122032aab036d87d4704cc88da9e3dd75a0cff46366e65cbc818c05a3b0cdaefe9dd90355d
+Description: DMA-BUF modifier support in glamor of the X server
+ Sets the X server debug flag dmabuf_capable (ServerFlags, Option
+ "Debug"), which turns on DMA-BUF modifier support in glamor (DRI3
+ multi-plane buffers). Xorg leaves it off by default; turning it on by
+ default broke page flipping and presentation timing on some
+ Mesa/kernel/hardware combinations (xserver merge request 738). XLibre
+ 25.1 behaves like Xorg; XLibre 25.2 and later turn it on by default for
+ Intel, radeonsi, NVIDIA and zink, so there this package changes nothing
+ for those drivers. Recommended by devjam-gpu-x11-xlibre-modesetting.
 
 Package: devjam-gpu-x11-xlibre-modesetting-atomic
 Architecture: all
@@ -559,22 +585,26 @@ Description: Use EGL instead of GLX for KWin and Qt
 
 Package: devjam-gpu-x11-xlibre-tearfree-plasma
 Architecture: all
-Version: 1.5.2
+Version: 1.6.0
 Priority: optional
 Section: x11
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
 Installed-Size: 17
 Recommends: xlibre
-Filename: pool/main/devjam-gpu-x11-xlibre-tearfree-plasma_1.5.2_all.deb
-Size: 2448
-MD5sum: c9006180659853fc846e2023b420035e
-SHA1: 3268e5dd9b6877ec5bd86996799570fed5cb9b60
-SHA256: bf296444493a318420d808087215fc249837fbafbc8fd6a8625a804b0f39d0d7
-SHA512: e1b3ad62f7e596deb8896195000b869f4851b737f9fbad5544a5749fea98d3c2c0e506e04402781dfff6c20488d020a18dae9f4c81d1c98ff0af3ea005fac6d5
-Description: Let the X server handle vsync for KWin
- Disables sync to vblank in KWin and Qt Quick on X11, so the modesetting
- driver of XLibre (or a recent unreleased Xorg) handles vsync and
- TearFree instead.
+Filename: pool/main/devjam-gpu-x11-xlibre-tearfree-plasma_1.6.0_all.deb
+Size: 3416
+MD5sum: 8adbdac9c0f84c42d0a6e4feeb9c254e
+SHA1: 1d5852586a0070378d0379b4025800458f11e846
+SHA256: 5b7b72554efe618b66510b81d18afffd21888398c258ccd44491a94b6db23f53
+SHA512: 82690250131d1a32d056d976e4264d498cfd9a58971804d8ef83b92c5beffae4ae515d07b38b7b76596161f81e43078cc449ef0d486ec319355fb5a2852e1f53
+Description: Let the X server handle vsync while KWin composites
+ A drop-in for KWin's X11 service (plasma-kwin_x11.service) that keeps
+ KWin from syncing to vblank, so that the TearFree of the X server (the
+ modesetting driver of XLibre, or the amdgpu DDX) prevents tearing.
+ Works with both of KWin's backends, GLX and EGL (Mesa's vblank_mode=0
+ in KWin's environment), and only while KWin composites: compositing
+ can be switched on and off without removing the package. Needs
+ Plasma's systemd startup (the default) and Mesa (Intel, AMD).
 
 Package: devjam-gpu-x11-xlibre-vrr
 Architecture: all

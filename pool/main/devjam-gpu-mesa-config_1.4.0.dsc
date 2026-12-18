@@ -2,7 +2,7 @@ Format: 3.0 (native)
 Source: devjam-gpu-mesa-config
 Binary: devjam-gpu-mesa-config
 Architecture: all
-Version: 1.3.2
+Version: 1.4.0
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
 Standards-Version: 4.7.4
 Vcs-Browser: https://github.com/dev-jam/debian-packages/tree/main/devjam-gpu-mesa-config
@@ -11,8 +11,8 @@ Build-Depends: debhelper-compat (= 13)
 Package-List:
  devjam-gpu-mesa-config deb graphics optional arch=all
 Checksums-Sha1:
- 404a13e98e7e390c1ce869cdc7755d5c4e6e718f 2052 devjam-gpu-mesa-config_1.3.2.tar.xz
+ 295598c1fb01f844be1162135e1abfc15fa53a4d 2564 devjam-gpu-mesa-config_1.4.0.tar.xz
 Checksums-Sha256:
- 8c60f204ecb2bb30b7f496eb22f9a9a0057d58d8a33829f0ef5438151f448fd6 2052 devjam-gpu-mesa-config_1.3.2.tar.xz
+ a44299de0999c7d13482e683a40f84b3a4bbb77afadf0f56ce107ac1393672d0 2564 devjam-gpu-mesa-config_1.4.0.tar.xz
 Files:
- 5652f4d495d1d61c87763ad030fa3cc5 2052 devjam-gpu-mesa-config_1.3.2.tar.xz
+ c08af69d93fe06269f76b62bc19e908c 2564 devjam-gpu-mesa-config_1.4.0.tar.xz

@@ -151,10 +151,10 @@ etc/grub.d/60_boot-local-isos				    admin/devjam-grub-boot-isos
 etc/grub.d/61_boot-global-isos				    admin/devjam-grub-boot-isos
 etc/grub.d/90_shutdown-reboot				    admin/devjam-grub-tools
 etc/live/config.conf.d/devjam-user-setup.conf		    admin/devjam-live-config
+etc/profile.d/devjam-anv-video.sh			    graphics/devjam-gpu-intel-config
 etc/profile.d/egl.sh					    x11/devjam-gpu-x11-xlibre-tearfree-plasma-egl
 etc/profile.d/gtk4-vulkan.sh				    x11/devjam-gpu-x11-gtk4-vulkan
 etc/profile.d/history-timestamp.sh			    admin/devjam-system-config
-etc/profile.d/kwin_env.sh				    x11/devjam-gpu-x11-xlibre-tearfree-plasma
 etc/profile.d/mesa.sh					    graphics/devjam-gpu-mesa-config
 etc/profile.d/vulkan-video-on.sh			    graphics/devjam-gpu-mesa-config
 etc/rtirq.conf						    admin/devjam-system-config-rtirq,misc/rtirq
@@ -1295,7 +1295,6 @@ usr/lib/live/build/source_live				    misc/live-build
 usr/lib/live/build/source_tar				    misc/live-build
 usr/lib/live/config/2010-devjam-no-wallet		    admin/devjam-live-config
 usr/lib/live/config/2090-devjam-no-apt-periodic		    admin/devjam-live-config
-usr/lib/modprobe.d/i915.conf				    graphics/devjam-gpu-intel-config
 usr/lib/python3/dist-packages/FreeSimpleGUI/__init__.py	    python/python3-freesimplegui
 usr/lib/python3/dist-packages/FreeSimpleGUI/_utils.py	    python/python3-freesimplegui
 usr/lib/python3/dist-packages/FreeSimpleGUI/elements/__init__.py python/python3-freesimplegui
@@ -1399,6 +1398,7 @@ usr/lib/systemd/user/pipewire-pulse.service.d/rtprio.conf   admin/devjam-system-
 usr/lib/systemd/user/pipewire.service.d/cpuaffinity.conf    admin/devjam-system-config-lowlatency
 usr/lib/systemd/user/pipewire.service.d/rtprio.conf	    admin/devjam-system-config-lowlatency
 usr/lib/systemd/user/plasma-kwin_x11.service.d/10-kwin_smoother.conf x11/devjam-gpu-x11-xlibre-tearfree-plasma
+usr/lib/systemd/user/plasma-kwin_x11.service.d/20-devjam-kwin-egl.conf x11/devjam-gpu-x11-kwin-egl
 usr/lib/tmpfiles.d/cpu-dma-latency.conf			    admin/devjam-system-config-lowlatency
 usr/lib/udev/rules.d/60-storage-tuning.rules		    admin/devjam-system-config
 usr/lib/udev/rules.d/65-luks-discard-policy.rules	    admin/devjam-system-config
@@ -1705,6 +1705,8 @@ usr/share/doc/devjam-gpu-mesa-config/changelog.gz	    graphics/devjam-gpu-mesa-c
 usr/share/doc/devjam-gpu-mesa-config/copyright		    graphics/devjam-gpu-mesa-config
 usr/share/doc/devjam-gpu-x11-gtk4-vulkan/changelog.gz	    x11/devjam-gpu-x11-gtk4-vulkan
 usr/share/doc/devjam-gpu-x11-gtk4-vulkan/copyright	    x11/devjam-gpu-x11-gtk4-vulkan
+usr/share/doc/devjam-gpu-x11-kwin-egl/changelog.gz	    x11/devjam-gpu-x11-kwin-egl
+usr/share/doc/devjam-gpu-x11-kwin-egl/copyright		    x11/devjam-gpu-x11-kwin-egl
 usr/share/doc/devjam-gpu-x11-synaptics-config/changelog.gz  x11/devjam-gpu-x11-synaptics-config
 usr/share/doc/devjam-gpu-x11-synaptics-config/copyright	    x11/devjam-gpu-x11-synaptics-config
 usr/share/doc/devjam-gpu-x11-xlibre-amdgpu/changelog.gz	    x11/devjam-gpu-x11-xlibre-amdgpu
@@ -1878,7 +1880,6 @@ usr/share/doc/strata/portal-file-chooser.md.gz		    utils/strata
 usr/share/doc/ventoy-bin/README				    utils/ventoy-bin
 usr/share/doc/ventoy-bin/changelog.gz			    utils/ventoy-bin
 usr/share/doc/ventoy-bin/copyright			    utils/ventoy-bin
-usr/share/drirc.d/50-devjam.conf			    graphics/devjam-gpu-mesa-config
 usr/share/geany/geany.conf				    admin/devjam-system-config
 usr/share/icons/fclones-gui.png				    utils/devjam-fclones-gui-launcher
 usr/share/icons/hicolor/128x128/apps/audacity4-appimage.png sound/audacity4-appimage
