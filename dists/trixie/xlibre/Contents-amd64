@@ -1,4 +1,3 @@
-bin/vmmouse_detect					    x11/xserver-xlibre-input-vmmouse
 etc/X11/Xreset						    x11/xlibre-x11-common
 etc/X11/Xreset.d/README					    x11/xlibre-x11-common
 etc/X11/Xresources/x11-common				    x11/xlibre-x11-common
@@ -16,7 +15,6 @@ etc/X11/spiceqxl.xorg.conf				    x11/xserver-xlibre-xspice
 etc/X11/xorg.conf.d/10-nvidia-debian.conf		    x11/xserver-xlibre-common
 etc/X11/xorg.conf.d/10-nvidia-modules-debian.conf	    x11/xserver-xlibre-common
 etc/init.d/x11-common					    x11/xlibre-x11-common
-lib/udev/rules.d/69-xorg-vmmouse.rules			    x11/xserver-xlibre-input-vmmouse
 usr/bin/X						    x11/xserver-xlibre-core
 usr/bin/X11						    x11/xlibre-x11-common
 usr/bin/Xephyr						    x11/xserver-xlibre-xephyr
@@ -32,6 +30,7 @@ usr/bin/isdv4-serial-debugger				    x11/xserver-xlibre-input-wacom
 usr/bin/isdv4-serial-inputattach			    x11/xserver-xlibre-input-wacom
 usr/bin/synclient					    x11/xserver-xlibre-input-synaptics
 usr/bin/syndaemon					    x11/xserver-xlibre-input-synaptics
+usr/bin/vmmouse_detect					    x11/xserver-xlibre-input-vmmouse
 usr/bin/vmwarectrl					    x11/xserver-xlibre-video-vmware
 usr/bin/xsetwacom					    x11/xserver-xlibre-input-wacom
 usr/bin/xvfb-run					    x11/xserver-xlibre-xvfb
@@ -311,6 +310,7 @@ usr/lib/pkgconfig/xorg-libinput.pc			    libdevel/xserver-xlibre-input-libinput-
 usr/lib/systemd/system/wacom-inputattach@.service	    x11/xserver-xlibre-input-wacom
 usr/lib/udev/rules.d/64-xorg-xkb.rules			    x11/xserver-xlibre-core
 usr/lib/udev/rules.d/69-wacom.rules			    x11/xserver-xlibre-input-wacom
+usr/lib/udev/rules.d/69-xorg-vmmouse.rules		    x11/xserver-xlibre-input-vmmouse
 usr/lib/x86_64-linux-gnu/libI810XvMC.so.1		    x11/xserver-xlibre-video-intel
 usr/lib/x86_64-linux-gnu/libI810XvMC.so.1.0.0		    x11/xserver-xlibre-video-intel
 usr/lib/x86_64-linux-gnu/libIntelXvMC.so.1		    x11/xserver-xlibre-video-intel
@@ -526,6 +526,7 @@ usr/share/doc/xserver-xlibre-input-joystick-dev/copyright   libdevel/xserver-xli
 usr/share/doc/xserver-xlibre-input-joystick/changelog.Debian.gz x11/xserver-xlibre-input-joystick
 usr/share/doc/xserver-xlibre-input-joystick/copyright	    x11/xserver-xlibre-input-joystick
 usr/share/doc/xserver-xlibre-input-kbd/changelog.Debian.gz  x11/xserver-xlibre-input-kbd
+usr/share/doc/xserver-xlibre-input-kbd/copyright	    x11/xserver-xlibre-input-kbd
 usr/share/doc/xserver-xlibre-input-libinput-dev/changelog.Debian.gz libdevel/xserver-xlibre-input-libinput-dev
 usr/share/doc/xserver-xlibre-input-libinput-dev/copyright   libdevel/xserver-xlibre-input-libinput-dev
 usr/share/doc/xserver-xlibre-input-libinput/changelog.Debian.gz x11/xserver-xlibre-input-libinput
@@ -608,6 +609,7 @@ usr/share/lintian/overrides/xlibre			    x11/xlibre
 usr/share/lintian/overrides/xlibre-x11-common		    x11/xlibre-x11-common
 usr/share/lintian/overrides/xserver-xlibre-dev		    x11/xserver-xlibre-dev
 usr/share/lintian/overrides/xserver-xlibre-video-intel	    x11/xserver-xlibre-video-intel
+usr/share/lintian/overrides/xserver-xlibre-video-voodoo	    x11/xserver-xlibre-video-voodoo
 usr/share/man/man1/Xephyr.1.gz				    x11/xserver-xlibre-xephyr
 usr/share/man/man1/Xfbdev.1.gz				    x11/xserver-xlibre-xfbdev
 usr/share/man/man1/Xkdrive.1.gz				    x11/xserver-xlibre-xfbdev
