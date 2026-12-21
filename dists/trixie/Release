@@ -1,7 +1,7 @@
 Architectures: amd64
 Codename: trixie
 Components: main tools science xlibre xlibre-rc xlibre-beta experimentation
-Date: Mon, 21 Dec 2026 15:11:56 +0000
+Date: Mon, 21 Dec 2026 15:14:42 +0000
 Label: dev-jam
 Origin: dev-jam
 Suite: trixie
@@ -42,10 +42,10 @@ MD5Sum:
  e62ff0123a74adfc6903d59a449cbdb0               40 xlibre-rc/binary-amd64/Packages.gz
  d41d8cd98f00b204e9800998ecf8427e                0 xlibre-rc/source/Sources
  e62ff0123a74adfc6903d59a449cbdb0               40 xlibre-rc/source/Sources.gz
- 66b6c4558659619f9e37c354638ada20            47779 xlibre/Contents-amd64
- bdcd55f6bb8618cfb421d1b0bd1da96b             5310 xlibre/Contents-amd64.gz
- 6ee1514ce22a6610d17ec0952e3f05e7            74075 xlibre/binary-amd64/Packages
- 76cb4ddafd53546a46607eaad42fe001            21235 xlibre/binary-amd64/Packages.gz
+ a7a59874fe942b197669179d71c89ca1            47709 xlibre/Contents-amd64
+ 1173f6b7fb0d79535913e4d74c0aa32b             5273 xlibre/Contents-amd64.gz
+ 971c67858b4161e7077b326e7dec17e1            72685 xlibre/binary-amd64/Packages
+ c4fee3659aa0460a4e7a0372b679fd4a            20734 xlibre/binary-amd64/Packages.gz
  a4f09822b8e0c74e0071e4d88e508aaf            57511 xlibre/source/Sources
  3842f76ebd961bf575bbf4e1b8a5876b            16517 xlibre/source/Sources.gz
 SHA1:
@@ -85,10 +85,10 @@ SHA1:
  e3f4c61a216c2c9613cd3bdd1420dde095b296b3               40 xlibre-rc/binary-amd64/Packages.gz
  da39a3ee5e6b4b0d3255bfef95601890afd80709                0 xlibre-rc/source/Sources
  e3f4c61a216c2c9613cd3bdd1420dde095b296b3               40 xlibre-rc/source/Sources.gz
- c6de22fcd967e819a559d309b31471fae8ff0184            47779 xlibre/Contents-amd64
- 67a9386fa25bb30763b2b3f252957edffb10d08b             5310 xlibre/Contents-amd64.gz
- 14cf2866b8ae5afae381c726ada54ba9e254a3ef            74075 xlibre/binary-amd64/Packages
- eb94668ea648f79b5b67530f9b65000b57f91a07            21235 xlibre/binary-amd64/Packages.gz
+ 56507bc1302b8beea8021e5cdf6a20b9ad775b81            47709 xlibre/Contents-amd64
+ 000f3a753733dc38f8a3b2b28c9003f5ed62b64f             5273 xlibre/Contents-amd64.gz
+ 82c4664a87d5b1666dbd97282772b7a9ff682f53            72685 xlibre/binary-amd64/Packages
+ c45e12576e7182d1441989e19a94c3bc4656dc53            20734 xlibre/binary-amd64/Packages.gz
  473764021ee9cea585c9f8548e98ad7958c2a444            57511 xlibre/source/Sources
  d0d9404ca2ba05c44c95d1007b61311a226c7c4a            16517 xlibre/source/Sources.gz
 SHA256:
@@ -128,10 +128,10 @@ SHA256:
  e7ab72b8f37c7c9c9f6386fb8e3dfa40bf6fe4b67876703c5927e47cb8664ce4               40 xlibre-rc/binary-amd64/Packages.gz
  e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855                0 xlibre-rc/source/Sources
  e7ab72b8f37c7c9c9f6386fb8e3dfa40bf6fe4b67876703c5927e47cb8664ce4               40 xlibre-rc/source/Sources.gz
- 4e65314ad8a1ff5b75d6a389d5ca857c71decb1ea34218e8eae8859ae35f65d0            47779 xlibre/Contents-amd64
- 79442597b7b5afb5763dc2bdb5daac28260ac50f6d02af6e2f7a3439d20a2060             5310 xlibre/Contents-amd64.gz
- 43e19d6a02677dc50f578a993105c0e815a034cb15b6933dfea701c4e270c9fd            74075 xlibre/binary-amd64/Packages
- 5ff851a097ea0714c89deaaada4a129daacc88e74a813bf1b3cb8617c9e21182            21235 xlibre/binary-amd64/Packages.gz
+ 05ee268dda4e5af29aeed846b58fb7fd75aab9ddf580331c755a746fd6d1d5a1            47709 xlibre/Contents-amd64
+ 89869774347855e139e840f91111882e79ec2ae2357a39e674811878b468453b             5273 xlibre/Contents-amd64.gz
+ 2d9bbfdc9b92a03dfb5abadc58821887872484b4460696553ffd909e297429a0            72685 xlibre/binary-amd64/Packages
+ 25617014a6b9e4bc08242ff6403eb0d4dab53fc4eaed23d86316eaaf9914b5d2            20734 xlibre/binary-amd64/Packages.gz
  acaf1981053f53e47d4c5f7c7b5a280c4a8b818db93384dff31510faecbb3fa8            57511 xlibre/source/Sources
  4daaf261e409ff8bbe8ed15b8337369b7ff96658604e0b88ac372d88faf5285b            16517 xlibre/source/Sources.gz
 SHA512:
@@ -171,9 +171,9 @@ SHA512:
  4837cb0c747b88cd66d2e8a7cb7fe2808a8fd9f967e467810a0dddfee9befdef8891f3be5c26e319d2ac8a869cb9e39d5ba1fb484db73231cec9fd66d1d5df33               40 xlibre-rc/binary-amd64/Packages.gz
  cf83e1357eefb8bdf1542850d66d8007d620e4050b5715dc83f4a921d36ce9ce47d0d13c5d85f2b0ff8318d2877eec2f63b931bd47417a81a538327af927da3e                0 xlibre-rc/source/Sources
  4837cb0c747b88cd66d2e8a7cb7fe2808a8fd9f967e467810a0dddfee9befdef8891f3be5c26e319d2ac8a869cb9e39d5ba1fb484db73231cec9fd66d1d5df33               40 xlibre-rc/source/Sources.gz
- 96a4ec269d2e880959c76965960f808af4f049b1fb1a671280382c19c9578e748a843fda8c2d20cda32be3f2a356641ba3c1d9425886cde00e4838208a5eb334            47779 xlibre/Contents-amd64
- 5480e0cf680694aaca88a9063f4680631e3d372fad5530279cabbc728fb52823416ce156f4d00573e54251c30437fb91e7cf5860d4c7395318fa63782942a3e6             5310 xlibre/Contents-amd64.gz
- 47dee0beb6bfc293f49782e276bd514d34d8f0cae0ba177ac7c922249118ff249e77641e5655e6ecb9b089a4e847e9fa1b483f8684e4b25978a51853faa75814            74075 xlibre/binary-amd64/Packages
- 5c9b3f63b2c8a2284fe00bab2b548cca9b1c2c0b65ca2d99045da87035d6e90805365675b67dc0c83e007c9a942318ff4a526654cea34567ca69af8feb666139            21235 xlibre/binary-amd64/Packages.gz
+ 01fc12fd67aba5a51c4096199378e344230e90a37a1152a384071aea7f9bc3764a9f84b0aea6dbb6270b3459596ec68dfc8be056aea568649d35fdb3568b6dde            47709 xlibre/Contents-amd64
+ 6e7b5f42dcc7f75d0030010a4f656c87c3702c65c56842dc7f6043f5cb0fa8b32054e329b6e7324ae8aa38e03ff54f5bf4349518c0ba1c33293478d264f2127d             5273 xlibre/Contents-amd64.gz
+ 79b57bdd0b00ce29427c74981e6ac7e163ddc9e9a3fa7fa219a831873cf07f0534efc17c608e31464a60dbdf85bb2b6823596e715535c582416b97d926fbe457            72685 xlibre/binary-amd64/Packages
+ 19ec0387bf089d7ce89b46530f6a29eb13b8f5430bd1330be79c6c5f9fa5f3199fc066751a8a2a00cc8573db1efa6ce10fdf5ef39f895481d04f977f0f53204f            20734 xlibre/binary-amd64/Packages.gz
  eb63466e95c2f872598752920c8d910900e565d720fe49eb5113b34238d7c7ec4e331195d70f3b57d52bfc2de61d715ef67578a6e7199145657e4fe94c5c21ac            57511 xlibre/source/Sources
  04f580961dbc2a6a055bd2b502b4d5e2258c2a38b0c0bf420e012e47e204571a1fa054e6fddefe45d075a50ae167120ee922f5c26fe406ac4b7bbe586dc827b0            16517 xlibre/source/Sources.gz
