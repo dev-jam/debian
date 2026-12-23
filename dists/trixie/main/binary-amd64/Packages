@@ -414,51 +414,6 @@ Description: Use Vulkan as GTK4 renderer
  Sets GSK_RENDERER=vulkan in /etc/profile.d, so GTK4 applications render
  with Vulkan instead of OpenGL.
 
-Package: devjam-gpu-x11-kwin-egl
-Architecture: all
-Version: 1.1.0
-Priority: optional
-Section: x11
-Maintainer: Bob Rosbag <debian@bobrosbag.nl>
-Installed-Size: 12
-Filename: pool/main/devjam-gpu-x11-kwin-egl_1.1.0_all.deb
-Size: 2392
-MD5sum: 799e35afd02f59f80ff10d5f20c48359
-SHA1: 7e18a4a9c5bfe11ad3a5ec15a8fe280ab8d5a197
-SHA256: 2d9eb75e5c0d88bfeff990e316e4934269e91ea3b4eb58eb508b9a18e516edee
-SHA512: 52ff43d482dbf93a602c73b3a7cac67ecc00a4c1871c35c1184ca213c41c8f0c58e6a7a1167eb8d08ff5e0d3ffbd0df73e9965982cc74fabe1c6bbc475151bfe
-Description: KWin on X11 composites with EGL
- Sets KWIN_OPENGL_INTERFACE=egl in /etc/profile.d, so that KWin uses EGL
- instead of GLX (its default on X11) for compositing, however it is
- started (Plasma's classic or systemd startup). Only KWin reads the
- variable, and only while it composites. To leave vsync to the X server
- as well, install devjam-gpu-x11-xlibre-tearfree-plasma.
-
-Package: devjam-gpu-x11-qt-egl
-Architecture: all
-Version: 1.0.0
-Priority: optional
-Section: x11
-Maintainer: Bob Rosbag <debian@bobrosbag.nl>
-Installed-Size: 12
-Conflicts: devjam-gpu-x11-xlibre-tearfree-plasma-egl
-Filename: pool/main/devjam-gpu-x11-qt-egl_1.0.0_all.deb
-Size: 2708
-MD5sum: 579fb393f9a401895869779afe5140bf
-SHA1: 54fc057188274e1c36a21eec29f3d64d4001515e
-SHA256: 55589fff3d1bd3ff63e31f951101f2b53758607c2417a731577ea36004aba159
-SHA512: 8e8d8b6622bd63d558639b48418176c418ab661585fec9364cd89af0cb612a231037ab3e0f5fd44feefcdf5162e67e9b324f3bf021d9735c4e188adf9bfe9f48
-Description: Qt and GStreamer on X11 use EGL instead of GLX
- Session-wide environment settings (/etc/profile.d) that make Qt's XCB
- platform plugin and GStreamer's GL elements use EGL instead of GLX on
- X11, and run Qt WebEngine with ANGLE on EGL, which it needs then. They
- apply to every program started in the session. For KWin, install
- devjam-gpu-x11-kwin-egl.
- .
- Successor of devjam-gpu-x11-xlibre-tearfree-plasma-egl, which ran Qt
- WebEngine with ANGLE on Vulkan. Purge that package: after a plain
- removal its /etc/profile.d/egl.sh stays and would still be read.
-
 Package: devjam-gpu-x11-synaptics-config
 Architecture: all
 Version: 1.1.4
@@ -479,20 +434,20 @@ Description: Inertial scrolling (aka kinetic scrolling) for synaptics
 
 Package: devjam-gpu-x11-xlibre-amdgpu
 Architecture: all
-Version: 1.1.2
+Version: 1.1.3
 Priority: optional
 Section: x11
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
 Installed-Size: 11
 Depends: xserver-xlibre-video-amdgpu | xserver-xorg-video-amdgpu
-Recommends: xlibre, devjam-gpu-x11-xlibre-dmabuf
+Recommends: xlibre
 Conflicts: devjam-gpu-x11-xlibre-modesetting
-Filename: pool/main/devjam-gpu-x11-xlibre-amdgpu_1.1.2_all.deb
-Size: 2516
-MD5sum: 1f31f2111b89c93f22a7eea87292bff7
-SHA1: b2d083e09c48c93c9f697fc7535838acb99120a3
-SHA256: 7982feb0f7e912f37380e58c786786cf434e33450c10507c46c41ec589e34d04
-SHA512: 358c1095dcdc1d70df60c6f214e779ef7172ae27092bb2a56dc399a635f49342dacc4bcca8996e344884c82cdc57ddaf0fffdb2074df6315030da277c25c6303
+Filename: pool/main/devjam-gpu-x11-xlibre-amdgpu_1.1.3_all.deb
+Size: 2648
+MD5sum: 4eff4de2e7e5febea44a698983cedd95
+SHA1: 4864ed6e6e97dbe4ddbbe6301c552b11c5d8d456
+SHA256: eb4f79e3d4a5094d0ea152b419c33f8bf0f8d4c304c897e304066707104eb5ba
+SHA512: 106181bab537487ac2c7c8a0a9b94989e85eb2fdb443e44b25939e21aab13722b3861ac43c2252add519f1ada3f62905832b01230a41a48ef836db719acf89c3
 Description: Use the amdgpu DDX of XLibre on AMD GPUs
  X11 OutputClass section that selects the amdgpu DDX for GPUs on the
  amdgpu kernel driver, with TearFree enabled. This is the alternative
@@ -525,30 +480,6 @@ Description: Async flips on secondary outputs for modesetting and amdgpu
  asynchronously and may tear. Mainly useful when the displays mirror or
  clone each other.
 
-Package: devjam-gpu-x11-xlibre-dmabuf
-Architecture: all
-Version: 1.1.4
-Priority: optional
-Section: x11
-Maintainer: Bob Rosbag <debian@bobrosbag.nl>
-Installed-Size: 11
-Recommends: xlibre
-Filename: pool/main/devjam-gpu-x11-xlibre-dmabuf_1.1.4_all.deb
-Size: 2760
-MD5sum: 06ce383ee60b388acf7108725eea1cb0
-SHA1: 9762bfcdc8746472205e2e01a34b0b6ce9781569
-SHA256: 8bd3f30f580a903b1bc97163c083b50c041a466ebdaacee36ac25a97c71936db
-SHA512: f34a2e098b52d3b821b6bd48db2aecd662aaa5be8cd328dd0e688c122032aab036d87d4704cc88da9e3dd75a0cff46366e65cbc818c05a3b0cdaefe9dd90355d
-Description: DMA-BUF modifier support in glamor of the X server
- Sets the X server debug flag dmabuf_capable (ServerFlags, Option
- "Debug"), which turns on DMA-BUF modifier support in glamor (DRI3
- multi-plane buffers). Xorg leaves it off by default; turning it on by
- default broke page flipping and presentation timing on some
- Mesa/kernel/hardware combinations (xserver merge request 738). XLibre
- 25.1 behaves like Xorg; XLibre 25.2 and later turn it on by default for
- Intel, radeonsi, NVIDIA and zink, so there this package changes nothing
- for those drivers. Recommended by devjam-gpu-x11-xlibre-modesetting.
-
 Package: devjam-gpu-x11-xlibre-modesetting-atomic
 Architecture: all
 Version: 1.0.3
@@ -571,48 +502,23 @@ Description: Atomic mode setting for the modesetting driver of XLibre
 
 Package: devjam-gpu-x11-xlibre-modesetting
 Architecture: all
-Version: 1.1.0
+Version: 1.1.1
 Priority: optional
 Section: x11
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
 Installed-Size: 11
-Recommends: xlibre, devjam-gpu-x11-xlibre-dmabuf
-Filename: pool/main/devjam-gpu-x11-xlibre-modesetting_1.1.0_all.deb
-Size: 2904
-MD5sum: 2eaefed0c63bc492503fc15a3fe6076a
-SHA1: 86ebfbb65e92eda2c1ec676485b7250f4505c386
-SHA256: 12789bc7da5bbf3abac1e7a7f2967d055030a293d5c7267b9791a1cb828e5f30
-SHA512: 1828bd5068f836a7dc22903b57042b1ea1f438c0440ac4044054f3e649703611fe8c82c330fe1d4683c9431cdc66b1f5f25b60ce9574d7342b32cb377dee05e3
+Recommends: xlibre
+Filename: pool/main/devjam-gpu-x11-xlibre-modesetting_1.1.1_all.deb
+Size: 3092
+MD5sum: 33ae6c8119f0edfbe55942ff6a756122
+SHA1: 281ffe5ffcd4655f5c32ef038cbba85c9df693a3
+SHA256: d605d76fd8f5a7fc1d9f4d9e040daa6f140d6dcde9c8d99a61817e7a79658488
+SHA512: dbf2284b3e16d8e989ee14615ad355c532060e3f0b2dd1e289abdea3259158bed1bc4102a3c47f6a873fbaa7003b6c32ff1b1e6b62d6438a66307cb4e0e7b9b8
 Description: Use the modesetting driver of XLibre on Intel and AMD GPUs
  X11 OutputClass section that selects the built-in modesetting driver
  for GPUs on the i915, xe and amdgpu kernel drivers, instead of the
  intel or amdgpu DDX. TearFree is enabled by default in the modesetting
  driver of XLibre.
-
-Package: devjam-gpu-x11-xlibre-tearfree-plasma
-Architecture: all
-Version: 1.7.0
-Priority: optional
-Section: x11
-Maintainer: Bob Rosbag <debian@bobrosbag.nl>
-Installed-Size: 19
-Recommends: xlibre
-Filename: pool/main/devjam-gpu-x11-xlibre-tearfree-plasma_1.7.0_all.deb
-Size: 4312
-MD5sum: 5dab1aaec873daa54e323b5d013011b7
-SHA1: 7ccf876b9ac3e51f7e6144420d4ab81f8f5af694
-SHA256: 8fa974f304fdcab2135c5107cd80019ea640c37bef6aa7335dd17cf29ca069d2
-SHA512: 34010a90b982e663a4089c187e9e3f342e44fafc1182aede9fea45f26dafcc709a4d2b76f9f3eab8ab578d370da1a7c282676eba1c4ec2f7e26c7a0cb6fe6ab9
-Description: Let the X server handle vsync while KWin composites
- Settings that keep KWin on X11 from syncing to vblank, so that the
- TearFree of the X server (the modesetting driver of XLibre, or the
- amdgpu DDX) prevents tearing: KWin's own variables in /etc/profile.d,
- which only KWin reads, and a Mesa driconf entry (/usr/share/drirc.d)
- with vblank_mode=0 for the program kwin_x11 only. Works with both of
- KWin's backends, GLX and EGL, however KWin is started (Plasma's classic
- or systemd startup), and only while KWin composites: compositing can be
- switched on and off without removing the package. Mesa only (Intel,
- AMD).
 
 Package: devjam-gpu-x11-xlibre-vrr
 Architecture: all
@@ -726,24 +632,24 @@ Description: Dolphin and Krusader service menus by devjam
 
 Package: devjam-live-boot-hooks
 Architecture: all
-Version: 1.23.0
+Version: 1.24.0
 Priority: optional
 Section: admin
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
-Installed-Size: 30
-Filename: pool/main/devjam-live-boot-hooks_1.23.0_all.deb
-Size: 4492
-MD5sum: b23088c8a6233834ba36de0a9004fe91
-SHA1: 6e780f0f38215220208b4f8d880835bcfb884b20
-SHA256: 1275d86cdb8e8bbc6cd87970f0ab648f929846e979bbf7d871301dd817205e41
-SHA512: 0e988394c7addeee8d9e1398fc51f8874a27cf68050302143045c33510594014dbfc70ac053d348998d07b07bb5e2c61dab647dbb260965db38c5c761a127ede
+Installed-Size: 31
+Filename: pool/main/devjam-live-boot-hooks_1.24.0_all.deb
+Size: 4884
+MD5sum: e1130dfcf981f6885b95325b7251522a
+SHA1: deb2d27f6f9518373bcabca697ed2ff27d752b85
+SHA256: ea4b638c09a8969239bfa22517277e906a6c50a82d36fd2d1f8ac8e546f4c6bb
+SHA512: 3c25fc278fb8ee1f244e09598ceccaa549baf12befe1851b978029d14a25dad9007a900337b5cf9d670b60d6e1e834669fe11529ec86701e7edbddbb0812fd5c
 Description: Boot hooks for dev-jam Debian Live images
  Shell hooks for Debian Live images that configure autologin and the
  default session for several desktops (KDE, GNOME, Xfce, Cinnamon, MATE,
  LXQt, LXDE, Budgie, Openbox, Kodi) on X11 or Wayland, switch
- compositing on or off, and set up the XLibre modesetting driver (with
- atomic mode setting and async flips on secondary outputs, optionally
- with variable refresh rate).
+ compositing on or off, and set up the free GPU drivers of XLibre
+ (modesetting on Intel, amdgpu on AMD, both with TearFree and async flips
+ on secondary outputs, optionally with variable refresh rate).
  The hooks are installed in /usr/share/devjam/hooks.
 
 Package: devjam-live-config

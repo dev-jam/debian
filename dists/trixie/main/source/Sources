@@ -450,58 +450,6 @@ Checksums-Sha512:
  3b6c3ac06d71374a43d2d1a980f5f2750ba30405e823fc5c4d480be8358be77c790d0e9fe485095e22ce60d2ca9d4f1316a2e16e21565347159e155b6b822e02 805 devjam-gpu-x11-gtk4-vulkan_1.0.8.dsc
  4c841530a61e478ec32722a3640ade9d6dbd7a629cd06f89880fe2e73fe81c8a43c628f6119fd75bcc4a4cac7547aaf0c086f389e31d5625203cd88945f13f20 1624 devjam-gpu-x11-gtk4-vulkan_1.0.8.tar.xz
 
-Package: devjam-gpu-x11-kwin-egl
-Format: 3.0 (native)
-Binary: devjam-gpu-x11-kwin-egl
-Architecture: all
-Version: 1.1.0
-Maintainer: Bob Rosbag <debian@bobrosbag.nl>
-Standards-Version: 4.7.4
-Build-Depends: debhelper-compat (= 13)
-Vcs-Browser: https://github.com/dev-jam/debian-packages/tree/main/devjam-gpu-x11-kwin-egl
-Vcs-Git: https://github.com/dev-jam/debian-packages.git -b main [devjam-gpu-x11-kwin-egl]
-Directory: pool/main
-Package-List:
- devjam-gpu-x11-kwin-egl deb x11 optional arch=all
-Files:
- 05ead58177cb5924482d2a5b0ce4f9f3 781 devjam-gpu-x11-kwin-egl_1.1.0.dsc
- a82fc414aedb5f34072b7fcd51faca58 1668 devjam-gpu-x11-kwin-egl_1.1.0.tar.xz
-Checksums-Sha1:
- ffff7f9f4103a80fbcf7c4d20dd859928a9b6f71 781 devjam-gpu-x11-kwin-egl_1.1.0.dsc
- 45e6b8ee1c3e2f38b61e6215cb06ffc9b49126c1 1668 devjam-gpu-x11-kwin-egl_1.1.0.tar.xz
-Checksums-Sha256:
- be1171825a2a5dc395f1cfe8d322fc2b19864d05e6a3119f5371a77bcc20d651 781 devjam-gpu-x11-kwin-egl_1.1.0.dsc
- 3cd50c5d9787b85c602aebb6de3ff707faddd2c975991a989424d717ab723a89 1668 devjam-gpu-x11-kwin-egl_1.1.0.tar.xz
-Checksums-Sha512:
- 61e0f7cd14b88d047d8d80396c3f7af9846db6846a625e8478bab024476a2c7b96aae2e4b5e5b2e444848ecd7979ed3ef44e2f2d9566847841ee8d71d3b4c6ee 781 devjam-gpu-x11-kwin-egl_1.1.0.dsc
- fe251e64cf13ce75256f0b658af8a2d898864f71974cf8790bc6672354f91bef9bb4413dbe0aac54506236d7fd326dbe0d2f896a0a171f3ba0b7782c59347a38 1668 devjam-gpu-x11-kwin-egl_1.1.0.tar.xz
-
-Package: devjam-gpu-x11-qt-egl
-Format: 3.0 (native)
-Binary: devjam-gpu-x11-qt-egl
-Architecture: all
-Version: 1.0.0
-Maintainer: Bob Rosbag <debian@bobrosbag.nl>
-Standards-Version: 4.7.4
-Build-Depends: debhelper-compat (= 13)
-Vcs-Browser: https://github.com/dev-jam/debian-packages/tree/main/devjam-gpu-x11-qt-egl
-Vcs-Git: https://github.com/dev-jam/debian-packages.git -b main [devjam-gpu-x11-qt-egl]
-Directory: pool/main
-Package-List:
- devjam-gpu-x11-qt-egl deb x11 optional arch=all
-Files:
- b2b811b8f2ee7d0ca029147a1ed79fd3 765 devjam-gpu-x11-qt-egl_1.0.0.dsc
- eee6fb44d9de8d27912e4f1f0bb09189 1912 devjam-gpu-x11-qt-egl_1.0.0.tar.xz
-Checksums-Sha1:
- 5ccfed45d61610a34ea6eee830a5bce955cd306b 765 devjam-gpu-x11-qt-egl_1.0.0.dsc
- 00f4132e6e6a89d94cbaba94d7f4ec38dbf01c08 1912 devjam-gpu-x11-qt-egl_1.0.0.tar.xz
-Checksums-Sha256:
- 8f1c6241e4f21227366cbb8ff92911c02db31f20260bb5d18bb7b57264f39154 765 devjam-gpu-x11-qt-egl_1.0.0.dsc
- 5065be23df96186c561c5736b73295e35202fee0eefa60cb96d186fc01d14f70 1912 devjam-gpu-x11-qt-egl_1.0.0.tar.xz
-Checksums-Sha512:
- 5f2e362f2e1343e2e556a5e5d8e371fefe9d2b5ad3e19acf22e168a0570d30874cf1d0755b1d442cba02e71ffbae07e2afc0bf2085713681830dda311fed7d6d 765 devjam-gpu-x11-qt-egl_1.0.0.dsc
- f35dd6b18af9e2d68e7d75c6a3641fd9fc1f2860aa79c619d5e2e2ec705054bdef9270112d67e86386b2e61496bdba22f6241e5480574a098fdf0e024530f233 1912 devjam-gpu-x11-qt-egl_1.0.0.tar.xz
-
 Package: devjam-gpu-x11-synaptics-config
 Format: 3.0 (native)
 Binary: devjam-gpu-x11-synaptics-config
@@ -532,7 +480,7 @@ Package: devjam-gpu-x11-xlibre-amdgpu
 Format: 3.0 (native)
 Binary: devjam-gpu-x11-xlibre-amdgpu
 Architecture: all
-Version: 1.1.2
+Version: 1.1.3
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
 Standards-Version: 4.7.4
 Build-Depends: debhelper-compat (= 13)
@@ -542,17 +490,17 @@ Directory: pool/main
 Package-List:
  devjam-gpu-x11-xlibre-amdgpu deb x11 optional arch=all
 Files:
- f929b4052d431e96e65bf689f5fefd35 821 devjam-gpu-x11-xlibre-amdgpu_1.1.2.dsc
- 49e3de73f104c4a03cc6eeffcf1a3105 1892 devjam-gpu-x11-xlibre-amdgpu_1.1.2.tar.xz
+ 5652d635838c86cc3ad783e071380f9c 821 devjam-gpu-x11-xlibre-amdgpu_1.1.3.dsc
+ e784148fc753fb48d45a33cb8e07b1e8 2004 devjam-gpu-x11-xlibre-amdgpu_1.1.3.tar.xz
 Checksums-Sha1:
- dc412ab4e8d6f3185d164e323dd93ff048cc0af8 821 devjam-gpu-x11-xlibre-amdgpu_1.1.2.dsc
- 99b0db45da9d633e76b30e7f8b765797ddcfb70f 1892 devjam-gpu-x11-xlibre-amdgpu_1.1.2.tar.xz
+ bcfbcacfd35d944c7f446fb5d3a38345283feab7 821 devjam-gpu-x11-xlibre-amdgpu_1.1.3.dsc
+ 65a90b7c046e5e819598d6904058cdc92cadaba9 2004 devjam-gpu-x11-xlibre-amdgpu_1.1.3.tar.xz
 Checksums-Sha256:
- d216024c84a88219e2a87d86c0c56732d655fbeedfbda535a08493f7d2628cef 821 devjam-gpu-x11-xlibre-amdgpu_1.1.2.dsc
- b2ca01399612f97f4bd4451e751ecc143620ab6955cb07e107ef1174bfab1ef2 1892 devjam-gpu-x11-xlibre-amdgpu_1.1.2.tar.xz
+ ddbdba6c8dc468f693745c691a207b4eef15d525e6a29543eb4c9ad46f17725b 821 devjam-gpu-x11-xlibre-amdgpu_1.1.3.dsc
+ 5960a6beb493a84daafa4875521f561dc65d971d47ae0271cc2ac877a43d2f12 2004 devjam-gpu-x11-xlibre-amdgpu_1.1.3.tar.xz
 Checksums-Sha512:
- a4e727cea657bcc06e42e5e723f6838378b3c0fcb732adabec223d2f42808b5b99199ea718c8220a64a6e90206b87c57ca732a1719dde5a9a00231aaefd41a1d 821 devjam-gpu-x11-xlibre-amdgpu_1.1.2.dsc
- a75b6a06d4bafeda8e5490c389a0a09f28c67c869c7eb8f2a84e21a8751ec36026facefc5885ad610324c68107e072ea31a30063f9e6d640f4f472e3df3f5914 1892 devjam-gpu-x11-xlibre-amdgpu_1.1.2.tar.xz
+ b7492e4e054cb4fe6497dc084c51ca865a8734760d2d40a96cee56a57baf0c59e9e99c8709d96fcb6e6c95d24798d23961c023c20319198e4eb075381adf7997 821 devjam-gpu-x11-xlibre-amdgpu_1.1.3.dsc
+ 55850fb9708199b8238de9382bd90d517b7fbf5480e32cfd5d8b46f9155996b069b7ec6abc1a6989733b210de27b6502324256b7b5ac885f13bd68af1a841bb9 2004 devjam-gpu-x11-xlibre-amdgpu_1.1.3.tar.xz
 
 Package: devjam-gpu-x11-xlibre-asyncflip
 Format: 3.0 (native)
@@ -579,32 +527,6 @@ Checksums-Sha256:
 Checksums-Sha512:
  3737a5c52d26ea7895822620209939db5c751cee7aeb156c322da9e80da79c21eb29065c7307b5f6973520c9b615debcfb1ee9be541346e91c61c979192b10e1 845 devjam-gpu-x11-xlibre-asyncflip_1.0.3.dsc
  343cdf4707a74ed1699753f3fce74577250b0efb48d741b683d68fca03805f31b4441200f4c676595926a11ec92b372a3d6739c007a952fec9be3980d003a681 1724 devjam-gpu-x11-xlibre-asyncflip_1.0.3.tar.xz
-
-Package: devjam-gpu-x11-xlibre-dmabuf
-Format: 3.0 (native)
-Binary: devjam-gpu-x11-xlibre-dmabuf
-Architecture: all
-Version: 1.1.4
-Maintainer: Bob Rosbag <debian@bobrosbag.nl>
-Standards-Version: 4.7.4
-Build-Depends: debhelper-compat (= 13)
-Vcs-Browser: https://github.com/dev-jam/debian-packages/tree/main/devjam-gpu-x11-xlibre-dmabuf
-Vcs-Git: https://github.com/dev-jam/debian-packages.git -b main [devjam-gpu-x11-xlibre-dmabuf]
-Directory: pool/main
-Package-List:
- devjam-gpu-x11-xlibre-dmabuf deb x11 optional arch=all
-Files:
- bb8039d9b3069ab00aa0c744d241faa1 821 devjam-gpu-x11-xlibre-dmabuf_1.1.4.dsc
- 26057cf15b676b0e8232b1681ddb875b 2080 devjam-gpu-x11-xlibre-dmabuf_1.1.4.tar.xz
-Checksums-Sha1:
- bd155b699efccbfe3c85f55145c6f624b0332718 821 devjam-gpu-x11-xlibre-dmabuf_1.1.4.dsc
- 08a958055488d4c5ab73d992db2c9b3202fd8ca0 2080 devjam-gpu-x11-xlibre-dmabuf_1.1.4.tar.xz
-Checksums-Sha256:
- 77bcecae6495bcf6a6dc758c4d63abb9ae2008bacd62f0b35cf2a2b1b9166551 821 devjam-gpu-x11-xlibre-dmabuf_1.1.4.dsc
- 44dd7ad16632a146e855a6b17ade956c211a7663c45cd86be7c5fdb7e2717645 2080 devjam-gpu-x11-xlibre-dmabuf_1.1.4.tar.xz
-Checksums-Sha512:
- 9eeb6b9403fdb8fb69b3f5307165049c5de7523efce405dbcf1e0ae8f5fd0a9f3dfe579f9d52206d63ca73930e9c0e7bfb225c7d1c4f2f7090738d819cafb4bf 821 devjam-gpu-x11-xlibre-dmabuf_1.1.4.dsc
- e5fb78f87bb4acb027f5f2be72c1ce46547e2dd51db6fad9ae3d2b1c9258d75a787cd79c69ef9b5ab28f7013e177d07fb4d23b1177d2c0f2327d9a99dda27a75 2080 devjam-gpu-x11-xlibre-dmabuf_1.1.4.tar.xz
 
 Package: devjam-gpu-x11-xlibre-modesetting-atomic
 Format: 3.0 (native)
@@ -636,7 +558,7 @@ Package: devjam-gpu-x11-xlibre-modesetting
 Format: 3.0 (native)
 Binary: devjam-gpu-x11-xlibre-modesetting
 Architecture: all
-Version: 1.1.0
+Version: 1.1.1
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
 Standards-Version: 4.7.4
 Build-Depends: debhelper-compat (= 13)
@@ -646,43 +568,17 @@ Directory: pool/main
 Package-List:
  devjam-gpu-x11-xlibre-modesetting deb x11 optional arch=all
 Files:
- ac3b345126a9defd97a3ac69f31162f9 861 devjam-gpu-x11-xlibre-modesetting_1.1.0.dsc
- 9b0e1d89583ab253381ba5d6f5dd3442 2160 devjam-gpu-x11-xlibre-modesetting_1.1.0.tar.xz
+ 99e864904caff77d2e530be4be341820 861 devjam-gpu-x11-xlibre-modesetting_1.1.1.dsc
+ 635bb7f792c19694920f148a96df8e12 2340 devjam-gpu-x11-xlibre-modesetting_1.1.1.tar.xz
 Checksums-Sha1:
- 1696d3c372ed1c1dee5bfc083c7b10aa14273685 861 devjam-gpu-x11-xlibre-modesetting_1.1.0.dsc
- c58c9cc45852d66ce7e69bbf0e088072021e094b 2160 devjam-gpu-x11-xlibre-modesetting_1.1.0.tar.xz
+ dcff347be0feeeaad63a7d5e26d76ad53b009e2c 861 devjam-gpu-x11-xlibre-modesetting_1.1.1.dsc
+ a9b832af5839732d828a89c177913d6a2111b2b9 2340 devjam-gpu-x11-xlibre-modesetting_1.1.1.tar.xz
 Checksums-Sha256:
- 3396bbae1684cbc730e3326cec5f234358559d57fba6cd9ce0552af8c41fc5c3 861 devjam-gpu-x11-xlibre-modesetting_1.1.0.dsc
- 125be6de3b41e3c8d6a3f7f8eb4803d05e689d039af7153dcdb54fb815ce7677 2160 devjam-gpu-x11-xlibre-modesetting_1.1.0.tar.xz
+ 2b979b9934606b8f6b76fc4b07f2b4d07b54605ddf48f84f80be019a9d0cd75c 861 devjam-gpu-x11-xlibre-modesetting_1.1.1.dsc
+ a92bc734825de1bfcfde2cb883a793c76999b5bb8af08b0446d222f3c4523b3c 2340 devjam-gpu-x11-xlibre-modesetting_1.1.1.tar.xz
 Checksums-Sha512:
- 8610cf7dd4c0f6787ba76154c500e9a7b10f24ac2161fe4397bbee3fbb32aa79d1fbc4ac055bb6e433fe839e6fae4fddd296a8f9669dac3430e67555ae261d6e 861 devjam-gpu-x11-xlibre-modesetting_1.1.0.dsc
- 3803c0aa7e5c7e73507bd2dc87ac6325e1a1139f4e6cf7b317ddc33f42715b69669e721cc61e1ac09188c1f444d4d9bdad9672126e3cce65346907da4fc67274 2160 devjam-gpu-x11-xlibre-modesetting_1.1.0.tar.xz
-
-Package: devjam-gpu-x11-xlibre-tearfree-plasma
-Format: 3.0 (native)
-Binary: devjam-gpu-x11-xlibre-tearfree-plasma
-Architecture: all
-Version: 1.7.0
-Maintainer: Bob Rosbag <debian@bobrosbag.nl>
-Standards-Version: 4.7.4
-Build-Depends: debhelper-compat (= 13)
-Vcs-Browser: https://github.com/dev-jam/debian-packages/tree/main/devjam-gpu-x11-xlibre-tearfree-plasma
-Vcs-Git: https://github.com/dev-jam/debian-packages.git -b main [devjam-gpu-x11-xlibre-tearfree-plasma]
-Directory: pool/main
-Package-List:
- devjam-gpu-x11-xlibre-tearfree-plasma deb x11 optional arch=all
-Files:
- ebf3cf0ef2c5c8b946623b6c49169c9c 893 devjam-gpu-x11-xlibre-tearfree-plasma_1.7.0.dsc
- a51202d569e3e7c6342766d306206c8a 3076 devjam-gpu-x11-xlibre-tearfree-plasma_1.7.0.tar.xz
-Checksums-Sha1:
- 569500978fbd24d1ac6829e0cec843f12087bd3d 893 devjam-gpu-x11-xlibre-tearfree-plasma_1.7.0.dsc
- 12a4434ed4f0295b77861734add412ceef63098d 3076 devjam-gpu-x11-xlibre-tearfree-plasma_1.7.0.tar.xz
-Checksums-Sha256:
- 2cbd3792e117d101f49bab1b03dffb800fca8dd775bc3224da1612ef5b588faf 893 devjam-gpu-x11-xlibre-tearfree-plasma_1.7.0.dsc
- 61d74563a2d09ca6fe7c09ba77eef5d73badc851fd1c1fc4ba37830987ee1d41 3076 devjam-gpu-x11-xlibre-tearfree-plasma_1.7.0.tar.xz
-Checksums-Sha512:
- 0ba576e4794513d5e150833072c25714983124cc87d368105ca1670300084598d62ef22903fc1f362c77e01eedc3b4a6e93d5756222d559d4ea82b44d68d1018 893 devjam-gpu-x11-xlibre-tearfree-plasma_1.7.0.dsc
- f3f9ea2b842a9fc43c75275a30e4a5d559c303bf405239485e7c86390db8ddad91bb2462c734fe79d0c0c005327af9bf35dc6dc1d4c3143c5016bdc5a38140f6 3076 devjam-gpu-x11-xlibre-tearfree-plasma_1.7.0.tar.xz
+ 5a8d24b47e6dfbec261bef920f83d665f9734592c8b0a991df684a4f7959668bdeb23f596616c4fd0a394b3a4e1a370753ea6fd2e91909afe64914e8ea98d92f 861 devjam-gpu-x11-xlibre-modesetting_1.1.1.dsc
+ 4e8a392f3e5abbeea8f424b783564b6dab09a7e1eba62ce4ea1c4330376a3b07cf451d4e50abfc1b90fb360bd318c93c5bec26d6cba1750d02ae9592c86dcc2e 2340 devjam-gpu-x11-xlibre-modesetting_1.1.1.tar.xz
 
 Package: devjam-gpu-x11-xlibre-vrr
 Format: 3.0 (native)
@@ -828,7 +724,7 @@ Package: devjam-live-boot-hooks
 Format: 3.0 (native)
 Binary: devjam-live-boot-hooks
 Architecture: all
-Version: 1.23.0
+Version: 1.24.0
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
 Standards-Version: 4.7.4
 Build-Depends: debhelper-compat (= 13)
@@ -838,17 +734,17 @@ Directory: pool/main
 Package-List:
  devjam-live-boot-hooks deb admin optional arch=all
 Files:
- 1b73b6e002a412d28065da3939cf6148 779 devjam-live-boot-hooks_1.23.0.dsc
- fc33a7dd70642fcba2948a3b34d37a44 3228 devjam-live-boot-hooks_1.23.0.tar.xz
+ a8d35a01c710635a66d323b6977b496e 779 devjam-live-boot-hooks_1.24.0.dsc
+ 828c4bd3d338150461b3993b9001577d 3524 devjam-live-boot-hooks_1.24.0.tar.xz
 Checksums-Sha1:
- 4813492f563d70f39426d0b06d2a9e7938563794 779 devjam-live-boot-hooks_1.23.0.dsc
- 2850a9c76c7def5b1a37888efb5df660da57b179 3228 devjam-live-boot-hooks_1.23.0.tar.xz
+ c70541f112617dbfa20f5b975b51f1866b1b8135 779 devjam-live-boot-hooks_1.24.0.dsc
+ a3b8d34f99b1d380b2d2d27e10ff2d045b9b7c26 3524 devjam-live-boot-hooks_1.24.0.tar.xz
 Checksums-Sha256:
- 6cac6ed188b2cf2dcede952f0ad31b62c2381f471e3200fd728c81b6b79725a5 779 devjam-live-boot-hooks_1.23.0.dsc
- 89a3e6664413d09371948275eef0f06eff40646cdb5536e8c9dfdd0a46829829 3228 devjam-live-boot-hooks_1.23.0.tar.xz
+ 3950d345ab1ec4d990733568d66e081d2007a6670147ea458339f695f33cffa3 779 devjam-live-boot-hooks_1.24.0.dsc
+ 428f95a81efcc15167e2ab7c454f5c82c020b3f6e2c19b0b916039440a04d5ea 3524 devjam-live-boot-hooks_1.24.0.tar.xz
 Checksums-Sha512:
- 8a704cab4a5d32fa1ed37a70c4a53ef4a0ece25760a56bb325f3eff3acb96e8587e082e1698160ba47c075b3bb7bb4227814358bf7b103622cbc86ac4be2e86c 779 devjam-live-boot-hooks_1.23.0.dsc
- c30c2055ea97a7ea0370eb80d9ec57f1baf39b7b001579b74921dbf126a2944fc7328600d14d6a7529714ac244615c964a172d301f2dee66f7b0b95d9bb81835 3228 devjam-live-boot-hooks_1.23.0.tar.xz
+ 1efee815ce22419945b46cdf933274b9e3c79b5ab4a0a0d146e14a8618a044a0a3940e06563dabe5f4611dc50787ed79bd117947f2876e416cf86ec6507c3e86 779 devjam-live-boot-hooks_1.24.0.dsc
+ c8c23645498cbe754d358ac2919d578f8ebde3d27ef5e16004df19dd6bb181762e93a1ea9b3ba9f0d8daedb6f0ec07d180cbfc242081bc4cdeeb290f97b2b416 3524 devjam-live-boot-hooks_1.24.0.tar.xz
 
 Package: devjam-live-config
 Format: 3.0 (native)
