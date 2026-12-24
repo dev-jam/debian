@@ -921,27 +921,53 @@ Package: devjam-sensors-asus-z790-plus-wifi
 Format: 3.0 (native)
 Binary: devjam-sensors-asus-z790-plus-wifi
 Architecture: all
-Version: 1.0.8
+Version: 1.0.9
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
 Standards-Version: 4.7.4
 Build-Depends: debhelper-compat (= 13)
-Vcs-Browser: https://github.com/dev-jam/debian-packages/tree/main/devjam-sensors-asus-z790-plus-wifi
-Vcs-Git: https://github.com/dev-jam/debian-packages.git -b main [devjam-sensors-asus-z790-plus-wifi]
+Vcs-Browser: https://github.com/dev-jam/debian-devjam-sources/tree/main/devjam-sensors-asus-z790-plus-wifi
+Vcs-Git: https://github.com/dev-jam/debian-devjam-sources.git -b main [devjam-sensors-asus-z790-plus-wifi]
 Directory: pool/main
 Package-List:
  devjam-sensors-asus-z790-plus-wifi deb utils optional arch=all
 Files:
- d4b1e5c842c4937980a462a1d68f1583 871 devjam-sensors-asus-z790-plus-wifi_1.0.8.dsc
- 3c6a65ebf45ff4c3beecac50b528285f 2772 devjam-sensors-asus-z790-plus-wifi_1.0.8.tar.xz
+ d2a59998ddf45e8b7d99f466822c45ab 883 devjam-sensors-asus-z790-plus-wifi_1.0.9.dsc
+ ce245127eb8cc9c85c5ec0a5d52c9dfa 2888 devjam-sensors-asus-z790-plus-wifi_1.0.9.tar.xz
 Checksums-Sha1:
- 5c8c458371cecc9e8094e6392fe6e90fdaf2450c 871 devjam-sensors-asus-z790-plus-wifi_1.0.8.dsc
- a370a9d035391510b1600eba9d2e46613f19087c 2772 devjam-sensors-asus-z790-plus-wifi_1.0.8.tar.xz
+ a40dbff6c1abd014cd8c838f056546e32bfa0038 883 devjam-sensors-asus-z790-plus-wifi_1.0.9.dsc
+ fabc5c3c85de7f8dadde14d8ba05e476f45d8f23 2888 devjam-sensors-asus-z790-plus-wifi_1.0.9.tar.xz
 Checksums-Sha256:
- f7f30bb49b761abdc2f17455525ea7a3cf694b22af2575d4dfb5c433845ac7e4 871 devjam-sensors-asus-z790-plus-wifi_1.0.8.dsc
- f326589458a6d895a8d25de3082c23d01bd594c01dbc97c9d82bc80a3dcffc48 2772 devjam-sensors-asus-z790-plus-wifi_1.0.8.tar.xz
+ 431697a13a1abc3ca799fde2483d63d2197dab679b868ac429a233f6038280c8 883 devjam-sensors-asus-z790-plus-wifi_1.0.9.dsc
+ 2c2b2f823b0450388231f6e703553e5032cbb9a4fe3569ccbf648d05fa42dbaa 2888 devjam-sensors-asus-z790-plus-wifi_1.0.9.tar.xz
 Checksums-Sha512:
- 6c004159aeb1a58e70ec491df6e562344febba47274b01a6f0a6210562794dea252fb2b0b1be87eee4c7de5c61e50c6eecb4e7112e4e6fcf5504bd684fc4aba6 871 devjam-sensors-asus-z790-plus-wifi_1.0.8.dsc
- 9e1f7c6ae87a243aae69533055e315580992bdfd354c1f70974b53f7411442a9dc09a6bf15236dbf9590aa85ef0605e3f96d5a63f2b557028f5d504dcff1d4ac 2772 devjam-sensors-asus-z790-plus-wifi_1.0.8.tar.xz
+ c5da9925493ba503929fcde59c1910fa08609329b1015bbacd2f114c713aa2122b50e56969853aa7efb3af4a1d71274a9289d0c993a9d24d92a3ccf6deb3636d 883 devjam-sensors-asus-z790-plus-wifi_1.0.9.dsc
+ e03b807b0fd650b222f38a68306a1a770da34a71440bd686fa301c4c2e8c0106d09063196c725ba78dcef7bd40574ff88e73b568d82aa45df653d1c6b5b51935 2888 devjam-sensors-asus-z790-plus-wifi_1.0.9.tar.xz
+
+Package: devjam-sensors-cautes
+Format: 3.0 (native)
+Binary: devjam-sensors-cautes
+Architecture: all
+Version: 1.0.0
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Standards-Version: 4.7.4
+Build-Depends: debhelper-compat (= 13)
+Vcs-Browser: https://github.com/dev-jam/debian-devjam-sources/tree/main/devjam-sensors-cautes
+Vcs-Git: https://github.com/dev-jam/debian-devjam-sources.git -b main [devjam-sensors-cautes]
+Directory: pool/main
+Package-List:
+ devjam-sensors-cautes deb utils optional arch=all
+Files:
+ 5ec10ce516d6efdfa6fcbec3c9505fe1 779 devjam-sensors-cautes_1.0.0.dsc
+ 4bf8d0aab02e1cd18fd770c1d4e05165 5688 devjam-sensors-cautes_1.0.0.tar.xz
+Checksums-Sha1:
+ 7c56dfd015415f9866b1e9c2bb11c02c656a7ea3 779 devjam-sensors-cautes_1.0.0.dsc
+ 9fa049b453b1f17a9451385c4cbf18392c4ab26a 5688 devjam-sensors-cautes_1.0.0.tar.xz
+Checksums-Sha256:
+ e898dadab107e0e2dfdaab733b7149fdc58480260ba0c835c63ca74fa6ce2e99 779 devjam-sensors-cautes_1.0.0.dsc
+ 8d474650e6980798873d1c7e60899cc95d1b41f17c64028ceeaca85d285ff52c 5688 devjam-sensors-cautes_1.0.0.tar.xz
+Checksums-Sha512:
+ 4181de4a15678e296ff4db7f8d7f4decc83bc8e0e4806858b919663b882a1e4f7a5a28a924b97ba92c78b617fe0972c19def5aaa212d581eaf09cd1476be1efb 779 devjam-sensors-cautes_1.0.0.dsc
+ 6fc51ed491ab3cd92ec871967145d224be82faa8d195c0964d5bbf7559901855c7c4aa34ae73730e6407aa338e40b10457f6410888ccbf50c6ea8a7764d710fd 5688 devjam-sensors-cautes_1.0.0.tar.xz
 
 Package: devjam-smt-manager
 Format: 3.0 (quilt)

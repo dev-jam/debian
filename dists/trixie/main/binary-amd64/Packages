@@ -845,21 +845,51 @@ Description: S benchmark suite for storage I/O responsiveness
 
 Package: devjam-sensors-asus-z790-plus-wifi
 Architecture: all
-Version: 1.0.8
+Version: 1.0.9
 Priority: optional
 Section: utils
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
 Installed-Size: 17
 Recommends: lm-sensors
-Filename: pool/main/devjam-sensors-asus-z790-plus-wifi_1.0.8_all.deb
-Size: 3492
-MD5sum: 38d501713b1808d77d5c7ca7733e7615
-SHA1: bf7ce7b2a760fb5571d2e8fcbd9084f237b0b640
-SHA256: ae9d71ed5182fbd02f36ffb9d31bfb98ff116d8fb32c4b2ea9fdb637635a5b15
-SHA512: e0446b070cebcf47dc3a60643d6f0e42ac2ef839069b7bb76fec6aa79e838d3aa9afdadd568d747714e54908f4e2953c27ce2caffa3c42b1d0ee8d49e6d01b29
+Suggests: devjam-sensors-cautes
+Filename: pool/main/devjam-sensors-asus-z790-plus-wifi_1.0.9_all.deb
+Size: 3636
+MD5sum: 96c83ea5a0c2f0e45bfe83cf97a0345b
+SHA1: 533e98c13863917957084df7fadc204a3fa6f590
+SHA256: 123cf5865e3b11b378534ca3c2ebaa8945f03bb92518d60e798c1766efa955aa
+SHA512: e075db96e7674517eb75d5cc92237641588dca2a20603fefacd58b034c67e15227c15ac91a0c82427a2ee888bc1ec2d5c6008f0302476d6d7923bb63425a0f30
 Description: lm-sensor config for the ASUS TUF Gaming Z790-Plus WIFI mainboard
  lm-sensors configuration with labels, scale factors and limits for the
  sensors of the ASUS TUF Gaming Z790-Plus WIFI mainboard.
+
+Package: devjam-sensors-cautes
+Architecture: all
+Version: 1.0.0
+Priority: optional
+Section: utils
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Installed-Size: 30
+Depends: python3 (>= 3.11)
+Suggests: flatpak, lm-sensors
+Filename: pool/main/devjam-sensors-cautes_1.0.0_all.deb
+Size: 7080
+MD5sum: 687ec4f4a83612ba2bdb6acfe20c59eb
+SHA1: f848d022b8ad45838f6fa2b812c999d305419fe0
+SHA256: 4892d665ac4e4c0d51596e1ec07e40f9e563339335dd41411f068d5746c53880
+SHA512: 1cc2f28faf445e47024a672fc71a39a68b58ee0c61b2085da14f2aea6f6a9b7cd4db1e002eb838255ce8dcf9ce79c3aed69519d9938e86da7a15ec4db01e3899
+Description: Sensor names of /etc/sensors.d in the Cautes Flatpak
+ Cautes, a stress test and sensor monitor, reads the sensors from the
+ kernel itself and does not use the lm-sensors configuration. The command
+ sensorsd-to-cautes puts the labels and ignored sensors of the files in
+ /etc/sensors.d into the settings of the Cautes Flatpak
+ (com.leinardi.Cautes) as names and hidden sensors.
+ .
+ A systemd user service runs it at every login of a user who has started
+ Cautes before. Names, hidden sensors and pins changed in Cautes itself
+ are kept.
+ .
+ Values that lm-sensors calculates ("compute") stay raw in Cautes; the
+ name of such a sensor shows the factor, such as "+5V (x5)".
 
 Package: devjam-smt-manager
 Architecture: all

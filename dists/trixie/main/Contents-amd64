@@ -1189,6 +1189,7 @@ usr/bin/rtcqs						    python/python3-rtcqs
 usr/bin/rtcqs_gui					    python/python3-rtcqs
 usr/bin/s-benchmark-copy				    utils/devjam-s-benchmark
 usr/bin/sbuild-local					    devel/devjam-debian-tools
+usr/bin/sensorsd-to-cautes				    utils/devjam-sensors-cautes
 usr/bin/smart-menu					    utils/devjam-tools
 usr/bin/strata						    utils/strata
 usr/bin/switch-mpv-config				    video/devjam-mpv-config
@@ -1395,6 +1396,7 @@ usr/lib/systemd/user/pipewire-pulse.service.d/cpuaffinity.conf admin/devjam-syst
 usr/lib/systemd/user/pipewire-pulse.service.d/rtprio.conf   admin/devjam-system-config-lowlatency
 usr/lib/systemd/user/pipewire.service.d/cpuaffinity.conf    admin/devjam-system-config-lowlatency
 usr/lib/systemd/user/pipewire.service.d/rtprio.conf	    admin/devjam-system-config-lowlatency
+usr/lib/systemd/user/sensorsd-to-cautes.service		    utils/devjam-sensors-cautes
 usr/lib/tmpfiles.d/cpu-dma-latency.conf			    admin/devjam-system-config-lowlatency
 usr/lib/udev/rules.d/60-storage-tuning.rules		    admin/devjam-system-config
 usr/lib/udev/rules.d/65-luks-discard-policy.rules	    admin/devjam-system-config
@@ -1737,6 +1739,8 @@ usr/share/doc/devjam-s-benchmark/changelog.Debian.gz	    utils/devjam-s-benchmar
 usr/share/doc/devjam-s-benchmark/copyright		    utils/devjam-s-benchmark
 usr/share/doc/devjam-sensors-asus-z790-plus-wifi/changelog.gz utils/devjam-sensors-asus-z790-plus-wifi
 usr/share/doc/devjam-sensors-asus-z790-plus-wifi/copyright  utils/devjam-sensors-asus-z790-plus-wifi
+usr/share/doc/devjam-sensors-cautes/changelog.gz	    utils/devjam-sensors-cautes
+usr/share/doc/devjam-sensors-cautes/copyright		    utils/devjam-sensors-cautes
 usr/share/doc/devjam-smt-manager/README.md		    admin/devjam-smt-manager
 usr/share/doc/devjam-smt-manager/changelog.Debian.gz	    admin/devjam-smt-manager
 usr/share/doc/devjam-smt-manager/copyright		    admin/devjam-smt-manager
@@ -1978,6 +1982,7 @@ usr/share/lintian/overrides/devjam-pipewire-scripts	    sound/devjam-pipewire-sc
 usr/share/lintian/overrides/devjam-plasma-defaults	    kde/devjam-plasma-defaults
 usr/share/lintian/overrides/devjam-rt-launcher		    utils/devjam-rt-launcher
 usr/share/lintian/overrides/devjam-s-benchmark		    utils/devjam-s-benchmark
+usr/share/lintian/overrides/devjam-sensors-cautes	    utils/devjam-sensors-cautes
 usr/share/lintian/overrides/devjam-smt-manager		    admin/devjam-smt-manager
 usr/share/lintian/overrides/devjam-system-config	    admin/devjam-system-config
 usr/share/lintian/overrides/devjam-system-config-rtirq	    admin/devjam-system-config-rtirq
