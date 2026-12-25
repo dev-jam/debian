@@ -14,14 +14,17 @@ Suite: `trixie`. Architectures: `amd64` and `all`.
 | `main` | General packages | All Debian releases |
 | `science` | Science / lab packages | `trixie` and later |
 | `tools` | Tools | `trixie` only |
-| `xlibre` | XLibre stable packages: `xlibre-server` and everything around it (drivers, protocol headers, libraries) | `trixie` only |
-| `xlibre-rc` | Release candidates of the stable XLibre server series (`xlibre-server` only) | `trixie` only |
-| `xlibre-beta` | Next XLibre server series, e.g. 25.2.x (`xlibre-server` only) | `trixie` only |
+| `xlibre` | XLibre server, stable series (`xlibre-server` only) | `trixie` only |
+| `xlibre-drivers` | Everything around the XLibre server, shared by all series: input and video drivers, protocol headers, `xlibre` metapackages | `trixie` only |
+| `xlibre-rc` | Release candidates of the current or upcoming stable XLibre series (`xlibre-server` only) | `trixie` only |
+| `xlibre-beta` | XLibre beta series, the one after the upcoming stable (`xlibre-server` only) | `trixie` only |
 | `experimentation` | Packages in testing: OpenSesame 4.1 with its plugins and extensions, PsychoPy 2027.1, Sigmund Analyst and the Python libraries they need | `trixie` only |
 
 The suite is named `trixie` for all components, but the packages in `main` are not specific to it. `science` is meant for `trixie` and later; it has not been tested on older releases.
 
-`xlibre-rc` and `xlibre-beta` only hold the X server itself and always need `xlibre` for the rest. They are not enabled in `dev-jam.sources`; add them to the `Components:` line to opt in. APT installs the highest version it finds, so with `xlibre-rc` or `xlibre-beta` enabled their server replaces the one from `xlibre` on the next upgrade. To keep such a component enabled without pulling it in automatically, pin it low; its packages are then only installed when asked for with an explicit version (`apt-get install xserver-xlibre-core=<version>`):
+`xlibre`, `xlibre-rc` and `xlibre-beta` only hold the X server itself and always need `xlibre-drivers` for the rest. Without `xlibre-drivers`, installed drivers keep working but get no updates. The component names follow the roles that XLibre gives its series (stable, beta), not the version numbers: when a new series becomes stable, `xlibre` moves to it.
+
+`xlibre-rc` and `xlibre-beta` are not enabled in `dev-jam.sources`; add them to the `Components:` line to opt in. APT installs the highest version it finds, so with `xlibre-rc` or `xlibre-beta` enabled their server replaces the one from `xlibre` on the next upgrade. To keep such a component enabled without pulling it in automatically, pin it low; its packages are then only installed when asked for with an explicit version (`apt-get install xserver-xlibre-core=<version>`):
 
 ```text
 # /etc/apt/preferences.d/dev-jam-xlibre-beta
@@ -66,7 +69,7 @@ Enabled: yes
 Types: deb
 URIs: https://dev-jam.github.io/debian/
 Suites: trixie
-Components: main tools science xlibre
+Components: main tools science xlibre xlibre-drivers
 Architectures: amd64
 Signed-By: /usr/share/keyrings/dev-jam.asc
 EOF
@@ -91,7 +94,7 @@ Most packages are also published as a source package:
 * every package built from [dev-jam/debian-devjam-sources](https://github.com/dev-jam/debian-devjam-sources) (all `devjam-*` packages), and `rtirq` and `live-build`;
 * the backports and rebuilt Debian packages in `tools`;
 * OpenSesame, PsychoPy, their plugins and most of their Python libraries in `experimentation` and `science` (the libraries and the programs themselves from [`dev-jam/debian-science-sources`](https://github.com/dev-jam/debian-science-sources), the plugins from their own repositories);
-* XLibre in `xlibre`, `xlibre-rc` and `xlibre-beta`. Apart from `xlibre-server`, the packages in `xlibre` are built by [xlibre-debian](https://github.com/xlibre-debian); their source packages are made from its git repositories at the state that was built.
+* XLibre in `xlibre`, `xlibre-drivers`, `xlibre-rc` and `xlibre-beta`. The server and the drivers are own builds, with packaging that started from [xlibre-debian](https://github.com/xlibre-debian). Only the metapackages (source `xlibre`) and `xorgproto` in `xlibre-drivers` are built by xlibre-debian; their source packages are made from its git repositories at the state that was built.
 
 Binary only are precompiled programs and packages from third parties as they are (for example `fclones`, `ventoy-bin`, `phoronix-test-suite`, the MX packages and third-party archive keyrings), and Python packages repackaged from upstream wheels (for example `ruff` and `python3-tree-sitter`).
 
