@@ -1,0 +1,742 @@
+Package: xlibre
+Format: 3.0 (native)
+Binary: xlibre-x11-common, xserver-xlibre, xserver-xlibre-video-all, xserver-xlibre-input-all, xlibre, xlibre-dev, xlibre-xbase-clients, xlibre-xutils
+Architecture: any all
+Version: 1:7.8+5
+Maintainer: NexusSfan <nexussfan@duck.com>
+Standards-Version: 4.6.1
+Build-Depends: debhelper-compat (= 13), po-debconf, asciidoc
+Homepage: https://github.com/X11Libre
+Vcs-Browser: https://github.com/xlibre-debian/xlibre
+Vcs-Git: https://github.com/xlibre-debian/xlibre.git
+Directory: pool/xlibre-drivers
+Package-List:
+ xlibre deb x11 optional arch=any
+ xlibre-dev deb x11 optional arch=all
+ xlibre-x11-common deb x11 optional arch=all
+ xlibre-xbase-clients deb x11 optional arch=all
+ xlibre-xutils deb x11 optional arch=all
+ xserver-xlibre deb x11 optional arch=any
+ xserver-xlibre-input-all deb x11 optional arch=any
+ xserver-xlibre-video-all deb x11 optional arch=any
+Files:
+ d1e2f5c3f809aae7e77400b599255ead 1129 xlibre_7.8+5.dsc
+ cfa822ff372604eab7f42597ca163d2e 234352 xlibre_7.8+5.tar.xz
+Checksums-Sha1:
+ 35389f5409a543921682dd19f6ea6ce981a3fc3d 1129 xlibre_7.8+5.dsc
+ 35810f732c6a637a6f779a6d5bb1e055ffe00228 234352 xlibre_7.8+5.tar.xz
+Checksums-Sha256:
+ a83d1f0f331ce4418ad391f973f23783649e7602724e7dc2a5686160ed9feced 1129 xlibre_7.8+5.dsc
+ 0edd1145c034d47e8b34929d56ff66f920c758128bdbe817210067d47b0e5f1e 234352 xlibre_7.8+5.tar.xz
+Checksums-Sha512:
+ 20a48569cccdccb0814c59b04f03e2956c64cc53c96b1ca384cc5954916271580790df8e1bdee82485a1128d96ba3a7f09d09352517df5181461460093f7e557 1129 xlibre_7.8+5.dsc
+ 6450e2062c12c52ca0690a49189db74fecf8cbe278b5f511586c9ea4f96fbdc0f4da2d978bd6bb3c0d1e466bd8838b11280df1389a96103c777a4029ef492def 234352 xlibre_7.8+5.tar.xz
+
+Package: xorgproto
+Format: 3.0 (quilt)
+Binary: x11proto-dev, x11proto-core-dev, x11proto-dri2-dev, x11proto-fonts-dev, x11proto-gl-dev, x11proto-input-dev, x11proto-kb-dev, x11proto-present-dev, x11proto-randr-dev, x11proto-record-dev, x11proto-render-dev, x11proto-scrnsaver-dev, x11proto-video-dev, x11proto-xext-dev, x11proto-xf86dri-dev, x11proto-xf86vidmode-dev, x11proto-xinerama-dev
+Architecture: all
+Version: 2025.1-1+xlibre1
+Maintainer: NexusSfan <nexussfan@duck.com>
+Standards-Version: 4.5.0
+Build-Depends: debhelper-compat (= 12), quilt, xutils-dev (>= 1:7.6+2), pkg-config, xmlto, xorg-sgml-doctools (>= 1:1.8), w3m, xsltproc
+Homepage: https://www.x.org/
+Vcs-Browser: https://salsa.debian.org/xorg-team/proto/xorgproto.git
+Vcs-Git: https://salsa.debian.org/xorg-team/proto/xorgproto.git
+Directory: pool/xlibre-drivers
+Package-List:
+ x11proto-core-dev deb oldlibs optional arch=all
+ x11proto-dev deb x11 optional arch=all
+ x11proto-dri2-dev deb oldlibs optional arch=all
+ x11proto-fonts-dev deb oldlibs optional arch=all
+ x11proto-gl-dev deb oldlibs optional arch=all
+ x11proto-input-dev deb oldlibs optional arch=all
+ x11proto-kb-dev deb oldlibs optional arch=all
+ x11proto-present-dev deb oldlibs optional arch=all
+ x11proto-randr-dev deb oldlibs optional arch=all
+ x11proto-record-dev deb oldlibs optional arch=all
+ x11proto-render-dev deb oldlibs optional arch=all
+ x11proto-scrnsaver-dev deb oldlibs optional arch=all
+ x11proto-video-dev deb oldlibs optional arch=all
+ x11proto-xext-dev deb oldlibs optional arch=all
+ x11proto-xf86dri-dev deb oldlibs optional arch=all
+ x11proto-xf86vidmode-dev deb oldlibs optional arch=all
+ x11proto-xinerama-dev deb oldlibs optional arch=all
+Files:
+ 5c63e1c6c85a77ea7e10dd0f15891ead 2233 xorgproto_2025.1-1+xlibre1.dsc
+ 3b8c751752d986ab3d57676a8434c621 991706 xorgproto_2025.1.orig.tar.gz
+ 63513a96cdde1d4758923e5aa313ebfc 5064 xorgproto_2025.1-1+xlibre1.debian.tar.xz
+Checksums-Sha1:
+ 8717985b9486a7fa6e99a9142a08f4b28dc0d78e 2233 xorgproto_2025.1-1+xlibre1.dsc
+ 80a774a76894e269736fccf8e38869ac509142ad 991706 xorgproto_2025.1.orig.tar.gz
+ 36e25a6f32eb776840cf94da630e85bed956878d 5064 xorgproto_2025.1-1+xlibre1.debian.tar.xz
+Checksums-Sha256:
+ 6d961670a318faa36c58b4e9829f08a02bbfb2bc215ab629a3648f95279cc434 2233 xorgproto_2025.1-1+xlibre1.dsc
+ 185f272819d70adba383245995b99bce21e7b1f25bded669debbee1a519ad744 991706 xorgproto_2025.1.orig.tar.gz
+ a688f194222390d6799249a0d2e5a7f9b7afd7fa9abe91b254f5ec144f52dd00 5064 xorgproto_2025.1-1+xlibre1.debian.tar.xz
+Checksums-Sha512:
+ 59ffd045b892af4ff67bcd8ee5a8a08abae659c613434c794c2251629f3704274b39b94508537b89afab36b61bf5c4b571b33da4eb29a5f78b893b5d954b94f2 2233 xorgproto_2025.1-1+xlibre1.dsc
+ da46276e388450626357b16eabe87ea380aae3c0b8df953c6528aa85e9d7b11c6d006b431036b7acbe4b5e50108d6f14553a936d54b4241a846daeb4df2553c1 991706 xorgproto_2025.1.orig.tar.gz
+ ca864943d713824cd1d531306b1c8be859cf61aa63a203ef047e35177cf3264bd12e53c16a8538775e74618a976fd06a86431af7fd4e6191425f459b3a23bc01 5064 xorgproto_2025.1-1+xlibre1.debian.tar.xz
+
+Package: xserver-xlibre-input-elographics
+Format: 3.0 (quilt)
+Binary: xserver-xlibre-input-elographics
+Architecture: any
+Version: 2:25.0.1-1+devjam1
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Standards-Version: 3.9.2
+Build-Depends: debhelper (>= 8), dh-autoreconf, pkgconf, xserver-xlibre-dev (>= 2:1.10), x11proto-input-dev, x11proto-core-dev, x11proto-randr-dev, xutils-dev
+Homepage: https://github.com/X11Libre
+Vcs-Browser: https://github.com/xlibre-debian/xserver-xlibre-input-elographics
+Vcs-Git: https://github.com/xlibre-debian/xserver-xlibre-input-elographics.git
+Directory: pool/xlibre-drivers
+Package-List:
+ xserver-xlibre-input-elographics deb x11 optional arch=any
+Files:
+ 99e3520b20e6bf336ae4639c9c65ee95 1353 xserver-xlibre-input-elographics_25.0.1-1+devjam1.dsc
+ 9d596e7949149221af8a5bde8a229b9b 17775 xserver-xlibre-input-elographics_25.0.1.orig.tar.gz
+ 45fabfc13a8638137dc4ff7113504507 5144 xserver-xlibre-input-elographics_25.0.1-1+devjam1.debian.tar.xz
+Checksums-Sha1:
+ 0b2057eb3ffd35eed6057ab0faf5bf9401b2b7d4 1353 xserver-xlibre-input-elographics_25.0.1-1+devjam1.dsc
+ 69b0d38387d6e48608bb1cb801eed9e4cacea62a 17775 xserver-xlibre-input-elographics_25.0.1.orig.tar.gz
+ 71e9dc898c490fdd57c89c7b5313cb2f55a01d02 5144 xserver-xlibre-input-elographics_25.0.1-1+devjam1.debian.tar.xz
+Checksums-Sha256:
+ 95035751863b5457e729e2314f47333c25f313eac375e3943935a6d827505c51 1353 xserver-xlibre-input-elographics_25.0.1-1+devjam1.dsc
+ 0c2a82881199a08ec6236e1338f7699ea42d82cad2fafc99e9869644e8240e9b 17775 xserver-xlibre-input-elographics_25.0.1.orig.tar.gz
+ 62973ec10c1396171e88f7b6f04cb15c1515143b9dcca160a687da4ede967631 5144 xserver-xlibre-input-elographics_25.0.1-1+devjam1.debian.tar.xz
+Checksums-Sha512:
+ 976f913b35f239bb961ad838a7143cc7dc958c4ded4bc4c27b29058b9afd160dff0d513613dc98757d7e49ed09874a36c8d9eabb84375311142eb62c98218eca 1353 xserver-xlibre-input-elographics_25.0.1-1+devjam1.dsc
+ 450e813e0adc257f5a032d333055284c8505bf0e0493a10afba289ee7929c07cd7e319383ff6e2923ce00fa81c14a4f99f157ff2b75fbcf9e84e8ca91dae3b64 17775 xserver-xlibre-input-elographics_25.0.1.orig.tar.gz
+ f71c67ee63a1fee722437d18183f2a79f2af48aed746c437597c2e1260b2a3e67e344363ea1e9a4104fb9828d2c8dc893b74963ab18d3837ca9e6a1960fea2da 5144 xserver-xlibre-input-elographics_25.0.1-1+devjam1.debian.tar.xz
+
+Package: xserver-xlibre-input-evdev
+Format: 3.0 (quilt)
+Binary: xserver-xlibre-input-evdev, xserver-xlibre-input-evdev-udeb, xserver-xlibre-input-evdev-dev
+Architecture: linux-any all
+Version: 2:25.0.0-1+devjam1
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Standards-Version: 4.6.1
+Build-Depends: debhelper-compat (= 13), pkgconf, xserver-xlibre-dev (>= 2:1.15.99), x11proto-dev, libxkbfile-dev, xutils-dev (>= 1:7.5+4), libudev-dev, libmtdev-dev, libevdev-dev (>= 1.2.2+dfsg-1~)
+Homepage: https://github.com/X11Libre
+Vcs-Browser: https://github.com/xlibre-debian/xserver-xlibre-input-evdev
+Vcs-Git: https://github.com/xlibre-debian/xserver-xlibre-input-evdev.git
+Directory: pool/xlibre-drivers
+Package-List:
+ xserver-xlibre-input-evdev deb x11 optional arch=linux-any
+ xserver-xlibre-input-evdev-dev deb libdevel optional arch=all
+ xserver-xlibre-input-evdev-udeb udeb debian-installer optional arch=linux-any
+Files:
+ 991a2c6b9ba932b223fc250e0b5af9c4 1552 xserver-xlibre-input-evdev_25.0.0-1+devjam1.dsc
+ ee012cb7304944924e1c045c41b3be9c 49449 xserver-xlibre-input-evdev_25.0.0.orig.tar.gz
+ a908b561546e6271fd64d5436cf7447c 10100 xserver-xlibre-input-evdev_25.0.0-1+devjam1.debian.tar.xz
+Checksums-Sha1:
+ b03dc98c1d3872d787694ddbb84a549abf7fbbb0 1552 xserver-xlibre-input-evdev_25.0.0-1+devjam1.dsc
+ db2cb71bf980334634bb2c2b87ea446909b47035 49449 xserver-xlibre-input-evdev_25.0.0.orig.tar.gz
+ 9817e67787b902b7cca2988774080e21ff656b61 10100 xserver-xlibre-input-evdev_25.0.0-1+devjam1.debian.tar.xz
+Checksums-Sha256:
+ fa5cdb7e0c14fdeb3c49cbfb0305eb9940954c8a22f330c4a1b9217fe6934751 1552 xserver-xlibre-input-evdev_25.0.0-1+devjam1.dsc
+ c810cc2d4ba63ee917f40b12e8e09c3e046653badcaace6897561dd3087944e8 49449 xserver-xlibre-input-evdev_25.0.0.orig.tar.gz
+ 70aa240d422ce0aeb2f1b44bb52bd4bc3cffec76a8514c923132fa3950636893 10100 xserver-xlibre-input-evdev_25.0.0-1+devjam1.debian.tar.xz
+Checksums-Sha512:
+ 63532c9a468991e13f715f1ab01a2c074356aef606fedf225af3906b23b1666953d233592d59a8da35cc30fd087a836c9f980355da7b34f4ba8e46fe56d5ae45 1552 xserver-xlibre-input-evdev_25.0.0-1+devjam1.dsc
+ b7498056f7394ffdf627a1db228bccc74e25eb9262ca45b1b01189ec57587092ddc56fe49dfcf28ea2829e3cee633cec4e150c3d43eb1bff39554f6200b549b6 49449 xserver-xlibre-input-evdev_25.0.0.orig.tar.gz
+ 00d2518df62961f13d1a044317ca7131da1d5a5d9c4d83351c041d7ff4ceb00fdb428bde3af11ac054db00c2a421d8a00445b1ee381ca435ee2a97fadf67c762 10100 xserver-xlibre-input-evdev_25.0.0-1+devjam1.debian.tar.xz
+
+Package: xserver-xlibre-input-joystick
+Format: 3.0 (quilt)
+Binary: xserver-xlibre-input-joystick, xserver-xlibre-input-joystick-dev
+Architecture: any all
+Version: 25.0.0-1+devjam1
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13), pkgconf, xutils-dev, xserver-xlibre-dev, x11proto-dev, libusbhid-dev [kfreebsd-any]
+Homepage: https://github.com/X11Libre
+Vcs-Browser: https://github.com/xlibre-debian/xserver-xlibre-input-joystick
+Vcs-Git: https://github.com/xlibre-debian/xserver-xlibre-input-joystick.git
+Directory: pool/xlibre-drivers
+Package-List:
+ xserver-xlibre-input-joystick deb x11 optional arch=any
+ xserver-xlibre-input-joystick-dev deb libdevel optional arch=all
+Files:
+ 47a6df7a7f64dd970372fb69fc117aee 1388 xserver-xlibre-input-joystick_25.0.0-1+devjam1.dsc
+ d935e218635b6326133e9a9c8f24bdb1 36971 xserver-xlibre-input-joystick_25.0.0.orig.tar.gz
+ 4d331058a0b58e9355eb95d0aaf8a21f 5696 xserver-xlibre-input-joystick_25.0.0-1+devjam1.debian.tar.xz
+Checksums-Sha1:
+ 9b6e7c49cebcc407d99774203ce4139055b254a6 1388 xserver-xlibre-input-joystick_25.0.0-1+devjam1.dsc
+ 19870a6bb6dda9afc4a2fe3138c12ca07cb7f1f6 36971 xserver-xlibre-input-joystick_25.0.0.orig.tar.gz
+ 24ed851b03eee70255b69908550c812a396c5ce6 5696 xserver-xlibre-input-joystick_25.0.0-1+devjam1.debian.tar.xz
+Checksums-Sha256:
+ 4cfa6d108b39c34bd16dc849fbc66670962dc42da14e3b4dee2bff67e9768d6d 1388 xserver-xlibre-input-joystick_25.0.0-1+devjam1.dsc
+ af821e11477d8c1bdb08ee2cbadfd556159d42b394699b2c980aa5c818441520 36971 xserver-xlibre-input-joystick_25.0.0.orig.tar.gz
+ 357b330bb8735ad8c0082a798db3a23a373793db451bc4cd855c7e7b855eaddd 5696 xserver-xlibre-input-joystick_25.0.0-1+devjam1.debian.tar.xz
+Checksums-Sha512:
+ 2bb3952aa7dd94c35bed3400024290bac06fafb27db46f64f2b7f07160c1f8245a5dc9acd36437649ee9856f5856333f9f5d564fce26867c8c549b00cedbc8be 1388 xserver-xlibre-input-joystick_25.0.0-1+devjam1.dsc
+ d8f4de38988f80b0da8ce3939660b712108af93c544190435634ee80036f5fdf11d7c854e3c968b77f790d2563f6ba656e681d04b7017315b72944c839461504 36971 xserver-xlibre-input-joystick_25.0.0.orig.tar.gz
+ d1b4255b0f88d113ad0446cd96d8b9b7435ff5139a1ac3c6afe82ab8a3d3fcb3ebf4463aa84a489f93111c87c8c4cb9e39ab1a5b6b00be2a6f086089a12996be 5696 xserver-xlibre-input-joystick_25.0.0-1+devjam1.debian.tar.xz
+
+Package: xserver-xlibre-input-keyboard
+Format: 3.0 (quilt)
+Binary: xserver-xlibre-input-kbd, xserver-xlibre-input-kbd-udeb
+Architecture: any
+Version: 2:25.0.0-1+devjam1
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Standards-Version: 4.7.0
+Build-Depends: debhelper-compat (= 13), pkgconf, xserver-xlibre-dev, x11proto-dev, xutils-dev
+Vcs-Browser: https://github.com/xlibre-debian/xserver-xlibre-input-keyboard
+Vcs-Git: https://github.com/xlibre-debian/xserver-xlibre-input-keyboard.git
+Directory: pool/xlibre-drivers
+Package-List:
+ xserver-xlibre-input-kbd deb x11 optional arch=any
+ xserver-xlibre-input-kbd-udeb udeb debian-installer optional arch=any
+Files:
+ 787f1fc886bb1641cbebaf5a523ca9ef 1309 xserver-xlibre-input-keyboard_25.0.0-1+devjam1.dsc
+ c191f0582ed4f2c1939a5973e770686e 48249 xserver-xlibre-input-keyboard_25.0.0.orig.tar.gz
+ 24a78934fb3fa7d28c817c37ec47bcfb 7948 xserver-xlibre-input-keyboard_25.0.0-1+devjam1.debian.tar.xz
+Checksums-Sha1:
+ c4f541a06dcceda19c223c3cdf4d78dad0b22464 1309 xserver-xlibre-input-keyboard_25.0.0-1+devjam1.dsc
+ 32ceb32683ac9c2c359774f9ed299e650d6b3dce 48249 xserver-xlibre-input-keyboard_25.0.0.orig.tar.gz
+ bd9a94bb30a24eb6d20f64f331bb7fedec8530b6 7948 xserver-xlibre-input-keyboard_25.0.0-1+devjam1.debian.tar.xz
+Checksums-Sha256:
+ 24eb19dbfcf594f8e6de621820f1a61deac372722e6a2abdc7ae329d73816865 1309 xserver-xlibre-input-keyboard_25.0.0-1+devjam1.dsc
+ 2bc6d81090ce305645d24724252e8510e832cf252d4e1c53ecf86ff8cf7bdb4e 48249 xserver-xlibre-input-keyboard_25.0.0.orig.tar.gz
+ 57f41fb95af75e8084f48851b6ffa281ffa78c6c4a80fd9e0f006d13d7b7f5e1 7948 xserver-xlibre-input-keyboard_25.0.0-1+devjam1.debian.tar.xz
+Checksums-Sha512:
+ d90a3546f11c41deb8964f908fec4a56e1da79abe22526659057b96dc7ffcd967c99f995f7741a41803be8e5f71ab84fac58a900f189b1cf4bafe6bb45ffbe1b 1309 xserver-xlibre-input-keyboard_25.0.0-1+devjam1.dsc
+ f597927b940063e2e7a98cb968ec6229fc111eb346cfe353ad084a53efc2e3665157109b4a83792691b6459ac8c507dd4acece0a1976068a8acf2bad4d5e5eda 48249 xserver-xlibre-input-keyboard_25.0.0.orig.tar.gz
+ 211ae09d6f9c086f551e10a4236b623139b8ba5c66f0173c0253d1325d7ce03590efb7e04184df5d21c22dce7dce852142316d7d804f14d5316e72258940c802 7948 xserver-xlibre-input-keyboard_25.0.0-1+devjam1.debian.tar.xz
+
+Package: xserver-xlibre-input-libinput
+Format: 3.0 (quilt)
+Binary: xserver-xlibre-input-libinput, xserver-xlibre-input-libinput-dev, xserver-xlibre-input-libinput-udeb
+Architecture: linux-any all
+Version: 1:25.0.2-1+devjam1
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Standards-Version: 4.6.0
+Build-Depends: debhelper-compat (= 13), libinput-dev, libudev-dev, pkgconf, x11proto-dev (>= 2021.5), xserver-xlibre-dev, xutils-dev
+Homepage: https://github.com/X11Libre
+Vcs-Browser: https://github.com/xlibre-debian/xserver-xlibre-input-libinput
+Vcs-Git: https://github.com/xlibre-debian/xserver-xlibre-input-libinput.git
+Directory: pool/xlibre-drivers
+Package-List:
+ xserver-xlibre-input-libinput deb x11 optional arch=linux-any
+ xserver-xlibre-input-libinput-dev deb libdevel optional arch=all
+ xserver-xlibre-input-libinput-udeb udeb debian-installer optional arch=linux-any
+Files:
+ c05685c29552a4861df1ea6f04050213 1529 xserver-xlibre-input-libinput_25.0.2-1+devjam1.dsc
+ 0d762dc627d9bbda681f03ec08a8eb99 62535 xserver-xlibre-input-libinput_25.0.2.orig.tar.gz
+ d740312c76d04698d05f8a4547170051 5504 xserver-xlibre-input-libinput_25.0.2-1+devjam1.debian.tar.xz
+Checksums-Sha1:
+ 860314d64275e32608331ed16c127629856fb357 1529 xserver-xlibre-input-libinput_25.0.2-1+devjam1.dsc
+ 7c6dc9bd163981f0387055fe297eb2fd2f4f4a89 62535 xserver-xlibre-input-libinput_25.0.2.orig.tar.gz
+ d325cf5bd0aa4ae3544bb1cb22c3a1368def8f90 5504 xserver-xlibre-input-libinput_25.0.2-1+devjam1.debian.tar.xz
+Checksums-Sha256:
+ 3ad63e1c977b724bbd6f9a4156e81502d19a3811cc3e380348c0baf9892a79c2 1529 xserver-xlibre-input-libinput_25.0.2-1+devjam1.dsc
+ f7b1bd8d88c817b1d8a51edb12a6dedb901b1572bf4eae66043b634a124b2709 62535 xserver-xlibre-input-libinput_25.0.2.orig.tar.gz
+ de22438b0d6fa7038ec49033317a0f7bdf1805eb72a24c9aa07be2ce91201fbb 5504 xserver-xlibre-input-libinput_25.0.2-1+devjam1.debian.tar.xz
+Checksums-Sha512:
+ 898e118a99dbd46ebd25fb884ebe534c73401942f781150e63eb0d35171c342b78b3057152a29919551db4b806b50b635aec24c55d75490c4d354137c59f752a 1529 xserver-xlibre-input-libinput_25.0.2-1+devjam1.dsc
+ 2f0155c54054395ff6e2bbc9f277c261dcebde7a967d4f769bc0937090bf0d1cf4006c181cd898dcd1417eb921e0191015811616cf2c62b929a3cfd1bfc37492 62535 xserver-xlibre-input-libinput_25.0.2.orig.tar.gz
+ fb62e95089bad53c976ffe36074e17bb525249c3034059b11c84d8c86c8138bdb47c0014bb260ab26e86d2fdd15d3b852922a9c087a77a892557f7c4bfd7ed61 5504 xserver-xlibre-input-libinput_25.0.2-1+devjam1.debian.tar.xz
+
+Package: xserver-xlibre-input-mouse
+Format: 3.0 (quilt)
+Binary: xserver-xlibre-input-mouse, xserver-xlibre-input-mouse-udeb
+Architecture: any
+Version: 2:25.0.0-1+devjam1
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Standards-Version: 3.9.8
+Build-Depends: debhelper (>= 8), dh-autoreconf, pkgconf, xserver-xlibre-dev, x11proto-dev, xutils-dev (>= 1:7.5+4)
+Vcs-Browser: https://github.com/xlibre-debian/xserver-xlibre-input-mouse
+Vcs-Git: https://github.com/xlibre-debian/xserver-xlibre-input-mouse.git
+Directory: pool/xlibre-drivers
+Package-List:
+ xserver-xlibre-input-mouse deb x11 optional arch=any
+ xserver-xlibre-input-mouse-udeb udeb debian-installer optional arch=any
+Files:
+ a615e387697ba151245d74afdc00e830 1311 xserver-xlibre-input-mouse_25.0.0-1+devjam1.dsc
+ 986e3aae5b55277ead3e58b1a634198d 75774 xserver-xlibre-input-mouse_25.0.0.orig.tar.gz
+ 6e83494e1be16067f2cdc751a487384f 8488 xserver-xlibre-input-mouse_25.0.0-1+devjam1.debian.tar.xz
+Checksums-Sha1:
+ b7cb8e3990a776d6622bbe3a71db4e16e802daa8 1311 xserver-xlibre-input-mouse_25.0.0-1+devjam1.dsc
+ d4697b9efe036370bedbbb329444953e746cff23 75774 xserver-xlibre-input-mouse_25.0.0.orig.tar.gz
+ 454c5fad91da38dcff1fcc17b58b291619d3ca3c 8488 xserver-xlibre-input-mouse_25.0.0-1+devjam1.debian.tar.xz
+Checksums-Sha256:
+ b0b92355fcdebbdf08e5d990746c192ac70f4f1593c67e61b6eb0682650499d7 1311 xserver-xlibre-input-mouse_25.0.0-1+devjam1.dsc
+ cdec62f256d0e343b0c80cba78a016f2c65073fe2073fd771a220436e3aa669b 75774 xserver-xlibre-input-mouse_25.0.0.orig.tar.gz
+ c1ff56e1768c43668b0d7b3cde49d45e9f56d472c527174bbaab41fd49d32047 8488 xserver-xlibre-input-mouse_25.0.0-1+devjam1.debian.tar.xz
+Checksums-Sha512:
+ c377a2bef6b47b2fb17faa78655560a88929cafed8eaff35c8612afc35e3aaf00276af5f6f1ee39cbcc36b90eac4d3dd7ece9d499e3e1ac07a45af88e472c06e 1311 xserver-xlibre-input-mouse_25.0.0-1+devjam1.dsc
+ 2cd875c8522e535ef2b413b9f97e860f2869a3655d096495a5b6822c05d5ad104ab9d9fc58b22839d319b0fa0b3eefeb8be62e306924e3873833bc68c30b3e86 75774 xserver-xlibre-input-mouse_25.0.0.orig.tar.gz
+ 6cc85ccfc8f0e7d04fbf1f2ab15d6c5c697a905c181c23e7fb1dc45d47d3bd77b2a429c86d5bb7c28466e934851926fb68a6b85f9dd7d3b41b62dbd3ec16c9d5 8488 xserver-xlibre-input-mouse_25.0.0-1+devjam1.debian.tar.xz
+
+Package: xserver-xlibre-input-synaptics
+Format: 3.0 (quilt)
+Binary: xserver-xlibre-input-synaptics, xserver-xlibre-input-synaptics-dev
+Architecture: any all
+Version: 1:25.0.0-1+devjam1
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Standards-Version: 4.5.0
+Build-Depends: debhelper-compat (= 12), libx11-dev, libxext-dev, libxi-dev, libevdev-dev [linux-any], x11proto-dev | x11proto-core-dev, xserver-xlibre-dev, pkgconf, xutils-dev, libxtst-dev
+Homepage: https://github.com/X11Libre
+Vcs-Browser: https://github.com/xlibre-debian/xserver-xlibre-input-synaptics
+Vcs-Git: https://github.com/xlibre-debian/xserver-xlibre-input-synaptics.git
+Directory: pool/xlibre-drivers
+Package-List:
+ xserver-xlibre-input-synaptics deb x11 optional arch=any
+ xserver-xlibre-input-synaptics-dev deb libdevel optional arch=all
+Files:
+ 4fcc4b410eb06bd6792ee606cbb57449 1471 xserver-xlibre-input-synaptics_25.0.0-1+devjam1.dsc
+ 3793d9845ac98a1cec966a81a8e840bd 93667 xserver-xlibre-input-synaptics_25.0.0.orig.tar.gz
+ 51d0be65e6f59c741d933bfe50ee7bda 12744 xserver-xlibre-input-synaptics_25.0.0-1+devjam1.debian.tar.xz
+Checksums-Sha1:
+ 3343e99917e370b06c7762b73b99ee5d024ab951 1471 xserver-xlibre-input-synaptics_25.0.0-1+devjam1.dsc
+ 5a6bc434e09a09813b9925ce7cdc1aa8f15d776b 93667 xserver-xlibre-input-synaptics_25.0.0.orig.tar.gz
+ 1484494ce368f351668a82c900ef4d330707d598 12744 xserver-xlibre-input-synaptics_25.0.0-1+devjam1.debian.tar.xz
+Checksums-Sha256:
+ 1cbe4e218d33cc6c3ba052f2a21392e65b8683d794df923a5f47c2f0efc84ff9 1471 xserver-xlibre-input-synaptics_25.0.0-1+devjam1.dsc
+ fca6a16ed199505a27dc167e88722b4d45aa5f46e86561d6c6eee3d7a750a107 93667 xserver-xlibre-input-synaptics_25.0.0.orig.tar.gz
+ 57e794dee38fb092a3912240579d2d8bde1c665e0e0ef2305ecaa5937d927a96 12744 xserver-xlibre-input-synaptics_25.0.0-1+devjam1.debian.tar.xz
+Checksums-Sha512:
+ 3709cee3b4d47acc7a26c8229468d87ec2461398d9a0af3a63dead3c32c873c45275278e4b8657510910ad7a310b44e70509890b19d32fbdff51accf4a3a52de 1471 xserver-xlibre-input-synaptics_25.0.0-1+devjam1.dsc
+ e725e7dd76cdae9ceabbd8b3fffab9d55fb5134dddfda30bb305233a844c150f7fca16972082475c336875c43cb4ccb99439583b616539332f954070a2425a3b 93667 xserver-xlibre-input-synaptics_25.0.0.orig.tar.gz
+ 14a5033434329526b1c5594c82dd68ebb42ac44b9a988a4756bc5d73decca3ea7e1c95f24de517cd5eb313607dc8ebc16a6b54055f511202530429d8635e3a59 12744 xserver-xlibre-input-synaptics_25.0.0-1+devjam1.debian.tar.xz
+
+Package: xserver-xlibre-input-vmmouse
+Format: 3.0 (quilt)
+Binary: xserver-xlibre-input-vmmouse
+Architecture: i386 amd64 x32
+Version: 2:25.0.0-1+devjam1
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Standards-Version: 3.9.6
+Build-Depends: debhelper (>= 9), dh-autoreconf, pkgconf, xserver-xlibre-dev (>= 2:1.9.4), x11proto-input-dev, x11proto-core-dev, x11proto-randr-dev, libudev-dev, xutils-dev (>= 1:7.5+4)
+Homepage: https://github.com/X11Libre
+Vcs-Browser: https://github.com/xlibre-debian/xserver-xlibre-input-vmmouse
+Vcs-Git: https://github.com/xlibre-debian/xserver-xlibre-input-vmmouse.git
+Directory: pool/xlibre-drivers
+Package-List:
+ xserver-xlibre-input-vmmouse deb x11 optional arch=i386,amd64,x32
+Files:
+ 7e0d28aeb9e73b50bc768d484fe6d7dd 1358 xserver-xlibre-input-vmmouse_25.0.0-1+devjam1.dsc
+ 3518cee89688ee2acdd33888ff0b021d 30167 xserver-xlibre-input-vmmouse_25.0.0.orig.tar.gz
+ abc81b106e349e9f5abc80d415274092 7488 xserver-xlibre-input-vmmouse_25.0.0-1+devjam1.debian.tar.xz
+Checksums-Sha1:
+ 4e3bfad4ae00579ca13841f9779a82ea46f474f3 1358 xserver-xlibre-input-vmmouse_25.0.0-1+devjam1.dsc
+ 859e43e78e6906a15b142c5ef8c2d60506376c48 30167 xserver-xlibre-input-vmmouse_25.0.0.orig.tar.gz
+ 8c0a7c2f4d9e79a15309db1b808d96a113298728 7488 xserver-xlibre-input-vmmouse_25.0.0-1+devjam1.debian.tar.xz
+Checksums-Sha256:
+ aeb1e6148f3256835f4f969e7e526a28cb495102a571618cba3fd21a02136bee 1358 xserver-xlibre-input-vmmouse_25.0.0-1+devjam1.dsc
+ 41c760d547989d0b120b76e299c2b2611f13fb063838fb6c3fa7fe26eb756fbe 30167 xserver-xlibre-input-vmmouse_25.0.0.orig.tar.gz
+ d67a66c6f9ff4b6b52ae6b7cb161c374f8e1a0bd6d5a26baac5e1c18a3a7e1ee 7488 xserver-xlibre-input-vmmouse_25.0.0-1+devjam1.debian.tar.xz
+Checksums-Sha512:
+ 2f801834dc91e2e471ba47c4149673989252d7e5d4fe88d2790a04f0061d2847937045a862348a07282ecebd0ea612c56a783f9671d947503b23a70678c8b0be 1358 xserver-xlibre-input-vmmouse_25.0.0-1+devjam1.dsc
+ 15a2ab5cb6232e2fe47a9750ae152a89609687571a78307828a32908a820433f50e0469ba84274f980bf6f5fb9d9caffbd3b656146d87e981480492b0aa3d761 30167 xserver-xlibre-input-vmmouse_25.0.0.orig.tar.gz
+ b5b6ccfe0e33f718f7f1e2434e6a2df40e935bca69d33b1a6fe24869f7b9a9b35aacbc9fff268827077878c24ddbaa6e6e370345cca68124308785053046ad9e 7488 xserver-xlibre-input-vmmouse_25.0.0-1+devjam1.debian.tar.xz
+
+Package: xserver-xlibre-input-void
+Format: 3.0 (quilt)
+Binary: xserver-xlibre-input-void
+Architecture: any
+Version: 2:25.0.0-1+devjam1
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Standards-Version: 3.9.1
+Build-Depends: debhelper (>= 9), dh-autoreconf, pkgconf, xserver-xlibre-dev (>= 2:1.9.99.1), x11proto-core-dev, x11proto-randr-dev, x11proto-input-dev, xutils-dev (>= 1:7.5+4)
+Homepage: https://github.com/X11Libre
+Vcs-Browser: https://github.com/xlibre-debian/xserver-xlibre-input-void
+Vcs-Git: https://github.com/xlibre-debian/xserver-xlibre-input-void.git
+Directory: pool/xlibre-drivers
+Package-List:
+ xserver-xlibre-input-void deb x11 optional arch=any
+Files:
+ 5fdb0273cedb449697446ed8fb2c0b9d 1293 xserver-xlibre-input-void_25.0.0-1+devjam1.dsc
+ 046b8e78458f377c76ed9634c7ac6574 10714 xserver-xlibre-input-void_25.0.0.orig.tar.gz
+ 378fe102fc4c91db531ccf89c3450469 5844 xserver-xlibre-input-void_25.0.0-1+devjam1.debian.tar.xz
+Checksums-Sha1:
+ d73c3cb49ff3ee5ede4784834a8589bc26808e58 1293 xserver-xlibre-input-void_25.0.0-1+devjam1.dsc
+ 2bf77c5de6a3625bd0f764a1284e0ca4e33474e0 10714 xserver-xlibre-input-void_25.0.0.orig.tar.gz
+ a2c01d72dca8fa3f42ffa74facd980d3399afcc1 5844 xserver-xlibre-input-void_25.0.0-1+devjam1.debian.tar.xz
+Checksums-Sha256:
+ b8e1f3d8fa170cbe7947612dacb8e50cbfadf9f281a869e6310ca9b38123381c 1293 xserver-xlibre-input-void_25.0.0-1+devjam1.dsc
+ 2b242b55e429c25e31ca884dedf43bb60be4dbdd0a7ff015f10fa23cd6e08064 10714 xserver-xlibre-input-void_25.0.0.orig.tar.gz
+ b4da6b5fef543d71ec41e3998d20bf550ef51c93d96fee4dee50b074ac585b05 5844 xserver-xlibre-input-void_25.0.0-1+devjam1.debian.tar.xz
+Checksums-Sha512:
+ 12fe0ca0c4149ba0636598e39f54621c52ad3261e136740e518156722437730bc6eb6f101c246603d80e72b05dabfabb387824bfe4dcdd1ef61412ec9096a1fa 1293 xserver-xlibre-input-void_25.0.0-1+devjam1.dsc
+ ee6bff8f0d31a77d9aa2cfb5099eb825c7999d9270c63d5d7612a0ff3a723bbc55576a10496b2355b95c0d35aff95c03008148d367131b8e1ddb159a32ee0d9a 10714 xserver-xlibre-input-void_25.0.0.orig.tar.gz
+ 3784f95c81407d1ebf065e8b3d36d1416b6cf7a3c5226f9defacc64ff00f0cae84a787a7c958547d674c1286baca1bc7e6220ef4892d6bfe9a2d388635c95765 5844 xserver-xlibre-input-void_25.0.0-1+devjam1.debian.tar.xz
+
+Package: xserver-xlibre-input-wacom
+Format: 3.0 (quilt)
+Binary: xserver-xlibre-input-wacom
+Architecture: linux-any
+Version: 1:25.0.0-1+devjam1
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Standards-Version: 4.7.0
+Build-Depends: debhelper-compat (= 13), libudev-dev, libx11-dev, libxi-dev, libxinerama-dev, libxrandr-dev, pkgconf, systemd-dev, xserver-xlibre-dev, xutils-dev
+Homepage: https://github.com/X11Libre
+Vcs-Browser: https://github.com/xlibre-debian/xf86-input-wacom
+Vcs-Git: https://github.com/xlibre-debian/xf86-input-wacom.git
+Directory: pool/xlibre-drivers
+Package-List:
+ xserver-xlibre-input-wacom deb x11 optional arch=linux-any
+Files:
+ a4bc35d0a887c5c0a7d8c8e2501e7dac 1287 xserver-xlibre-input-wacom_25.0.0-1+devjam1.dsc
+ 8d734d95fa830dfb8b4dd2f629b342b4 168539 xserver-xlibre-input-wacom_25.0.0.orig.tar.gz
+ 89d1089622839b4a142e47f7d1b5b61e 12236 xserver-xlibre-input-wacom_25.0.0-1+devjam1.debian.tar.xz
+Checksums-Sha1:
+ 6e7c4b0448abf83e65646475b5e778c851df7e41 1287 xserver-xlibre-input-wacom_25.0.0-1+devjam1.dsc
+ a7fdbe0e2a1c1eb0305ab6566890549267c90f91 168539 xserver-xlibre-input-wacom_25.0.0.orig.tar.gz
+ 579132eeafe5277d6459f79b14d21a5f9d532eec 12236 xserver-xlibre-input-wacom_25.0.0-1+devjam1.debian.tar.xz
+Checksums-Sha256:
+ 31be646dc6880da838ec0a984cd6eded12fce47a690e2452211f9ba421cd4003 1287 xserver-xlibre-input-wacom_25.0.0-1+devjam1.dsc
+ 12878547b271f4e59ecd5098f935d4c0bd4560d0c2a3a667385d916bc63d00af 168539 xserver-xlibre-input-wacom_25.0.0.orig.tar.gz
+ 7748c37e2d0d62afb0a42f43c7b70cde245056035770f7a8a4abd43d3b8826e0 12236 xserver-xlibre-input-wacom_25.0.0-1+devjam1.debian.tar.xz
+Checksums-Sha512:
+ f03f6fc1c3278c7b89ddedac05d7ef77171f7fb01612c54686cc1ece51dafb711530ddb7c68c85cc371f55e0026a05e86b5a6ca37089c3917eca47bd5a32d14b 1287 xserver-xlibre-input-wacom_25.0.0-1+devjam1.dsc
+ ccbef239329669b210ac361d605a9cb120e447d892b14d7563873d8ec7dc543e3403ec6a63c7303a2c57c643aaf797df3b0565c1883e0131cd71ada947c2f908 168539 xserver-xlibre-input-wacom_25.0.0.orig.tar.gz
+ cbc00019f3530b50b8ed03655f80fb6441c3805759d2ffd9c507aa3f608f8f4246859bce25ca037a0c322af3864211bb591fd8ef849d12a90b505c6d74e31f4a 12236 xserver-xlibre-input-wacom_25.0.0-1+devjam1.debian.tar.xz
+
+Package: xserver-xlibre-video-amdgpu
+Format: 3.0 (quilt)
+Binary: xserver-xlibre-video-amdgpu
+Architecture: linux-any
+Version: 25.1.3-1+devjam1
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Standards-Version: 4.2.1
+Build-Depends: debhelper (>= 11), libdrm-dev (>= 2.4.104) [!hurd-any], libgl-dev, libgbm-dev, libudev-dev [linux-any], pkgconf, x11proto-dev, xserver-xlibre-dev (>= 2:1.16), xutils-dev (>= 1:7.5+4)
+Homepage: https://github.com/X11Libre
+Vcs-Browser: https://github.com/xlibre-debian/xserver-xlibre-video-amdgpu
+Vcs-Git: https://github.com/xlibre-debian/xserver-xlibre-video-amdgpu.git
+Directory: pool/xlibre-drivers
+Package-List:
+ xserver-xlibre-video-amdgpu deb x11 optional arch=linux-any
+Files:
+ 56f8c2516c3b5ce3f0182ed6c3b19354 1350 xserver-xlibre-video-amdgpu_25.1.3-1+devjam1.dsc
+ 617aeaf4c9e2ab3088c3c8836e8746c8 112995 xserver-xlibre-video-amdgpu_25.1.3.orig.tar.gz
+ c4944f5439f8c1fe03e619d7418cb3ed 5664 xserver-xlibre-video-amdgpu_25.1.3-1+devjam1.debian.tar.xz
+Checksums-Sha1:
+ 49fc17b37415a26868f4d86c3d6ad526a0e2c291 1350 xserver-xlibre-video-amdgpu_25.1.3-1+devjam1.dsc
+ 11d09e7e3ece1b35269aa95b3f21363dbb464e8d 112995 xserver-xlibre-video-amdgpu_25.1.3.orig.tar.gz
+ 94ca2a76800349c918f891c94ddc395a49472652 5664 xserver-xlibre-video-amdgpu_25.1.3-1+devjam1.debian.tar.xz
+Checksums-Sha256:
+ 34d249b7a9aabd9fdb16de542692e1c57a45aa3686aa7930779422e033ae8fc1 1350 xserver-xlibre-video-amdgpu_25.1.3-1+devjam1.dsc
+ d0491ecb0245fab4689f85723d4ca4648b7b2e33b77cd58637de3e683dba8e48 112995 xserver-xlibre-video-amdgpu_25.1.3.orig.tar.gz
+ b27d387703031cad8a6ba27876784e1f7ab7cb9e7c4c533c2e771ddb277adcd0 5664 xserver-xlibre-video-amdgpu_25.1.3-1+devjam1.debian.tar.xz
+Checksums-Sha512:
+ eea72632fde4142934a82a3231570cc6ea800d73f2694e73f71d1b91a9ea4dcf7bcc4bf200cb35f1334826923895c2c565d41cdd068fa8b8e438e427ee74f8e4 1350 xserver-xlibre-video-amdgpu_25.1.3-1+devjam1.dsc
+ 65286cb51b86181cdbf3a745e65876d314be1c0634f5ed7cef53675f69fb244361c37c182de3b2f92d7cb0004dd91ecce53165b9f9be7687190ff0caa744c75b 112995 xserver-xlibre-video-amdgpu_25.1.3.orig.tar.gz
+ 0623b309148dec9fca15d661d81be9a6efe8bba461e9ff867cc38736561be274f013f51452ba28c27695e13bd72621d74b431e6b08e5ff6c4bfcd07f7bfa7a9b 5664 xserver-xlibre-video-amdgpu_25.1.3-1+devjam1.debian.tar.xz
+
+Package: xserver-xlibre-video-ati
+Format: 3.0 (quilt)
+Binary: xserver-xlibre-video-ati, xserver-xlibre-video-radeon
+Architecture: any
+Version: 1:25.0.1-1+devjam1
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 12), pkgconf, xserver-xlibre-dev (>= 2:1.15.99), libgl-dev, libgbm-dev, libdrm-dev (>= 2.4.89) [!hurd-any], libudev-dev [linux-any], x11proto-dev, xutils-dev (>= 1:7.5+4)
+Homepage: https://github.com/X11Libre
+Vcs-Browser: https://github.com/xlibre-debian/xserver-xlibre-video-ati
+Vcs-Git: https://github.com/xlibre-debian/xserver-xlibre-video-ati.git
+Directory: pool/xlibre-drivers
+Package-List:
+ xserver-xlibre-video-ati deb x11 optional arch=any
+ xserver-xlibre-video-radeon deb x11 optional arch=any
+Files:
+ 2e7a332f4c218c944fe77026a2e3a008 1402 xserver-xlibre-video-ati_25.0.1-1+devjam1.dsc
+ 1fa2658c72256cc9200cea61acd572b0 439053 xserver-xlibre-video-ati_25.0.1.orig.tar.gz
+ ae5d7894e06cd43cb6a1d1e9fa00a854 15544 xserver-xlibre-video-ati_25.0.1-1+devjam1.debian.tar.xz
+Checksums-Sha1:
+ 3d54781a35548e259d1dd1ffac5c808f5afc03d0 1402 xserver-xlibre-video-ati_25.0.1-1+devjam1.dsc
+ 353ef031e05398af0c9e6173c9ff37c4db97ceff 439053 xserver-xlibre-video-ati_25.0.1.orig.tar.gz
+ 3ff780caee938616413b041beabc1a78d0b864ea 15544 xserver-xlibre-video-ati_25.0.1-1+devjam1.debian.tar.xz
+Checksums-Sha256:
+ c5a601fc66f7e7bf91952aaba6757af8d095c905ffa9745de49631ac2802e87b 1402 xserver-xlibre-video-ati_25.0.1-1+devjam1.dsc
+ 35c96222fdbce8112f3a44b63d098a8a59c5950265ccf400561e49b8010fb0f6 439053 xserver-xlibre-video-ati_25.0.1.orig.tar.gz
+ 943718f136b214e370135ee5274798c7e188238877f4d42111d3b18187666d9d 15544 xserver-xlibre-video-ati_25.0.1-1+devjam1.debian.tar.xz
+Checksums-Sha512:
+ 92efbdf0f7f39f6466255d03aad09e54c2ebead984a648cf2207a296654aaaaf17b00a4f93c46177f5333186d52e1fafb6fb258c60b0c8a7c83230c16b37b47e 1402 xserver-xlibre-video-ati_25.0.1-1+devjam1.dsc
+ e9899357107359dfd67137217daad3d85ba0a6a7a84ed93f3672a060df8e25eafd7ceffdf61cfc1a8bf28c0f3e62c4596eac5d53b7a0ad5dcb17c7475af9c84b 439053 xserver-xlibre-video-ati_25.0.1.orig.tar.gz
+ 5b6af1fdfe1bbcd22f702b151c29c5dc641d1e416f9fbef5ed8b87a68aaba444a5606e3fd47662a078a27cd41ee2eb26167037c61ad2ebfd78715cfa9504a09e 15544 xserver-xlibre-video-ati_25.0.1-1+devjam1.debian.tar.xz
+
+Package: xserver-xlibre-video-dummy
+Format: 3.0 (quilt)
+Binary: xserver-xlibre-video-dummy
+Architecture: any
+Version: 2:25.0.0-1+devjam1
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Standards-Version: 4.6.0
+Build-Depends: debhelper-compat (= 13), pkgconf, xserver-xlibre-dev (>= 2:21.1), x11proto-dev, xutils-dev
+Homepage: https://github.com/X11Libre
+Vcs-Browser: https://github.com/xlibre-debian/xserver-xlibre-video-dummy
+Vcs-Git: https://github.com/xlibre-debian/xserver-xlibre-video-dummy.git
+Directory: pool/xlibre-drivers
+Package-List:
+ xserver-xlibre-video-dummy deb x11 optional arch=any
+Files:
+ 6f127f382b970dc20db1d365d28e5a11 1234 xserver-xlibre-video-dummy_25.0.0-1+devjam1.dsc
+ 74b1e6dbcaccda2824ede97fa268416b 16130 xserver-xlibre-video-dummy_25.0.0.orig.tar.gz
+ 7377229f34081d7c2829a5a2ec90ad00 6020 xserver-xlibre-video-dummy_25.0.0-1+devjam1.debian.tar.xz
+Checksums-Sha1:
+ 58342a35ccaead511a04ff2128976747e7ff3ad7 1234 xserver-xlibre-video-dummy_25.0.0-1+devjam1.dsc
+ a4390f96210fa8f85d033c1d864444ea3c7b56e9 16130 xserver-xlibre-video-dummy_25.0.0.orig.tar.gz
+ 0dc4dd4d46b198c267652bbecc2068c1397f21de 6020 xserver-xlibre-video-dummy_25.0.0-1+devjam1.debian.tar.xz
+Checksums-Sha256:
+ 4308805ed0dbad2344b609f5406677fd0c7875e02c5e92e0b00dab519733de03 1234 xserver-xlibre-video-dummy_25.0.0-1+devjam1.dsc
+ b56e610705cd3d4d86422a11c6b0d93357e4d4749a05178a85fd250301d357b9 16130 xserver-xlibre-video-dummy_25.0.0.orig.tar.gz
+ ce74acb4de1e6e2d6a7105e5bbfdbdc5cbfc1b75d4f6a77d29288040b4968a36 6020 xserver-xlibre-video-dummy_25.0.0-1+devjam1.debian.tar.xz
+Checksums-Sha512:
+ 0e5e07d5496fa0d14ab9e4241175134495a4409c76ea50bf1fd36b5e6ee68c8f900175e2f7eefd1f2558f8b0a9ab7a83ac6e0e98b602c4450a7732caecea97d8 1234 xserver-xlibre-video-dummy_25.0.0-1+devjam1.dsc
+ 90aa2e6745fe8f5191f21ccd01172f6aafd46c3cc01027c687cf9757dd9d961fb4b00880f4eeddc145d06b6da7b43b3ea8b2c40087a21f17db722038eaf0676f 16130 xserver-xlibre-video-dummy_25.0.0.orig.tar.gz
+ dfbef964cf6fc735aba7ec9831c183896637d1fd20b90a7cd829a20679c9818f3c694d595a726366f7588b765143b6e50778570ca464162407e28508c3a5bd1f 6020 xserver-xlibre-video-dummy_25.0.0-1+devjam1.debian.tar.xz
+
+Package: xserver-xlibre-video-fbdev
+Format: 3.0 (quilt)
+Binary: xserver-xlibre-video-fbdev, xserver-xlibre-video-fbdev-udeb
+Architecture: any
+Version: 2:25.0.0-1+devjam1
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13), pkgconf, xserver-xlibre-dev (>= 2:21.1), x11proto-dev, xutils-dev (>= 1:7.5+1)
+Homepage: https://github.com/X11Libre
+Vcs-Browser: https://github.com/xlibre-debian/xserver-xlibre-video-fbdev
+Vcs-Git: https://github.com/xlibre-debian/xserver-xlibre-video-fbdev.git
+Directory: pool/xlibre-drivers
+Package-List:
+ xserver-xlibre-video-fbdev deb x11 optional arch=any
+ xserver-xlibre-video-fbdev-udeb udeb debian-installer optional arch=any
+Files:
+ 9587c573c785a490fa409c265a922e86 1353 xserver-xlibre-video-fbdev_25.0.0-1+devjam1.dsc
+ f49a957231a29b966d6b87da204f19cb 17181 xserver-xlibre-video-fbdev_25.0.0.orig.tar.gz
+ 22e230dbf72c1405d89e1e77662ed076 7416 xserver-xlibre-video-fbdev_25.0.0-1+devjam1.debian.tar.xz
+Checksums-Sha1:
+ 9878c3a7447c58169acdb36c8306dd01a46dc6e0 1353 xserver-xlibre-video-fbdev_25.0.0-1+devjam1.dsc
+ e4b88b10146c706c6d7aed212f66a2d2f541b6d7 17181 xserver-xlibre-video-fbdev_25.0.0.orig.tar.gz
+ 6a06c8afc4e8791eacc64d302941ad563df14ea8 7416 xserver-xlibre-video-fbdev_25.0.0-1+devjam1.debian.tar.xz
+Checksums-Sha256:
+ 782d2c95922b0638f544a25343a067152345381eb3fe5a209ec2e8e38368f4e3 1353 xserver-xlibre-video-fbdev_25.0.0-1+devjam1.dsc
+ 638ffdbb2e43a9a2b76883efde645a7123ff348212b7722fe970e3949efb9808 17181 xserver-xlibre-video-fbdev_25.0.0.orig.tar.gz
+ 914bb5cb7fc9d865090afaf5851fb9e1e6070ef4626238e71b869fd3172ea630 7416 xserver-xlibre-video-fbdev_25.0.0-1+devjam1.debian.tar.xz
+Checksums-Sha512:
+ defd572968738c72fe8661d24eb0e435804a9716ac015daa98cb1ce308c24742a846ceeab1635655143b96103afe4c6f1adbce630908af71a0e062ff08156e7e 1353 xserver-xlibre-video-fbdev_25.0.0-1+devjam1.dsc
+ 47d37f0256fcbd1e752d26302ae1b2ab42c107adbce0aaeb773ab620f7f5891e8e51e9ddf1d58702be4b05e759d62cd9d87878fcf17a132c99dad9b6e7317f09 17181 xserver-xlibre-video-fbdev_25.0.0.orig.tar.gz
+ 262a03c3f5d44c22939d816217c65d40a6ddc71823f7970fc4a010764ef3d1174110f32126799d02c9d835524a1a7d10d30f71a8807c01ab1958dd042392085b 7416 xserver-xlibre-video-fbdev_25.0.0-1+devjam1.debian.tar.xz
+
+Package: xserver-xlibre-video-intel
+Format: 3.0 (quilt)
+Binary: xserver-xlibre-video-intel
+Architecture: amd64 i386 kfreebsd-amd64 kfreebsd-i386 x32
+Version: 3:25.0.3-1+devjam1
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Standards-Version: 4.6.0
+Build-Depends: debhelper-compat (= 13), pkgconf, xserver-xlibre-dev (>= 2:21.1), x11proto-dev, libx11-dev, libdrm-dev (>= 2.4.23), libgl-dev, libpciaccess-dev (>= 0.8.0+git20071002), libxvmc-dev (>= 2:1.0.12), libxext-dev, libxfixes-dev, libx11-xcb-dev, libxcb-util-dev, libxcb-dri2-0-dev, libudev-dev [linux-any], xutils-dev (>= 1:7.5+4), valgrind [amd64 arm64 armhf i386 mips mipsel mips64 mips64el powerpc ppc64 ppc64el s390x x32], libxinerama-dev, libxrandr-dev, libxdamage-dev, libxcursor-dev, libxtst-dev, libxrender-dev, libpixman-1-dev, libxss-dev
+Homepage: https://github.com/X11Libre
+Vcs-Browser: https://github.com/xlibre-debian/xserver-xlibre-video-intel
+Vcs-Git: https://github.com/xlibre-debian/xserver-xlibre-video-intel.git
+Directory: pool/xlibre-drivers
+Package-List:
+ xserver-xlibre-video-intel deb x11 optional arch=amd64,i386,kfreebsd-amd64,kfreebsd-i386,x32
+Files:
+ 232e9f81522cb19eb2c680c47c3fd801 1776 xserver-xlibre-video-intel_25.0.3-1+devjam1.dsc
+ d4ca29eaa3d0f72f22ab347b2a911a2e 1678349 xserver-xlibre-video-intel_25.0.3.orig.tar.gz
+ 25311fbfc1017b9972fbb40f8aa303a3 718060 xserver-xlibre-video-intel_25.0.3-1+devjam1.debian.tar.xz
+Checksums-Sha1:
+ b0411776bf085fd876031e8c3ff33de79be677db 1776 xserver-xlibre-video-intel_25.0.3-1+devjam1.dsc
+ ab2da0fc37e2252fd6833de38d1f236ffaa90406 1678349 xserver-xlibre-video-intel_25.0.3.orig.tar.gz
+ cc57b9aa9217907ae930d91203e2e660915a7cbf 718060 xserver-xlibre-video-intel_25.0.3-1+devjam1.debian.tar.xz
+Checksums-Sha256:
+ 523e8d5688a70d48dc9b8dc3969c77d780558121179a5af0a0261a138fbc030e 1776 xserver-xlibre-video-intel_25.0.3-1+devjam1.dsc
+ 436303892e1eb72c4e2678510f6af5b0b62d00fbdc6f5be73865212a09cd5480 1678349 xserver-xlibre-video-intel_25.0.3.orig.tar.gz
+ 25912ca15794399aaba7afd43d92596ab360c1b38f3a2d4eb164fe5676d3e619 718060 xserver-xlibre-video-intel_25.0.3-1+devjam1.debian.tar.xz
+Checksums-Sha512:
+ cd179ee68977bf24666a5c656c45262561cbdc4cf51a31b6406f264ad197824e74dc3b5d06e3f1df8a23d454bc60fe89d6f13f7d64fa2d77ce73de22768fdf4c 1776 xserver-xlibre-video-intel_25.0.3-1+devjam1.dsc
+ dc12dc18de4abb2dc128e8912ed0eea607be82adeec1cf2d432bdbb5a13e0214137fc29827eb641a4d635aabfcf99ffd80dc9f785bdc836c64ccfcfe4f9ea4b0 1678349 xserver-xlibre-video-intel_25.0.3.orig.tar.gz
+ 6d0387064ca66327f5997a6d9b4ac900e34c7f9ea948242b862be19818e26738b891bd8d0a40126827097d1dbee6da9491299ff27936314cd0c4d80a968571df 718060 xserver-xlibre-video-intel_25.0.3-1+devjam1.debian.tar.xz
+
+Package: xserver-xlibre-video-nouveau
+Format: 3.0 (quilt)
+Binary: xserver-xlibre-video-nouveau
+Architecture: linux-any
+Version: 2:25.0.1-1+devjam1
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Standards-Version: 4.7.0
+Build-Depends: debhelper-compat (= 13), pkgconf, xserver-xlibre-dev (>= 2:21.1), x11proto-dev, libdrm-dev, libudev-dev, xutils-dev
+Homepage: https://github.com/X11Libre
+Vcs-Browser: https://github.com/xlibre-debian/xserver-xlibre-video-nouveau
+Vcs-Git: https://github.com/xlibre-debian/xserver-xlibre-video-nouveau.git
+Directory: pool/xlibre-drivers
+Package-List:
+ xserver-xlibre-video-nouveau deb x11 optional arch=linux-any
+Files:
+ 12586535d57e46aa3bd7c14722bec5a6 1299 xserver-xlibre-video-nouveau_25.0.1-1+devjam1.dsc
+ fac6939a6310f307563533471656cea3 209541 xserver-xlibre-video-nouveau_25.0.1.orig.tar.gz
+ c5b25a2565f8e564e992918b27ab86f6 33624 xserver-xlibre-video-nouveau_25.0.1-1+devjam1.debian.tar.xz
+Checksums-Sha1:
+ 77a064ab7f81547bdfbe4d9bba318383c96da434 1299 xserver-xlibre-video-nouveau_25.0.1-1+devjam1.dsc
+ 498889b084a77e0eedceb63e1be95204f9419ac9 209541 xserver-xlibre-video-nouveau_25.0.1.orig.tar.gz
+ 26dbd482dc22bfae17ae44b101ed9fbdc2022e4c 33624 xserver-xlibre-video-nouveau_25.0.1-1+devjam1.debian.tar.xz
+Checksums-Sha256:
+ a373eb1f8c2bd68520e32679d17087ec63512627035e9655898f4f38406ba02f 1299 xserver-xlibre-video-nouveau_25.0.1-1+devjam1.dsc
+ 72fa7b3401d14a77590ca3fcac9cbb0e58cf88b1d5fd676945c41cac9a9b6b2e 209541 xserver-xlibre-video-nouveau_25.0.1.orig.tar.gz
+ 8079386f3d5b2ca9c6cccc9176496916182afd7478ac2689c08cb40ca7e933fe 33624 xserver-xlibre-video-nouveau_25.0.1-1+devjam1.debian.tar.xz
+Checksums-Sha512:
+ 461ee6f2f51ed977d7259d85e24c5a64e6568e8eccd26f2c31460a57b2357d032371736b022a5ec538acf471d515c26e2174c0f21338ebb28f35c659090168a9 1299 xserver-xlibre-video-nouveau_25.0.1-1+devjam1.dsc
+ 4935b2107fa50861341b46b5ff049cbef243c0961436dd3910d5f4f1cb198c2d81d477708f88f9b14f0bf0c4b6585bb5f8625e40126860123bc8f06b3ebfae86 209541 xserver-xlibre-video-nouveau_25.0.1.orig.tar.gz
+ c9ffe0ef59a4d2e958684492f008a696d80738e1b6f52f16026cb3812f877a44fba141c7980414a199ff7d97f565cb50f0b51110f7c92e4d9f881dcc00c47b8a 33624 xserver-xlibre-video-nouveau_25.0.1-1+devjam1.debian.tar.xz
+
+Package: xserver-xlibre-video-qxl
+Format: 3.0 (quilt)
+Binary: xserver-xlibre-video-qxl, xserver-xlibre-xspice
+Architecture: any
+Version: 1:25.0.0-1+devjam1
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Standards-Version: 4.6.1
+Build-Depends: debhelper-compat (= 13), pkgconf, dh-python, xserver-xlibre-dev (>= 2:1.9.4), x11proto-dev, dpkg-dev (>= 1.14.17), xutils-dev (>= 1:7.5), libudev-dev [linux-any], libspice-protocol-dev (>= 0.12.2~), libspice-server-dev [amd64], libxext-dev, libxfont-dev, python3:any
+Homepage: https://github.com/X11Libre
+Vcs-Browser: https://github.com/xlibre-debian/xserver-xlibre-video-qxl
+Vcs-Git: https://github.com/xlibre-debian/xserver-xlibre-video-qxl.git
+Directory: pool/xlibre-drivers
+Package-List:
+ xserver-xlibre-video-qxl deb x11 optional arch=any
+ xserver-xlibre-xspice deb x11 optional arch=amd64
+Files:
+ 21321e7b03419644f255f10659083894 1465 xserver-xlibre-video-qxl_25.0.0-1+devjam1.dsc
+ 1d58833ab694c4a464e0dafebd463f53 175128 xserver-xlibre-video-qxl_25.0.0.orig.tar.gz
+ 9af283fae791bd2be2979cefdef0709e 8664 xserver-xlibre-video-qxl_25.0.0-1+devjam1.debian.tar.xz
+Checksums-Sha1:
+ 82db2e28ae38f3710adc10d76e2c87f5c8a3c271 1465 xserver-xlibre-video-qxl_25.0.0-1+devjam1.dsc
+ b878d4a91acc9fefbd58b89d0d28b02f87651b61 175128 xserver-xlibre-video-qxl_25.0.0.orig.tar.gz
+ 245774cccca22056b7630da0f673fa06ef1cff7e 8664 xserver-xlibre-video-qxl_25.0.0-1+devjam1.debian.tar.xz
+Checksums-Sha256:
+ 59c8ba87144b3e11a541e3dd7196b842a7cddebc7e77af5beb90a62d8aebeb88 1465 xserver-xlibre-video-qxl_25.0.0-1+devjam1.dsc
+ ee0b0798a2fa2dd3e2494dee996cdc41ac2e43054f53b33a619960786d5b7e8c 175128 xserver-xlibre-video-qxl_25.0.0.orig.tar.gz
+ 4674bf906f1b33c5575b17f128c694b063e359a2fb6eab079ecbf300499884ea 8664 xserver-xlibre-video-qxl_25.0.0-1+devjam1.debian.tar.xz
+Checksums-Sha512:
+ b47f923b8e8962b8279acdb45f168393441f9886898210b23ddaa6bd2e0b6ae093683b3fbdf04f79c84a91f36ffdbdaaacec27c7d6840d7481e2c6d8a4622c81 1465 xserver-xlibre-video-qxl_25.0.0-1+devjam1.dsc
+ eec241e73d35c285a0da2ede08d3ac680b3005744a8249dcbe3aa7d0744d269cc782adfceb32d6ec69ce352f4bbd0efac71a5581f2a167dbd42c039eb4add4cc 175128 xserver-xlibre-video-qxl_25.0.0.orig.tar.gz
+ 0a90b251d413377a6f01a1c00a2e3de6d84e7b87a3ba8f78031cae307f10cd3dbc2f948690b312ce838f983e11c72cb4211e57e3d90919cfd3b92bb5568adaad 8664 xserver-xlibre-video-qxl_25.0.0-1+devjam1.debian.tar.xz
+
+Package: xserver-xlibre-video-sisusb
+Format: 3.0 (quilt)
+Binary: xserver-xlibre-video-sisusb
+Architecture: linux-any
+Version: 2:25.0.0-1+devjam1
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Standards-Version: 3.9.8
+Build-Depends: debhelper (>= 10), pkgconf, xserver-xlibre-dev (>= 2:1.9.4), x11proto-video-dev, x11proto-xext-dev, x11proto-xinerama-dev, x11proto-core-dev, x11proto-fonts-dev, x11proto-randr-dev, x11proto-render-dev, xutils-dev
+Homepage: https://github.com/X11Libre
+Vcs-Browser: https://github.com/xlibre-debian/xserver-xlibre-video-sisusb
+Vcs-Git: https://github.com/xlibre-debian/xserver-xlibre-video-sisusb.git
+Directory: pool/xlibre-drivers
+Package-List:
+ xserver-xlibre-video-sisusb deb x11 optional arch=linux-any
+Files:
+ 6854c697d529b09d3a0c35f060b680ec 1383 xserver-xlibre-video-sisusb_25.0.0-1+devjam1.dsc
+ 9f47e4ab78c252d249f2ab62ba64bbbe 117362 xserver-xlibre-video-sisusb_25.0.0.orig.tar.gz
+ 53031b9f26556c2bc69036580a9f3c3b 5792 xserver-xlibre-video-sisusb_25.0.0-1+devjam1.debian.tar.xz
+Checksums-Sha1:
+ f2a379de8ed845e40cd206d8f3327fd417964702 1383 xserver-xlibre-video-sisusb_25.0.0-1+devjam1.dsc
+ 5205a031535debfdd566484f8367042c90cc17ba 117362 xserver-xlibre-video-sisusb_25.0.0.orig.tar.gz
+ 024f03fa70631d6dedd4827c5c33795b8b87ad3f 5792 xserver-xlibre-video-sisusb_25.0.0-1+devjam1.debian.tar.xz
+Checksums-Sha256:
+ d354a6cf70898a7c25e0d985a682436c6efb1afdc1f3cb951bd2e483ed699882 1383 xserver-xlibre-video-sisusb_25.0.0-1+devjam1.dsc
+ 470d8cb446797efb133e1a54bf1c1048804cd70843b3fce13700c0b01deeca4d 117362 xserver-xlibre-video-sisusb_25.0.0.orig.tar.gz
+ 7518f56cefe52a3685c1f2ce04fb8d7ab6f142a284c890c68d3d6e1b4072dc7e 5792 xserver-xlibre-video-sisusb_25.0.0-1+devjam1.debian.tar.xz
+Checksums-Sha512:
+ 33f9637a4db24efd0cb83c5411b7a44c362ccec78737fd8fd6e954ad7dc4bce9a6fc528fe3f63c9b92cc6a131452f149f96abc55b6c4c9299bc2dfbb999c21a7 1383 xserver-xlibre-video-sisusb_25.0.0-1+devjam1.dsc
+ effdf39a24e31c43f9eaa701abdf3709c8ffe93c23eaaf3104a771e08353df6566b80e95748b75b2b9a6b9f01f662e7054f6ebec9b4e4c420927b809db9f3f07 117362 xserver-xlibre-video-sisusb_25.0.0.orig.tar.gz
+ ac6818e558f70010ad5fc22e1a77725ab59c18f0ed10883b6a5e4cd29b294eaade582fcc8b4b9977c4d074d1039e8eef0558220d5811099fcc45b6267e9050f1 5792 xserver-xlibre-video-sisusb_25.0.0-1+devjam1.debian.tar.xz
+
+Package: xserver-xlibre-video-vesa
+Format: 3.0 (quilt)
+Binary: xserver-xlibre-video-vesa, xserver-xlibre-video-vesa-udeb
+Architecture: any-amd64 any-i386 hurd-any kfreebsd-any
+Version: 2:25.0.0-1+devjam1
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 12), pkgconf, xserver-xlibre-dev (>= 2:1.11), x11proto-dev, xutils-dev (>= 1:7.5+4), libpciaccess-dev (>= 0.12.901)
+Homepage: https://github.com/X11Libre
+Vcs-Browser: https://github.com/xlibre-debian/xserver-xlibre-video-vesa
+Vcs-Git: https://github.com/xlibre-debian/xserver-xlibre-video-vesa.git
+Directory: pool/xlibre-drivers
+Package-List:
+ xserver-xlibre-video-vesa deb x11 optional arch=any-amd64,any-i386
+ xserver-xlibre-video-vesa-udeb udeb debian-installer optional arch=hurd-any,kfreebsd-any
+Files:
+ bbe555176d0e7a51388923d180eff318 1442 xserver-xlibre-video-vesa_25.0.0-1+devjam1.dsc
+ b5d7acbe8740fa2b0de98d85ed29e951 23102 xserver-xlibre-video-vesa_25.0.0.orig.tar.gz
+ 5820a4f609bc43d01e029ca19448543b 7052 xserver-xlibre-video-vesa_25.0.0-1+devjam1.debian.tar.xz
+Checksums-Sha1:
+ 98fc6f610ce2d3c9723c70913e54ef72bee7d0e4 1442 xserver-xlibre-video-vesa_25.0.0-1+devjam1.dsc
+ 082ca553832acaaa10ab8bffca2fe2c16dc76327 23102 xserver-xlibre-video-vesa_25.0.0.orig.tar.gz
+ 1d55712c184d7d5ee9ed00c8998114d99c25351f 7052 xserver-xlibre-video-vesa_25.0.0-1+devjam1.debian.tar.xz
+Checksums-Sha256:
+ 1bece566e4925df8724d2207398fd77dc8be4f7d09ed60235afe158d55b32484 1442 xserver-xlibre-video-vesa_25.0.0-1+devjam1.dsc
+ 8d517cbd93a42b202cf624e8f56b646aa5efacd44e001f809fea6c5c08f8dfe7 23102 xserver-xlibre-video-vesa_25.0.0.orig.tar.gz
+ 61cc2d5daca1a25fc63e2640580587d9b9f27d832b2f16a81f25850410c9df22 7052 xserver-xlibre-video-vesa_25.0.0-1+devjam1.debian.tar.xz
+Checksums-Sha512:
+ 5333910632d4a198414e4c0d79cdd7828304e1f64cd251c3c20cfc0119204151e6e25bdc889e8055b5c80d2505ad38527437fcc9d8def3dc757cb888f57d8291 1442 xserver-xlibre-video-vesa_25.0.0-1+devjam1.dsc
+ 6d740f508370f9f7e627230daa0a98b2e9868963c02591aadeb7fefd81d9b725b1b23fba9a2460acacd971f01ddb1ba732821a1d7bba3ce979613a5074d2d74b 23102 xserver-xlibre-video-vesa_25.0.0.orig.tar.gz
+ 7bf19536bc53563459f0ca707155fb10ac1e30d815ade51854d46d8392a407091c7657d34cce9396515950235c3794399d3be8562adbf8a1df4a74805b30e4a5 7052 xserver-xlibre-video-vesa_25.0.0-1+devjam1.debian.tar.xz
+
+Package: xserver-xlibre-video-vmware
+Format: 3.0 (quilt)
+Binary: xserver-xlibre-video-vmware
+Architecture: any-amd64 any-i386
+Version: 2:25.0.0-1+devjam1
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 12), pkgconf, xserver-xlibre-dev (>= 2:1.9.4), x11proto-dev, xutils-dev (>= 1:7.5+4), libdrm-dev [!hurd-any], libudev-dev [linux-any], libxext-dev, libx11-dev, libxatracker-dev [linux-any] <pkg.xserver-xlibre-video-vmware.xatracker>
+Homepage: https://github.com/X11Libre
+Vcs-Browser: https://github.com/xlibre-debian/xserver-xlibre-video-vmware
+Vcs-Git: https://github.com/xlibre-debian/xserver-xlibre-video-vmware.git
+Directory: pool/xlibre-drivers
+Package-List:
+ xserver-xlibre-video-vmware deb x11 optional arch=any-amd64,any-i386
+Files:
+ aca6255e1bd4bc36b4a67fdefbbdbcc6 1440 xserver-xlibre-video-vmware_25.0.0-1+devjam1.dsc
+ 30c270cc4723cc342329101015b223a1 175463 xserver-xlibre-video-vmware_25.0.0.orig.tar.gz
+ 3c3425335e874600268569ac8f99b23c 7152 xserver-xlibre-video-vmware_25.0.0-1+devjam1.debian.tar.xz
+Checksums-Sha1:
+ 6669155b1c6ad7b3a6c3bbe4beaa8d01c9f44749 1440 xserver-xlibre-video-vmware_25.0.0-1+devjam1.dsc
+ 80574ab63ef7274171a663553f6d8515b98793ba 175463 xserver-xlibre-video-vmware_25.0.0.orig.tar.gz
+ e87ba1d3a03771fb1354fdbb864e25ab8ff8b553 7152 xserver-xlibre-video-vmware_25.0.0-1+devjam1.debian.tar.xz
+Checksums-Sha256:
+ 73948dd246fa211fcdb397ab4589c35256f49f43f14cf37248f0b4d029be320a 1440 xserver-xlibre-video-vmware_25.0.0-1+devjam1.dsc
+ 5aabf5932fe071c21f621a5bfa5bc93523cbd6ef10cef5f3ecf89bf0ea66bbb4 175463 xserver-xlibre-video-vmware_25.0.0.orig.tar.gz
+ 426ee06e7debe87e9e9758f1272d40457a3e15828a4da71dbe44bd167ae37428 7152 xserver-xlibre-video-vmware_25.0.0-1+devjam1.debian.tar.xz
+Checksums-Sha512:
+ eefcadd6aecbd606def2b441af8842d4b3a094d1015eb3a682ecb9b91b4fd059453225c63c7509fc0facc70a80bb4410158f464a79e77a957cce581e54c3eb9b 1440 xserver-xlibre-video-vmware_25.0.0-1+devjam1.dsc
+ bf313507dd3f2b54c151269ac59c1a27cb6122603f3b11ae50620ff77d930b45d2cdbc9ae943cb100cd6a164cb520e50499441ebdf0e1f22fa045fe3c0a91a5d 175463 xserver-xlibre-video-vmware_25.0.0.orig.tar.gz
+ b203de4b4fccd53093f373c377115df0576ba6c5ae83af7499ad8e7a078e7a26b9693bd0b92b1c5a23a209bf3f915e07250a36c7dae308a79d2d0c2167e171a8 7152 xserver-xlibre-video-vmware_25.0.0-1+devjam1.debian.tar.xz
+
+Package: xserver-xlibre-video-voodoo
+Format: 3.0 (quilt)
+Binary: xserver-xlibre-video-voodoo
+Architecture: any
+Version: 2:25.0.0-1+devjam1
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Standards-Version: 3.9.4
+Build-Depends: debhelper (>= 8), dh-autoreconf, pkgconf, xutils-dev, xserver-xlibre-dev (>= 2:1.14), x11proto-xext-dev, x11proto-xf86dga-dev, x11proto-core-dev, x11proto-fonts-dev, x11proto-randr-dev, x11proto-render-dev, libpciaccess-dev (>= 0.8)
+Homepage: https://github.com/X11Libre
+Vcs-Browser: https://github.com/xlibre-debian/xserver-xlibre-video-voodoo
+Vcs-Git: https://github.com/xlibre-debian/xserver-xlibre-video-voodoo.git
+Directory: pool/xlibre-drivers
+Package-List:
+ xserver-xlibre-video-voodoo deb x11 optional arch=any
+Files:
+ ef216937dc4d8b3cdb6dd0f9ff14d206 1387 xserver-xlibre-video-voodoo_25.0.0-1+devjam1.dsc
+ 36876f92204abcd26527bd9fc6bc5ec5 26710 xserver-xlibre-video-voodoo_25.0.0.orig.tar.gz
+ 6a527d0f75a16c05e46b77dd614e8c58 6332 xserver-xlibre-video-voodoo_25.0.0-1+devjam1.debian.tar.xz
+Checksums-Sha1:
+ 101de386ff4547c906816d8ea50e584dfd7dfadc 1387 xserver-xlibre-video-voodoo_25.0.0-1+devjam1.dsc
+ 7989a763cd0c1aba4a35d3a3295c4fc7ddc1831c 26710 xserver-xlibre-video-voodoo_25.0.0.orig.tar.gz
+ c1f77b8878beefac9a39d4907e0a60b174bc94ef 6332 xserver-xlibre-video-voodoo_25.0.0-1+devjam1.debian.tar.xz
+Checksums-Sha256:
+ 255c29b3047c459471665dd3f5554cbf93e42b738c4449ec2873e233db198c99 1387 xserver-xlibre-video-voodoo_25.0.0-1+devjam1.dsc
+ 13d94cd94037ab950cf81a787fc9b9d87de0d2ec69ff5f4623278ea2fd27a2e6 26710 xserver-xlibre-video-voodoo_25.0.0.orig.tar.gz
+ 984087d11ad84c505eb71602745cddccd231c0d75a3ae6e9f3e7ec84c83b8423 6332 xserver-xlibre-video-voodoo_25.0.0-1+devjam1.debian.tar.xz
+Checksums-Sha512:
+ 78eaf973d2367820cb6cad18914905720a4c02e5711a5d018b1a36919e86f2df7d4d09f42476b48757dc77df46114cd12e738a6b5ce8acf3e1026db8e43cb5fe 1387 xserver-xlibre-video-voodoo_25.0.0-1+devjam1.dsc
+ 35b74a374ad86b43f51704560973de2bdd1f9d3bbc14a5122c92911f1cbb74069e32dc82ac7d915a9f4d3a233ba99f9b7a6ecb9f94c704e3ce562d5daacbb8b6 26710 xserver-xlibre-video-voodoo_25.0.0.orig.tar.gz
+ 4e42eb44ec0ea8cb5d8799bd24f0abc2565525a36be46d81361562bacf557f3d61e84ecf44b11d7864adc3c452c8847deaf123a04f267ae78d7d8452531deb99 6332 xserver-xlibre-video-voodoo_25.0.0-1+devjam1.debian.tar.xz
+

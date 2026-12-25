@@ -59,7 +59,6 @@ usr/include/xorg/micmap.h				    x11/xserver-xlibre-dev
 usr/include/xorg/micoord.h				    x11/xserver-xlibre-dev
 usr/include/xorg/migc.h					    x11/xserver-xlibre-dev
 usr/include/xorg/miline.h				    x11/xserver-xlibre-dev
-usr/include/xorg/mioverlay.h				    x11/xserver-xlibre-dev
 usr/include/xorg/mipict.h				    x11/xserver-xlibre-dev
 usr/include/xorg/mipointer.h				    x11/xserver-xlibre-dev
 usr/include/xorg/mipointrst.h				    x11/xserver-xlibre-dev
@@ -137,6 +136,7 @@ usr/include/xorg/xkbrules.h				    x11/xserver-xlibre-dev
 usr/include/xorg/xkbsrv.h				    x11/xserver-xlibre-dev
 usr/include/xorg/xkbstr.h				    x11/xserver-xlibre-dev
 usr/include/xorg/xlibre-server.h			    x11/xserver-xlibre-dev
+usr/include/xorg/xlibre_membarrier.h			    x11/xserver-xlibre-dev
 usr/include/xorg/xlibre_ptrtypes.h			    x11/xserver-xlibre-dev
 usr/include/xorg/xorg-server.h				    x11/xserver-xlibre-dev
 usr/include/xorg/xorgVersion.h				    x11/xserver-xlibre-dev
@@ -149,8 +149,10 @@ usr/lib/x86_64-linux-gnu/pkgconfig/xorg-server.pc	    x11/xserver-xlibre-dev
 usr/lib/xorg/Xorg					    x11/xserver-xlibre-core
 usr/lib/xorg/Xorg.wrap					    x11/xserver-xlibre-legacy
 usr/lib/xorg/modules/xlibre-25/drivers/modesetting_drv.so   x11/xserver-xlibre-core
+usr/lib/xorg/modules/xlibre-25/drivers/null_drv.so	    x11/xserver-xlibre-core
 usr/lib/xorg/modules/xlibre-25/extensions/libglx.so	    x11/xserver-xlibre-core
 usr/lib/xorg/modules/xlibre-25/input/inputtest_drv.so	    x11/xserver-xlibre-core
+usr/lib/xorg/modules/xlibre-25/input/nullinput_drv.so	    x11/xserver-xlibre-core
 usr/lib/xorg/modules/xlibre-25/libexa.so		    x11/xserver-xlibre-core
 usr/lib/xorg/modules/xlibre-25/libfbdevhw.so		    x11/xserver-xlibre-core
 usr/lib/xorg/modules/xlibre-25/libglamoregl.so		    x11/xserver-xlibre-core

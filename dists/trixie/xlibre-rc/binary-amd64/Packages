@@ -1,0 +1,273 @@
+Package: xlibre-server-source
+Architecture: all
+Version: 2:25.2.5~rc1-1+devjam1
+Priority: optional
+Section: x11
+Source: xlibre-server
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Installed-Size: 3097
+Provides: xorg-server-source (= 2:25.2.5~rc1-1+devjam1)
+Conflicts: xorg-server-source
+Filename: pool/xlibre-rc/xlibre-server-source_25.2.5~rc1-1+devjam1_all.deb
+Size: 3079008
+MD5sum: 38d68e65e88242c209aca1bf000f9b3c
+SHA1: fcd3a97cdac401312a37a92a7459629c88d2cddc
+SHA256: f4cd924243dc098d02d9cf8e1146feaae4554150e847225bd1d19761fac03ed3
+SHA512: 3ad316f5382c1fbc78f290b36e9782ce5c5efd09aaff1f5e730b1928826b4ba48807981d43b15b7da4200eb5339dda84001fea92f198e96029f6e214aebd935b
+Homepage: https://github.com/X11Libre
+Description: XLibre X server - source files
+ This package provides original Debian (with Debian patches already
+ applied, and autotools files updated) sources for the XLibre ('XLibre')
+ X server shipped in a tarball.  This enables other projects re-using
+ X server codebase (e.g. VNC servers) to (re-)use officially
+ Debian-supported version of the X xserver for their builds.
+ .
+ Unless you are building a software product using X server sources,
+ you probably want xserver-xlibre and/or xserver-xlibre-core instead.
+
+Package: xserver-xlibre-common
+Architecture: all
+Version: 2:25.2.5~rc1-1+devjam1
+Multi-Arch: foreign
+Priority: optional
+Section: x11
+Source: xlibre-server
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Installed-Size: 152
+Provides: xserver-common (= 2:25.2.5~rc1-1+devjam1)
+Depends: xlibre-x11-common, xkb-data, x11-xkb-utils
+Recommends: xfonts-base, xauth
+Conflicts: xserver-common
+Replaces: xserver-xorg-core (<< 2:1.5.2)
+Filename: pool/xlibre-rc/xserver-xlibre-common_25.2.5~rc1-1+devjam1_all.deb
+Size: 32780
+MD5sum: 67c8ec1735847e0ba80924cbb61847e2
+SHA1: 3402762aa21c2bdf3af0d264ea9a2d6e6dc80972
+SHA256: 88457a35fecfa385bf20b1109901edb0ae8dd0ef13a702e73c1a6710267dea3a
+SHA512: f09351c61486b8fb33742a2c3aa35f65b141bf006e9e4e04c37e8c45ac8c1871b8086791345b0b68a23f19458c2b367c980fff1969e5b43aed00fdf46c63f272
+Homepage: https://github.com/X11Libre
+Description: common files used by various X servers
+ This package provides files necessary for all XLibre based X servers.
+
+Package: xserver-xlibre-core
+Architecture: amd64
+Version: 2:25.2.5~rc1-1+devjam1
+Priority: optional
+Section: x11
+Source: xlibre-server
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Installed-Size: 3965
+Provides: xorg-input-abi-26, xorg-video-abi-25, xorg-video-abi-28, xserver-xorg-core (= 2:21.98), xserver-xorg-video-modesetting
+Depends: xserver-xlibre-common (>= 2:25.2.5~rc1-1+devjam1), keyboard-configuration, udev (>= 149), libegl1, libaudit1 (>= 1:2.2.1), libbsd0 (>= 0.7.0), libc6 (>= 2.38), libdbus-1-3 (>= 1.10), libdrm2 (>= 2.4.116), libepoxy0 (>= 1.5.4), libgbm1 (>= 21.3.0~rc1), libgl1, libnettle8t64, libpciaccess0 (>= 0.12.901), libpixman-1-0 (>= 0.30.0), libselinux1 (>= 3.1~), libsystemd0, libudev1 (>= 183), libunwind8, libxau6 (>= 1:1.0.11), libxcvt0 (>= 0.1.0), libxdmcp6, libxfont2 (>= 1:2.0.1), libxshmfence1
+Recommends: libgl1-mesa-dri (>= 7.10.2-4), default-logind | logind, xcvt
+Suggests: xfonts-100dpi | xfonts-75dpi, xfonts-scalable
+Conflicts: xserver-xorg-core, xserver-xorg-input-evtouch, xserver-xorg-video-modesetting
+Breaks: libgl1-mesa-dri (<< 18.0.5), systemd (<< 226-4~), xserver-xorg (<< 1:7.7+10~)
+Replaces: xserver-xorg (<< 1:7.7+10~), xserver-xorg-video-modesetting
+Filename: pool/xlibre-rc/xserver-xlibre-core_25.2.5~rc1-1+devjam1_amd64.deb
+Size: 1421820
+MD5sum: dc164a0b4c4f65bfbb08668ad5ca8131
+SHA1: 539b1327be23de3631bef2090c392dfe82f8e6d6
+SHA256: 9a2695d3e141880112a8cba0b4667f8f3eef788eed9803df4573a4232d62d28c
+SHA512: 2c7a965a2281646d8ffe2b419890363486e8f8b049d7ff2dd062ae8e05f5cd2066cebe92b53d219c46ce28f1f463cb859f1c907a767f848ba7eb18e3e50d5c73
+Homepage: https://github.com/X11Libre
+Description: XLibre X server - core server
+ The XLibre X server is an X server for several architectures and operating
+ systems, which is derived from the XFree86 4.x series of X servers.
+ .
+ The XLibre server supports most modern graphics hardware from most vendors,
+ and supersedes all XFree86 X servers.
+ .
+ More information about XLibre can be found at:
+ <URL:https://github.com/X11Libre/xserver>
+ .
+ This package is built from the XLibre xserver module.
+
+Package: xserver-xlibre-dev
+Architecture: amd64
+Version: 2:25.2.5~rc1-1+devjam1
+Priority: optional
+Section: x11
+Source: xlibre-server
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Installed-Size: 1104
+Provides: xserver-xorg-dev (= 2:25.2.5~rc1-1+devjam1)
+Depends: libpixman-1-dev (>= 0.27.2), x11proto-dev (>= 2025.1), libxcvt-dev, libxfont-dev, libxkbfile-dev, libpciaccess-dev, mesa-common-dev
+Conflicts: xserver-xorg-dev
+Filename: pool/xlibre-rc/xserver-xlibre-dev_25.2.5~rc1-1+devjam1_amd64.deb
+Size: 172112
+MD5sum: 31e6c643340ae61be18a1a4de473da06
+SHA1: cb44f0770ade2698bee96a845f9a6f3c2a4fbf11
+SHA256: d5783ace46b60e2bbd1e5b92544effa50dce0fbe64bc73b6d82c7b1ec88a7bfb
+SHA512: 8abf14f4ea8de97bbf5dad9f38d7c9420b40cd8afd42d4d3f8d0260b4dbb01ff2e361a5699fe56034a9ce9fc32eb97a0d698303273ea05cf4cef528a455695f2
+Homepage: https://github.com/X11Libre
+Description: XLibre X server - development files
+ This package provides development files for the XLibre ('XLibre') X server.
+ This is not quite the same as the DDK (Driver Development Kit) from the
+ XFree86 4.x and X.Org 6.7, 6.8 and 6.9 series of servers; it provides
+ headers and a pkg-config file for drivers using autotools to build
+ against.
+ .
+ Unless you are developing or building a driver, you probably want
+ xserver-xlibre and/or xserver-xlibre-core instead.
+ .
+ More information about XLibre can be found at:
+ <URL:https://github.com/X11Libre/xserver>
+ .
+ This package is built from the XLibre xserver module.
+
+Package: xserver-xlibre-legacy
+Architecture: amd64
+Version: 2:25.2.5~rc1-1+devjam1
+Priority: optional
+Section: x11
+Source: xlibre-server
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Installed-Size: 180
+Provides: xserver-xorg-legacy (= 2:25.2.5~rc1-1+devjam1)
+Depends: xserver-xlibre-common (>= 2:25.2.5~rc1-1+devjam1), libc6 (>= 2.34), debconf (>= 0.5) | debconf-2.0
+Conflicts: xserver-xorg-legacy
+Breaks: x11-common (<< 1:7.7+10~), xserver-xorg-core (<< 2:1.17.2-3~)
+Replaces: x11-common (<< 1:7.7+10~), xserver-xorg-core (<< 2:1.17.2-3~)
+Filename: pool/xlibre-rc/xserver-xlibre-legacy_25.2.5~rc1-1+devjam1_amd64.deb
+Size: 37112
+MD5sum: cbf18dbaafe17a39c8967421c620bc19
+SHA1: 7412310e536167ee7588e48bcc5cada4c4155bd5
+SHA256: 8d0568fff6d58849cf88ef78aef03235466e33996a9d9fa8fdb1bfd622096788
+SHA512: 53e17b11d127d7c9114f8fa578813334a6b531b02e0f520385f785482beb7192a2f5f104c73af0c8a391ad075582770ce300ed319068bf317595355a7542f8ef
+Homepage: https://github.com/X11Libre
+Description: setuid root XLibre server wrapper
+ This package provides a wrapper for the XLibre X server, which is
+ necessary for legacy drivers and non-Linux kernels.
+
+Package: xserver-xlibre-xephyr
+Architecture: amd64
+Version: 2:25.2.5~rc1-1+devjam1
+Priority: optional
+Section: x11
+Source: xlibre-server
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Installed-Size: 2655
+Provides: xserver, xserver-xephyr (= 2:25.2.5~rc1-1+devjam1)
+Depends: xserver-xlibre-common (>= 2:25.2.5~rc1-1+devjam1), libaudit1 (>= 1:2.2.1), libbsd0 (>= 0.7.0), libc6 (>= 2.38), libdrm2 (>= 2.4.116), libepoxy0 (>= 1.5.4), libgbm1 (>= 21.3.0~rc1), libgl1, libnettle8t64, libpixman-1-0 (>= 0.30.0), libselinux1 (>= 3.1~), libsystemd0, libudev1 (>= 183), libunwind8, libxau6 (>= 1:1.0.11), libxcb-glx0, libxcb-icccm4 (>= 0.4.2), libxcb-image0 (>= 0.2.1), libxcb-keysyms1 (>= 0.4.1), libxcb-randr0 (>= 1.1), libxcb-render-util0, libxcb-render0, libxcb-shape0, libxcb-shm0 (>= 1.10), libxcb-util1 (>= 0.4.0), libxcb-xkb1, libxcb-xv0 (>= 1.2), libxcb1 (>= 1.8), libxdmcp6, libxfont2 (>= 1:2.0.1), libxshmfence1
+Recommends: libgl1-mesa-dri (>= 7.1~rc1)
+Conflicts: xserver-xephyr
+Filename: pool/xlibre-rc/xserver-xlibre-xephyr_25.2.5~rc1-1+devjam1_amd64.deb
+Size: 990508
+MD5sum: ce371f4c48078e0b684754a70818800d
+SHA1: 13ed3d75faf879656a8470e5279501e989975caa
+SHA256: 0b685ab1aa9a2e7baa2ae66a0ef0518b3cb72b4c6f2c31d2dccfd02cd2dd448e
+SHA512: 472150b7f58e917696f070b3baa88be6ac1ad58365a30003f0696871e2183ac7f308a8ece4c7e095900e279a09f3cda1c872f6b406dc60d8abaa705f61c20126
+Homepage: https://github.com/X11Libre
+Description: nested X server
+ Xephyr is an X server that can be run inside another X server,
+ much like Xnest. It is based on the kdrive X server, and as a
+ result it supports newer extensions than Xnest, including render and
+ composite.
+ .
+ More information about XLibre can be found at:
+ <URL:https://github.com/X11Libre/xserver>
+ .
+ This package is built from the XLibre xserver module.
+
+Package: xserver-xlibre-xfbdev
+Architecture: amd64
+Version: 2:25.2.5~rc1-1+devjam1
+Priority: optional
+Section: x11
+Source: xlibre-server
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Installed-Size: 2554
+Provides: xserver, xserver-xfbdev (= 2:25.2.5~rc1-1+devjam1)
+Depends: xserver-xlibre-common (>= 2:25.2.5~rc1-1+devjam1), libaudit1 (>= 1:2.2.1), libbsd0 (>= 0.7.0), libc6 (>= 2.38), libdrm2 (>= 2.4.116), libepoxy0 (>= 1.5.4), libgbm1 (>= 21.3.0~rc1), libgl1, libnettle8t64, libpixman-1-0 (>= 0.30.0), libselinux1 (>= 3.1~), libsystemd0, libudev1 (>= 183), libunwind8, libxau6 (>= 1:1.0.11), libxdmcp6, libxfont2 (>= 1:2.0.1), libxshmfence1
+Recommends: libgl1-mesa-dri (>= 7.1~rc1)
+Conflicts: xserver-xfbdev
+Filename: pool/xlibre-rc/xserver-xlibre-xfbdev_25.2.5~rc1-1+devjam1_amd64.deb
+Size: 951600
+MD5sum: f578fde13e0be65317ff6d4a634deca9
+SHA1: bdae1330aa55c0c173ce017ade374231dbde4140
+SHA256: e074d37412e10c7c11ef235605806d10547e53045d352b7e764e64f26118342b
+SHA512: f964dcafc5f804786f490827b60bc96b7c1bd6c47773519f2afe0044a30c5373b2d01f32701c86b8fe2a96647fd76f0bfce61b0d1d1488480b9d5f5a688a9cea
+Homepage: https://github.com/X11Libre
+Description: Linux framebuffer device tiny X server
+ Xfbdev is a Linux framebuffer device tiny X server based on
+ the kdrive X server.
+ .
+ More information about XLibre can be found at:
+ <URL:https://github.com/X11Libre/xserver>
+ .
+ This package is built from the XLibre xserver module.
+
+Package: xserver-xlibre-xnest
+Architecture: amd64
+Version: 2:25.2.5~rc1-1+devjam1
+Priority: optional
+Section: x11
+Source: xlibre-server
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Installed-Size: 1763
+Provides: xnest (= 2:25.2.5~rc1-1+devjam1), xserver
+Depends: xserver-xlibre-common (>= 2:25.2.5~rc1-1+devjam1), libaudit1 (>= 1:2.2.1), libbsd0 (>= 0.7.0), libc6 (>= 2.38), libdrm2 (>= 2.4.107-5~), libnettle8t64, libpixman-1-0 (>= 0.13.2), libselinux1 (>= 3.1~), libsystemd0, libunwind8, libxau6 (>= 1:1.0.11), libxcb-icccm4 (>= 0.4.2), libxcb-shape0, libxcb-util1 (>= 0.4.0), libxcb-xkb1, libxcb1, libxdmcp6, libxfont2 (>= 1:2.0.1)
+Recommends: libgl1-mesa-dri (>= 7.1~rc1)
+Conflicts: xnest
+Filename: pool/xlibre-rc/xserver-xlibre-xnest_25.2.5~rc1-1+devjam1_amd64.deb
+Size: 681416
+MD5sum: 71cf8a9ffa09caccc892f3251a9ca5c5
+SHA1: c2482da168795129f644341e13e97adcc9494dc8
+SHA256: bf701a2b9aa21734e9b17e69ebf05868d2a2ce89fd2ad04c9d0fdb34a433cad7
+SHA512: 655ebe2be0afcd661020180bb2a59276fe6a00b0dad9bd4b839c350f5285f4bf02285605879d7089be2d2118ef4b677c371f999476987ec222264355df026a1b
+Homepage: https://github.com/X11Libre
+Description: Nested X server
+ Xnest is a nested X server that simply relays all its requests to another
+ X server, where it runs as a client.  This means that it appears as another
+ window in your current X session.  Xnest relies upon its parent X server
+ for font services.
+ .
+ Use of the Xephyr X server instead of Xnest is recommended.
+ .
+ More information about XLibre can be found at:
+ <URL:https://github.com/X11Libre/xserver>
+ .
+ This package is built from the XLibre xserver module.
+
+Package: xserver-xlibre-xvfb
+Architecture: amd64
+Version: 2:25.2.5~rc1-1+devjam1
+Multi-Arch: foreign
+Priority: optional
+Section: x11
+Source: xlibre-server
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Installed-Size: 2453
+Provides: xserver, xvfb (= 2:25.2.5~rc1-1+devjam1)
+Depends: xserver-xlibre-common (>= 2:25.2.5~rc1-1+devjam1), libaudit1 (>= 1:2.2.1), libbsd0 (>= 0.7.0), libc6 (>= 2.38), libdrm2 (>= 2.4.116), libepoxy0 (>= 1.5.4), libgbm1 (>= 21.3.0~rc1), libgl1, libnettle8t64, libpixman-1-0 (>= 0.30.0), libselinux1 (>= 3.1~), libsystemd0, libunwind8, libxau6 (>= 1:1.0.11), libxdmcp6, libxfont2 (>= 1:2.0.1), libxshmfence1
+Recommends: xauth
+Conflicts: xvfb
+Filename: pool/xlibre-rc/xserver-xlibre-xvfb_25.2.5~rc1-1+devjam1_amd64.deb
+Size: 912880
+MD5sum: 6225ffa0da30e82b5e9be9d5bb49c231
+SHA1: 4ced22ff1bbdfadaa4237373b2921e10f0f12b04
+SHA256: 2ba776db42109cbb374b69e683e85b70d42060c65b7912016ca6e2f81483e8f0
+SHA512: 266b9cccce33e86f2a2a1354a54fe1942b96eee6b4a7b946453c5e1c470c5cd626772a6e4dbed448ba12ea04adbe9cf83d2a3b3b5304237ff6afd105068763f1
+Homepage: https://github.com/X11Libre
+Description: Virtual Framebuffer 'fake' X server
+ Xvfb provides an X server that can run on machines with no display hardware
+ and no physical input devices. It emulates a dumb framebuffer using virtual
+ memory. The primary use of this server was intended to be server testing,
+ but other novel uses for it have been found, including testing clients
+ against unusual depths and screen configurations, doing batch processing with
+ Xvfb as a background rendering engine, load testing, as an aid to porting the
+ X server to a new platform, and providing an unobtrusive way to run
+ applications that don't really need an X server but insist on having one
+ anyway.
+ .
+ This package also contains a convenience script called xvfb-run which
+ simplifies the automated execution of X clients in a virtual server
+ environment. This convenience script requires the use of the xauth
+ program.
+ .
+ More information about XLibre can be found at:
+ <URL:https://github.com/X11Libre/xserver>
+ .
+ This package is built from the XLibre xserver module.
+
