@@ -628,19 +628,19 @@ Description: read BIOPAC AcqKnowledge physiology data files
 
 Package: python3-i2mc
 Architecture: all
-Version: 2.2.8-1+devjam2
+Version: 2.2.9-0+devjam1
 Priority: optional
 Section: python
 Source: python-i2mc
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
 Installed-Size: 100
 Depends: python3-matplotlib, python3-numpy, python3-pandas, python3-scipy, python3:any
-Filename: pool/science/python3-i2mc_2.2.8-1+devjam2_all.deb
-Size: 24016
-MD5sum: d373d8d525de094d08138c909a71d204
-SHA1: 1a3931f3a1e4004c51a435c3b2c31aea67f550ad
-SHA256: 9ed434f6d2ec06a4c52272dd160737c583ad0539091f41bae2c38f2c43c8cd7c
-SHA512: 5946dcb8170508417f9a72fcbfaf0c78823cbb0c88af4623dc2d01736c69da8ba92ac9e236624672dd78d94eb13e1704416ea2a5f4e26cafba02685ab5f8e041
+Filename: pool/science/python3-i2mc_2.2.9-0+devjam1_all.deb
+Size: 24200
+MD5sum: abed389423a8ffce25839d26eb8c1a74
+SHA1: fd2a1fe9c90a1aaf6746fb0713503b1960ca6a2e
+SHA256: 4220cf0db091ad642a1bfa00f02828d21c4bef29ad2b9b50e53d4f6f02a21d3b
+SHA512: f43655d2b5875320ebc5fc3d20b7c76db8c65d7edcd33d6fd3503ca34b9005d65acdb3aeaf21d222b47465a8679eb512fd2108d909167dbc7554e05c408c3aff
 Homepage: https://github.com/dcnieho/I2MC_Python
 Description: noise-robust fixation classification for eye-tracking data (I2MC)
  I2MC (identification by 2-means clustering) classifies fixations in

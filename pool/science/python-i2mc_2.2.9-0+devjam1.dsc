@@ -2,7 +2,7 @@ Format: 3.0 (quilt)
 Source: python-i2mc
 Binary: python3-i2mc
 Architecture: all
-Version: 2.2.8-1+devjam2
+Version: 2.2.9-0+devjam1
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
 Homepage: https://github.com/dcnieho/I2MC_Python
 Standards-Version: 4.7.2
@@ -12,11 +12,11 @@ Build-Depends: debhelper-compat (= 13), dh-sequence-python3, pybuild-plugin-pypr
 Package-List:
  python3-i2mc deb python optional arch=all
 Checksums-Sha1:
- 4f3be35057c601f2f1123439cbda5a9e819e6bb8 1330816 python-i2mc_2.2.8.orig.tar.gz
- 9eae0b9a8c987d76f7ed1e7dc313f56fdff7edf9 3500 python-i2mc_2.2.8-1+devjam2.debian.tar.xz
+ b961f307378d72ab226420bbad5804ca4bd69221 1330816 python-i2mc_2.2.9.orig.tar.gz
+ 734e8b5682c93672a28b0699b063cdd5f494b913 3660 python-i2mc_2.2.9-0+devjam1.debian.tar.xz
 Checksums-Sha256:
- 7a813a9e028cf0b1f3b708f14c6a7bd016441524ef63d719b0e4e7241e903ac9 1330816 python-i2mc_2.2.8.orig.tar.gz
- a9c2d14a1acc236c64a91236c29ec7673c3a63a0e974ff9ef5d324edd89ed797 3500 python-i2mc_2.2.8-1+devjam2.debian.tar.xz
+ 61423e47abd4268c504e190dec8315e9a608691af3628f0a89fe86eee4f97e6f 1330816 python-i2mc_2.2.9.orig.tar.gz
+ f83927476aa791a08d5e558d1d595bc8a7eaa97d7ea94ea85cdf8e5cf1b0f601 3660 python-i2mc_2.2.9-0+devjam1.debian.tar.xz
 Files:
- 585c3881d70bf4724854b47f96f2d23b 1330816 python-i2mc_2.2.8.orig.tar.gz
- 7386c7ed1ea1ab7f97e170df71342f5f 3500 python-i2mc_2.2.8-1+devjam2.debian.tar.xz
+ ff3d8a2159c39909c9042075fc0c5902 1330816 python-i2mc_2.2.9.orig.tar.gz
+ 6331caa8c78481f45043f97858c3bfcd 3660 python-i2mc_2.2.9-0+devjam1.debian.tar.xz

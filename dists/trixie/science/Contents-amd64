@@ -94,10 +94,10 @@ usr/lib/python3/dist-packages/bioread/runners/acq_markers.py python/python3-bior
 usr/lib/python3/dist-packages/bioread/writers/__init__.py   python/python3-bioread
 usr/lib/python3/dist-packages/bioread/writers/matlabwriter.py python/python3-bioread
 usr/lib/python3/dist-packages/bioread/writers/txtwriter.py  python/python3-bioread
-usr/lib/python3/dist-packages/i2mc-2.2.8.dist-info/INSTALLER python/python3-i2mc
-usr/lib/python3/dist-packages/i2mc-2.2.8.dist-info/METADATA python/python3-i2mc
-usr/lib/python3/dist-packages/i2mc-2.2.8.dist-info/WHEEL    python/python3-i2mc
-usr/lib/python3/dist-packages/i2mc-2.2.8.dist-info/top_level.txt python/python3-i2mc
+usr/lib/python3/dist-packages/i2mc-2.2.9.dist-info/INSTALLER python/python3-i2mc
+usr/lib/python3/dist-packages/i2mc-2.2.9.dist-info/METADATA python/python3-i2mc
+usr/lib/python3/dist-packages/i2mc-2.2.9.dist-info/WHEEL    python/python3-i2mc
+usr/lib/python3/dist-packages/i2mc-2.2.9.dist-info/top_level.txt python/python3-i2mc
 usr/lib/python3/dist-packages/pipewire_python-0.2.3.dist-info/INSTALLER python/python3-pipewire
 usr/lib/python3/dist-packages/pipewire_python-0.2.3.dist-info/METADATA python/python3-pipewire
 usr/lib/python3/dist-packages/pipewire_python-0.2.3.dist-info/WHEEL python/python3-pipewire

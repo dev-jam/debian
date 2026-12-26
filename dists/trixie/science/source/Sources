@@ -329,7 +329,7 @@ Package: python-i2mc
 Format: 3.0 (quilt)
 Binary: python3-i2mc
 Architecture: all
-Version: 2.2.8-1+devjam2
+Version: 2.2.9-0+devjam1
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
 Standards-Version: 4.7.2
 Build-Depends: debhelper-compat (= 13), dh-sequence-python3, pybuild-plugin-pyproject, python3-all, python3-matplotlib <!nocheck>, python3-numpy <!nocheck>, python3-pandas <!nocheck>, python3-scipy <!nocheck>, python3-setuptools
@@ -340,21 +340,21 @@ Directory: pool/science
 Package-List:
  python3-i2mc deb python optional arch=all
 Files:
- 7938cc459b5097cc525e7c7f25e46d5b 1164 python-i2mc_2.2.8-1+devjam2.dsc
- 585c3881d70bf4724854b47f96f2d23b 1330816 python-i2mc_2.2.8.orig.tar.gz
- 7386c7ed1ea1ab7f97e170df71342f5f 3500 python-i2mc_2.2.8-1+devjam2.debian.tar.xz
+ 787b89c8c15867c6462a270adc462b6b 1164 python-i2mc_2.2.9-0+devjam1.dsc
+ ff3d8a2159c39909c9042075fc0c5902 1330816 python-i2mc_2.2.9.orig.tar.gz
+ 6331caa8c78481f45043f97858c3bfcd 3660 python-i2mc_2.2.9-0+devjam1.debian.tar.xz
 Checksums-Sha1:
- adaa8478373bd38388aadce464a8ceed3a92af5c 1164 python-i2mc_2.2.8-1+devjam2.dsc
- 4f3be35057c601f2f1123439cbda5a9e819e6bb8 1330816 python-i2mc_2.2.8.orig.tar.gz
- 9eae0b9a8c987d76f7ed1e7dc313f56fdff7edf9 3500 python-i2mc_2.2.8-1+devjam2.debian.tar.xz
+ d74ef4da127c76fe9dace87fa240a01cc9b04993 1164 python-i2mc_2.2.9-0+devjam1.dsc
+ b961f307378d72ab226420bbad5804ca4bd69221 1330816 python-i2mc_2.2.9.orig.tar.gz
+ 734e8b5682c93672a28b0699b063cdd5f494b913 3660 python-i2mc_2.2.9-0+devjam1.debian.tar.xz
 Checksums-Sha256:
- 767fee48b810a61805bad5ba2904540f3c9a4782c2ad80d6b99b452a2ddd4c33 1164 python-i2mc_2.2.8-1+devjam2.dsc
- 7a813a9e028cf0b1f3b708f14c6a7bd016441524ef63d719b0e4e7241e903ac9 1330816 python-i2mc_2.2.8.orig.tar.gz
- a9c2d14a1acc236c64a91236c29ec7673c3a63a0e974ff9ef5d324edd89ed797 3500 python-i2mc_2.2.8-1+devjam2.debian.tar.xz
+ e298a5a4fe0e9abd99b23251806e3bd0699c6e4c4913aad1dbe07394395a36f9 1164 python-i2mc_2.2.9-0+devjam1.dsc
+ 61423e47abd4268c504e190dec8315e9a608691af3628f0a89fe86eee4f97e6f 1330816 python-i2mc_2.2.9.orig.tar.gz
+ f83927476aa791a08d5e558d1d595bc8a7eaa97d7ea94ea85cdf8e5cf1b0f601 3660 python-i2mc_2.2.9-0+devjam1.debian.tar.xz
 Checksums-Sha512:
- 08ebc050905d8f66b53ede0cc601c1ebee34c568f7af6f2440e978a639d4933bfd5f557a26a7b5fe4029eeb611307a7690622840ff49508b5e21c579164235db 1164 python-i2mc_2.2.8-1+devjam2.dsc
- e593d7c23873ba873a456ebf34b369260e8c334f29f70e4701a4fc592198533f3107a948dac856eee7b9dbb98e097ad3b0c63602a5c1de5d2970b1f1d2606e98 1330816 python-i2mc_2.2.8.orig.tar.gz
- 101439c409dadad3352530ba4ebe994941e05c514b4f94232778147b126b2291ae14ad6d49593d7b90d2f1a1174f4810803c7de37991be115012129a9a814ce8 3500 python-i2mc_2.2.8-1+devjam2.debian.tar.xz
+ bca682fcf42f20d640401ddd7232dd80ddd8e6cbe33f697e371b9f88e99e8d3f6f000ae5df512f88c5e5136c2265e9df09153203d0b6d9ed299aea0a9ae5d7bb 1164 python-i2mc_2.2.9-0+devjam1.dsc
+ a57496652bd7b9b77a408c0000cc562dcaae63da77c493f727afc8b2791a8f70b4bf8e8a248816ec477e9c3d692672218456088dade8399a8568bfc3807e3639 1330816 python-i2mc_2.2.9.orig.tar.gz
+ 752f563f49c48060fd043a4c325ce44fa7e39b2357c32aec2d55d84b5093031b03121d6e883bc363df649c9da9bac976a99fd2c8c1cb4fdc74df965b7620c518 3660 python-i2mc_2.2.9-0+devjam1.debian.tar.xz
 
 Package: python-pipewire
 Format: 3.0 (quilt)
