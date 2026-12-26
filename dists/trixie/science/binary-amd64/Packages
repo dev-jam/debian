@@ -233,22 +233,22 @@ Description: MATLAB launchers and service menus
 
 Package: devjam-science-tools
 Architecture: all
-Version: 2.9.2
+Version: 2.10.0
 Priority: optional
 Section: science
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
-Installed-Size: 621
+Installed-Size: 622
 Depends: inxi, hardinfo2, fastfetch, udev, shared-mime-info, desktop-file-utils, hicolor-icon-theme, curl, ca-certificates, mawk | gawk
 Recommends: sudo
 Suggests: git, psychtoolbox-3
 Breaks: devjam-tools (<< 3.0-1~)
 Replaces: devjam-tools (<< 3.0-1~)
-Filename: pool/science/devjam-science-tools_2.9.2_all.deb
-Size: 338468
-MD5sum: c992e9e7a744ad932a77dc929ecc4a39
-SHA1: 6f7a63b45b0e5050fbae4387d3d3a6e6b7e92e88
-SHA256: f213598c81d8493aec048be693de85a34ee8dd53a48dac1548d246b07663feff
-SHA512: de1a0d36261f39decfac312f7445f6481dee127e84a82cc2057b60d7067d12df71603ce04352e7e5e8f872e46930d84df00ae710f448a5ac2f0b5921d433b57c
+Filename: pool/science/devjam-science-tools_2.10.0_all.deb
+Size: 338660
+MD5sum: a6ac5304427826daa60e835d27eade4a
+SHA1: 96ea3873f5db0f2c3d0e5e3588674646a1c1c697
+SHA256: bb0e23f57bd066f2d18afa03ce4977cb27f2b0a4b8eebc4705adc0d13f89b4b7
+SHA512: 6e1df9ce056fdc09f7864d4eaecb8867916c20b8f11b2f4e42ebf5eeb75a2d28e72a34395fb5d11269eb48a08e554ac421180c6e8db03e5668388ee1c3363849
 Description: Tools and file types for lab computers
  Tools for lab computers: print-system-information (hardware and
  software report), install-psychopy-opensesame, update-psychopy-installer,
