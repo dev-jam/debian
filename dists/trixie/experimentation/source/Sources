@@ -392,7 +392,7 @@ Package: opensesame-plugin-radboudbox
 Format: 3.0 (quilt)
 Binary: python3-opensesame-plugin-radboudbox
 Architecture: all
-Version: 7.1.4-1
+Version: 7.2.0-1
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
 Standards-Version: 4.7.2
 Build-Depends: debhelper-compat (= 13), dh-sequence-python3, pybuild-plugin-pyproject, python3-all, python3-poetry-core
@@ -403,21 +403,21 @@ Directory: pool/experimentation
 Package-List:
  python3-opensesame-plugin-radboudbox deb python optional arch=all
 Files:
- 55f4260a6791b59b5a0db2072403c113 1300 opensesame-plugin-radboudbox_7.1.4-1.dsc
- d2028369fe2ffea5da4635d2f88c041f 56664 opensesame-plugin-radboudbox_7.1.4.orig.tar.xz
- b7158a258e7d1d860a35956923f76fca 2536 opensesame-plugin-radboudbox_7.1.4-1.debian.tar.xz
+ ec6cef01b31555a61cf273c40b6de923 1300 opensesame-plugin-radboudbox_7.2.0-1.dsc
+ a84fe1c2f34381a00f10fb8a456a70ca 58376 opensesame-plugin-radboudbox_7.2.0.orig.tar.xz
+ 776b89be08e4d0363ed4c55360fa6570 2560 opensesame-plugin-radboudbox_7.2.0-1.debian.tar.xz
 Checksums-Sha1:
- 5b056b8b074c4278b7138779ff47102a59af2373 1300 opensesame-plugin-radboudbox_7.1.4-1.dsc
- 36092091d1e65c14a87d094f30570f22bc35be3d 56664 opensesame-plugin-radboudbox_7.1.4.orig.tar.xz
- 431103fe86861f8e3be2cc7c701a342d8c2b346d 2536 opensesame-plugin-radboudbox_7.1.4-1.debian.tar.xz
+ 0116850e911596118a7a59ba8bcd3ffb165927bd 1300 opensesame-plugin-radboudbox_7.2.0-1.dsc
+ 3c451b66cb57502862a4ca3cbc7ca3b94f30f492 58376 opensesame-plugin-radboudbox_7.2.0.orig.tar.xz
+ 9652247bac790d5a054751ac1a34c6420306f91b 2560 opensesame-plugin-radboudbox_7.2.0-1.debian.tar.xz
 Checksums-Sha256:
- 0ab56e59ed5e79ac913673c99dec6e72e26ae3fe910f3042b026a5ca54ed2e57 1300 opensesame-plugin-radboudbox_7.1.4-1.dsc
- d002f7a1a109bbb4261572feb01fe631fe5f16130b046635650e2fc7c49221a0 56664 opensesame-plugin-radboudbox_7.1.4.orig.tar.xz
- 57c5e675a32eed4c085a520aca51fa413aa48d420f99d569b99641365eab85f2 2536 opensesame-plugin-radboudbox_7.1.4-1.debian.tar.xz
+ a8feb9d8fd7b5bede3a2387b1f1bb5ce12bab34b97f09bb1755d80355bd9c142 1300 opensesame-plugin-radboudbox_7.2.0-1.dsc
+ 6910fcab21d67e85de438ef159c16c0cb921c87a4c88b6b4803dfe9ac892baa1 58376 opensesame-plugin-radboudbox_7.2.0.orig.tar.xz
+ 3c58938ad5d235685da9246cebab40e15bfdf07f637a368e02614c75a75b2f7a 2560 opensesame-plugin-radboudbox_7.2.0-1.debian.tar.xz
 Checksums-Sha512:
- dede59015e7f590e7fb69e848054d070e8622f6213012c3b6950369b2259baa2cdb6517fb81d32c9f46abc598e643d2d62ad508701e796d591586704f6585390 1300 opensesame-plugin-radboudbox_7.1.4-1.dsc
- f0b0ce98ba30f9cecdc2d74a381acd7245a754464af44136484de81492eb25241da01ac12db4d8e6d43c3a0ada5a840de0eec3eb44ff3bb712ac6cc07070821f 56664 opensesame-plugin-radboudbox_7.1.4.orig.tar.xz
- a02827ad420752db197fe7fc2214d09fec9afb1245f892e6204d9e800a9d2a4420580789a017ac322c68d08f64524d3d92f2b1e36195948f45e0a380d1159678 2536 opensesame-plugin-radboudbox_7.1.4-1.debian.tar.xz
+ 5c4d9af5d7fb9b28b48043e7a70c2fa9a2399ad4fa7f8b364a100ea8e8acf4a2f9d5689fa60c23651854a77776572cdf49b4741bef3f82dc923a1b6efc0c66e8 1300 opensesame-plugin-radboudbox_7.2.0-1.dsc
+ 1f8deb0baa8802b469662dfd5a53425e27af234df4f1613c661d06728954a885683b478fdca98e6ed348124932456afcc6f9dac411abb2f5a26df8d24c0b6f15 58376 opensesame-plugin-radboudbox_7.2.0.orig.tar.xz
+ 5b825743deff70775ec9123a45c7fc2b0e5e1c98762d2bd5ba94a04d95a5b4d3c07fcc450347e7a1e5ca532f44451e659747b3304ab5d23f1994c9af20c42fee 2560 opensesame-plugin-radboudbox_7.2.0-1.debian.tar.xz
 
 Package: opensesame-plugin-screenshot
 Format: 3.0 (quilt)
