@@ -372,6 +372,30 @@ Description: OpenSesame plugin for playing and recording audio with low latency
  foreground or in the background. It uses PyAlsaAudio (Linux)
  or SoundDevice (PortAudio).
 
+Package: python3-opensesame-plugin-bitsi
+Architecture: all
+Version: 1.0.0-1
+Priority: optional
+Section: python
+Source: opensesame-plugin-bitsi
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Installed-Size: 185
+Depends: python3:any, python3-serial (>= 3.5)
+Filename: pool/experimentation/python3-opensesame-plugin-bitsi_1.0.0-1_all.deb
+Size: 54724
+MD5sum: 8806cb6aadfb0cfc8043df16246d5d1d
+SHA1: 8eb56bad43317bf2f89d8e266e4475a3d938a1c8
+SHA256: 02dbeb5c5d3bd30c261a52c5ca5796a4c4ec1489a781a221f070eb14814c1c14
+SHA512: fcc40098c61aa6d75a20241fa683d839eed672562c0aa1e5785c7dba1a899d91208dd1b1ad467c0533d441cfa4dde4d5b9786a7f07a5b26cd884c7672d46e076
+Homepage: https://github.com/dev-jam/opensesame-plugin-bitsi
+Description: OpenSesame plugin for the BITSI buttonbox
+ This plugin for the OpenSesame experiment builder collects button
+ responses and sound and voice key responses, and sends triggers to
+ data acquisition systems, with the BITSI buttonbox of the Radboud
+ University. A separate process timestamps each response when it
+ arrives. It replaces opensesame-plugin-radboudbox for new
+ experiments; both can be installed.
+
 Package: python3-opensesame-plugin-experiment-manager
 Architecture: all
 Version: 4.1.0-1
