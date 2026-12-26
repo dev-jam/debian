@@ -374,19 +374,19 @@ Description: OpenSesame plugin for playing and recording audio with low latency
 
 Package: python3-opensesame-plugin-bitsi
 Architecture: all
-Version: 1.0.0-1
+Version: 1.0.1-1
 Priority: optional
 Section: python
 Source: opensesame-plugin-bitsi
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
-Installed-Size: 185
+Installed-Size: 186
 Depends: python3:any, python3-serial (>= 3.5)
-Filename: pool/experimentation/python3-opensesame-plugin-bitsi_1.0.0-1_all.deb
-Size: 54724
-MD5sum: 8806cb6aadfb0cfc8043df16246d5d1d
-SHA1: 8eb56bad43317bf2f89d8e266e4475a3d938a1c8
-SHA256: 02dbeb5c5d3bd30c261a52c5ca5796a4c4ec1489a781a221f070eb14814c1c14
-SHA512: fcc40098c61aa6d75a20241fa683d839eed672562c0aa1e5785c7dba1a899d91208dd1b1ad467c0533d441cfa4dde4d5b9786a7f07a5b26cd884c7672d46e076
+Filename: pool/experimentation/python3-opensesame-plugin-bitsi_1.0.1-1_all.deb
+Size: 55072
+MD5sum: f9df2a69bd81389a694f3bd744ba0fc2
+SHA1: 89db9b9d30f30d683ec9aeb0e710c2a55f779a31
+SHA256: 1c318c26f1e0ee5ca991fb2fe936c0c7f688f2bd690c1ca12ed1274a54876fe2
+SHA512: 0c06c409ade52ec3d57cc63e7eb95c613e4213d045070a663294de4c874881eaf3b030b376f8c97154e9f88893543d5cec86bee32fad5e23f2f7fb0a708192e4
 Homepage: https://github.com/dev-jam/opensesame-plugin-bitsi
 Description: OpenSesame plugin for the BITSI buttonbox
  This plugin for the OpenSesame experiment builder collects button
@@ -512,19 +512,19 @@ Description: PsychoPy stimuli as OpenSesame items
 
 Package: python3-opensesame-plugin-radboudbox
 Architecture: all
-Version: 7.2.0-1
+Version: 7.3.0-1
 Priority: optional
 Section: python
 Source: opensesame-plugin-radboudbox
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
-Installed-Size: 182
+Installed-Size: 195
 Depends: python3:any, python3-rusocsci (>= 0.9.2), python3-serial (>= 3.5)
-Filename: pool/experimentation/python3-opensesame-plugin-radboudbox_7.2.0-1_all.deb
-Size: 59156
-MD5sum: ac2b347d2d30297cbde28bd35ec23563
-SHA1: 06e20eae5548f239ef474486c21036faf3ea339b
-SHA256: 0ff2f0327211519d161e48ab19b8be53d20789fcea8504b75ae1c332f078d23d
-SHA512: 5eccec81d4aed58955209a1a728fbd934582f7e3748b3cad614f093de7ed14c35456a170768a131ca16dbb5f718f0b0a4370ddc1754efefb2d87e85ffb5bb08e
+Filename: pool/experimentation/python3-opensesame-plugin-radboudbox_7.3.0-1_all.deb
+Size: 62348
+MD5sum: c89b88c31ce29b1b86efac664c8ce816
+SHA1: 9df31cb1a54e5303ca13de4bc113e8cc147890a2
+SHA256: d356d6d9984040e88709c6aeb521de6d3c85274135ff1132b0b426b5d3237505
+SHA512: e8c4435ac4bd488e81d0e7ee0f185a8888e08c6e92d874e8c0e0e98138049f7912db8d9812178f7c0a5bcfd966d6da8500c1bfb4c9020b88b01de2b443d08d5c
 Homepage: https://github.com/dev-jam/opensesame-plugin-radboudbox
 Description: OpenSesame plugin for the Radboud Buttonbox
  This plugin for the OpenSesame experiment builder collects
@@ -632,19 +632,19 @@ Description: pseudorandomization of trial lists with constraints
 
 Package: python3-psychopy-radboudbox
 Architecture: all
-Version: 0.1.3-1
+Version: 0.2.0-1
 Priority: optional
 Section: python
 Source: psychopy-radboudbox
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
-Installed-Size: 178
+Installed-Size: 195
 Depends: python3:any, python3-rusocsci (>= 0.9.2), python3-serial (>= 3.5)
-Filename: pool/experimentation/python3-psychopy-radboudbox_0.1.3-1_all.deb
-Size: 82988
-MD5sum: 7ea205432c251de387373d97d444c18d
-SHA1: 1ac696e6a16694227646229c639035f065e32174
-SHA256: f4fba9c4a0ffdbbc74f6f5189eea893c0d0786430ec8590d11842defe4e54bc5
-SHA512: 395a4cfe4979c86f7a3580f4874c897b5b186788cb818dcf35fd9084856ac7ed1cb736a6ddd5d6ec2997f6a17635b780e7b9dce3d5781a0ce815b1baffc78563
+Filename: pool/experimentation/python3-psychopy-radboudbox_0.2.0-1_all.deb
+Size: 88028
+MD5sum: d8976baadf981af14b33332dfc3934e8
+SHA1: 2629993a5fe67c8d18ee746c3a33c0c54111215e
+SHA256: b1d04afc8151ed1ded35715fd517ae049d992441efef879a912352d8aea0d90c
+SHA512: e3065ab9ae913a84a92b07068f05e6e14d29eee69e4de6d177da7ce1f760acaf4a1bb9239a45c9e92917456c9cdee80fd0cf0f91a4e173165574f464f6070ca8
 Homepage: https://github.com/dev-jam/psychopy-radboudbox
 Description: PsychoPy plugin for the Radboud Buttonbox
  This plugin for the PsychoPy experiment builder makes the Radboud

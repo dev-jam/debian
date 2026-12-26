@@ -239,7 +239,7 @@ Package: opensesame-plugin-bitsi
 Format: 3.0 (quilt)
 Binary: python3-opensesame-plugin-bitsi
 Architecture: all
-Version: 1.0.0-1
+Version: 1.0.1-1
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
 Standards-Version: 4.7.2
 Build-Depends: debhelper-compat (= 13), dh-sequence-python3, pybuild-plugin-pyproject, python3-all, python3-poetry-core
@@ -250,21 +250,21 @@ Directory: pool/experimentation
 Package-List:
  python3-opensesame-plugin-bitsi deb python optional arch=all
 Files:
- b1b1e12129765e8b2894fb478e8e4fac 1240 opensesame-plugin-bitsi_1.0.0-1.dsc
- bd0634c5f454a1e0c8f79db936da7ddf 71824 opensesame-plugin-bitsi_1.0.0.orig.tar.xz
- ed0731ea1d72e3fb9e953314502bc674 2440 opensesame-plugin-bitsi_1.0.0-1.debian.tar.xz
+ 23105fe3b0146a46a4122d7d5e0c4a40 1240 opensesame-plugin-bitsi_1.0.1-1.dsc
+ dad8a7396f32523c7ab0a6f4a5788fbf 72280 opensesame-plugin-bitsi_1.0.1.orig.tar.xz
+ 110ccbd9416d5422047bf046bbd33dd0 2468 opensesame-plugin-bitsi_1.0.1-1.debian.tar.xz
 Checksums-Sha1:
- a0bca98851cf397880546f4bcbc9703d128a00ef 1240 opensesame-plugin-bitsi_1.0.0-1.dsc
- 15874758ebee0e29c0aa0b2180918e5a006e6fba 71824 opensesame-plugin-bitsi_1.0.0.orig.tar.xz
- 061c33b77eedd87b4e95d7727cddf3ab2fb8e136 2440 opensesame-plugin-bitsi_1.0.0-1.debian.tar.xz
+ 37cc6bed2924c600dbcfe18032cb9b30e4d99a97 1240 opensesame-plugin-bitsi_1.0.1-1.dsc
+ bac803fca4e79f52c87c5707116f7776b6286438 72280 opensesame-plugin-bitsi_1.0.1.orig.tar.xz
+ c0ce1618939c859deff7e7f97fa7b2e48d1bd7ae 2468 opensesame-plugin-bitsi_1.0.1-1.debian.tar.xz
 Checksums-Sha256:
- 5adf990b2da7eeb22447251321aabffec7a5b60bfabb9e73dbc30233626af7a4 1240 opensesame-plugin-bitsi_1.0.0-1.dsc
- 64688a9a9ba6766e469a9082966896a17a15e93b2583201291bd17d5419ec335 71824 opensesame-plugin-bitsi_1.0.0.orig.tar.xz
- 691ca87c7db0a15546ca5dc2c2c1db33243fc016ece357f9b69fe56c567157b9 2440 opensesame-plugin-bitsi_1.0.0-1.debian.tar.xz
+ 55a4ffe3a83f154047ed90bbb4cc2abb4531b14f77daddba47f8cee225cee929 1240 opensesame-plugin-bitsi_1.0.1-1.dsc
+ 86bc89a93a168dc381f0f34ccc5964085f91e64ca5e9920d9eb389f06b0683b0 72280 opensesame-plugin-bitsi_1.0.1.orig.tar.xz
+ 61d79bdc48dc125a96c8caec7c461f4ae49695b6e51981fa9bed204df4cccfc1 2468 opensesame-plugin-bitsi_1.0.1-1.debian.tar.xz
 Checksums-Sha512:
- 8f62c3f0537afee3f004f437cd3970c224af4706cdb13ca6c3ffa1326ab644b05edc1daf8a2b00722348f1021009d307f971f886c4f0ac4e18b25626e265637f 1240 opensesame-plugin-bitsi_1.0.0-1.dsc
- b8f84243555557223947819eabbd81e29c61bc1f465a0778db7e781c41e94c1f384e10499b7fd9b33511f9d719f6d065df5aaff61486fe0f0b59bbdd99a0587a 71824 opensesame-plugin-bitsi_1.0.0.orig.tar.xz
- b4122ef62086947b8fb6782275a389015d0ce42c98fe3359200d3089384a4608482268d7b80248591394a3a1ae081212eda29989527318eee3ed11163b491452 2440 opensesame-plugin-bitsi_1.0.0-1.debian.tar.xz
+ d65349f8f04f1608d3260f26936596997fa185b9b1dc57c6fcdee9571a2119b70abd54a5e6e80e3ea75a0fdeb97b0e644a55c376eed60f98a646b6cc401420a7 1240 opensesame-plugin-bitsi_1.0.1-1.dsc
+ b955cfc5e113c3452c0f911bc955d7f8dc7e8617dbee3671c095f59680ccf6def81baf6794fb3dc11ad7560c29cc655993a7123e0c92140f0a9a21fcf84ced46 72280 opensesame-plugin-bitsi_1.0.1.orig.tar.xz
+ 47847a5d62ad202f2d27dbc1dff81d80cdf60fc02bd2b643d1d78d0e0edb0782e1f6c54883ccbe8e4f81d9659c028b1c1c4a8f5da9e096516ff12a936bf05964 2468 opensesame-plugin-bitsi_1.0.1-1.debian.tar.xz
 
 Package: opensesame-plugin-experiment-manager
 Format: 3.0 (quilt)
@@ -392,7 +392,7 @@ Package: opensesame-plugin-radboudbox
 Format: 3.0 (quilt)
 Binary: python3-opensesame-plugin-radboudbox
 Architecture: all
-Version: 7.2.0-1
+Version: 7.3.0-1
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
 Standards-Version: 4.7.2
 Build-Depends: debhelper-compat (= 13), dh-sequence-python3, pybuild-plugin-pyproject, python3-all, python3-poetry-core
@@ -403,21 +403,21 @@ Directory: pool/experimentation
 Package-List:
  python3-opensesame-plugin-radboudbox deb python optional arch=all
 Files:
- ec6cef01b31555a61cf273c40b6de923 1300 opensesame-plugin-radboudbox_7.2.0-1.dsc
- a84fe1c2f34381a00f10fb8a456a70ca 58376 opensesame-plugin-radboudbox_7.2.0.orig.tar.xz
- 776b89be08e4d0363ed4c55360fa6570 2560 opensesame-plugin-radboudbox_7.2.0-1.debian.tar.xz
+ 593d4eee111fdbff93e7242f2c5d1032 1300 opensesame-plugin-radboudbox_7.3.0-1.dsc
+ e488ca00b96802cb9e3643d2f2f713cf 61024 opensesame-plugin-radboudbox_7.3.0.orig.tar.xz
+ 1986080514c9363f8d802e602def3b82 2568 opensesame-plugin-radboudbox_7.3.0-1.debian.tar.xz
 Checksums-Sha1:
- 0116850e911596118a7a59ba8bcd3ffb165927bd 1300 opensesame-plugin-radboudbox_7.2.0-1.dsc
- 3c451b66cb57502862a4ca3cbc7ca3b94f30f492 58376 opensesame-plugin-radboudbox_7.2.0.orig.tar.xz
- 9652247bac790d5a054751ac1a34c6420306f91b 2560 opensesame-plugin-radboudbox_7.2.0-1.debian.tar.xz
+ 1521d01b5d3919d006e2b68539297b7a33217865 1300 opensesame-plugin-radboudbox_7.3.0-1.dsc
+ 349d4cd08dbac287aa074f42a5fc7cb9f7f228ca 61024 opensesame-plugin-radboudbox_7.3.0.orig.tar.xz
+ a86ab766e976d725de2cfb2c435a8553296edc7a 2568 opensesame-plugin-radboudbox_7.3.0-1.debian.tar.xz
 Checksums-Sha256:
- a8feb9d8fd7b5bede3a2387b1f1bb5ce12bab34b97f09bb1755d80355bd9c142 1300 opensesame-plugin-radboudbox_7.2.0-1.dsc
- 6910fcab21d67e85de438ef159c16c0cb921c87a4c88b6b4803dfe9ac892baa1 58376 opensesame-plugin-radboudbox_7.2.0.orig.tar.xz
- 3c58938ad5d235685da9246cebab40e15bfdf07f637a368e02614c75a75b2f7a 2560 opensesame-plugin-radboudbox_7.2.0-1.debian.tar.xz
+ 397e746b434cc42657622fab1d2ed383d8e23e31b2e08bb58591e12533dfbc1b 1300 opensesame-plugin-radboudbox_7.3.0-1.dsc
+ 8115bbea151b223201c0f95f5ca37fb5ba995d319f5162e68786c191b8389fa5 61024 opensesame-plugin-radboudbox_7.3.0.orig.tar.xz
+ 57c0a24b9b06ea787a566d8db01b41d42519f83d056a64efbd3299acaf03c7fd 2568 opensesame-plugin-radboudbox_7.3.0-1.debian.tar.xz
 Checksums-Sha512:
- 5c4d9af5d7fb9b28b48043e7a70c2fa9a2399ad4fa7f8b364a100ea8e8acf4a2f9d5689fa60c23651854a77776572cdf49b4741bef3f82dc923a1b6efc0c66e8 1300 opensesame-plugin-radboudbox_7.2.0-1.dsc
- 1f8deb0baa8802b469662dfd5a53425e27af234df4f1613c661d06728954a885683b478fdca98e6ed348124932456afcc6f9dac411abb2f5a26df8d24c0b6f15 58376 opensesame-plugin-radboudbox_7.2.0.orig.tar.xz
- 5b825743deff70775ec9123a45c7fc2b0e5e1c98762d2bd5ba94a04d95a5b4d3c07fcc450347e7a1e5ca532f44451e659747b3304ab5d23f1994c9af20c42fee 2560 opensesame-plugin-radboudbox_7.2.0-1.debian.tar.xz
+ 2f7c40205db0dfbd4b5c36bce3d247b83f0f20c62e76d62d1cb2b9b579d6c856df20260426223785cf8327be5ac5963c9471690802f2af9b199eeed5c668b0d0 1300 opensesame-plugin-radboudbox_7.3.0-1.dsc
+ e704b4859687bcb95ae9cdc2bfe1300c1b86d301b7a9bac9ee9344dae1dabe57003d524a2357d14c87c4cedc7564aa37aad44ca47a7912f21564a88ee6274fc3 61024 opensesame-plugin-radboudbox_7.3.0.orig.tar.xz
+ 31511faf5f66c03b9333c4c0d5c31dad316e7c32fccdbe926dff440275b8b68e7ad401aa0217a1d80219c366da23be8046009146f4bf06664fb3d0cb6ed16f91 2568 opensesame-plugin-radboudbox_7.3.0-1.debian.tar.xz
 
 Package: opensesame-plugin-screenshot
 Format: 3.0 (quilt)
@@ -485,7 +485,7 @@ Package: psychopy-radboudbox
 Format: 3.0 (quilt)
 Binary: python3-psychopy-radboudbox
 Architecture: all
-Version: 0.1.3-1
+Version: 0.2.0-1
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
 Standards-Version: 4.7.2
 Build-Depends: debhelper-compat (= 13), dh-sequence-python3, pybuild-plugin-pyproject, python3-all, python3-poetry-core
@@ -496,21 +496,21 @@ Directory: pool/experimentation
 Package-List:
  python3-psychopy-radboudbox deb python optional arch=all
 Files:
- 43be3a1cf19dc31f66b10c597fa2b705 1195 psychopy-radboudbox_0.1.3-1.dsc
- be02e4283bb0221221a3206e53ee1344 102596 psychopy-radboudbox_0.1.3.orig.tar.xz
- 2113028a751be58b8b46af5f13844474 2352 psychopy-radboudbox_0.1.3-1.debian.tar.xz
+ a536e772bdaf78ca614631e8c43d52db 1195 psychopy-radboudbox_0.2.0-1.dsc
+ bf9c37b1bbbcca27f91d2dcdba57150c 109060 psychopy-radboudbox_0.2.0.orig.tar.xz
+ ac16ac9866d29932b2fe01a0ea063c56 2360 psychopy-radboudbox_0.2.0-1.debian.tar.xz
 Checksums-Sha1:
- 6bc6f2f24671fac8fd4770a6f8d3b84c649f7f48 1195 psychopy-radboudbox_0.1.3-1.dsc
- 6a792ba839216c22b2b5f7c4ae3fd62c213e2001 102596 psychopy-radboudbox_0.1.3.orig.tar.xz
- e0e515bba6f6a90f32c7add3bb95099518e736b2 2352 psychopy-radboudbox_0.1.3-1.debian.tar.xz
+ 7ce9a9d5317c9ca750551a12b53a6fade4217125 1195 psychopy-radboudbox_0.2.0-1.dsc
+ aafbdccb3012e131d66248fbe11faee3362b3cd8 109060 psychopy-radboudbox_0.2.0.orig.tar.xz
+ 17983103ba7fcb2bbe5147756662c6cc57d162c7 2360 psychopy-radboudbox_0.2.0-1.debian.tar.xz
 Checksums-Sha256:
- 5135a3ce3f19eecc54bda06a09245651ff7b4dc7a344411c1e8296e42222bed1 1195 psychopy-radboudbox_0.1.3-1.dsc
- 2cf9e96b4a4f224cc8c6e24e7362db0e17173c7b784387e2e3ce1b4c5d8211b4 102596 psychopy-radboudbox_0.1.3.orig.tar.xz
- a0ccbd9d1505a3c505c3825b52a37cc2216c43120c2e1b6b4424dcc963fbbe44 2352 psychopy-radboudbox_0.1.3-1.debian.tar.xz
+ 9995284086429e2957e50c5c5d935a851f62383b430c18210fa72a5dca396d86 1195 psychopy-radboudbox_0.2.0-1.dsc
+ ce872b4a0f706840ae8ccbcd50d80188842907792e1ae642aa209f9b8e71a483 109060 psychopy-radboudbox_0.2.0.orig.tar.xz
+ ed67e9d009111d035762b73cc47cace2ab25d2aeba6467912bd14dcc7e736a93 2360 psychopy-radboudbox_0.2.0-1.debian.tar.xz
 Checksums-Sha512:
- 268d3592812dd87999cb18625c05f0168f5bfcb75c146649e5e9db9771828c29e16a68158f5a0d45d5d2182a3ea1c0e44c4224c7afb801de349d9cda2278a6c3 1195 psychopy-radboudbox_0.1.3-1.dsc
- 3dfb8d70f6438b5ebe169cb9cc12fe0070cc30052a3a80556d35096baaa52f7af910c9940a2643c537496d8a3ce11a9111f2dbb3f7556d1e412ea5d5d4810486 102596 psychopy-radboudbox_0.1.3.orig.tar.xz
- c185b596c0dc69eb36466d12adbe4fd6c46f2e957181061e92023ea4d5faadd28d9ec6b1788c9feae142517eec811c53b90f9ae38b4e542e25ef3451cad57f6c 2352 psychopy-radboudbox_0.1.3-1.debian.tar.xz
+ c65387cbba4ca1c85b93f5aa7639a8521f4f00679b74c979f83cba8441315318875bdda9bc76641882085ee6d42d32247da039a72233f4b933525a0d7cd90257 1195 psychopy-radboudbox_0.2.0-1.dsc
+ 145520d6d9d2dd60b983d14b3f112313590179621873c36a8f5c9fd28d4e6ac29530ac0ee61720ed6d43d185ef511a0e8467fca2f50e2e443b601b8acd1ae65d 109060 psychopy-radboudbox_0.2.0.orig.tar.xz
+ 0ee9ce4b2ec743fd009d06466f4fe9b517e6901c71cde36abf6d1fa703700cde678514a884e83a8f8505de7b6226bfdacb6d91181c4a531379ebd2e689a7162f 2360 psychopy-radboudbox_0.2.0-1.debian.tar.xz
 
 Package: psychopy-titta-eyetracking
 Format: 3.0 (quilt)
