@@ -352,19 +352,19 @@ Description: Implementation of the EyeLink core graphics set of handlers for Ope
 
 Package: python3-opensesame-plugin-audio-low-latency
 Architecture: all
-Version: 14.2.4-1
+Version: 14.2.5-1
 Priority: optional
 Section: python
 Source: opensesame-plugin-audio-low-latency
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
-Installed-Size: 356
+Installed-Size: 357
 Depends: python3:any, python3-alsaaudio (>= 0.11.0), python3-sounddevice (>= 0.5.1)
-Filename: pool/experimentation/python3-opensesame-plugin-audio-low-latency_14.2.4-1_all.deb
-Size: 103752
-MD5sum: d449c65b9fb13bcf42988ae77f498d26
-SHA1: 9a2f3d35e61a519dd55589cd9aeebb37346ba174
-SHA256: 4380ac875cb910d5bca26bbf3b1b11f0567f8fa9b0c43165d780ce0179e55321
-SHA512: cac6a6a19a351c7f0475ba998465aa391b43b5d10da949ad012d1c228adffc531433b33213c68b01659dd84e52e7e4217561ac2b0f554ee138d00820ddc7d93c
+Filename: pool/experimentation/python3-opensesame-plugin-audio-low-latency_14.2.5-1_all.deb
+Size: 104200
+MD5sum: 27937a8ff0f52345111893b65dc109e3
+SHA1: e18d1e75c283a0f7a9f8c18cc2ce3fec2f8451b0
+SHA256: 722785f12e3ffbb1d7d48460861fa32c249fb5e0194a2d9b85b237c053aa474b
+SHA512: e6a8af0faba2805f5cd117f655726580562b2e64cd1910ba37457e70111581e24c777118553c546bb0ac67782c920421bb026067b769e80474eaae7246cb7a24
 Homepage: https://github.com/dev-jam/opensesame-plugin-audio_low_latency
 Description: OpenSesame plugin for playing and recording audio with low latency
  This plugin for the OpenSesame experiment builder plays and
