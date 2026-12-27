@@ -210,6 +210,7 @@ usr/share/applications/matlab-ptb-edit.desktop		    science/devjam-science-tools
 usr/share/applications/matlab-ptb.desktop		    science/devjam-science-tools-matlab
 usr/share/applications/matlab-ptb_nogl.desktop		    science/devjam-science-tools-matlab
 usr/share/applications/matlab_nogl.desktop		    science/devjam-science-tools-matlab
+usr/share/applications/mimeapps.list			    science/devjam-science-tools
 usr/share/applications/opensesame-psychopy-dev-rt.desktop   science/devjam-science-opensesame-psychopy-dev
 usr/share/applications/opensesame-psychopy-dev.desktop	    science/devjam-science-opensesame-psychopy-dev
 usr/share/applications/opensesame-psychopy-rt.desktop	    science/devjam-science-opensesame-psychopy
