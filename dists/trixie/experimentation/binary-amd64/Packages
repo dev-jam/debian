@@ -352,19 +352,19 @@ Description: Implementation of the EyeLink core graphics set of handlers for Ope
 
 Package: python3-opensesame-plugin-audio-low-latency
 Architecture: all
-Version: 14.2.1-1
+Version: 14.2.2-1
 Priority: optional
 Section: python
 Source: opensesame-plugin-audio-low-latency
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
-Installed-Size: 353
+Installed-Size: 354
 Depends: python3:any, python3-alsaaudio (>= 0.11.0), python3-sounddevice (>= 0.5.1)
-Filename: pool/experimentation/python3-opensesame-plugin-audio-low-latency_14.2.1-1_all.deb
-Size: 102552
-MD5sum: cf1a6c9ae76f5d59d8e5cad58083520c
-SHA1: 83fa78578a96b1b279673b22c89027602cb18a6b
-SHA256: cdab20fad1e43e4d365b28341d2ab5b812a11089f3fa0a6515ce897978c20d06
-SHA512: f776185d7f82823b2530c201c659bb40f834ba158c897d40d83d219705d28d46258cc6934c65319c0c2d2625c058741763e6005466f1a301abb42c42a5408e31
+Filename: pool/experimentation/python3-opensesame-plugin-audio-low-latency_14.2.2-1_all.deb
+Size: 102980
+MD5sum: 89c2595133f3553b7fe29033c4a1be5d
+SHA1: 82ab5d8f781a348f0501310de89e1d3586e0fcd5
+SHA256: 5739b1210d263df5b3a4d16aeba593e3cfdaa2e78926bba5214d93ae1cb7c2da
+SHA512: 10105ecf906fd8be6000677f83a0cba54a906b272ebb08886ef94bbd931583042f6ad483e8c4d86fa506fdb9a6a32757c48ce8ff660ba377a1b87bd209b0bb3d
 Homepage: https://github.com/dev-jam/opensesame-plugin-audio_low_latency
 Description: OpenSesame plugin for playing and recording audio with low latency
  This plugin for the OpenSesame experiment builder plays and
@@ -374,19 +374,19 @@ Description: OpenSesame plugin for playing and recording audio with low latency
 
 Package: python3-opensesame-plugin-bitsi
 Architecture: all
-Version: 1.0.1-1
+Version: 2.0.0-1
 Priority: optional
 Section: python
 Source: opensesame-plugin-bitsi
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
-Installed-Size: 186
+Installed-Size: 194
 Depends: python3:any, python3-serial (>= 3.5)
-Filename: pool/experimentation/python3-opensesame-plugin-bitsi_1.0.1-1_all.deb
-Size: 55072
-MD5sum: f9df2a69bd81389a694f3bd744ba0fc2
-SHA1: 89db9b9d30f30d683ec9aeb0e710c2a55f779a31
-SHA256: 1c318c26f1e0ee5ca991fb2fe936c0c7f688f2bd690c1ca12ed1274a54876fe2
-SHA512: 0c06c409ade52ec3d57cc63e7eb95c613e4213d045070a663294de4c874881eaf3b030b376f8c97154e9f88893543d5cec86bee32fad5e23f2f7fb0a708192e4
+Filename: pool/experimentation/python3-opensesame-plugin-bitsi_2.0.0-1_all.deb
+Size: 56648
+MD5sum: 85fb3933bcedc243b8e09ed79a5c67c3
+SHA1: 1ad8d3d6ce989447fb9bc5ef7a7ed7c694da4b99
+SHA256: 694ad05012117e19218bac03c6560f9a4502897439202203c1383eefc128a32b
+SHA512: a325504a1922ef03c23474fef5d08cefd215a6699014a8fb1f3a7c814f33131ac704ecea3416389bac317073d7ef7d4e9a83de6d1e9cea60c5a7e302df1f051b
 Homepage: https://github.com/dev-jam/opensesame-plugin-bitsi
 Description: OpenSesame plugin for the BITSI buttonbox
  This plugin for the OpenSesame experiment builder collects button

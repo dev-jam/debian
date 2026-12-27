@@ -208,7 +208,7 @@ Package: opensesame-plugin-audio-low-latency
 Format: 3.0 (quilt)
 Binary: python3-opensesame-plugin-audio-low-latency
 Architecture: all
-Version: 14.2.1-1
+Version: 14.2.2-1
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
 Standards-Version: 4.7.2
 Build-Depends: debhelper-compat (= 13), dh-sequence-python3, pybuild-plugin-pyproject, python3-all, python3-poetry-core
@@ -219,27 +219,27 @@ Directory: pool/experimentation
 Package-List:
  python3-opensesame-plugin-audio-low-latency deb python optional arch=all
 Files:
- edb016cc3cf3bb9a4c93539c0cc01296 1394 opensesame-plugin-audio-low-latency_14.2.1-1.dsc
- 17fda0f59195a6d36db8e2a0cf0935c5 101920 opensesame-plugin-audio-low-latency_14.2.1.orig.tar.xz
- d3c9509b9c2f9235b1b051368874c023 2528 opensesame-plugin-audio-low-latency_14.2.1-1.debian.tar.xz
+ 9c988607e55f013caf9d72172e68ebaa 1394 opensesame-plugin-audio-low-latency_14.2.2-1.dsc
+ 64a3ed2b7f445d530ad29bec7577e743 102268 opensesame-plugin-audio-low-latency_14.2.2.orig.tar.xz
+ 372ae15431a8c8c7ccb3f6760c0fdcca 2544 opensesame-plugin-audio-low-latency_14.2.2-1.debian.tar.xz
 Checksums-Sha1:
- a3224ce43e0ef3ad21d9b03f95ffc49683887ed7 1394 opensesame-plugin-audio-low-latency_14.2.1-1.dsc
- 9691a4df6f3d1631f996d6cac0bc843037d4e750 101920 opensesame-plugin-audio-low-latency_14.2.1.orig.tar.xz
- 11d078dc272a2217e628ecab24ec41a24152d735 2528 opensesame-plugin-audio-low-latency_14.2.1-1.debian.tar.xz
+ d318f2dfbcfa306fc42f5dafc4b7d3feb8838498 1394 opensesame-plugin-audio-low-latency_14.2.2-1.dsc
+ 0a880d09ff72ed2d4015f888ff4f6680fe09fedd 102268 opensesame-plugin-audio-low-latency_14.2.2.orig.tar.xz
+ b0e0948c90e0422dc7c351265fb6e4c29286eac3 2544 opensesame-plugin-audio-low-latency_14.2.2-1.debian.tar.xz
 Checksums-Sha256:
- b68eba3cb67801e758a19950a4a711aef462de810bd519098de7af51df1744bb 1394 opensesame-plugin-audio-low-latency_14.2.1-1.dsc
- c4cc4b823ba1402849130cc662d328404f0dc12d5fafab1c3097f2a0d80a20b8 101920 opensesame-plugin-audio-low-latency_14.2.1.orig.tar.xz
- 481ba092b0c7f32f5211c23fc53b573cf5aa25cd09a58692da84dac9be802ea1 2528 opensesame-plugin-audio-low-latency_14.2.1-1.debian.tar.xz
+ 635379e74081d0518ed6199877430f04617f6d6f8c309d87a545f42abb7d528d 1394 opensesame-plugin-audio-low-latency_14.2.2-1.dsc
+ 3f2e61feb84c5fb77c4c59c69d248c30a3ccce473941da292864c0e11fb4cb27 102268 opensesame-plugin-audio-low-latency_14.2.2.orig.tar.xz
+ 2072f6fd14c64c437738b558a8636fff1f5ad56a7be3f8c3bae07ed365a38ee4 2544 opensesame-plugin-audio-low-latency_14.2.2-1.debian.tar.xz
 Checksums-Sha512:
- 6d2b83d108ec54558cc1bb678afd5b01b1112741f037d9102699bcbfff06b52461a66c657a2013f8bb46af16747d2b497d1269f4b81c82cc956e114bdff52e1d 1394 opensesame-plugin-audio-low-latency_14.2.1-1.dsc
- e6658e28b93e194d744538946e075b01c3a932d7b8527d95c924f6a60cd6b3e25deb7183ebb5e962211cb43dbf055da554d514523c7781a9f0c4a76f338bb9b3 101920 opensesame-plugin-audio-low-latency_14.2.1.orig.tar.xz
- 0c232aca7b6122602d879a05404d03ce7f71626c7f0d3bb7e718cb05464d20048fbe3b4cf90995cd04ac93f175865cbdbbdca00276fe352c9e85df15e59b21c5 2528 opensesame-plugin-audio-low-latency_14.2.1-1.debian.tar.xz
+ 87c35c5eb3789c315b231b379dc694b4545d420d9c77c5dbe9595fc50f26f162c69070eb75c6961baa373ad4da4c56866318b6a0a701f85f71d743951d9373a0 1394 opensesame-plugin-audio-low-latency_14.2.2-1.dsc
+ 780e4b71f687a6d67977a3d672c94b8982bb504e7742aacf6aa10e6a40f3955f6418c0b2a11efd6082fc15388e6872830e614935a8eb5bf37b8630eca996f1c6 102268 opensesame-plugin-audio-low-latency_14.2.2.orig.tar.xz
+ 30fbdc9f5649555f44b762e1a8609657ed3625d1dbd786f5cf05e58c5250e623c2b9f56ca622030752115538a17a55ee31a6e59d0eb7f6cd3e41fe5426b95e53 2544 opensesame-plugin-audio-low-latency_14.2.2-1.debian.tar.xz
 
 Package: opensesame-plugin-bitsi
 Format: 3.0 (quilt)
 Binary: python3-opensesame-plugin-bitsi
 Architecture: all
-Version: 1.0.1-1
+Version: 2.0.0-1
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
 Standards-Version: 4.7.2
 Build-Depends: debhelper-compat (= 13), dh-sequence-python3, pybuild-plugin-pyproject, python3-all, python3-poetry-core
@@ -250,21 +250,21 @@ Directory: pool/experimentation
 Package-List:
  python3-opensesame-plugin-bitsi deb python optional arch=all
 Files:
- 23105fe3b0146a46a4122d7d5e0c4a40 1240 opensesame-plugin-bitsi_1.0.1-1.dsc
- dad8a7396f32523c7ab0a6f4a5788fbf 72280 opensesame-plugin-bitsi_1.0.1.orig.tar.xz
- 110ccbd9416d5422047bf046bbd33dd0 2468 opensesame-plugin-bitsi_1.0.1-1.debian.tar.xz
+ 1ce65707461e60e410493d193fc1b03e 1240 opensesame-plugin-bitsi_2.0.0-1.dsc
+ 4f28f3bab2b092e5b5a28de4f81da08f 74060 opensesame-plugin-bitsi_2.0.0.orig.tar.xz
+ 71d176d7ecd89bd19ed52dc7491e5996 2468 opensesame-plugin-bitsi_2.0.0-1.debian.tar.xz
 Checksums-Sha1:
- 37cc6bed2924c600dbcfe18032cb9b30e4d99a97 1240 opensesame-plugin-bitsi_1.0.1-1.dsc
- bac803fca4e79f52c87c5707116f7776b6286438 72280 opensesame-plugin-bitsi_1.0.1.orig.tar.xz
- c0ce1618939c859deff7e7f97fa7b2e48d1bd7ae 2468 opensesame-plugin-bitsi_1.0.1-1.debian.tar.xz
+ 52f3428c93b59831162aa5d5a03889ead80d529f 1240 opensesame-plugin-bitsi_2.0.0-1.dsc
+ e07f1deef221d4925676d5a491dc7abb007dd02d 74060 opensesame-plugin-bitsi_2.0.0.orig.tar.xz
+ 903b94854f03ca64f10768eefde151c1cedbaf82 2468 opensesame-plugin-bitsi_2.0.0-1.debian.tar.xz
 Checksums-Sha256:
- 55a4ffe3a83f154047ed90bbb4cc2abb4531b14f77daddba47f8cee225cee929 1240 opensesame-plugin-bitsi_1.0.1-1.dsc
- 86bc89a93a168dc381f0f34ccc5964085f91e64ca5e9920d9eb389f06b0683b0 72280 opensesame-plugin-bitsi_1.0.1.orig.tar.xz
- 61d79bdc48dc125a96c8caec7c461f4ae49695b6e51981fa9bed204df4cccfc1 2468 opensesame-plugin-bitsi_1.0.1-1.debian.tar.xz
+ b72bd6d102a758900a39cf2dc6849f04a7fc25e397396935e92ff34dc95aab98 1240 opensesame-plugin-bitsi_2.0.0-1.dsc
+ 523c540a7978294e385a04fc7c6098cc1342843a82274ee4c7606a3bb316e59f 74060 opensesame-plugin-bitsi_2.0.0.orig.tar.xz
+ 6aee760fc17446ab8da24b527da5bab3546c9bdc70d4bdd92f811d21e8b2154c 2468 opensesame-plugin-bitsi_2.0.0-1.debian.tar.xz
 Checksums-Sha512:
- d65349f8f04f1608d3260f26936596997fa185b9b1dc57c6fcdee9571a2119b70abd54a5e6e80e3ea75a0fdeb97b0e644a55c376eed60f98a646b6cc401420a7 1240 opensesame-plugin-bitsi_1.0.1-1.dsc
- b955cfc5e113c3452c0f911bc955d7f8dc7e8617dbee3671c095f59680ccf6def81baf6794fb3dc11ad7560c29cc655993a7123e0c92140f0a9a21fcf84ced46 72280 opensesame-plugin-bitsi_1.0.1.orig.tar.xz
- 47847a5d62ad202f2d27dbc1dff81d80cdf60fc02bd2b643d1d78d0e0edb0782e1f6c54883ccbe8e4f81d9659c028b1c1c4a8f5da9e096516ff12a936bf05964 2468 opensesame-plugin-bitsi_1.0.1-1.debian.tar.xz
+ 18fe4772b0a603ed5666d9233ec5dc9dc980858e897de4256bfa712f10d12ed64d08ddc053bf36b2bb846e96fe6213aba98450b905f2418a7ba116d23cf39759 1240 opensesame-plugin-bitsi_2.0.0-1.dsc
+ b683cf9af8e709ff06dfe5bac88319b990ec4f74e9fbcd935305eb7aff779bf233d6f189466584045eee71157fc099e4f6bc031c4ddc8d411cb6db2b8d1e6d40 74060 opensesame-plugin-bitsi_2.0.0.orig.tar.xz
+ 1df3b7ff240ac1b3c1d3987bf1c462bf9e462962854c8f485ddbf400c55aa716f7e12a7c24382b35dad844cc7c8b5327976bec8b705c784e517ed0f2895b770d 2468 opensesame-plugin-bitsi_2.0.0-1.debian.tar.xz
 
 Package: opensesame-plugin-experiment-manager
 Format: 3.0 (quilt)
