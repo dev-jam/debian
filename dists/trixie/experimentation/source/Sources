@@ -512,36 +512,36 @@ Checksums-Sha512:
  fa9e7a18ee6e79f75ba88ced3f466ecebe1f0fe029335affce0174d21bf94bdd1965fd461b234f8473fd91ab9c7eebc75ad6874234fb0aed6aacff5e0da798d9 4378712 opensesame-plugin-titta-eyetracking_7.1.5.orig.tar.xz
  f3a715fcb76810b11c2cde731e0ace1888e7308038c4f5a13d1cb76fe89df304229f08003000f46d53c7248ca4e88c4525c8a6f1b2ba8158ce6a5b539dd251cf 2632 opensesame-plugin-titta-eyetracking_7.1.5-1.debian.tar.xz
 
-Package: psychopy-radboudbox
+Package: psychopy-bitsi
 Format: 3.0 (quilt)
-Binary: python3-psychopy-radboudbox
+Binary: python3-psychopy-bitsi
 Architecture: all
-Version: 0.2.0-1
+Version: 0.3.0-1
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
 Standards-Version: 4.7.2
 Build-Depends: debhelper-compat (= 13), dh-sequence-python3, pybuild-plugin-pyproject, python3-all, python3-poetry-core
-Homepage: https://github.com/dev-jam/psychopy-radboudbox
-Vcs-Browser: https://github.com/dev-jam/psychopy-radboudbox/tree/debian/latest
-Vcs-Git: https://github.com/dev-jam/psychopy-radboudbox.git -b debian/latest
+Homepage: https://github.com/dev-jam/psychopy-bitsi
+Vcs-Browser: https://github.com/dev-jam/psychopy-bitsi/tree/debian/latest
+Vcs-Git: https://github.com/dev-jam/psychopy-bitsi.git -b debian/latest
 Directory: pool/experimentation
 Package-List:
- python3-psychopy-radboudbox deb python optional arch=all
+ python3-psychopy-bitsi deb python optional arch=all
 Files:
- a536e772bdaf78ca614631e8c43d52db 1195 psychopy-radboudbox_0.2.0-1.dsc
- bf9c37b1bbbcca27f91d2dcdba57150c 109060 psychopy-radboudbox_0.2.0.orig.tar.xz
- ac16ac9866d29932b2fe01a0ea063c56 2360 psychopy-radboudbox_0.2.0-1.debian.tar.xz
+ 32d1e6e4211f736abfa44b4022f6c015 1135 psychopy-bitsi_0.3.0-1.dsc
+ d45bd20d33cacd3afbb8264a7d6e6e04 109308 psychopy-bitsi_0.3.0.orig.tar.xz
+ 050ed4dc81e51619a58a21f80c3c75ea 2536 psychopy-bitsi_0.3.0-1.debian.tar.xz
 Checksums-Sha1:
- 7ce9a9d5317c9ca750551a12b53a6fade4217125 1195 psychopy-radboudbox_0.2.0-1.dsc
- aafbdccb3012e131d66248fbe11faee3362b3cd8 109060 psychopy-radboudbox_0.2.0.orig.tar.xz
- 17983103ba7fcb2bbe5147756662c6cc57d162c7 2360 psychopy-radboudbox_0.2.0-1.debian.tar.xz
+ b7671fb3e4914418ea33a464679fd9a275d54069 1135 psychopy-bitsi_0.3.0-1.dsc
+ 82bd7722da9a6a01cb443b6b8ee6be46f2fa0669 109308 psychopy-bitsi_0.3.0.orig.tar.xz
+ 8a70701bd5843eced7509a9e9def8d6f2f4164c4 2536 psychopy-bitsi_0.3.0-1.debian.tar.xz
 Checksums-Sha256:
- 9995284086429e2957e50c5c5d935a851f62383b430c18210fa72a5dca396d86 1195 psychopy-radboudbox_0.2.0-1.dsc
- ce872b4a0f706840ae8ccbcd50d80188842907792e1ae642aa209f9b8e71a483 109060 psychopy-radboudbox_0.2.0.orig.tar.xz
- ed67e9d009111d035762b73cc47cace2ab25d2aeba6467912bd14dcc7e736a93 2360 psychopy-radboudbox_0.2.0-1.debian.tar.xz
+ 8985373a5545af5aaab19c90444d3fdc4f1a88e1a2d2539d63819fc50bccbd36 1135 psychopy-bitsi_0.3.0-1.dsc
+ 9fda2011607bbc1616454c2f5da0a18821f446058d0fcd2bd34ad944cc6cdf3c 109308 psychopy-bitsi_0.3.0.orig.tar.xz
+ 5ca0ebe0c7b8a8218dc81751d3aa135499a165f21fb27503298f3b03a83453d0 2536 psychopy-bitsi_0.3.0-1.debian.tar.xz
 Checksums-Sha512:
- c65387cbba4ca1c85b93f5aa7639a8521f4f00679b74c979f83cba8441315318875bdda9bc76641882085ee6d42d32247da039a72233f4b933525a0d7cd90257 1195 psychopy-radboudbox_0.2.0-1.dsc
- 145520d6d9d2dd60b983d14b3f112313590179621873c36a8f5c9fd28d4e6ac29530ac0ee61720ed6d43d185ef511a0e8467fca2f50e2e443b601b8acd1ae65d 109060 psychopy-radboudbox_0.2.0.orig.tar.xz
- 0ee9ce4b2ec743fd009d06466f4fe9b517e6901c71cde36abf6d1fa703700cde678514a884e83a8f8505de7b6226bfdacb6d91181c4a531379ebd2e689a7162f 2360 psychopy-radboudbox_0.2.0-1.debian.tar.xz
+ b75fa1e0d2fc4eea7e166ea55b25ad3a696fbc8734f9789adca3c5a3044ec352302406682a599c985f3e271c59d1b7a8ca4fa95b1d27576c7cab07e2a47cfd8b 1135 psychopy-bitsi_0.3.0-1.dsc
+ 564c5b027ba121773ffd56d71be8c257dda055f66b584f05436cf2af7af77e2efba0265215353ba6629efeaa4d28f12459526670ee508e1adb296a5fcd0dbb4e 109308 psychopy-bitsi_0.3.0.orig.tar.xz
+ 2347368c62aba103a6c017d9eb59b32a09aefbc14abfdedefb07635e91e20fc4e62846c17879d57a0cbd05740b6b6a95df9f66ccf48e7cb9e46fe3ef82b7c743 2536 psychopy-bitsi_0.3.0-1.debian.tar.xz
 
 Package: psychopy-titta-eyetracking
 Format: 3.0 (quilt)

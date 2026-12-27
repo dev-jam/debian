@@ -732,7 +732,7 @@ Description: Scripts to switch between PipeWire and ALSA-only mode
 
 Package: devjam-plasma-defaults
 Architecture: all
-Version: 1.6.0
+Version: 1.7.0
 Priority: optional
 Section: kde
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
@@ -742,12 +742,12 @@ Recommends: sddm-theme-breeze
 Breaks: devjam-tools (<< 3.0-1~)
 Replaces: devjam-tools (<< 3.0-1~)
 Enhances: plasma-desktop
-Filename: pool/main/devjam-plasma-defaults_1.6.0_all.deb
-Size: 9528
-MD5sum: 93f7fbfb80d7189d8ab5f0542ab55ff4
-SHA1: 249bffc13f969c9852f485becce2a1e1f34cb948
-SHA256: e9889bc116bc6fb368e9b87bb29edffda8919b8ba82a34cc58341dccede133f3
-SHA512: 53282185ba53634d38502daab28d2e08f98838ce732e42e477b633486269981aad65977371e72d07f368fa1091f07758b609018353604b1daa6378a4fff9f16e
+Filename: pool/main/devjam-plasma-defaults_1.7.0_all.deb
+Size: 9676
+MD5sum: 6c3c996135395c19cffa1b5fc8a36aee
+SHA1: 73178b893a9fac2cbc09ec2ba5d1ae7505bda370
+SHA256: e3efb411b02d4b87a85b4a1ec62b4446c51beec57c419541bb328d4a647a929d
+SHA512: 622a215c73ca4bb8e37d4865512ffcd12f0ed439b2b2bb1c81079127419c9714c3772136622c67a8d76784de74f116bc3f55e43348530b90b1d0e10f63747f64
 Description: KDE Plasma defaults by devjam
  System-wide defaults in /etc/xdg for KDE Plasma and its applications.
  KConfig reads these before ~/.config, so every user starts with them and

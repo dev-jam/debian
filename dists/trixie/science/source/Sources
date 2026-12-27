@@ -215,7 +215,7 @@ Package: devjam-science-tools
 Format: 3.0 (native)
 Binary: devjam-science-tools
 Architecture: all
-Version: 2.12.0
+Version: 2.13.0
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
 Standards-Version: 4.7.4
 Build-Depends: debhelper-compat (= 13)
@@ -225,17 +225,17 @@ Directory: pool/science
 Package-List:
  devjam-science-tools deb science optional arch=all
 Files:
- df223027408450fa1c0581f67a30ee47 783 devjam-science-tools_2.12.0.dsc
- 18e962e0cde1bc83a1a368e5d1de118e 337648 devjam-science-tools_2.12.0.tar.xz
+ 2711518e6b283c950f524a141835bf55 783 devjam-science-tools_2.13.0.dsc
+ 06cb2fef53b54eb37ea3cb8a5738c4a9 337664 devjam-science-tools_2.13.0.tar.xz
 Checksums-Sha1:
- 38ac0b4ef215a752be328ac9c159332133d87b38 783 devjam-science-tools_2.12.0.dsc
- 05563bf4dd8a83a4a46524cb5d599f119ee0f6ac 337648 devjam-science-tools_2.12.0.tar.xz
+ e2a609319779cc9aad727c36c95c5fd48cdce11f 783 devjam-science-tools_2.13.0.dsc
+ e5fe363465fbef75bf5ab8450697652b50a26200 337664 devjam-science-tools_2.13.0.tar.xz
 Checksums-Sha256:
- 2cffae30dc8b905baf15231e6e42b6ef8c1856fc1b3fa54f8b3ec505c90339a6 783 devjam-science-tools_2.12.0.dsc
- 35729d12691c1908921cce4f98c3f228ec8a9650d123226a3688085cf07cf950 337648 devjam-science-tools_2.12.0.tar.xz
+ b0d487651454aa07efd8de2616785cc5c99e2a5a4948ed99f357a0f76e4b7a53 783 devjam-science-tools_2.13.0.dsc
+ 14b2dd75075416d86f9025aabee6ecb1f8d876a53bcab6c99da8229889aca2c3 337664 devjam-science-tools_2.13.0.tar.xz
 Checksums-Sha512:
- 18a7027748d633d9cc801e88c0b52c6388d3b666fa6a335e02507a10bfc7af9001f547da85ae2c35f8a0b16008d970de617d1748b79681f94ebc354983aaa6c1 783 devjam-science-tools_2.12.0.dsc
- 495538a22a55f8194aacb3e5af26342e1a699aecbe6e3067ef7943729d1961b728b7226c0c39eb2146d6ac7b706107e5c5b214cd7f9780fe0fc3b707f1c36361 337648 devjam-science-tools_2.12.0.tar.xz
+ 00ed45b00bf963fb50fb4150bf425389f57190ac3840fe68d91c5e02dd0ab8abae2daed1273a1a092003ae69035fa15d74f0d1a5b95e8a105c1653487afba27d 783 devjam-science-tools_2.13.0.dsc
+ eca31359206a3d4860309d80e62209c8cfbab7b53c2e2559716e194cec4d08da6b9fe0365f256de44e5c1648d654d6f703323da67406e2bf7d303f146cc33685 337664 devjam-science-tools_2.13.0.tar.xz
 
 Package: devjam-science-wallpapers
 Format: 3.0 (native)

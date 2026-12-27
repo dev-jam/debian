@@ -833,7 +833,7 @@ Package: devjam-plasma-defaults
 Format: 3.0 (native)
 Binary: devjam-plasma-defaults
 Architecture: all
-Version: 1.6.0
+Version: 1.7.0
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
 Standards-Version: 4.7.4
 Build-Depends: debhelper-compat (= 13)
@@ -843,17 +843,17 @@ Directory: pool/main
 Package-List:
  devjam-plasma-defaults deb kde optional arch=all
 Files:
- 1bbdcb92cf70f09343d304885b979394 773 devjam-plasma-defaults_1.6.0.dsc
- 8867544871316804ad6ce5962fdd773c 7800 devjam-plasma-defaults_1.6.0.tar.xz
+ 92887847648ddc6dee28b7692be6111e 773 devjam-plasma-defaults_1.7.0.dsc
+ a1148e48773221093c5380735526a77c 7948 devjam-plasma-defaults_1.7.0.tar.xz
 Checksums-Sha1:
- 905b5cc93caeb38cb1dbb0c405c221b1cf287402 773 devjam-plasma-defaults_1.6.0.dsc
- 0c692eaf1562cca5f448212135cf8ee6376c7a3b 7800 devjam-plasma-defaults_1.6.0.tar.xz
+ 01bf8d7b2106c3c5bdeea0d29b2dcba47da7ef29 773 devjam-plasma-defaults_1.7.0.dsc
+ ecf02350eff541e40de44cbf688101262b387810 7948 devjam-plasma-defaults_1.7.0.tar.xz
 Checksums-Sha256:
- b3f7031944e411cd67c05eff75b148c3b8cd96163d070a6ed288555ebcfb86e5 773 devjam-plasma-defaults_1.6.0.dsc
- dd30de01c58d37e74ef103e7809ede44e536b8ae45418451979ce8bd95f2f7a3 7800 devjam-plasma-defaults_1.6.0.tar.xz
+ 65fe38a6b70b8b99da7108f45f452d894d5e1e2ffa78609f8a572d4fad6b98ad 773 devjam-plasma-defaults_1.7.0.dsc
+ 91d4865b5c513804894c6d8ea0589c9eba204b2aa155b01e8f2bc5dbe12e4c0f 7948 devjam-plasma-defaults_1.7.0.tar.xz
 Checksums-Sha512:
- 9f6731800f499a4af5d1034ea4fa3bd2359de932c77f21ac5ac0b49109b47d21f659b7e735bbc1d43b0bc60084b119d42052424be98d266d5db0eed8b7b0cc25 773 devjam-plasma-defaults_1.6.0.dsc
- 6ec108f96580d2d8c8a55f5d1cf290b9e665eb46647ad331386ef39e7724375e04cccf282928ce963668ae6888ed1c5473d63013ff8d287faa94865c71a900c6 7800 devjam-plasma-defaults_1.6.0.tar.xz
+ ecc530aadceb45a76c5d03c0ceecc8dc4ddb0b17ab5b0fe5fbd86dadb689c50ffb3ff48a91246c5c2b951dee51d7768fd46cb84e843574e49dd044952976fd0b 773 devjam-plasma-defaults_1.7.0.dsc
+ 319d144b47d558af16c8d86d3c62d31997e517520320a0e94c11cc5770947fc75bb0e4ee24f97d5450bc267accdb9e4d35bc8e74924b4bf602cc79be29a91dd7 7948 devjam-plasma-defaults_1.7.0.tar.xz
 
 Package: devjam-rt-launcher
 Format: 3.0 (quilt)
