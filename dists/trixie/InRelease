@@ -4,17 +4,17 @@ Hash: SHA512
 Architectures: amd64
 Codename: trixie
 Components: main tools science xlibre xlibre-drivers xlibre-rc xlibre-beta experimentation
-Date: Sun, 27 Dec 2026 21:22:00 +0000
+Date: Sun, 27 Dec 2026 21:34:45 +0000
 Label: dev-jam
 Origin: dev-jam
 Suite: trixie
 MD5Sum:
- 980a40cd6b8e44d9d9e72adbb2c1dded          1211516 experimentation/Contents-amd64
- cf3bd3e73af296cc2e516a8a04f3284e            64417 experimentation/Contents-amd64.gz
- 5f87ae7e61774d884e3e9200bffe66df            51952 experimentation/binary-amd64/Packages
- 32736fc2caae06250d06063482a2bac6            17801 experimentation/binary-amd64/Packages.gz
- 45c5118d8d7f43780e3898f325ce448c            84587 experimentation/source/Sources
- 25b3bc29d9299c21d6d58ee09f5523f5            25631 experimentation/source/Sources.gz
+ 42cc231034b600a345617a6fd32f1dd3          1211516 experimentation/Contents-amd64
+ 99f7686175096745ca6ddc8fbb5f070c            64419 experimentation/Contents-amd64.gz
+ feac4de54d8bec6704dcbb5b3c24c6e3            51952 experimentation/binary-amd64/Packages
+ fd98a5ed0a45ba67202ccc0388e8e1fd            17797 experimentation/binary-amd64/Packages.gz
+ 2a98235b05bc45f686c09ecc5b54779e            84587 experimentation/source/Sources
+ c1c52d93f83f6c6621bb23b8f375bbc6            25634 experimentation/source/Sources.gz
  e244d88ddb29693ccf1c6afb380c2c97          1072180 main/Contents-amd64
  6b13e1fb32748f1dbb3c75799962a388            51869 main/Contents-amd64.gz
  32f5ba2b86f4c26d654486306b3fd34a            71951 main/binary-amd64/Packages
@@ -58,12 +58,12 @@ MD5Sum:
  4948087aeaa6c3012e4137477605d5a0             4322 xlibre/source/Sources
  06b48dba588c3ecf0ea2468f0d43093d             1659 xlibre/source/Sources.gz
 SHA1:
- 43ebc2b23d635398c265e647b17b16440dbb5cf7          1211516 experimentation/Contents-amd64
- ef1e6ed6f25cb1d7aa256af1a0929aa3d1090849            64417 experimentation/Contents-amd64.gz
- 5712b744d5f79b2a3971ff58715e42f1ff224dd4            51952 experimentation/binary-amd64/Packages
- ba9fe20a0fc888f8acc84641322d3a9d66cc60eb            17801 experimentation/binary-amd64/Packages.gz
- 331cbd85d468c96779bc5f5983a2620c7cccfa2c            84587 experimentation/source/Sources
- 90afc4d3e3799f80c8248f4716fb34c856ae5ee8            25631 experimentation/source/Sources.gz
+ d3f22ec5d0154d2245dc662143af3e944ac2915d          1211516 experimentation/Contents-amd64
+ 51f9c0182a8acc0857ff5f2945bff0eeff1bf595            64419 experimentation/Contents-amd64.gz
+ 9c96e9a3b4dc63629b6b54299e0525e52610c47d            51952 experimentation/binary-amd64/Packages
+ 28f8da6d71f8c710179366f1c077198b1cd6b175            17797 experimentation/binary-amd64/Packages.gz
+ c73e78dcd2ae92aa70130fd13a0396865de6005d            84587 experimentation/source/Sources
+ d9dde8e5c98071c826e4e08bd4f30fec60ba8823            25634 experimentation/source/Sources.gz
  afc5be6b19a7b664b112a0b2661cca83bd32485c          1072180 main/Contents-amd64
  9a52817b8066b8717bf8d2cab7263e3c79788843            51869 main/Contents-amd64.gz
  e435d52b863fac51714ddf43fd9ea368fe14a1b6            71951 main/binary-amd64/Packages
@@ -107,12 +107,12 @@ SHA1:
  fdabbe8ebace4b1e4008765dcb0df1fc8299a0fa             4322 xlibre/source/Sources
  04ed5e9cbd63adb3f71664eedf6d65d74c7cd932             1659 xlibre/source/Sources.gz
 SHA256:
- c2e4ba961cff72a6289212c297128fbf3b410e33a57bdda448be356341054c88          1211516 experimentation/Contents-amd64
- 65339b9e58eebcebb62648dbe571ba496b5ba4529085d3247b1ac1947d623b2c            64417 experimentation/Contents-amd64.gz
- a935edca310618c366fdcc8648e4828164912be0222b1c4557590a3960ab35a2            51952 experimentation/binary-amd64/Packages
- 60439eee3f06cc60a1570dc96938b766facbd95298044b1798edfb9ab8482c90            17801 experimentation/binary-amd64/Packages.gz
- 564003d22fe7ead67d7e09848cca5703887de835b6486d0b41622ec2516440f8            84587 experimentation/source/Sources
- 221cd617d4e5e87321c4ac2c4699d15eeb67581abad67d632dd45c844731f4be            25631 experimentation/source/Sources.gz
+ 89d2912c557a71a99a167f6125029e292cd1835ca1cc63453f6df8da062da2b2          1211516 experimentation/Contents-amd64
+ 7729158fea0040c9f9389f5cfe64a937afe7381b14c6f9d58f27fe41adace5df            64419 experimentation/Contents-amd64.gz
+ 20e91acfea3dc6242a1421d4c037ae07416158fecc5409289272dd3fd0c7f094            51952 experimentation/binary-amd64/Packages
+ 7bfa70770fd24fd1ccfe5942967b948f2eafd2a7e583910499325a7c35824c55            17797 experimentation/binary-amd64/Packages.gz
+ 3ef88ed3693dcc5337ca69300387bb7e526da821db880b3910149d18850e1414            84587 experimentation/source/Sources
+ 6ebae7e1e0df83c82fdf26e337b5fcf548ab34ba5d062458a7422c14feedce72            25634 experimentation/source/Sources.gz
  c68250a244ffa6d6cf42e7c6214f7aad4f7ac3c46863cf440ea669e4f783e2b2          1072180 main/Contents-amd64
  0f6c2b9a2340244d6862e6e9fb2ec0f6cdc99a1766287a48a768296462c0b9a9            51869 main/Contents-amd64.gz
  30f9cc82294e383627dad9d628341e74e7dae7d2ff3d5e0aa9731ad374b45ac0            71951 main/binary-amd64/Packages
@@ -156,12 +156,12 @@ SHA256:
  d6a800dae0aebe2b9085867d14f34af420be69bc813749157520bcf08ff4d04b             4322 xlibre/source/Sources
  284f010664dfd224253de60b979aed0c799b31b78ca82036c8020a08d16cb6a8             1659 xlibre/source/Sources.gz
 SHA512:
- 70c95d24d2d4b86b4c008e66cc77195cc8affb59bfbe6ee077727d6f247caf92127de0f8eb00227bb5e7d13ea5ed0750e3bca6d27919d9df611ef682e18ef70a          1211516 experimentation/Contents-amd64
- 70aa4c115b8f4f42236b427563ef7eda6696c0409ec5c34228a98decdf86c6b7c4e2c79b857f8b35425e9e054d0eb5eaef6a8555d63c3b6d8a5edf34632466eb            64417 experimentation/Contents-amd64.gz
- 1a51161fe6cfd65552ff9f37ff6f6da28d99be51bd5729006dbc12449485ab9eb1772a5f14520fb58bb03bdda98d7231d07493fc8078a15ca8aad639b888d844            51952 experimentation/binary-amd64/Packages
- cf099311cb2c1d3503181699aa600865ed8a3359aee81f22478ab9e610c8749e1538c5aecd471dca5ee4eb85a1f014ec040db34707a6a41c5fb6de869a9e41df            17801 experimentation/binary-amd64/Packages.gz
- 14fdfc05c9b21be2507b35252a1d2b4a8c097ef4dc651add2152bc17e17e1af30454c8a209101efba871d63beb995aef1825f17b5eae453ae7575032d8649a37            84587 experimentation/source/Sources
- 43a6a2fa8e9f26da499d6c9c6f55108fa074b574460933fb571253783d43cb673f8a770fe9204901aec8abeae3b0d8e9941a2d32df933cbd1dbac6739651db33            25631 experimentation/source/Sources.gz
+ c5d63e5ad9bac0bb2a5125450e812261e15ec6774bdad95189631f4eb9e7f15fc09d3a9e6828e6decbe602d32e9f7c033b27f6ea2e2c84ef713042530c610e74          1211516 experimentation/Contents-amd64
+ ec7962cc9da6b05b69e997e4ecad6d35eb73525816d1e559e42ce33590c4f913e734e40205c71ac215dd8aa79afda5b06321c9aa9274d2cf80022c11298d9fca            64419 experimentation/Contents-amd64.gz
+ 4d2d9cd3e49d60de8632718d74455dfadff2c002b16da9f61645f3ca5a1355372037eeb52bdf482601a722a1d7bc641f5a20cf677d52dbe65ff0ebadfafac3c7            51952 experimentation/binary-amd64/Packages
+ cd275432ce3c9d388a8f45678c1b04bd0f7cb2dab9de1a5a9472811f73c51bf0ca9e36e1a56e45bf66eb081c20b23c3bd48bc1d118a3b9aa36837f9b4179c1bf            17797 experimentation/binary-amd64/Packages.gz
+ 704e81dbd4b41c74fb8256d647853eb30ec23680a4cf473cd2f727f9071c24b40e5a8332fb98646da7bd5354d3cf6619ccbabe652c0b94536199243aae2c0875            84587 experimentation/source/Sources
+ e76289446e7021a589ced4048aa20e75c39962b8b3b8e92d9889e8b2f1d3b79d8cc5eb061b7a046bed86f81ba99d750cd5438c9b54fb103fc79513fcbe3f9222            25634 experimentation/source/Sources.gz
  d72f926c7e512728254c4416928f5d525e3356f4f1e2660db0138f419ab9c578f02d715cf53c9896a8528e90a26868c194fe770372bd870538090a4265c19442          1072180 main/Contents-amd64
  796571febc61d2487b8a231af138c924f2eb6ea2d73dc1ab834638da6c056b6515cef358f085e1e36d0ca5a70c43e45ca432ab0c3ca48fca71f13d65c8a6b8de            51869 main/Contents-amd64.gz
  a7b702c95da23d08b28976ea2012179227df348729616353eaf103156c855a68aac4c2dedaa5dd1bae2d730c27fb08e67ca8016ce802ea3d6ff9270ffceed201            71951 main/binary-amd64/Packages
@@ -206,18 +206,18 @@ SHA512:
  33084867a563844ca4b9eaf18ed9cb95a0b441e14cb7a27a9736a8df48ba7023ea2c63563949b0744a063b701225f558eabe5a32f8adda4ec0ab2eec78328618             1659 xlibre/source/Sources.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQJIBAEBCgAyFiEEexp+HAVxGI9+atgPi19wb+ePuyQFAmsxgXkUHGRlYmlhbkBi
-b2Jyb3NiYWcubmwACgkQi19wb+ePuyRRvQ/9EYlI5NJx81CY0jdUPC339XZEDOAx
-BOzoDvctMX9pwJCvjGw3l02f6pGcMu8ulZFkPcK86VyYO/cJM6JMAYX7Zq8Bb5ft
-MgxTdglZPHrkc+ephSWoRV49tL27/Fq1Vf+xy8rrLvhirsVG/vVjILzOqtNb0a7f
-alJZ1aFx/0xo5mweM7G7vsZ+Uw3n14dPyshOHJa28NOY7ih4enon0OIzTg5wk4TP
-t9n+gQc7z92kChK2Pnfv8UzaYuZqvoy3KoQ9+ZP8k43HP2qZb4lQgQOXbLGD6t7p
-SiCW7yPG2eERdCN6AzJAtZlIC32GugZX/cMbzyngrHfZtmBCN92n7ZKj/+qvnnZu
-gXd7Dvd8RCTtW85Lra30B1zORf6h9bnKcr2jsnIXzaE9hKkGr0OKU5hDFYG2zCUm
-o+3q9pX4wUARY3rOBTUMUU7CVN+5aCyv+XahEaNgPeNQxfZr76+GciEToD0RzD7Y
-eBf7cRq0fn7XrFyG8jRueUkAJPuLiZIWt8XAhOe2pUKE49tmIw1sX8lwsQSjkjxI
-/O6Bo28MBhGnGj3DikXkKKXfVPmJGWTyv9dzGQpaIeGqAPcRRe6IB9KG52JStJUg
-3VFYPqITnPeUogY98jw/yJtmZ2QMuU/vqwKavdn8Vmzk07wqyTIh4dHbqRb5aPHZ
-V1W7N+wH5g5JWcU=
-=SiFq
+iQJIBAEBCgAyFiEEexp+HAVxGI9+atgPi19wb+ePuyQFAmsxhHUUHGRlYmlhbkBi
+b2Jyb3NiYWcubmwACgkQi19wb+ePuyRkRg//b2DerSbddZ1eIUt83uzBr1jcjDxN
+qEjwEEt2P1Vq6AIiT+MtzNy4RELbh8yE5ortX3t8kohqrMozw8HcZdmR3MXfITQi
+eJ8SpMYwOVbhNcMss3XlN6i/qO/t0CYS5twqKJc9H8p/Cd9QhctiZxZY/Zz1Udy2
+e2WYOGWm5N2lHrwrGclgs88CNRmj6HriHEGpOfv9HhtIgxo77w/cS2410REmPt5f
+CzQtRiSDobzEajTthxcTKrJKE9kXWrUh3udHhgiAUD5AAtCFxsFlwCe/7Uko8mRK
+IwPqxANLOdKl/8wO8c72jI/vCdmWFouRd4vrWQKmmbplK30k80P8OzBXroONHDHR
+fekBh+6zeWr6edzl3BgXAGkUGKRl9LRYtUzeDHIkaEautwtgwBGmuIL3t05IPaco
+T0HNttXOEpKy2NY365JwhRZnsMrQBjzK0zjlIya3QyYExhAdY+YKnJdw/el/f7Il
+FHEJDEjYFwJxF60gPy/aOu/UsKGQl/PHDEjFtWyKwVzz+9ZoJX30oYtFV9Wb65A+
+1xwEUY2hXpMr+SqKHWG8VkU0j18gXI9ks5mowKkcLguxo26OD9eBqHSPcv1axKWN
+reQPUMfyR1jbSxWo2jche/tZ8Tr6BYAobafCtqtfH3UYE7PC1Xi4AE6QBRXjvgkO
+YdhbuqDZH9axqMU=
+=ci/q
 -----END PGP SIGNATURE-----
