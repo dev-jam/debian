@@ -350,6 +350,30 @@ Description: Implementation of the EyeLink core graphics set of handlers for Ope
  opensesame_eyelink_coregraphics-2.2.592.0-py3-none-any.whl
  (opensesame-eyelink-coregraphics 2.2.592.0) for Debian trixie.
 
+Package: python3-opensesame-plugin-audio-direct
+Architecture: all
+Version: 1.0.0-1
+Priority: optional
+Section: python
+Source: opensesame-plugin-audio-direct
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Installed-Size: 315
+Depends: python3:any, python3-alsaaudio (>= 0.11.0), python3-sounddevice (>= 0.5.1)
+Filename: pool/experimentation/python3-opensesame-plugin-audio-direct_1.0.0-1_all.deb
+Size: 94756
+MD5sum: 2e43a457d87b650a7e517bfac5ce6560
+SHA1: 7de976228e0e4e6eb48d561e62d27039a8dee361
+SHA256: d46e072cc46fde8bd5cbe9d5ab02a42c57f1def2aa8bc23d5764fd4dcd35679d
+SHA512: fe495228ae62763ea05b8579ae5ee3c3f10f6b7d3490035c162da1f861e81cc847c71f803813ec604eb62bf846d3ccc1fdfd156c60a3f989b914669dac714fd2
+Homepage: https://github.com/dev-jam/opensesame-plugin-audio_direct
+Description: OpenSesame plugin for playing and recording audio (audio_direct)
+ This plugin for the OpenSesame experiment builder plays and
+ records wave files with low, predictable latency, in the
+ foreground or in the background. It uses PyAlsaAudio (Linux)
+ or SoundDevice (PortAudio). It replaces
+ opensesame-plugin-audio_low_latency for new experiments; both can
+ be installed.
+
 Package: python3-opensesame-plugin-audio-low-latency
 Architecture: all
 Version: 14.2.5-1
