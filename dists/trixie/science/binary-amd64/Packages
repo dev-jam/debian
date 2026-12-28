@@ -233,7 +233,7 @@ Description: MATLAB launchers and service menus
 
 Package: devjam-science-tools
 Architecture: all
-Version: 2.13.0
+Version: 2.14.0
 Priority: optional
 Section: science
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
@@ -243,12 +243,12 @@ Recommends: sudo
 Suggests: git, psychtoolbox-3
 Breaks: devjam-tools (<< 3.0-1~)
 Replaces: devjam-tools (<< 3.0-1~)
-Filename: pool/science/devjam-science-tools_2.13.0_all.deb
-Size: 339692
-MD5sum: 149bdc3054b7b118e37db149bbba0a81
-SHA1: 1daeac733989eb503c7bb371d243caa6162a5e26
-SHA256: 8031a48fe841910a99b9224805ba3010a7ea17e89c6f14bb55b910065cef55e7
-SHA512: 3e0976ce2bf7d91f625f666207efc4222c8e41ad7f65b730fe7fac23c006fdeae7269e80cbe33a2434d0fbd8b0ccb890bd5e21e94b6699ae0c69b8021a0755cf
+Filename: pool/science/devjam-science-tools_2.14.0_all.deb
+Size: 339832
+MD5sum: 858b7202ccb8a07134554af7013f12c3
+SHA1: 6ecd4616b218b76eb0ac7afabe064a14a666d517
+SHA256: 74d546b2c8b5aac31fa2f9b22cbabaf956bc840e049954c57d6496f67d8d17c5
+SHA512: bd0ec89c3a14aaeaa14751bb568ddc873d482c0372902d3f2b9ad718a4cc3b9ce53ecfb632fe54764cc1ebdaba136ef90a250036679d13d7b84bcb2cbacbcb4a
 Description: Tools and file types for lab computers
  Tools for lab computers: print-system-information (hardware and
  software report), install-psychopy-opensesame, update-psychopy-installer,
