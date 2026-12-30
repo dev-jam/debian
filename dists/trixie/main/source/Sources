@@ -855,6 +855,68 @@ Checksums-Sha512:
  ecc530aadceb45a76c5d03c0ceecc8dc4ddb0b17ab5b0fe5fbd86dadb689c50ffb3ff48a91246c5c2b951dee51d7768fd46cb84e843574e49dd044952976fd0b 773 devjam-plasma-defaults_1.7.0.dsc
  319d144b47d558af16c8d86d3c62d31997e517520320a0e94c11cc5770947fc75bb0e4ee24f97d5450bc267accdb9e4d35bc8e74924b4bf602cc79be29a91dd7 7948 devjam-plasma-defaults_1.7.0.tar.xz
 
+Package: devjam-plasma-reboot-menu
+Format: 3.0 (quilt)
+Binary: devjam-plasma-reboot-menu
+Architecture: all
+Version: 1.2-1
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Standards-Version: 4.7.4
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/dev-jam/plasma-reboot-menu
+Vcs-Browser: https://github.com/dev-jam/debian-devjam-sources/tree/main/devjam-plasma-reboot-menu
+Vcs-Git: https://github.com/dev-jam/debian-devjam-sources.git -b main [devjam-plasma-reboot-menu]
+Directory: pool/main
+Package-List:
+ devjam-plasma-reboot-menu deb kde optional arch=all
+Files:
+ c102de5576121261ea1c877551102105 1171 devjam-plasma-reboot-menu_1.2-1.dsc
+ 12fedc90b77abbe5d32231028354d132 20521 devjam-plasma-reboot-menu_1.2.orig.tar.gz
+ 118ec0a4f4d724d2e6e337619188c8b9 2468 devjam-plasma-reboot-menu_1.2-1.debian.tar.xz
+Checksums-Sha1:
+ 945d55f21f09c51512ef7f1926591473fed6a05c 1171 devjam-plasma-reboot-menu_1.2-1.dsc
+ 300181b4820e25af63627967699d81e951608881 20521 devjam-plasma-reboot-menu_1.2.orig.tar.gz
+ 8c624d713f0bd04ae51ce6633bf0ab72adf11bcd 2468 devjam-plasma-reboot-menu_1.2-1.debian.tar.xz
+Checksums-Sha256:
+ 961fd20a3fe288eb52bab15ee24733028205cc91c06d27dd4693e6ec0ce9055a 1171 devjam-plasma-reboot-menu_1.2-1.dsc
+ f5f99a5cdb0ae34d1e076b494ca531f7aa55975336db30b7327e0f3d55a2dcdf 20521 devjam-plasma-reboot-menu_1.2.orig.tar.gz
+ c2abdc8654b54bbec6b1b087fa608daaada06fc26b4528e153ab6611df91f00b 2468 devjam-plasma-reboot-menu_1.2-1.debian.tar.xz
+Checksums-Sha512:
+ 99efe360b1e4dd21453da6d53b936a411516c06607eaa8ea6291cbb912cf3a6dea479124da612aaf6906f3a5e1cb0f8035a5c61ca0e0c8ae710383b258caafdd 1171 devjam-plasma-reboot-menu_1.2-1.dsc
+ 200a150b188654a8a96f416d03f9861a68a6a1080cd3188936d9e74849068fc52a1e1950e4ed7dafb403d26686b46d5aa053cde55576befae7cab4a183b59137 20521 devjam-plasma-reboot-menu_1.2.orig.tar.gz
+ c667d0a14bf0c0f516b5e06a09acf205b2d662bcf53ac16def6b840c240d2c81c422daa66174fb8e7f84521092fafb992745e0a912a9f0d9cdc40a86c47762c6 2468 devjam-plasma-reboot-menu_1.2-1.debian.tar.xz
+
+Package: devjam-reboot-modes
+Format: 3.0 (quilt)
+Binary: devjam-reboot-modes
+Architecture: all
+Version: 1.0-1
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Standards-Version: 4.7.4
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/dev-jam/reboot-modes
+Vcs-Browser: https://github.com/dev-jam/debian-devjam-sources/tree/main/devjam-reboot-modes
+Vcs-Git: https://github.com/dev-jam/debian-devjam-sources.git -b main [devjam-reboot-modes]
+Directory: pool/main
+Package-List:
+ devjam-reboot-modes deb admin optional arch=all
+Files:
+ a7e119660da33341b396b791d60b426e 1101 devjam-reboot-modes_1.0-1.dsc
+ dc32e8ad2e3a947aa5070fc14395858a 20218 devjam-reboot-modes_1.0.orig.tar.gz
+ 3819572bc93bc2215d195398f06d0fb9 2016 devjam-reboot-modes_1.0-1.debian.tar.xz
+Checksums-Sha1:
+ 269d5afcc5e1cf1fbe4baca6d561c78e8a05b2b3 1101 devjam-reboot-modes_1.0-1.dsc
+ c7a020ac3a8c150e399c273ac4cb2539659d4ae7 20218 devjam-reboot-modes_1.0.orig.tar.gz
+ 227189df0cabdbd14c56254a10cce7838460be9e 2016 devjam-reboot-modes_1.0-1.debian.tar.xz
+Checksums-Sha256:
+ ef4cd6f658c54c9d599a84caff27c3f39b550dd33a9467e8449e4226143727a7 1101 devjam-reboot-modes_1.0-1.dsc
+ 1aecd03753656954349fbabaf490fb75f26ac0b268012e3c655e9c82b73236bf 20218 devjam-reboot-modes_1.0.orig.tar.gz
+ 7c50845ade977e3b7bf9b8ac1027194871321f727c2772ce780ea3b12e7d6dab 2016 devjam-reboot-modes_1.0-1.debian.tar.xz
+Checksums-Sha512:
+ f2699d054438f17396ac38cab5709e1a53f90204677c191c28a5720398b80b8a63dbdf5574a13c4aa472d763f8c4d3010cfe2fe7987f518f596bb53804879571 1101 devjam-reboot-modes_1.0-1.dsc
+ 4ef1c45c1a981d681b8083ecaf84817baf92a1933581b56dbbfe6cb1d68d79f80d18b1770de855b5e20d2cb2a74d10bcd23418c9d111caf2dcec2066f186cbb6 20218 devjam-reboot-modes_1.0.orig.tar.gz
+ bf1411f6e0d6657246456e1add0f42d171832ded90486d605a7cdf89ec2fc477913c9d31b3f926f68079737b7904371f928069472ed163b231aa06be0a83ded5 2016 devjam-reboot-modes_1.0-1.debian.tar.xz
+
 Package: devjam-rt-launcher
 Format: 3.0 (quilt)
 Binary: devjam-rt-launcher

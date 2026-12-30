@@ -169,6 +169,7 @@ etc/xdg/konsolerc					    kde/devjam-plasma-defaults
 etc/xdg/kscreenlockerrc					    kde/devjam-plasma-defaults
 etc/xdg/ksmserverrc					    kde/devjam-plasma-defaults
 etc/xdg/plasma-localerc					    kde/devjam-plasma-defaults
+etc/xdg/plasma-workspace/env/plasma-reboot-menu.sh	    kde/devjam-plasma-reboot-menu
 opt/audacity4/.DirIcon					    sound/audacity4-appimage
 opt/audacity4/AppRun					    sound/audacity4-appimage
 opt/audacity4/audacity4portable.png			    sound/audacity4-appimage
@@ -1183,6 +1184,7 @@ usr/bin/payload-dumper-go				    utils/payload-dumper-go
 usr/bin/phoronix-test-suite				    Utilities/phoronix-test-suite
 usr/bin/pipewire-restart				    sound/devjam-pipewire-scripts
 usr/bin/plasma-restart					    kde/devjam-plasma-defaults
+usr/bin/reboot-mode					    admin/devjam-reboot-modes
 usr/bin/reimage-kdialog					    kde/kde-servicemenu-reimage
 usr/bin/rt-launcher					    utils/devjam-rt-launcher
 usr/bin/rtcqs						    python/python3-rtcqs
@@ -1389,6 +1391,10 @@ usr/lib/sysctl.d/90-swappiness.conf			    admin/devjam-system-config-lowlatency
 usr/lib/systemd/system/phoromatic-client.service	    Utilities/phoronix-test-suite
 usr/lib/systemd/system/phoromatic-server.service	    Utilities/phoronix-test-suite
 usr/lib/systemd/system/phoronix-result-server.service	    Utilities/phoronix-test-suite
+usr/lib/systemd/system/reboot-mode-cold.service		    admin/devjam-reboot-modes
+usr/lib/systemd/system/reboot-mode-default-cold.service	    admin/devjam-reboot-modes
+usr/lib/systemd/system/reboot-mode-set-default@.service	    admin/devjam-reboot-modes
+usr/lib/systemd/system/reboot-mode-warm.service		    admin/devjam-reboot-modes
 usr/lib/systemd/system/rtirq-resume.service		    misc/rtirq
 usr/lib/systemd/system/rtirq.service			    misc/rtirq
 usr/lib/systemd/user.conf.d/00-process-timeouts.conf	    admin/devjam-system-config
@@ -1497,6 +1503,8 @@ usr/lib/ventoy/tool/x86_64/xzcat			    utils/ventoy-bin
 usr/lib/ventoy/ventoy/ventoy.disk.img.xz		    utils/ventoy-bin
 usr/lib/ventoy/ventoy/ventoy_4k.disk.img.xz		    utils/ventoy-bin
 usr/lib/ventoy/ventoy/version				    utils/ventoy-bin
+usr/libexec/plasma-reboot-menu-update			    kde/devjam-plasma-reboot-menu
+usr/libexec/reboot-modes-helper				    admin/devjam-reboot-modes
 usr/local/bin/inxi-gui					    system/inxi-gui
 usr/sbin/adduser2defaultgroups				    devel/devjam-debian-tools
 usr/sbin/composite-disable				    admin/devjam-system-config
@@ -1577,6 +1585,10 @@ usr/share/applications/phoronix-test-suite-launcher.desktop Utilities/phoronix-t
 usr/share/applications/phoronix-test-suite.desktop	    Utilities/phoronix-test-suite
 usr/share/applications/pipewire-restart.desktop		    sound/devjam-pipewire-scripts
 usr/share/applications/plasma-restart.desktop		    kde/devjam-plasma-defaults
+usr/share/applications/reboot-mode-cold.desktop		    admin/devjam-reboot-modes
+usr/share/applications/reboot-mode-soft.desktop		    admin/devjam-reboot-modes
+usr/share/applications/reboot-mode-switch-default.desktop   admin/devjam-reboot-modes
+usr/share/applications/reboot-mode-warm.desktop		    admin/devjam-reboot-modes
 usr/share/applications/rt-launcher.desktop		    utils/devjam-rt-launcher
 usr/share/applications/rtcqs.desktop			    python/python3-rtcqs
 usr/share/applications/switch2alsa-persistent.desktop	    sound/devjam-pipewire-scripts
@@ -1733,6 +1745,10 @@ usr/share/doc/devjam-pipewire-scripts/changelog.Debian.gz   sound/devjam-pipewir
 usr/share/doc/devjam-pipewire-scripts/copyright		    sound/devjam-pipewire-scripts
 usr/share/doc/devjam-plasma-defaults/changelog.gz	    kde/devjam-plasma-defaults
 usr/share/doc/devjam-plasma-defaults/copyright		    kde/devjam-plasma-defaults
+usr/share/doc/devjam-plasma-reboot-menu/changelog.Debian.gz kde/devjam-plasma-reboot-menu
+usr/share/doc/devjam-plasma-reboot-menu/copyright	    kde/devjam-plasma-reboot-menu
+usr/share/doc/devjam-reboot-modes/changelog.Debian.gz	    admin/devjam-reboot-modes
+usr/share/doc/devjam-reboot-modes/copyright		    admin/devjam-reboot-modes
 usr/share/doc/devjam-rt-launcher/changelog.Debian.gz	    utils/devjam-rt-launcher
 usr/share/doc/devjam-rt-launcher/copyright		    utils/devjam-rt-launcher
 usr/share/doc/devjam-s-benchmark/changelog.Debian.gz	    utils/devjam-s-benchmark
@@ -2178,6 +2194,7 @@ usr/share/man/man1/lb_config.1.gz			    misc/live-build
 usr/share/man/man1/lb_installer.1.gz			    misc/live-build
 usr/share/man/man1/lb_source.1.gz			    misc/live-build
 usr/share/man/man1/phoronix-test-suite.1		    Utilities/phoronix-test-suite
+usr/share/man/man1/reboot-mode.1.gz			    admin/devjam-reboot-modes
 usr/share/man/man7/live-build.7.gz			    misc/live-build
 usr/share/man/man8/sedutil-cli.8.gz			    admin/sedutil
 usr/share/pam-configs/rt-limits				    admin/devjam-system-config-lowlatency
@@ -9821,6 +9838,10 @@ usr/share/pipewire/pipewire-pulse.conf.d/20-resample-quality.conf admin/devjam-s
 usr/share/pipewire/pipewire-pulse.conf.d/pipewire-pulse-rt.conf admin/devjam-system-config-lowlatency
 usr/share/pipewire/pipewire.conf.d/20-resample-quality.conf admin/devjam-system-config
 usr/share/pipewire/pipewire.conf.d/pipewire-rt.conf	    admin/devjam-system-config-lowlatency
+usr/share/plasma-reboot-menu/patches/kicker.patch	    kde/devjam-plasma-reboot-menu
+usr/share/plasma-reboot-menu/patches/kickoff.patch	    kde/devjam-plasma-reboot-menu
+usr/share/plasma-reboot-menu/patches/lock_logout.patch	    kde/devjam-plasma-reboot-menu
+usr/share/plasma-reboot-menu/patches/logout.patch	    kde/devjam-plasma-reboot-menu
 usr/share/plasma/look-and-feel/nl.bobrosbag.devjam.desktop/contents/defaults kde/devjam-plasma-defaults
 usr/share/plasma/look-and-feel/nl.bobrosbag.devjam.desktop/contents/layouts/org.kde.plasma.desktop-layout.js kde/devjam-plasma-defaults
 usr/share/plasma/look-and-feel/nl.bobrosbag.devjam.desktop/metadata.json kde/devjam-plasma-defaults

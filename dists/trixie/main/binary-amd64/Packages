@@ -787,6 +787,67 @@ Description: KDE Plasma defaults by devjam
  restarts plasmashell, and apply-plasma-theme sets the CLS wallpaper on
  the desktop.
 
+Package: devjam-plasma-reboot-menu
+Architecture: all
+Version: 1.2-1
+Priority: optional
+Section: kde
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Installed-Size: 41
+Depends: devjam-reboot-modes, patch, plasma-desktop-data (>= 4:6.3~), plasma-desktop-data (<< 4:6.5~)
+Recommends: kdialog
+Filename: pool/main/devjam-plasma-reboot-menu_1.2-1_all.deb
+Size: 7816
+MD5sum: bae73c50487bfcbd59dd6c0927aef04b
+SHA1: f651c61edfb4c591416424b987fa2af53d454868
+SHA256: ed8114f3c433d5e8f3fad6992c749d668222e04690ed79f11520693a75a36cb2
+SHA512: 841832b4e1a05b01cd70e59c32db214d7df2816151e722a509341e5d209b2df1988bfecaf06b19bab194e4f6affa327d6807514a43ea507b46be5fede1694e89
+Homepage: https://github.com/dev-jam/plasma-reboot-menu
+Description: Warm, cold and soft reboots in the power menus of Plasma
+ Adds Warm Reboot, Cold Reboot and Soft Reboot (devjam-reboot-modes) to the
+ Application Menu, the Application Launcher, the Lock/Logout widget and the
+ logout screen of KDE Plasma 6.3 and 6.4. In Lock/Logout they are off until
+ they are checked in its settings. The login screen does not get them.
+ .
+ These parts of Plasma have no way to add entries from outside. The package
+ makes copies of the installed widgets and of the Breeze global theme with
+ the entries added, in /var/lib/plasma-reboot-menu, renews them when Plasma
+ is updated, and lets Plasma find the copies first. The installed files and
+ the settings do not change. Where the entries no longer fit, Plasma uses
+ its own.
+ .
+ From Plasma 6.5 on the widgets are compiled into plugins, and this does
+ not work any more.
+
+Package: devjam-reboot-modes
+Architecture: all
+Version: 1.0-1
+Priority: optional
+Section: admin
+Maintainer: Bob Rosbag <debian@bobrosbag.nl>
+Installed-Size: 38
+Depends: systemd
+Recommends: kdialog | zenity, polkitd
+Suggests: devjam-plasma-reboot-menu
+Filename: pool/main/devjam-reboot-modes_1.0-1_all.deb
+Size: 7948
+MD5sum: bd15392272b0d055398e65a446b81f92
+SHA1: b2f2c19b13e8a0ec889500c6144eb510465bb8d4
+SHA256: b4f6747613c6ffad8323a7eca847f81cf29ac16f05f2b14647de87cc63a8c73e
+SHA512: 08dc13c9a73f3ff74fe70da525b02f79435dd80c11c347310b71c8dc067fbb47a5b8fe24ef77cdce96cadcfabf5b135cf3b84c34dc2b008c2636ce828b4818d7
+Homepage: https://github.com/dev-jam/reboot-modes
+Description: Warm, cold and soft reboots, and the default of the two
+ Reboot a PC warm (the power stays on), cold (with a power cycle of a few
+ seconds, which locks self-encrypting drives) or soft (everything except
+ the kernel restarts), from the start menu or with the command reboot-mode.
+ .
+ Installing the package does not change what an ordinary reboot does. The
+ menu entry "Default Reboot Mode", or reboot-mode default cold, makes it
+ cold, also for a reboot from the login screen or the keyboard, and back.
+ .
+ Warm and cold work on x86 with Linux 5.11 or later. Whether a cold reboot
+ interrupts the power of the drives depends on the machine.
+
 Package: devjam-rt-launcher
 Architecture: all
 Version: 1.0-2
