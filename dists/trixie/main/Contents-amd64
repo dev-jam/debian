@@ -1975,6 +1975,7 @@ usr/share/kio/servicemenus/meld-menu.desktop		    kde/devjam-kde-servicemenus
 usr/share/kio/servicemenus/meld-simple.desktop		    kde/devjam-kde-servicemenus
 usr/share/kio/servicemenus/monitor-folder-for-activity.desktop kde/devjam-kde-servicemenus
 usr/share/kio/servicemenus/open-as-root.desktop		    kde/devjam-kde-servicemenus
+usr/share/kio/servicemenus/open-in-kwi-flatpak.desktop	    kde/devjam-kde-servicemenus
 usr/share/kio/servicemenus/open-with-konsole.desktop	    kde/devjam-kde-servicemenus
 usr/share/kio/servicemenus/pacpl.desktop		    kde/devjam-kde-servicemenus
 usr/share/kio/servicemenus/pathname-clipboard.desktop	    kde/devjam-kde-servicemenus

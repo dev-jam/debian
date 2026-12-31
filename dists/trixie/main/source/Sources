@@ -693,32 +693,32 @@ Package: devjam-kde-servicemenus
 Format: 3.0 (quilt)
 Binary: devjam-kde-servicemenus
 Architecture: all
-Version: 1.39-1
+Version: 1.40-1
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
 Standards-Version: 4.7.4
 Build-Depends: debhelper-compat (= 13)
 Homepage: https://github.com/dev-jam/kde-servicemenus
-Vcs-Browser: https://github.com/dev-jam/debian-packages/tree/main/devjam-kde-servicemenus
-Vcs-Git: https://github.com/dev-jam/debian-packages.git -b main [devjam-kde-servicemenus]
+Vcs-Browser: https://github.com/dev-jam/debian-devjam-sources/tree/main/devjam-kde-servicemenus
+Vcs-Git: https://github.com/dev-jam/debian-devjam-sources.git -b main [devjam-kde-servicemenus]
 Directory: pool/main
 Package-List:
  devjam-kde-servicemenus deb kde optional arch=all
 Files:
- 4f9f47d30c0a05c0619f88d43048f542 1142 devjam-kde-servicemenus_1.39-1.dsc
- 730469552880c06dc53a4ef3fcd29bf0 18434 devjam-kde-servicemenus_1.39.orig.tar.gz
- 52a58d89cb25dbd20e5bee8061e8e5ce 2216 devjam-kde-servicemenus_1.39-1.debian.tar.xz
+ 7444611d39047c40c4cb4a653291bc4b 1154 devjam-kde-servicemenus_1.40-1.dsc
+ 01e12af9afbfafe1d5cf8a7c61a18845 18799 devjam-kde-servicemenus_1.40.orig.tar.gz
+ 9e3aac4aceaf739e5700af64d45d9b63 2428 devjam-kde-servicemenus_1.40-1.debian.tar.xz
 Checksums-Sha1:
- 2301ae465832c579116506d97749da524e5c6980 1142 devjam-kde-servicemenus_1.39-1.dsc
- 3709b7f2a2d54e8da085bd4fbd18d59b7987c2e7 18434 devjam-kde-servicemenus_1.39.orig.tar.gz
- d04dfa2445b370ba76242dce732e9e4bd3409a8c 2216 devjam-kde-servicemenus_1.39-1.debian.tar.xz
+ fc155704c1820ab92b16d7c6b4c8d49300013eaa 1154 devjam-kde-servicemenus_1.40-1.dsc
+ bf36de62ee667dcd76671b10d59276413be80188 18799 devjam-kde-servicemenus_1.40.orig.tar.gz
+ 8ea0115886817285de901765519f362bff518b6a 2428 devjam-kde-servicemenus_1.40-1.debian.tar.xz
 Checksums-Sha256:
- d71f5d244e924bbee1c30415b82ce1e763518f52fa944bfb7a92ecdc0feb502a 1142 devjam-kde-servicemenus_1.39-1.dsc
- 8171dadf21a36da8f9e0374a2e763efeac705b33ef64cca5b7a7b9cd6195a0f2 18434 devjam-kde-servicemenus_1.39.orig.tar.gz
- 57fca66f6254ffe9fb409ce4a416af87f31d0b28fa1d4cab5162a06b8a84b286 2216 devjam-kde-servicemenus_1.39-1.debian.tar.xz
+ be59bb525722e7c71013c5305bad49a2e59da05d5ad813b4d29085ea95fc350b 1154 devjam-kde-servicemenus_1.40-1.dsc
+ 942fba1ee2e2e83915660c3ee741d3b8f24f1497f62965d19e0eb93d0059bc84 18799 devjam-kde-servicemenus_1.40.orig.tar.gz
+ b635776e19d122a0d470b04f0a03ea44548a72de71219c38d3fefeacd0d818a9 2428 devjam-kde-servicemenus_1.40-1.debian.tar.xz
 Checksums-Sha512:
- 2bacbf0067cca8c671aa23fa45c56f7869280e113bfe614a2a4e91c33fa50873adf4f12b407895b647e3ff8f7ef28171f4fa722c8af0cc155504157bc327a680 1142 devjam-kde-servicemenus_1.39-1.dsc
- 7dcd01b755f54c6248808c8de490f7960931643804cc9b8be96acc1718e3df214f6a6e36ff453e6bac67f4f6e153333fd7fecfbac144a9b738eecf44a279f9f4 18434 devjam-kde-servicemenus_1.39.orig.tar.gz
- 01a3a651af0a603526a144f4347f9c53a4e0d77a29be3105623e630016b0b44d84cbac5705dc7c47afdf3e7ddc1e969bf4102320bc5809f549f4ed8cbe2fe143 2216 devjam-kde-servicemenus_1.39-1.debian.tar.xz
+ 8711c2fe0c4475454c2fc21cfccda0b31bb594d31df1cb739e193cdbf9ccb2f81088bdcc3cc3597a5a1c6bc5eb9a566435179149f59ea9d87660d082d3dba753 1154 devjam-kde-servicemenus_1.40-1.dsc
+ 6e1a230878ac1a7019a8ae92c8b81777199e3916187bd4e74e6e5f95c9d38cec4c5796793e001caf8a780693bf90e8262e9d8524ebf4ef9697369be34a6dd916 18799 devjam-kde-servicemenus_1.40.orig.tar.gz
+ 30b425fdb0bb4c69f2b9380e4a39174c6c92e977a70b8f29e20df787c6fe68fb0d347e06a2b968c2c52976764fd081b0fac90b21404cda302b4eb3f9c9a4bc7b 2428 devjam-kde-servicemenus_1.40-1.debian.tar.xz
 
 Package: devjam-live-boot-hooks
 Format: 3.0 (native)
