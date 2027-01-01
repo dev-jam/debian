@@ -208,7 +208,7 @@ Package: opensesame-plugin-audio-direct
 Format: 3.0 (quilt)
 Binary: python3-opensesame-plugin-audio-direct
 Architecture: all
-Version: 1.1.0-1
+Version: 1.1.1-1
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
 Standards-Version: 4.7.2
 Build-Depends: debhelper-compat (= 13), dh-sequence-python3, pybuild-plugin-pyproject, python3-all, python3-poetry-core
@@ -219,21 +219,21 @@ Directory: pool/experimentation
 Package-List:
  python3-opensesame-plugin-audio-direct deb python optional arch=all
 Files:
- 5d9ba614f199a006600fb2a834012fc4 1327 opensesame-plugin-audio-direct_1.1.0-1.dsc
- a4d81e8631a402f70b537bac6d907991 102644 opensesame-plugin-audio-direct_1.1.0.orig.tar.xz
- 6bd9b647920ea86c2fabe96f0b180999 2488 opensesame-plugin-audio-direct_1.1.0-1.debian.tar.xz
+ 3e89c579ddfd313a50127aa345e93bea 1327 opensesame-plugin-audio-direct_1.1.1-1.dsc
+ c3be32f42c192897814457ede14ae7fc 102808 opensesame-plugin-audio-direct_1.1.1.orig.tar.xz
+ b12c36f4fb8e767f7a3bc7ed17b1bc03 2504 opensesame-plugin-audio-direct_1.1.1-1.debian.tar.xz
 Checksums-Sha1:
- 97bf71ba2dfaa8cfb4d38ad3014387d89b3e6ecb 1327 opensesame-plugin-audio-direct_1.1.0-1.dsc
- dbe1c0e7c056eedb213e1da852ee749626982bc5 102644 opensesame-plugin-audio-direct_1.1.0.orig.tar.xz
- 9ac98caa2abdf457772cefe73292e360e193bb84 2488 opensesame-plugin-audio-direct_1.1.0-1.debian.tar.xz
+ a97c5dc6607a6259c021b2ff5b59f2bf7bddd9af 1327 opensesame-plugin-audio-direct_1.1.1-1.dsc
+ d460c41642e68265a63da74b85a91f9e7f06d7ad 102808 opensesame-plugin-audio-direct_1.1.1.orig.tar.xz
+ 80bc1d2bea9ba3b82a0ba565c1f8781335b712aa 2504 opensesame-plugin-audio-direct_1.1.1-1.debian.tar.xz
 Checksums-Sha256:
- e2e55bac5e93080281ce4c1d5af7cd290447c585ee92b0d3266dcd4e1c1ee906 1327 opensesame-plugin-audio-direct_1.1.0-1.dsc
- 8c13adeeda3484fdcf81556f76f3bafb797a439885b050be612e88a806ee4d9f 102644 opensesame-plugin-audio-direct_1.1.0.orig.tar.xz
- 28e6ba1312f1a662eb5138a461a2968f8c5e567b091a43739b4abcef3d435756 2488 opensesame-plugin-audio-direct_1.1.0-1.debian.tar.xz
+ 9596f245a7551b904525af7d995a33f9327af75ffa3bb4f8ec4928000fea83b3 1327 opensesame-plugin-audio-direct_1.1.1-1.dsc
+ 292c1bb4c056a1ff95c9b555471915e2525a5348d129bb6c4138a5ad043a50d5 102808 opensesame-plugin-audio-direct_1.1.1.orig.tar.xz
+ cd59c01dd17417fc80303775c445aebb636ee80456e2c3944f27cbd4fa5c9db9 2504 opensesame-plugin-audio-direct_1.1.1-1.debian.tar.xz
 Checksums-Sha512:
- a771dd6f477e87623aec181e822eacf0a38d063aaaa6338f6831ef6ff49a2fb279b1c6c5bc2680904f50300c440d27c2b5498d0f59b54361d2496d2cc74aea49 1327 opensesame-plugin-audio-direct_1.1.0-1.dsc
- 7cd7dc36b025f0522dc94cdb2454ce99c8146a891c0855e017cb4c312cf58b7e6ae03def9508acb28a8cf455ef6781985ae4b976551a171e489511e319546845 102644 opensesame-plugin-audio-direct_1.1.0.orig.tar.xz
- 3090c130ceb23cbece6932a805ac3cff42c798dc299846b054bf80e56639ee1f5dbfaeff5c3f0816a754aa900a794ab73735ae50f1bf55e97b3dbff15c23ac40 2488 opensesame-plugin-audio-direct_1.1.0-1.debian.tar.xz
+ a029548228824ad3258a788b2a4a32f4f907071f67206d3999c1e03f43a477e328be8a257f7760b6d4901e9cff417cf4c8ba747b79694a7e0ccca0d338e7db84 1327 opensesame-plugin-audio-direct_1.1.1-1.dsc
+ 7660616a68524b9ca5b6bf4407df201fb7642a1a32a1e05ef67e6db1ef571a22dfb1a1febe003faf5b4a6f57128e41195b82d3503f59fd5fbef2a0ddfd49c4c7 102808 opensesame-plugin-audio-direct_1.1.1.orig.tar.xz
+ ce0c1772de6b8f7b0406cde3f30ef2d8db9fe5e9761391941e6e197574184d23d2492c554c7d1a2fd9909324ce680d561a40a1db3c7f6ff1cbf6a37763b5faef 2504 opensesame-plugin-audio-direct_1.1.1-1.debian.tar.xz
 
 Package: opensesame-plugin-audio-low-latency
 Format: 3.0 (quilt)

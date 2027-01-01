@@ -352,19 +352,19 @@ Description: Implementation of the EyeLink core graphics set of handlers for Ope
 
 Package: python3-opensesame-plugin-audio-direct
 Architecture: all
-Version: 1.1.0-1
+Version: 1.1.1-1
 Priority: optional
 Section: python
 Source: opensesame-plugin-audio-direct
 Maintainer: Bob Rosbag <debian@bobrosbag.nl>
 Installed-Size: 340
 Depends: python3:any, python3-alsaaudio (>= 0.11.0), python3-sounddevice (>= 0.5.1)
-Filename: pool/experimentation/python3-opensesame-plugin-audio-direct_1.1.0-1_all.deb
-Size: 102108
-MD5sum: ff0accd60b2a7c263a82a9d0c23489b2
-SHA1: c09c7841f5237f14d546ee13a3f9b8262980bec5
-SHA256: feb3d1668b5c7b6d91992eaae145d77ed351219a57cacae1c7363ed8b0748fd1
-SHA512: 8883c81057090494d364b1a7ff8636f129d0c907a738c0c7722d3a76a078d262d4d1cdf0810cfc978aaf57f9d484806dc95c81a308d3430d0d138d669755c9a4
+Filename: pool/experimentation/python3-opensesame-plugin-audio-direct_1.1.1-1_all.deb
+Size: 102400
+MD5sum: 8e9a47595103cd254e4164e2a251d8b4
+SHA1: 3fe6f0dfe0cd49b8b6b89e28cdbb24e3abd83cc2
+SHA256: fc77b2f5cceb9161406fa7ef0616f11e74288188942633514dc1d331b0bb0c73
+SHA512: 078f286887463723b7b572cef3416f0f132a46eb5409003ebfcf058b7b2dad81d3d2a978a3e4b784ce8de7d0c4bed80082185b99d1c534cc0a6f8f9aa8a81728
 Homepage: https://github.com/dev-jam/opensesame-plugin-audio_direct
 Description: OpenSesame plugin for playing and recording audio (audio_direct)
  This plugin for the OpenSesame experiment builder plays and
