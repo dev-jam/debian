@@ -7075,12 +7075,12 @@ usr/lib/python3/dist-packages/opensesame_eyelink_coregraphics-2.2.592.0.dist-inf
 usr/lib/python3/dist-packages/opensesame_eyelink_coregraphics-2.2.592.0.dist-info/METADATA python/python3-opensesame-eyelink-coregraphics
 usr/lib/python3/dist-packages/opensesame_eyelink_coregraphics-2.2.592.0.dist-info/WHEEL python/python3-opensesame-eyelink-coregraphics
 usr/lib/python3/dist-packages/opensesame_eyelink_coregraphics-2.2.592.0.dist-info/licenses/LICENSE python/python3-opensesame-eyelink-coregraphics
-usr/lib/python3/dist-packages/opensesame_plugin_audio_direct-1.0.0.dist-info/INSTALLER python/python3-opensesame-plugin-audio-direct
-usr/lib/python3/dist-packages/opensesame_plugin_audio_direct-1.0.0.dist-info/METADATA python/python3-opensesame-plugin-audio-direct
-usr/lib/python3/dist-packages/opensesame_plugin_audio_direct-1.0.0.dist-info/WHEEL python/python3-opensesame-plugin-audio-direct
-usr/lib/python3/dist-packages/opensesame_plugin_audio_low_latency-14.2.6.dist-info/INSTALLER python/python3-opensesame-plugin-audio-low-latency
-usr/lib/python3/dist-packages/opensesame_plugin_audio_low_latency-14.2.6.dist-info/METADATA python/python3-opensesame-plugin-audio-low-latency
-usr/lib/python3/dist-packages/opensesame_plugin_audio_low_latency-14.2.6.dist-info/WHEEL python/python3-opensesame-plugin-audio-low-latency
+usr/lib/python3/dist-packages/opensesame_plugin_audio_direct-1.1.0.dist-info/INSTALLER python/python3-opensesame-plugin-audio-direct
+usr/lib/python3/dist-packages/opensesame_plugin_audio_direct-1.1.0.dist-info/METADATA python/python3-opensesame-plugin-audio-direct
+usr/lib/python3/dist-packages/opensesame_plugin_audio_direct-1.1.0.dist-info/WHEEL python/python3-opensesame-plugin-audio-direct
+usr/lib/python3/dist-packages/opensesame_plugin_audio_low_latency-14.2.7.dist-info/INSTALLER python/python3-opensesame-plugin-audio-low-latency
+usr/lib/python3/dist-packages/opensesame_plugin_audio_low_latency-14.2.7.dist-info/METADATA python/python3-opensesame-plugin-audio-low-latency
+usr/lib/python3/dist-packages/opensesame_plugin_audio_low_latency-14.2.7.dist-info/WHEEL python/python3-opensesame-plugin-audio-low-latency
 usr/lib/python3/dist-packages/opensesame_plugin_bitsi-2.0.0.dist-info/INSTALLER python/python3-opensesame-plugin-bitsi
 usr/lib/python3/dist-packages/opensesame_plugin_bitsi-2.0.0.dist-info/METADATA python/python3-opensesame-plugin-bitsi
 usr/lib/python3/dist-packages/opensesame_plugin_bitsi-2.0.0.dist-info/WHEEL python/python3-opensesame-plugin-bitsi
@@ -7152,6 +7152,7 @@ usr/lib/python3/dist-packages/opensesame_plugins/audio_direct/audio_direct_recor
 usr/lib/python3/dist-packages/opensesame_plugins/audio_direct/audio_direct_record_init/audio_direct_record_init.png python/python3-opensesame-plugin-audio-direct
 usr/lib/python3/dist-packages/opensesame_plugins/audio_direct/audio_direct_record_init/audio_direct_record_init.py python/python3-opensesame-plugin-audio-direct
 usr/lib/python3/dist-packages/opensesame_plugins/audio_direct/audio_direct_record_init/audio_direct_record_init_large.png python/python3-opensesame-plugin-audio-direct
+usr/lib/python3/dist-packages/opensesame_plugins/audio_direct/background_keyboard.py python/python3-opensesame-plugin-audio-direct
 usr/lib/python3/dist-packages/opensesame_plugins/audio_direct/background_timing.py python/python3-opensesame-plugin-audio-direct
 usr/lib/python3/dist-packages/opensesame_plugins/audio_direct/qt_audio_direct_init_item.py python/python3-opensesame-plugin-audio-direct
 usr/lib/python3/dist-packages/opensesame_plugins/audio_direct/qt_mode_icon.py python/python3-opensesame-plugin-audio-direct
@@ -7217,6 +7218,7 @@ usr/lib/python3/dist-packages/opensesame_plugins/audio_low_latency/audio_low_lat
 usr/lib/python3/dist-packages/opensesame_plugins/audio_low_latency/audio_low_latency_record_init/audio_low_latency_record_init.py python/python3-opensesame-plugin-audio-low-latency
 usr/lib/python3/dist-packages/opensesame_plugins/audio_low_latency/audio_low_latency_record_init/audio_low_latency_record_init_large.png python/python3-opensesame-plugin-audio-low-latency
 usr/lib/python3/dist-packages/opensesame_plugins/audio_low_latency/audio_low_latency_record_item.py python/python3-opensesame-plugin-audio-low-latency
+usr/lib/python3/dist-packages/opensesame_plugins/audio_low_latency/background_keyboard.py python/python3-opensesame-plugin-audio-low-latency
 usr/lib/python3/dist-packages/opensesame_plugins/audio_low_latency/background_timing.py python/python3-opensesame-plugin-audio-low-latency
 usr/lib/python3/dist-packages/opensesame_plugins/audio_low_latency/qt_audio_low_latency_init_item.py python/python3-opensesame-plugin-audio-low-latency
 usr/lib/python3/dist-packages/opensesame_plugins/audio_low_latency/win_keyboard.py python/python3-opensesame-plugin-audio-low-latency
